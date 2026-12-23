@@ -6,7 +6,7 @@ Browse **562 libraries, tools, and resources in 59 categories**. Each name opens
 
 ## Run locally
 
-Requires Node.js 22.x (22.19 or later) and pnpm 12.14.0.
+Requires Node.js 22.x (22.19 or later) and pnpm 12.30.1.
 
 ```sh
 pnpm install --frozen-lockfile

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.14.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=22.19.0 <23"
   },
@@ -20,9 +20,9 @@
     "validate": "blume validate --strict"
   },
   "dependencies": {
-    "blume": "2.2.7"
+    "blume": "2.3.2"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1"
+    "@playwright/test": "1.66.1"
   }
 }
