@@ -5,7 +5,7 @@
 - GitHub repository: https://github.com/laststance/react-web-dev-wiki
 - Vercel team and project: `laststance/react-web-dev-wiki`. Production is https://react-web-dev-wiki.vercel.app.
 - Production branch: `main`. Pull requests receive Vercel preview deployments.
-- Node.js: 22.x. Package manager: pnpm 12.14.0.
+- Node.js: 22.x. Package manager: pnpm 12.30.1.
 - Install and build commands are pinned in `vercel.ts`. It also registers the permanent redirects from old library URLs to category rows. The output directory is `dist/`.
 - Blume infers the canonical production origin from Vercel's `VERCEL_PROJECT_PRODUCTION_URL` during the cloud build.
 
