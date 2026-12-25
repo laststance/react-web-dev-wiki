@@ -85,10 +85,10 @@ test("mobile navigation exposes categories and closes after choosing a page", as
   await page.screenshot({ path: "qa/mobile-category.png", fullPage: true });
   const openSearch = page.getByRole("button", { name: "Search", exact: true });
   await openSearch.click();
-  await page.getByRole("combobox").fill("zzzznonexistentlibrary");
+  await page.getByRole("combobox", { name: "Search libraries" }).fill("zzzznonexistentlibrary");
   await expect(page.locator("[data-blume-search-message]")).toBeVisible();
   await page.getByRole("button", { name: "Close search" }).click();
-  await expect(page.getByRole("combobox")).not.toBeVisible();
+  await expect(page.getByRole("combobox", { name: "Search libraries" })).not.toBeVisible();
   await expect(openSearch).toBeFocused();
 });
 
@@ -101,9 +101,9 @@ for (const action of ["Enter", "click"] as const) {
     await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: "instant" }));
     await expect(heading).not.toBeInViewport();
     await page.keyboard.press("ControlOrMeta+k");
-    const search = page.getByRole("combobox");
+    const search = page.getByRole("combobox", { name: "Search libraries" });
     await search.fill("next-auth");
-    const option = page.getByRole("option", { selected: true });
+    const option = page.locator("[data-blume-search-results]").getByRole("option", { selected: true });
     await expect(option).toHaveAttribute("href", "/auth#library-auth-js");
 
     // Act
@@ -121,9 +121,9 @@ test("an IME can cancel or commit text while the selected search result stays in
   // Arrange
   await page.goto("/dates");
   await page.keyboard.press("ControlOrMeta+k");
-  const search = page.getByRole("combobox");
+  const search = page.getByRole("combobox", { name: "Search libraries" });
   await search.fill("next-auth");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
 
   // Act: WebKit can mark an IME key with 229 after compositionend.
   await search.dispatchEvent("keydown", { key: "Escape", keyCode: 229, isComposing: false });
@@ -147,7 +147,7 @@ for (const [query, task] of [
     await page.keyboard.press("ControlOrMeta+k");
 
     // Act
-    await page.getByRole("combobox").fill(query);
+    await page.getByRole("combobox", { name: "Search libraries" }).fill(query);
 
     // Assert
     await expect(page.getByRole("listbox").locator(`a[href="${task}"]`)).toBeVisible();

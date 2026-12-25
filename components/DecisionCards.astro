@@ -1,0 +1,56 @@
+---
+import type { CategoryId } from "../content/catalog-types.ts";
+import GuideData from "./GuideData.astro";
+import GuideSearch from "./GuideSearch.astro";
+import DirectoryLinks from "./DirectoryLinks.astro";
+interface Props { category?: CategoryId }
+const { category } = Astro.props;
+---
+<decision-cards class="guide" data-category={category}>
+  <GuideData category={category} />
+  <div class="filters" data-pagefind-ignore>
+    {!category && <DirectoryLinks />}
+    <div class="chips" data-toolbar>
+      <GuideSearch placeholder={category ? "Search this category…" : "Search tools, packages or tasks…"} />
+    </div>
+    <div class="chips" data-facets></div>
+    <div class="guide-line">
+      <strong role="status"></strong>
+      <span class="fine" data-period></span>
+    </div>
+  </div>
+  <slot />
+  <div data-cards data-pagefind-ignore></div>
+  <div data-tray class="tray" hidden data-pagefind-ignore></div>
+  <noscript><a href="/categories">Browse all categories</a></noscript>
+</decision-cards>
+
+<script>
+  import { setupCards } from "./decision-cards.ts";
+  customElements.define("decision-cards", class extends HTMLElement {
+    connectedCallback() { setupCards(this); }
+  });
+</script>
+
+<style is:global>
+  .guide [data-facets] { margin-top: 14px; }
+  .guide .cards { list-style: none; display: grid; padding: 0; gap: 14px; grid-template-columns: repeat(auto-fit,minmax(min(100%, 380px),1fr)); }
+  .guide .cards .library-row {
+    display: flex; align-items: stretch; flex-direction: column; gap: 12px; border: 1px solid var(--line);
+    background: var(--panel); border-radius: 12px; padding: clamp(15px, 2.2cqw, 24px);
+  }
+  .guide .cards .library-row:is(:hover,:focus-within,:has(:target),:has([aria-pressed="true"])) { border-color: var(--accent); }
+  .guide .cards .guide-line { margin: 0; }
+  .guide .cards .library-name { font-size: 18px; line-height: 1.35; letter-spacing: -.025em; }
+  .guide .cards .library-bio { min-height: 3em; }
+  .guide .cards .guide-facts { border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 2px; }
+  .guide .cards .fact { grid-template-columns: 68px 1fr; }
+  .guide .cards .fact:first-child dt { color: var(--accent); }
+  .guide .cards .guide-actions { margin-top: auto; justify-content: space-between; }
+  .guide .cards .library-downloads { font-size: 12px; color: var(--sub); }
+  .guide .cards .library-name a { color: var(--ink); text-decoration: none; font-size: inherit; }
+  .guide .cards .library-name a:hover { color: var(--accent); }
+  .guide .cards .library-name { scroll-margin-top: 48px; }
+  .guide .cards .library-list-divider { grid-column: 1/-1; border: 0; list-style: none; }
+  .guide .more { margin: 20px auto; display: flex; }
+</style>

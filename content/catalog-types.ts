@@ -10,6 +10,14 @@ export interface Library {
   kind: string;
   description: string;
   goodFor: string;
+  decision?: {
+    focus: string;
+    runtime: string;
+    avoidWhen: string;
+    tags: string[];
+    pricing: "Open source" | "Free" | "Free + paid" | "Unknown";
+    criteria?: Record<string, string>;
+  };
   caveat?: string;
   implementation?: string;
   official: string;

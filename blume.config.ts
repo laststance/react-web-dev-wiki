@@ -16,9 +16,9 @@ export default defineConfig({
     radius: "md",
   },
   navigation: {
-    actions: [{ label: "Categories", href: "/" }, { label: "Tasks", href: "/tasks" }],
+    actions: [{ label: "Decision Cards", href: "/" }, { label: "Categories", href: "/categories" }, { label: "Tasks", href: "/tasks" }],
     sidebar: [
-      { label: "Explore", items: [{ label: "All categories", href: "/", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "search" }] },
+      { label: "Explore", items: [{ label: "Decision Cards", href: "/", icon: "search" }, { label: "All categories", href: "/categories", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "search" }] },
       ...groups.map((group) => ({ label: group, display: "group" as const, items: categories.filter((category) => category.group === group).map((category) => ({
         label: category.title,
         href: `/${category.id}`,
