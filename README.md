@@ -76,7 +76,7 @@ Catalog tests reconcile every original source occurrence and validate publishabl
 
 ## Check official pages
 
-Services close, and domains change hands. `pnpm run pages:check` opens every official page and its documentation start page, and lists pages with a closing notice, a title that never names the tool, or an address that is gone. It takes about ten minutes. GitHub Actions runs it every Monday and keeps the result in one open issue.
+Services close, and domains change hands. `pnpm run pages:check` opens each official page and its documentation start page, except on GitHub, npm, YouTube, and Reddit. It lists pages with a closing notice, a title that never names the tool, or an address that is gone. It takes about ten minutes. GitHub Actions runs it every Monday and keeps the result in one open issue.
 
 Decide each finding by hand: remove the entry, add a `caveat`, or correct the link. When the page is fine, run `pnpm run pages:check --accept`. That saves a fingerprint of the text in `coverage/reviewed-pages.json`, and later runs report only new text.
 
