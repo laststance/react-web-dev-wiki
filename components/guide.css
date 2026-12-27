@@ -1,5 +1,5 @@
 #blume-content:has(.guide) { padding-top: clamp(24px, 3vw, 44px); }
-#blume-content:has(.guide) > article { max-width: 66rem; }
+#blume-content:has(.guide) > :is(article, nav[aria-label]) { max-width: 66rem; }
 .guide {
   --ink: var(--blume-foreground);
   --sub: var(--blume-muted-foreground);
@@ -53,7 +53,8 @@
 .guide .guide-actions { gap: 8px 18px; }
 .guide .chip { min-height: 32px; border-radius: 50px; }
 .guide .fact { display: grid; grid-template-columns: minmax(74px, 24%) 1fr; gap: 10px; }
-.guide .fact dt { color: var(--sub); font-size: 13px; font-weight: 580; }
+.guide .fact dt { margin: 0; color: var(--sub); font-size: 13px; font-weight: 580; }
+.guide .fact dd { padding-inline-start: 0; }
 .guide .guide-facts { display: grid; gap: 10px; }
 .guide .empty { border: 1px dashed var(--line); border-radius: 12px; padding: 32px 20px; text-align: center; background: var(--panel); }
 .guide .empty p { margin: 8px 0 16px; }
@@ -75,6 +76,7 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 @keyframes enter-guide { from { transform: translateX(4%); opacity: .6; } }
 .guide .details h2 { font-size: 28px; margin: 16px 0 8px; }
 .guide .details .guide-facts { margin: 24px 0 14px; border-block: 1px solid var(--line); padding-block: 22px; gap: 16px; }
+.guide .details .fact { grid-template-columns: 7rem minmax(0, 1fr); }
 .guide .details .guide-actions { margin-top: 24px; }
 .guide .close { float: right; margin-left: 12px; }
 .guide .compare-dialog .guide-line { margin-top: 0; }

@@ -11,7 +11,10 @@ const { category } = Astro.props;
   <div class="filters" data-pagefind-ignore>
     {!category && <DirectoryLinks />}
     <div class="chips" data-toolbar>
-      <GuideSearch placeholder={category ? "Search this category…" : "Search tools, packages or tasks…"} />
+      <GuideSearch
+        label={category ? "Search this category" : "Search tools, packages or tasks"}
+        placeholder={category ? "Search this category…" : "Tool, package or task…"}
+      />
     </div>
     <div class="chips" data-facets></div>
     <div class="guide-line">

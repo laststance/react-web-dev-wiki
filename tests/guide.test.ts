@@ -29,6 +29,79 @@ test('the guide fits desktop and mobile layouts in both themes', async ({ page }
   }
 })
 
+test('the home page aligns its section label, title and card facts on wide screens', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 1440, height: 1024 })
+  await page.goto('/')
+  await page.locator('.cards .fact').first().waitFor()
+
+  // Act
+  const edges = await page.locator('#blume-content').evaluate((main) => {
+    const box = (selector: string) => main.querySelector(selector)!.getBoundingClientRect()
+    return {
+      title: box('h1').left,
+      section: box('nav[aria-label]').left,
+      term: box('.cards dt').top,
+      value: box('.cards dd').top,
+    }
+  })
+
+  // Assert
+  expect(Math.abs(edges.title - edges.section)).toBeLessThanOrEqual(1)
+  expect(Math.abs(edges.term - edges.value)).toBeLessThanOrEqual(1)
+})
+
+test('small screens show the whole search hint on the home page', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const input = page.locator('decision-cards').getByRole('searchbox')
+  await input.waitFor()
+  await page.evaluate(() => document.fonts.ready)
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390]) {
+    // Act
+    await page.setViewportSize({ width, height: 812 })
+    const hintFits = await input.evaluate((field: HTMLInputElement) => {
+      const context = document.createElement('canvas').getContext('2d')!
+      context.font = getComputedStyle(field, '::placeholder').font
+      return context.measureText(field.placeholder).width <= field.clientWidth
+    })
+
+    // Assert
+    expect.soft(hintFits, 'Search hint at ' + width).toBe(true)
+  }
+})
+
+test('small screens keep each quick view term on one line beside its value', async ({ page }) => {
+  // Arrange
+  await page.goto('/auth')
+  const quick = page.getByRole('button', { name: 'Quick view Clerk' })
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390]) {
+    // Act
+    await page.setViewportSize({ width, height: 812 })
+    await quick.click()
+    const drawer = page.getByRole('dialog')
+    const geometry = await drawer.getByText('Organizations', { exact: true }).evaluate((term) => {
+      const range = document.createRange()
+      range.selectNodeContents(term)
+      const top = term.getBoundingClientRect().top
+      return {
+        lines: range.getClientRects().length,
+        offset: Math.abs(term.nextElementSibling!.getBoundingClientRect().top - top),
+      }
+    })
+
+    // Assert
+    expect.soft(geometry.lines, 'Organizations at ' + width).toBe(1)
+    expect.soft(geometry.offset, 'Term alignment at ' + width).toBeLessThanOrEqual(1)
+    expect(await drawer.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true)
+    await page.keyboard.press('Escape')
+  }
+})
+
 test('a category filter narrows the cards and quick view preserves the shortlist', async ({ page }) => {
   // Arrange
   await page.goto('/data-fetching')
