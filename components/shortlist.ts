@@ -43,7 +43,7 @@ export function sync(params: Record<string, string>) {
   history.replaceState(history.state, '', url)
 }
 
-const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumSignificantDigits: 3 })
+export const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumSignificantDigits: 3 })
 export function usage(entry: Entry) {
   const count = entry.downloads
   const value = el('span', 'usage', count === null ? 'Unknown' : compact.format(count))
@@ -129,6 +129,9 @@ export class Shortlist {
         ? 'Clear your comparison to switch categories'
         : 'Remove a tool to select another'
       : ''
+    // Touch and screen reader users cannot reach the title, so point to the visible hint too.
+    if (node.disabled) node.setAttribute('aria-describedby', 'compare-hint')
+    else node.removeAttribute('aria-describedby')
     node.setAttribute('aria-pressed', String(active))
     node.textContent = active ? '✓ Selected' : '+ Compare'
   }
@@ -152,11 +155,27 @@ export class Shortlist {
     )
     compare.disabled = this.selected.length < 2
     this.tray.hidden = this.selected.length === 0
+    const hint = el('p', 'fine', this.nextStep())
+    hint.id = 'compare-hint'
     this.tray.replaceChildren(
-      el('div', 'tray-picks', ...this.selected.map((entry) => this.remove(entry))),
+      el('div', 'tray-picks', ...this.selected.map((entry) => this.remove(entry)), hint),
       button('Clear', () => this.set([]), 'text-action'),
       compare,
     )
+  }
+
+  /**
+   * Says what the visitor can add next, and why other Compare buttons are off.
+   *
+   * `refresh` calls this each time the selection changes and shows the text in the tray.
+   *
+   * @returns An empty string when nothing is selected, because the tray is hidden.
+   */
+  private nextStep() {
+    if (!this.selected.length) return ''
+    if (this.selected.length === 3) return 'Remove a tool to add another'
+    const category = this.topic(this.selected[0]).title
+    return category + ' only · Add 1 more' + (this.selected.length === 1 ? ' to compare' : ' or compare now')
   }
 
   remove(entry: Entry) {
@@ -205,6 +224,7 @@ export class Shortlist {
       fact('Weekly npm', usage(entry)),
     )
     if (entry.caveat) facts.append(fact('Note', entry.caveat))
+    const pick = this.modal.open ? null : this.pick(entry)
     this.drawer.replaceChildren(
       button('Close', () => this.drawer.close(), 'control close'),
       el('span', 'eyebrow', topic.title),
@@ -217,8 +237,10 @@ export class Shortlist {
         'guide-actions',
         link('Official source', official, true),
         ...(entry.pricingUrl ? [link('Pricing and plans', entry.pricingUrl, true)] : []),
-        ...(this.modal.open ? [] : [this.pick(entry)]),
+        ...(pick ? [pick] : []),
       ),
+      // The drawer covers the tray, so repeat the reason here.
+      ...(pick?.disabled ? [el('p', 'fine', pick.title)] : []),
     )
     this.drawer.showModal()
     this.drawer.scrollTop = 0

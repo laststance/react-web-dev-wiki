@@ -149,3 +149,123 @@ test('the catalog matches packages and recovers from incompatible filters', asyn
   await expect(guide.getByRole('link', { name: /Clerk/ })).toBeVisible()
   await expect(guide.getByRole('link', { name: /Auth0/ })).toBeVisible()
 })
+
+test('choosing a tool tells visitors why tools from other categories cannot be compared', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto('/')
+  const guide = page.locator('decision-cards')
+  const clerk = guide.getByRole('button', { name: 'Compare Clerk', exact: true })
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare TanStack Query', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Data fetching only · Add 1 more to compare')).toBeVisible()
+  await expect(clerk).toBeDisabled()
+  await expect(clerk).toHaveAccessibleDescription('Data fetching only · Add 1 more to compare')
+
+  // Act
+  await guide.getByRole('button', { name: 'Quick view Clerk' }).click()
+
+  // Assert
+  await expect(page.getByRole('dialog').getByText('Clear your comparison to switch categories')).toBeVisible()
+  await page.keyboard.press('Escape')
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare SWR', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Data fetching only · Add 1 more or compare now')).toBeVisible()
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare Axios', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Remove a tool to add another')).toBeVisible()
+})
+
+test('phones show both tools of a two-tool comparison without scrolling', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+
+  // Act
+  await page.getByRole('button', { name: 'Compare (2/3)' }).click()
+
+  // Assert
+  await expect(page.getByRole('button', { name: 'Details for TanStack Query' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('button', { name: 'Details for SWR' })).toBeInViewport({ ratio: 1 })
+  expect(await page.locator('.matrix-scroll').evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true)
+})
+
+test('phones show part of the second tool so a three-tool comparison looks scrollable', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching?compare=axios,tanstack-query,rtk-query')
+  await page.getByRole('button', { name: 'Compare (3/3)' }).click()
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390, 430]) {
+    // Act
+    await page.setViewportSize({ width, height: 780 })
+    const columns = await page.locator('.matrix-scroll').evaluate((node) => {
+      const view = node.getBoundingClientRect()
+      const [, first, second] = [...node.querySelectorAll('thead th')].map((cell) => cell.getBoundingClientRect())
+      return { firstFits: first.right <= view.right, secondShown: view.right - second.left, secondWidth: second.width }
+    })
+
+    // Assert
+    expect.soft(columns.firstFits, 'First tool fits at ' + width).toBe(true)
+    expect.soft(columns.secondShown, 'Second tool starts on screen at ' + width).toBeGreaterThanOrEqual(24)
+    expect.soft(columns.secondWidth - columns.secondShown, 'Second tool is cut off at ' + width).toBeGreaterThanOrEqual(16)
+  }
+})
+
+test('cards sit the same distance apart across and down', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const cards = page.locator('.cards .library-row')
+  await cards.nth(2).waitFor()
+
+  // Act
+  const [first, beside, below] = await cards.evaluateAll((nodes) =>
+    nodes.slice(0, 3).map((node) => {
+      const { left, right, top, bottom } = node.getBoundingClientRect()
+      return { left, right, top, bottom }
+    }),
+  )
+
+  // Assert
+  expect(Math.round(beside.left - first.right)).toBe(14)
+  expect(Math.round(below.top - first.bottom)).toBe(14)
+})
+
+test('a tool has the same name link and download count on the home page and its category page', async ({ page }) => {
+  // Arrange
+  const read = async (path: string) => {
+    await page.goto(path)
+    const card = page.locator('.cards .library-row').filter({ has: page.getByRole('button', { name: 'Quick view SWR' }) })
+    const name = card.getByRole('link', { name: 'SWR' })
+    await expect(name).toHaveAccessibleDescription('Opens in a new tab')
+    return card.evaluate((node) => {
+      const style = (selector: string) => {
+        const { color, fontSize, fontWeight } = getComputedStyle(node.querySelector(selector)!)
+        return { color, fontSize, fontWeight }
+      }
+      return {
+        count: node.querySelector('.library-downloads')!.textContent,
+        countStyle: style('.library-downloads'),
+        nameStyle: style('.library-name a'),
+        arrowStyle: style('.library-external-arrow'),
+      }
+    })
+  }
+
+  // Act
+  const home = await read('/')
+  const category = await read('/data-fetching')
+
+  // Assert
+  expect(home.count).toContain('28M')
+  expect(home).toEqual(category)
+})

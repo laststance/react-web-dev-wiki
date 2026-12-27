@@ -38,6 +38,7 @@ const { category } = Astro.props;
 <style is:global>
   .guide [data-facets] { margin-top: 14px; }
   .guide .cards { list-style: none; display: grid; padding: 0; gap: 14px; grid-template-columns: repeat(auto-fit,minmax(min(100%, 380px),1fr)); }
+  .guide .cards > li { margin: 0; }
   .guide .cards .library-row {
     display: flex; align-items: stretch; flex-direction: column; gap: 12px; border: 1px solid var(--line);
     background: var(--panel); border-radius: 12px; padding: clamp(15px, 2.2cqw, 24px);

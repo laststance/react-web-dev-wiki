@@ -1,6 +1,40 @@
-import { button, choice, el, fact, link, Shortlist, usage } from './shortlist.ts'
+import { button, choice, compact, el, fact, Shortlist } from './shortlist.ts'
 import { matches, order } from './guide-model.ts'
 import type { Entry } from '../content/guide.ts'
+
+/**
+ * Builds the linked tool name that category pages render on the server.
+ *
+ * `card` calls this on the homepage, where no server-rendered row exists.
+ */
+function sourceName(entry: Entry) {
+  const arrow = el('span', 'library-external-arrow', '↗')
+  arrow.setAttribute('aria-hidden', 'true')
+  const source = el('a', '', entry.name, arrow)
+  source.href = entry.official
+  source.target = '_blank'
+  source.rel = 'noopener noreferrer'
+  source.setAttribute('aria-describedby', 'new-tab-hint')
+  return el('h2', 'library-name', source)
+}
+
+/**
+ * Builds the weekly npm count that category pages render on the server.
+ *
+ * `card` calls this on the homepage, where no server-rendered row exists.
+ */
+function weeklyCount(entry: Entry) {
+  const label =
+    entry.downloads === null
+      ? 'Weekly npm downloads unavailable'
+      : entry.downloads.toLocaleString('en-US') + ' weekly npm downloads'
+  const full = entry.packageName ? label + ' for ' + entry.packageName : label
+  const value = el('span', '', entry.downloads === null ? '—' : compact.format(entry.downloads))
+  value.setAttribute('aria-hidden', 'true')
+  const node = el('span', 'library-downloads', value, el('span', 'sr-only', full))
+  node.title = full
+  return node
+}
 
 export function setupCards(root: HTMLElement) {
   const list = new Shortlist(root)
@@ -32,16 +66,17 @@ export function setupCards(root: HTMLElement) {
     const id = row.querySelector('h2')!.id.slice('library-'.length)
     cached.set(id, row)
   }
-  const hint = staticList?.querySelector('#new-tab-hint')
-  if (hint) root.append(hint)
+  const hint = staticList?.querySelector('#new-tab-hint') ?? el('span', 'sr-only', 'Opens in a new tab')
+  hint.id = 'new-tab-hint'
+  root.append(hint)
   staticList?.remove()
 
   function card(entry: Entry) {
     const node = cached.get(entry.id) ?? el('li', 'library-row')
     if (node.dataset.ready) return node
-    const name = node.querySelector('h2') ?? el('h2', 'library-name', link(entry.name, entry.official, true))
+    const name = node.querySelector('h2') ?? sourceName(entry)
     const bio = node.querySelector('.library-bio') ?? el('p', 'library-bio', entry.description)
-    const count = node.querySelector('.library-downloads') ?? usage(entry)
+    const count = node.querySelector('.library-downloads') ?? weeklyCount(entry)
     node.dataset.ready = 'true'
     node.replaceChildren(
       el('div', 'guide-line', el('span', 'eyebrow', fixed ? entry.focus : list.topic(entry).title), count),
