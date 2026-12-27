@@ -37,7 +37,17 @@ npm packages and GitHub search results are not listed one by one in `candidates.
 
 ## How complete it is
 
-No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) Counted once each, they name 573 living projects with at least 1,000 stars that fit the rules above. The directory already had 517 of them, or 90%. The other 56 are listed now. The second review came later and has no such measure.
+No review can prove that nothing is missing. Curated lists that no review had opened before give a measure. Each time, the living projects with at least 1,000 stars that fit the rules above were counted once, and compared with what the directory already had.
+
+| When | Lists | Projects that fit | Already listed |
+| --- | --- | --- | --- |
+| After the first review | Five lists about React, React Native, Node.js, and Bun | 573 | 517 (90%) |
+| After the second review | Twelve lists about Cloudflare, analytics, observability, databases, GraphQL, serverless, AI agents, command-line tools, Playwright, and progressive web apps | 225 | 163 (72%) |
+| After adding those | Thirteen lists about headless CMS, Jamstack, LangChain, MCP servers, micro front-ends, i18n, Vitest, WebAssembly, web scraping, and code analysis | 141 | 120 (85%) |
+
+Everything that these lists showed to be missing is listed now, so the directory holds every project that fits from all 30 lists. The next unread list will still show gaps. The second measure was lowest for database clients (27 of 44) and highest for command-line frameworks (11 of 11).
+
+(Web searches had opened awesome-react-components, awesome-react-native, and awesome-graphql before, so those results may run a little high.)
 
 New tools appear every week, most of all among coding agents, agent skills, and React Native modules. Expect those categories to fall behind first.
 
@@ -47,7 +57,7 @@ New tools appear every week, most of all among coding agents, agent skills, and 
 - The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com`, `gqty.dev`, and `danfo.jsdata.org`. These entries point to the repository instead.
 - The npm package's repository was compared with the official page. Packages from third parties do not supply a product's download count.
 - The repository's archive flag and last commit were read.
-- Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,250 that shared few words with them, or that named a company the texts did not mention, were read against the official page, and about 60 were corrected. The rest were not read one by one, so small mistakes may remain.
+- Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,970 were also read against the official page: those that shared few words with the texts, those that named a company the texts did not mention, the 480 most used tools, and a random sample. In the random sample of 240, two texts were wrong. The other texts, about 5,400, were not read one by one, so a small share of mistakes remains.
 - The official pages and documentation start pages were searched for closing notices. Services that close are left out, or carry a note when the open-source project continues. `pnpm run pages:check` repeats this search.
 
 ## Repeat the review

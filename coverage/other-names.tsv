@@ -87,24 +87,36 @@ candidate	entry	relation
 @tanstack/react-query-persist-client	TanStack Query	part of
 @walletconnect/react-native-compat	WalletConnect	part of
 @xstate/react	XState	part of
+21st-dev/magic-mcp	21st.dev MCP Server	same
 add-skills	Vercel Skills CLI	part of
 Adonis	AdonisJS	same
 Agent Skills	Agent Skills Specification	same
 AI Chatbot	Vercel AI Chatbot	same
 AI Search	Cloudflare AI Search	part of
 akveo/react-native-ui-kitten	UI Kitten	same
+analysis-tools-dev/dynamic-analysis	Analysis Tools	same
+analysis-tools-dev/static-analysis	Analysis Tools	same
 animir/node-rate-limiter-flexible	rate-limiter-flexible	same
+antares-sql/antares	Antares SQL	same
+antfu/skills	Anthony Fu's Skills	same
 Anthropic (JS/TS) SDK	Anthropic TypeScript SDK	same
 anthropics/skills	Anthropic Skills	same
+antvis/mcp-server-chart	AntV MCP Server Chart	same
 Apache ECharts	ECharts	same
 apache/casbin-node-casbin	Casbin	same
 apache/couchdb-nano	Apache CouchDB	same
+apache/superset	Superset Embedded SDK	same
 archiverjs/node-archiver	Archiver	same
+Arize-ai/phoenix	Arize Phoenix	same
 ArkRegex	ArkType	part of
 Astryx	Astryx Design System	same
 Awesome Reveal	React Awesome Reveal	part of
 AWS	AWS SDK for JavaScript	same
 AWS Lambda Web Functions	AWS Lambda	part of
+aws-amplify/amplify-js	AWS Amplify	same
+aws/aws-sam-cli	AWS SAM	same
+aws/serverless-application-model	AWS SAM	same
+awslabs/mcp	AWS MCP Servers	same
 Ax	ax-llm	same
 Azure	Microsoft Azure	part of
 babel-plugin-react-native-web	React Native for Web	part of
@@ -115,8 +127,11 @@ bluesky-social/social-app	Bluesky Social App	same
 Boardgame	Boardgame.io	same
 bolt-js	Bolt for JavaScript	same
 Botpress	Botpress Webchat	same
+botpress/botpress	Botpress Webchat	same
+brightdata/brightdata-mcp	Bright Data	same
 Browser Run	Cloudflare Browser Run	same
 Builder	Builder.io	same
+calcom/cal.diy	Cal.com	same
 callstack/react-native-builder-bob	create-react-native-library	same
 CASE	Manifest	same
 cf CLI	Cloudflare CLI	same
@@ -133,11 +148,14 @@ Cloudflare Issues	Cloudflare Observability	part of
 Cloudflare Sandbox SDK	Cloudflare Sandboxes	same
 Cloudflare Traces	Cloudflare Observability	part of
 Cloudflare Workers for Platforms	Cloudflare for Platforms	part of
+cloudflare/mcp-server-cloudflare	Cloudflare MCP Servers	same
 Codex	Codex CLI	same
+cortex-docs/cortex	Cortex Docs	same
 couchbase/couchnode	Couchbase	same
 Crust	Crust (CLI framework)	same
 CrUX (Chrome UX Report)	Chrome UX Report	part of
 CrUX Vis	Chrome UX Report	part of
+cube-js/cube	Cube.js	same
 customerio-reactnative	Customer.io	part of
 CVA	Class Variance Authority	same
 CycloneDX	CycloneDX for npm	same
@@ -153,11 +171,13 @@ Design Tokens Format (DTCG)	Design Tokens Format Module	part of
 Dev.to	DEV Community	part of
 diegomura/react-pdf	react-pdf (renderer)	same
 Digital Ocean Functions	DigitalOcean	part of
+distribution/distribution	Docker	same
 Dominik Dorfmeister	TkDodo's Blog	part of
 Drizzle	Drizzle ORM	part of
 Durable Objects	Cloudflare Durable Objects	same
 Dynamic Workers	Cloudflare Dynamic Workers	same
 e18e module-replacements	e18e	part of
+e2b-dev/e2b-cookbook	E2B	same
 EAS	Expo Application Services	same
 EAS (Expo Application Services)	Expo Application Services	same
 Eclipse Theia	Theia	same
@@ -171,6 +191,7 @@ ESLint Shell	ESLint	part of
 eslint-plugin-mobx	MobX React Plugin	part of
 ether.js	ethers.js	same
 Ethereum Remix Project	Remix IDE	same
+executeautomation/mcp-playwright	MCP Playwright (executeautomation)	same
 Expo Cloud Simulators	Expo Application Services	part of
 Expo Exact	Exact	part of
 Expo Explore	Expo Application Services	part of
@@ -203,25 +224,34 @@ forwardemail/forwardemail.net	Forward Email	same
 FullCalendar	FullCalendar React	part of
 G6	AntV G6	same
 gaearon/overreacted.io	Overreacted	same
+generaltranslation/gt	General Translation	same
+getsentry/toolkit	Sentry MCP	same
 goldbergyoni/nodebestpractices	Node.js Best Practices	same
 Google Antigravity	Antigravity	same
 Google Cloud Functions	Google Cloud Run	part of
 Google Gemini	Google Gen AI SDK	same
+googleapis/mcp-toolbox	MCP Toolbox for Databases	same
+grafana/mcp-grafana	Grafana MCP Server	same
 GrapesJS	GrapeJS	same
+graphile/crystal	Postgraphile	same
 GraphQL Codegen	GraphQL Code Generator	part of
+graphql/graphql-spec	GraphQL Specification	same
 gre/gl-react-v2	gl-react	same
 Greensock	GSAP	same
 Grok Build (formerly Cursor)	Cursor	same
 gt-react-native	General Translation	part of
 Hasura GraphQL Engine	Hasura	part of
+hasura/graphql-engine	Hasura	same
 Havok Physics	Babylon.js	part of
 HeroUI (previously NextUI)	HeroUI	same
 Highcharts React	Highcharts	part of
 HubSpot UI Extensions	HubSpot API Client	part of
 Hyperdrive	Cloudflare Hyperdrive	same
 iamacup/react-native-markdown-display	@ronradtke/react-native-markdown-display	same
+instantdb/instant	InstantDB	same
 InstantSearch.js	React InstantSearch	part of
 Instructor	Instructor JS	same
+jaegertracing/jaeger-ui	Jaeger	same
 Jitsi Meet	Jitsi React SDK	same
 jprichardson/node-fs-extra	fs-extra	same
 JS Algorithms & Data Structures	JavaScript Algorithms and Data Structures	same
@@ -230,7 +260,9 @@ Kent C. Dodds	Epic React	part of
 Kilo	Kilo Code	same
 Kodus (Kody AI)	Kodus	same
 Lakebase Search	Neon	part of
+latitude-dev/latitude-llm	Latitude	same
 Leonidas-from-XIV/node-xml2js	xml2js	same
+liam-hq/liam	Liam ERD	same
 libSQL	Turso	same
 Lingui	LinguiJS	same
 lingui/js-lingui	LinguiJS	same
@@ -239,6 +271,7 @@ LiteGraph	LiteGraph.js	same
 LiteRT-LM JavaScript API	LiteRT-LM	part of
 LiteRT-LM.js	LiteRT-LM	same
 livekit-client	LiveKit	part of
+logdyhq/logdy-core	Logdy	same
 Looker Studio	Data Studio	same
 loopbackio/loopback-next	LoopBack	same
 Lottie	Lottie React	same
@@ -258,14 +291,20 @@ Matt Pocock's skills	Matt Pocock Skills	part of
 MCP-SDK	MCP TypeScript SDK	same
 MDN	MDN Web Docs	part of
 MedusaJs	Medusa	same
+metabase/metabase	Metabase Embedding SDK	same
 MetaMask Mobile	MetaMask Extension	part of
+microsoft/azure-devops-mcp	Azure DevOps	same
 microsoft/fluentui	Fluent UI React	same
 Million.js	Million	same
 mixpanel-react-native	Mixpanel	part of
+moby/moby	Docker	same
+modelcontextprotocol/servers	MCP Reference Servers	same
 Modern JavaScript Tutorial	JavaScript.info	same
+module-federation/module-federation-examples	Module Federation	same
 mongodb/node-mongodb-native	MongoDB Node.js driver	same
 Motia	iii	same
 Motion (ex-Framer Motion)	Motion	same
+mtxr/vscode-sqltools	SQLTools	same
 MUI X	MUI X Data Grid	same
 mui/material-ui	MUI	same
 mui/mui-x	MUI X Data Grid	same
@@ -275,6 +314,7 @@ ncc	@vercel/ncc	same
 neon-bindings/neon	Neon (Rust bindings)	same
 Nest	NestJS	same
 nestjs/nest	NestJS	same
+neuland/micro-frontends	micro-frontends.org	same
 Neutralino	Neutralinojs	same
 Next.js MCP support	Next.js DevTools MCP	part of
 NextAuth.js	Auth.js	same
@@ -287,39 +327,54 @@ node-redis	Redis	same
 nodeenv	nodenv	same
 nodejs/node	Node.js	same
 Nova	Nova (Panic)	same
+nowork-studio/notfair-plugin	NotFair	same
 npm/node-semver	semver	same
 nucss	NitroUI	part of
 nvm-windows/nvm	nvm-windows	same
 Okta	Okta React	part of
 onesignal-expo-plugin	OneSignal for React Native	part of
+open-telemetry/opentelemetry-collector-contrib	OpenTelemetry Collector	same
+open-telemetry/opentelemetry-specification	OpenTelemetry JS	same
 OpenAI Agents SDK (JS/TS)	OpenAI Agents SDK	same
 OpenAI Guardrails TypeScript	OpenAI Guardrails	same
 OpenAI JavaScript SDK	OpenAI Node SDK	part of
 OpenAI Node	OpenAI Node SDK	same
 OpenAI Node API	OpenAI Node SDK	same
+openfaas/faas	OpenFaaS	same
 OpenGenerativeUI	CopilotKit	part of
 OpenLLMetry	OpenLLMetry JS	same
 OpenRouter	OpenRouter SDK	same
 OpenTelemetry	OpenTelemetry JS	same
 Orange0RM	Orange ORM	part of
+ossf/scorecard	OpenSSF Scorecard	same
 OTP Input for React	Input OTP	same
 overreacted.io	Overreacted	same
 p5.js	p5	same
 Pacer	TanStack Pacer	part of
 Panda	Panda CSS	same
+parse-community/parse-server	Parse Platform	same
 Perpective	Perspective	same
+perplexityai/modelcontextprotocol	Perplexity MCP Server	same
 pg_pinecone	Pinecone	part of
+pinecone-io/examples	Pinecone	same
 Pipecat	Pipecat Client SDKs	same
+pipecat-ai/pipecat	Pipecat Client SDKs	same
 pkg-size	pkg-size.dev	same
 Plausible Analytics	Plausible	same
+plausible/analytics	Plausible	same
 Portkey	Portkey Gateway	part of
+Portkey-AI/gateway	Portkey Gateway	same
+postgres/postgres	PostgreSQL	same
 posthog-react-native	PostHog	part of
 PrimJS	Lynx	part of
 prisma/orm	Prisma	same
+prometheus/alertmanager	Prometheus	same
+prometheus/node_exporter	Prometheus	same
 protovalidate-es	Protovalidate	part of
 proyecto26/react-native-inappbrowser	react-native-inappbrowser-reborn	same
 Pusher Channels	Pusher	same
 Qdrant JS	Qdrant	same
+qdrant/mcp-server-qdrant	Qdrant	same
 Radix	Radix UI	part of
 Radix Primitives	Radix UI	same
 Radon	Radon IDE	part of
@@ -339,7 +394,6 @@ react-native-auth0	Auth0	part of
 react-native-community/rn-diff-purge	React Native Upgrade Helper	same
 react-native-community/upgrade-helper	React Native Upgrade Helper	same
 react-native-documents/document-picker	React Native Document Picker	same
-react-native-enriched-html	React Native Enriched	same
 react-native-is-edge-to-edge	React Native Edge-to-Edge	part of
 react-native-pdf-jsi	React Native PDF	part of
 react-native-pdf-light	React Native PDF	part of
@@ -360,6 +414,7 @@ retextjs/retext	unified	same
 Reveal	reveal.js	same
 RocketChat/Rocket.Chat.ReactNative	Rocket.Chat	same
 rtfpessoa/diff2html-cli	diff2html	same
+rudderlabs/rudder-server	RudderStack	same
 Sass/SCSS	Sass	part of
 Service Workers	Workbox	part of
 shadcn AI Elements	@shadcn/react	same
@@ -379,6 +434,7 @@ Snowflake Node.js Driver	Snowflake	part of
 SonarJS	eslint-plugin-sonarjs	same
 Sortable	SortableJS	same
 SortableJS/Sortable	SortableJS	same
+Squeezer	Cortex Docs	same
 State of CSS (Devographics)	State of CSS	same
 State of Devs (Devographics)	State of Devs	same
 State of HTML (Devographics)	State of HTML	same
@@ -387,8 +443,10 @@ State of React (Devographics)	State of React	same
 State of React Native (Software Mansion)	State of React Native	same
 State of Web Dev AI (Devographics)	State of Web Dev AI	same
 Steel Browser	Steel	part of
+stripe/ai	Stripe Agent Toolkit	same
 StrykerJS	Stryker	same
 sudheerj/reactjs-interview-questions	React Interview Questions & Answers	same
+superagent-ai/superagent	Superagent (AI safety)	same
 surveyjs/survey-library	SurveyJS	same
 Svelte Flow	React Flow	part of
 syncfusion/ej2-react-ui-components	Syncfusion React	same
@@ -402,6 +460,7 @@ Testing Library	React Testing Library	same
 THEOplayer React Native	Dolby OptiView (THEOplayer)	part of
 TLDR	TLDR Dev	same
 tolgee/tolgee-js	Tolgee	same
+traceloop/openllmetry	OpenLLMetry JS	same
 tremorlabs/tremor-raw	Tremor	same
 tsc CLI	TypeScript	same
 tui (Vercel Labs)	tui	same
@@ -424,6 +483,7 @@ Vercel Services	Vercel	part of
 Vercel UI SDK	UI SDK	same
 Vercel Workflow	Workflow SDK	same
 Vercel Workflows	Workflow SDK	part of
+vercel/chatbot	Vercel AI Chatbot	same
 Very Good Security	VGS	same
 Victory Native XL	Victory Native	same
 vis-timelime	vis-timeline	same
