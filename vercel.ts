@@ -1,4 +1,4 @@
-import { categories, libraries, overviewRedirects } from "./content/catalog.ts";
+import { categories, overviewRedirects, withOverviewPage } from "./content/catalog.ts";
 
 export const config = {
   framework: null,
@@ -10,13 +10,15 @@ export const config = {
   redirects: [
     ...overviewRedirects.map(({ from, to, status }) => ({ source: from, destination: to, statusCode: status })),
     // Group the retired Markdown mirrors by category to stay within Vercel's route limit.
-    ...categories.map(({ id }) => {
-      const slugs = libraries.filter((entry) => entry.category === id).map((entry) => entry.id);
-      return {
+    ...categories.flatMap(({ id }) => {
+      const slugs = withOverviewPage.filter((entry) => entry.category === id).map((entry) => entry.id);
+      // Newer categories never had overview pages.
+      if (!slugs.length) return [];
+      return [{
         source: `/${id}/:library(${slugs.join("|")}).:extension(md|mdx)`,
         destination: `/${id}.:extension`,
         statusCode: 308,
-      };
+      }];
     }),
   ],
 };

@@ -82,10 +82,16 @@ export class Shortlist {
   private tray: HTMLElement | null
   onChange = () => {}
 
-  constructor(root: HTMLElement, key = 'compare') {
+  /**
+   * @param root - The cards element.
+   * @param data - The entries this page can pick from.
+   * @param pageLoad - Settles after Astro finishes the visit. The data can arrive before or after that.
+   * @param key - The address parameter that holds the picks.
+   */
+  constructor(root: HTMLElement, data: Guide, pageLoad: Promise<unknown>, key = 'compare') {
     this.root = root
     this.key = key
-    this.data = JSON.parse(root.querySelector('[data-guide]')!.textContent!)
+    this.data = data
     this.selected = restore(this.data.entries, new URLSearchParams(location.search).get(key))
     this.drawer = root.querySelector('.details')!
     this.modal = root.querySelector('.compare-dialog')!
@@ -106,7 +112,7 @@ export class Shortlist {
     // The address names the open table, so a copied link opens the same one.
     this.modal.addEventListener('close', () => sync({ view: '' }))
     // Astro swaps the page before it updates the address, so wait until the address belongs to this page.
-    document.addEventListener('astro:page-load', () => root.isConnected && this.arrive(), { once: true })
+    void pageLoad.then(() => root.isConnected && this.arrive())
   }
 
   /**

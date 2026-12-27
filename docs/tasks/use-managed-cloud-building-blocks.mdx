@@ -1,0 +1,474 @@
+---
+title: "Use managed cloud building blocks"
+description: "Run functions, store files and data, and connect managed services from Cloudflare, AWS, Vercel, and others."
+search: {"boost":3,"keywords":["Cloud & edge services.","Use managed cloud building blocks.","Run functions, store files and data, and connect managed services from Cloudflare, AWS, Vercel, and others.","Also: cloudflare, workers, serverless, object storage, s3, edge, kv, sandbox, functions."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Some services only work inside one provider. Look at regions, limits, and egress cost, and at how you run them locally.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-sdk-for-javascript" data-pagefind-title="AWS SDK for JavaScript"><a href="https://github.com/aws/aws-sdk-js-v3" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS SDK for JavaScript<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Modular official clients for AWS services in Node.js, browsers, and React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="78274383" title="78,274,383 weekly npm downloads for @aws-sdk/client-s3"><data value="78274383" aria-hidden="true">78.3M</data><span class="sr-only">78,274,383 weekly npm downloads for @aws-sdk/client-s3</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-cloud-storage" data-pagefind-title="Google Cloud Storage"><a href="https://cloud.google.com/storage" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Cloud Storage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An object storage service from Google Cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28487616" title="28,487,616 weekly npm downloads for @google-cloud/storage"><data value="28487616" aria-hidden="true">28.5M</data><span class="sr-only">28,487,616 weekly npm downloads for @google-cloud/storage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-sdk-for-javascript" data-pagefind-title="Azure SDK for JavaScript"><a href="https://github.com/Azure/azure-sdk-for-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure SDK for JavaScript<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of client libraries for Azure services.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24089742" title="24,089,742 weekly npm downloads for @azure/identity"><data value="24089742" aria-hidden="true">24.1M</data><span class="sr-only">24,089,742 weekly npm downloads for @azure/identity</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-lambda" data-pagefind-title="AWS Lambda"><a href="https://aws.amazon.com/lambda/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS Lambda<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless compute on AWS that runs functions in response to events.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19272017" title="19,272,017 weekly npm downloads for @aws-sdk/client-lambda"><data value="19272017" aria-hidden="true">19.3M</data><span class="sr-only">19,272,017 weekly npm downloads for @aws-sdk/client-lambda</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-blob-storage" data-pagefind-title="Azure Blob Storage"><a href="https://azure.microsoft.com/en-us/products/storage/blobs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Blob Storage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An object storage service from Microsoft.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14913250" title="14,913,250 weekly npm downloads for @azure/storage-blob"><data value="14913250" aria-hidden="true">14.9M</data><span class="sr-only">14,913,250 weekly npm downloads for @azure/storage-blob</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-functions" data-pagefind-title="Vercel Functions"><a href="https://vercel.com/docs/functions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Server-side functions on Vercel whose instances can handle concurrent requests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14462878" title="14,462,878 weekly npm downloads for @vercel/functions"><data value="14462878" aria-hidden="true">14.5M</data><span class="sr-only">14,462,878 weekly npm downloads for @vercel/functions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-cloud-client-libraries" data-pagefind-title="Google Cloud Client Libraries"><a href="https://github.com/googleapis/google-cloud-node" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Cloud Client Libraries<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Node.js client packages for Google Cloud services.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11816240" title="11,816,240 weekly npm downloads for @google-cloud/common"><data value="11816240" aria-hidden="true">11.8M</data><span class="sr-only">11,816,240 weekly npm downloads for @google-cloud/common</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-blob" data-pagefind-title="Vercel Blob"><a href="https://vercel.com/docs/vercel-blob" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Blob<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">File storage from Vercel with public or private object access.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10046649" title="10,046,649 weekly npm downloads for @vercel/blob"><data value="10046649" aria-hidden="true">10M</data><span class="sr-only">10,046,649 weekly npm downloads for @vercel/blob</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-sandbox" data-pagefind-title="Vercel Sandbox"><a href="https://vercel.com/docs/vercel-sandbox" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Sandbox<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Ephemeral Linux microVMs on Vercel for untrusted code, with network controls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5885776" title="5,885,776 weekly npm downloads for @vercel/sandbox"><data value="5885776" aria-hidden="true">5.89M</data><span class="sr-only">5,885,776 weekly npm downloads for @vercel/sandbox</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-e2b" data-pagefind-title="E2B"><a href="https://e2b.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">E2B<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source cloud environments giving each AI agent its own isolated machine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3704741" title="3,704,741 weekly npm downloads for e2b"><data value="3704741" aria-hidden="true">3.7M</data><span class="sr-only">3,704,741 weekly npm downloads for e2b</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloud-run-functions" data-pagefind-title="Cloud Run Functions"><a href="https://cloud.google.com/functions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloud Run Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google Cloud functions started by requests and events.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3314997" title="3,314,997 weekly npm downloads for @google-cloud/functions-framework"><data value="3314997" aria-hidden="true">3.31M</data><span class="sr-only">3,314,997 weekly npm downloads for @google-cloud/functions-framework</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-containers" data-pagefind-title="Cloudflare Containers"><a href="https://developers.cloudflare.com/containers/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Containers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Containers that run serverlessly alongside Workers to extend them.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2775375" title="2,775,375 weekly npm downloads for @cloudflare/containers"><data value="2775375" aria-hidden="true">2.78M</data><span class="sr-only">2,775,375 weekly npm downloads for @cloudflare/containers</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-functions" data-pagefind-title="Azure Functions"><a href="https://azure.microsoft.com/en-us/products/functions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Microsoft's event-driven serverless functions, with a Node.js programming framework.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2388807" title="2,388,807 weekly npm downloads for @azure/functions"><data value="2388807" aria-hidden="true">2.39M</data><span class="sr-only">2,388,807 weekly npm downloads for @azure/functions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-blobs" data-pagefind-title="Netlify Blobs"><a href="https://docs.netlify.com/build/data-and-storage/netlify-blobs/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Blobs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Blob storage on Netlify for unstructured data, usable as a simple key-value store.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1760228" title="1,760,228 weekly npm downloads for @netlify/blobs"><data value="1760228" aria-hidden="true">1.76M</data><span class="sr-only">1,760,228 weekly npm downloads for @netlify/blobs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-sandboxes" data-pagefind-title="Cloudflare Sandboxes"><a href="https://developers.cloudflare.com/sandbox/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Sandboxes<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Linux virtual machines or isolated Workers for running untrusted code on Cloudflare.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1447787" title="1,447,787 weekly npm downloads for @cloudflare/sandbox"><data value="1447787" aria-hidden="true">1.45M</data><span class="sr-only">1,447,787 weekly npm downloads for @cloudflare/sandbox</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-modal" data-pagefind-title="Modal"><a href="https://modal.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Modal<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless compute and sandboxes for training models, serving AI, and running agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1412505" title="1,412,505 weekly npm downloads for modal"><data value="1412505" aria-hidden="true">1.41M</data><span class="sr-only">1,412,505 weekly npm downloads for modal</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-powertools-for-aws-lambda" data-pagefind-title="Powertools for AWS Lambda"><a href="https://docs.aws.amazon.com/powertools/typescript/latest/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Powertools for AWS Lambda<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AWS developer toolkit for logging and other serverless best practices inside functions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1390552" title="1,390,552 weekly npm downloads for @aws-lambda-powertools/logger"><data value="1390552" aria-hidden="true">1.39M</data><span class="sr-only">1,390,552 weekly npm downloads for @aws-lambda-powertools/logger</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-microfrontends" data-pagefind-title="Vercel Microfrontends"><a href="https://vercel.com/docs/microfrontends" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Microfrontends<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel feature that joins several apps under one domain.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1359476" title="1,359,476 weekly npm downloads for @vercel/microfrontends"><data value="1359476" aria-hidden="true">1.36M</data><span class="sr-only">1,359,476 weekly npm downloads for @vercel/microfrontends</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-functions" data-pagefind-title="Netlify Functions"><a href="https://docs.netlify.com/build/functions/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">On-demand server-side functions that run on Netlify.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1214638" title="1,214,638 weekly npm downloads for @netlify/functions"><data value="1214638" aria-hidden="true">1.21M</data><span class="sr-only">1,214,638 weekly npm downloads for @netlify/functions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-middy" data-pagefind-title="Middy"><a href="https://middy.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Middy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Middleware engine for AWS Lambda handlers in Node.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1177118" title="1,177,118 weekly npm downloads for @middy/core"><data value="1177118" aria-hidden="true">1.18M</data><span class="sr-only">1,177,118 weekly npm downloads for @middy/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-edge-config" data-pagefind-title="Vercel Edge Config"><a href="https://vercel.com/docs/edge-config" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Edge Config<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small data store on Vercel for quick reads at the edge.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="930451" title="930,451 weekly npm downloads for @vercel/edge-config"><data value="930451" aria-hidden="true">930K</data><span class="sr-only">930,451 weekly npm downloads for @vercel/edge-config</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-daytona" data-pagefind-title="Daytona"><a href="https://www.daytona.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Daytona<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Stateful sandboxes created from container images and managed through SDKs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="737629" title="737,629 weekly npm downloads for @daytonaio/sdk"><data value="737629" aria-hidden="true">738K</data><span class="sr-only">737,629 weekly npm downloads for @daytonaio/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-sdk" data-pagefind-title="Vercel SDK"><a href="https://vercel.com/docs/rest-api/reference/sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A typed TypeScript client for the Vercel REST API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="548955" title="548,955 weekly npm downloads for @vercel/sdk"><data value="548955" aria-hidden="true">549K</data><span class="sr-only">548,955 weekly npm downloads for @vercel/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oss-serverless" data-pagefind-title="oss-serverless"><a href="https://github.com/oss-serverless/osls" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">oss-serverless<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community command-line alternative to the Serverless Framework CLI, installed as osls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="413362" title="413,362 weekly npm downloads for osls"><data value="413362" aria-hidden="true">413K</data><span class="sr-only">413,362 weekly npm downloads for osls</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-cli" data-pagefind-title="Netlify CLI"><a href="https://docs.netlify.com/api-and-cli-guides/cli-guides/get-started-with-cli/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The command-line tool for Netlify development and deploys.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="299257" title="299,257 weekly npm downloads for netlify"><data value="299257" aria-hidden="true">299K</data><span class="sr-only">299,257 weekly npm downloads for netlify</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-blaxel" data-pagefind-title="Blaxel"><a href="https://blaxel.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Blaxel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">MicroVM sandboxes for agents that pause and resume with their state.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="234239" title="234,239 weekly npm downloads for @blaxel/core"><data value="234239" aria-hidden="true">234K</data><span class="sr-only">234,239 weekly npm downloads for @blaxel/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fly-io-sprites" data-pagefind-title="Fly.io Sprites"><a href="https://fly.io/sprites/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Fly.io Sprites<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Persistent Linux microVMs with checkpoints, created and driven through an SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="196373" title="196,373 weekly npm downloads for @fly/sprites"><data value="196373" aria-hidden="true">196K</data><span class="sr-only">196,373 weekly npm downloads for @fly/sprites</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-stream" data-pagefind-title="Cloudflare Stream"><a href="https://developers.cloudflare.com/stream/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Stream<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless live and on-demand video with adaptive bitrate encoding and global delivery.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="143989" title="143,989 weekly npm downloads for @cloudflare/stream-react"><data value="143989" aria-hidden="true">144K</data><span class="sr-only">143,989 weekly npm downloads for @cloudflare/stream-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-realtime" data-pagefind-title="Cloudflare Realtime"><a href="https://developers.cloudflare.com/realtime/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Realtime<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Services and SDKs for live audio, video, and data in applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="138287" title="138,287 weekly npm downloads for @cloudflare/realtimekit-react"><data value="138287" aria-hidden="true">138K</data><span class="sr-only">138,287 weekly npm downloads for @cloudflare/realtimekit-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-database" data-pagefind-title="Netlify Database"><a href="https://docs.netlify.com/build/data-and-storage/netlify-database/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Database<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed Postgres database for Netlify projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="136353" title="136,353 weekly npm downloads for @netlify/database"><data value="136353" aria-hidden="true">136K</data><span class="sr-only">136,353 weekly npm downloads for @netlify/database</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opensandbox" data-pagefind-title="OpenSandbox"><a href="https://open-sandbox.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenSandbox<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source sandbox platform for agents on Docker or Kubernetes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="128503" title="128,503 weekly npm downloads for @alibaba-group/opensandbox"><data value="128503" aria-hidden="true">129K</data><span class="sr-only">128,503 weekly npm downloads for @alibaba-group/opensandbox</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-web-pubsub" data-pagefind-title="Azure Web PubSub"><a href="https://azure.microsoft.com/en-us/products/web-pubsub" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Web PubSub<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed WebSocket messaging service on Azure.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="125448" title="125,448 weekly npm downloads for @azure/web-pubsub"><data value="125448" aria-hidden="true">125K</data><span class="sr-only">125,448 weekly npm downloads for @azure/web-pubsub</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fastly-compute" data-pagefind-title="Fastly Compute"><a href="https://www.fastly.com/products/edge-compute" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Fastly Compute<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebAssembly platform for code at the Fastly edge.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="89258" title="89,258 weekly npm downloads for @fastly/js-compute"><data value="89258" aria-hidden="true">89.3K</data><span class="sr-only">89,258 weekly npm downloads for @fastly/js-compute</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-freestyle" data-pagefind-title="Freestyle"><a href="https://www.freestyle.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Freestyle<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud that gives agents full Linux virtual machines by API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="77520" title="77,520 weekly npm downloads for freestyle-sandboxes"><data value="77520" aria-hidden="true">77.5K</data><span class="sr-only">77,520 weekly npm downloads for freestyle-sandboxes</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-identity" data-pagefind-title="Netlify Identity"><a href="https://docs.netlify.com/manage/security/secure-access-to-sites/identity/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Identity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Netlify service for site users and login.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="68748" title="68,748 weekly npm downloads for @netlify/identity"><data value="68748" aria-hidden="true">68.7K</data><span class="sr-only">68,748 weekly npm downloads for @netlify/identity</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-runloop" data-pagefind-title="Runloop"><a href="https://docs.runloop.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Runloop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">MicroVM sandboxes where AI agents run code, edit files, and expose ports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="59918" title="59,918 weekly npm downloads for @runloop/api-client"><data value="59918" aria-hidden="true">59.9K</data><span class="sr-only">59,918 weekly npm downloads for @runloop/api-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-secure-exec" data-pagefind-title="Secure Exec"><a href="https://rivet.dev/secure-exec/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Secure Exec<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that runs untrusted Node.js code in separate isolates.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="57860" title="57,860 weekly npm downloads for secure-exec"><data value="57860" aria-hidden="true">57.9K</data><span class="sr-only">57,860 weekly npm downloads for secure-exec</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-upstash-box" data-pagefind-title="Upstash Box"><a href="https://upstash.com/docs/box" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Upstash Box<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Isolated cloud containers for AI agents, each with a coding agent built in.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="37947" title="37,947 weekly npm downloads for @upstash/box"><data value="37947" aria-hidden="true">37.9K</data><span class="sr-only">37,947 weekly npm downloads for @upstash/box</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-computesdk" data-pagefind-title="ComputeSDK"><a href="https://www.computesdk.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ComputeSDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">One TypeScript SDK for running code in sandboxes from several providers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="30063" title="30,063 weekly npm downloads for computesdk"><data value="30063" aria-hidden="true">30.1K</data><span class="sr-only">30,063 weekly npm downloads for computesdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tigris" data-pagefind-title="Tigris"><a href="https://www.tigrisdata.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tigris<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">S3-compatible object storage distributed globally and usable from any cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28766" title="28,766 weekly npm downloads for @tigrisdata/storage"><data value="28766" aria-hidden="true">28.8K</data><span class="sr-only">28,766 weekly npm downloads for @tigrisdata/storage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bunny-edge-scripting" data-pagefind-title="Bunny Edge Scripting"><a href="https://bunny.net/docs/scripting" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Bunny Edge Scripting<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for JavaScript at the Bunny.net edge.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19353" title="19,353 weekly npm downloads for @bunny.net/edgescript-sdk"><data value="19353" aria-hidden="true">19.4K</data><span class="sr-only">19,353 weekly npm downloads for @bunny.net/edgescript-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tensorlake" data-pagefind-title="Tensorlake"><a href="https://www.tensorlake.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tensorlake<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Firecracker microVM sandboxes with snapshot, suspend, and resume for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13102" title="13,102 weekly npm downloads for tensorlake"><data value="13102" aria-hidden="true">13.1K</data><span class="sr-only">13,102 weekly npm downloads for tensorlake</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-runpod" data-pagefind-title="Runpod"><a href="https://www.runpod.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Runpod<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GPU cloud with rented machines and serverless endpoints.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9892" title="9,892 weekly npm downloads for runpod-sdk"><data value="9892" aria-hidden="true">9.89K</data><span class="sr-only">9,892 weekly npm downloads for runpod-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-beam" data-pagefind-title="Beam"><a href="https://www.beam.cloud/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Beam<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A serverless cloud for sandboxes, virtual machines, and GPU jobs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6245" title="6,245 weekly npm downloads for @beamcloud/beam-js"><data value="6245" aria-hidden="true">6.25K</data><span class="sr-only">6,245 weekly npm downloads for @beamcloud/beam-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-morph-cloud" data-pagefind-title="Morph Cloud"><a href="https://cloud.morph.so/web/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Morph Cloud<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud for virtual machines that can be snapshotted and branched.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3969" title="3,969 weekly npm downloads for morphcloud"><data value="3969" aria-hidden="true">3.97K</data><span class="sr-only">3,969 weekly npm downloads for morphcloud</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-amazon-cloudfront-functions" data-pagefind-title="Amazon CloudFront Functions"><a href="https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amazon CloudFront Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Small JavaScript functions that run in CloudFront.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-amazon-s3" data-pagefind-title="Amazon S3"><a href="https://aws.amazon.com/s3/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amazon S3<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AWS object storage for application files, backups, archives, and data lakes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-lambda-web-adapter" data-pagefind-title="AWS Lambda Web Adapter"><a href="https://github.com/aws/aws-lambda-web-adapter" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS Lambda Web Adapter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A layer that runs normal web servers on AWS Lambda.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-container-apps" data-pagefind-title="Azure Container Apps"><a href="https://azure.microsoft.com/en-us/products/container-apps" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Container Apps<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A serverless container service on Azure.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-signalr-service" data-pagefind-title="Azure SignalR Service"><a href="https://azure.microsoft.com/en-us/products/signalr-service" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure SignalR Service<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed host for SignalR connections on Azure.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-backblaze-b2" data-pagefind-title="Backblaze B2"><a href="https://www.backblaze.com/cloud-storage" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Backblaze B2<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Capacity object storage from Backblaze aimed at AI and data-heavy workloads.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-ai-crawl-control" data-pagefind-title="Cloudflare AI Crawl Control"><a href="https://developers.cloudflare.com/ai-crawl-control/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare AI Crawl Control<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Cloudflare tool that shows and controls AI crawlers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-api-shield" data-pagefind-title="Cloudflare API Shield"><a href="https://developers.cloudflare.com/api-shield/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare API Shield<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of Cloudflare checks for API traffic.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-artifacts" data-pagefind-title="Cloudflare Artifacts"><a href="https://developers.cloudflare.com/artifacts/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Artifacts<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Versioned, Git-compatible file storage reachable from Workers and APIs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-basin" data-pagefind-title="Cloudflare Basin"><a href="https://developers.cloudflare.com/basin/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Basin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless analytics platform for Apache Iceberg tables stored in R2.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-cache" data-pagefind-title="Cloudflare Cache"><a href="https://developers.cloudflare.com/cache/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Cache<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The content delivery cache of the Cloudflare network.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-d1" data-pagefind-title="Cloudflare D1"><a href="https://developers.cloudflare.com/d1/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare D1<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Managed serverless SQL database queried from Workers and Pages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-durable-objects" data-pagefind-title="Cloudflare Durable Objects"><a href="https://developers.cloudflare.com/durable-objects/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Durable Objects<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Stateful serverless objects that pair compute with their own storage.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-dynamic-workers" data-pagefind-title="Cloudflare Dynamic Workers"><a href="https://developers.cloudflare.com/dynamic-workers/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Dynamic Workers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Isolated Workers spun up at runtime to execute code on demand.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-for-platforms" data-pagefind-title="Cloudflare for Platforms"><a href="https://developers.cloudflare.com/cloudflare-for-platforms/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare for Platforms<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Infrastructure for letting a platform's customers deploy code under their own domains.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-hyperdrive" data-pagefind-title="Cloudflare Hyperdrive"><a href="https://developers.cloudflare.com/hyperdrive/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Hyperdrive<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Connection pooling and query caching between Workers and an existing database.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-images" data-pagefind-title="Cloudflare Images"><a href="https://developers.cloudflare.com/images/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Images<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Image pipeline platform for media-rich applications on Cloudflare.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-k2" data-pagefind-title="Cloudflare K2"><a href="https://developers.cloudflare.com/k2/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare K2<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless durable logs that keep ordered event streams on R2.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-moq" data-pagefind-title="Cloudflare MoQ"><a href="https://developers.cloudflare.com/moq/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare MoQ<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A media delivery network based on Media over QUIC.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-pages" data-pagefind-title="Cloudflare Pages"><a href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Pages<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Static and full-stack site hosting; Cloudflare directs new projects to Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-queues" data-pagefind-title="Cloudflare Queues"><a href="https://developers.cloudflare.com/queues/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Queues<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Message queue with guaranteed delivery, integrated with Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-r2" data-pagefind-title="Cloudflare R2"><a href="https://developers.cloudflare.com/r2/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare R2<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Object storage on Cloudflare with no egress fees.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-tunnel" data-pagefind-title="Cloudflare Tunnel"><a href="https://developers.cloudflare.com/tunnel/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Tunnel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Encrypted tunnels that connect servers and services to Cloudflare without public IP addresses.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-web-search-api" data-pagefind-title="Cloudflare Web Search API"><a href="https://developers.cloudflare.com/web-search/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Web Search API<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Cloudflare API that returns web search results.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-workers" data-pagefind-title="Cloudflare Workers"><a href="https://developers.cloudflare.com/workers/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Workers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JavaScript and Wasm runtime for serverless code on Cloudflare's global network.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-workers-builds" data-pagefind-title="Cloudflare Workers Builds"><a href="https://developers.cloudflare.com/workers/ci-cd/builds/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Workers Builds<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A build service that deploys Workers from Git.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-workers-kv" data-pagefind-title="Cloudflare Workers KV"><a href="https://developers.cloudflare.com/kv/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Workers KV<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Globally distributed key-value store with low-latency reads for Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-workers-vpc" data-pagefind-title="Cloudflare Workers VPC"><a href="https://developers.cloudflare.com/workers-vpc/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Workers VPC<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Private connectivity between Cloudflare and resources inside a private cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-workflows" data-pagefind-title="Cloudflare Workflows"><a href="https://developers.cloudflare.com/workflows/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Workflows<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Durable multi-step execution on Workers with automatic retries and persisted state.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-zaraz" data-pagefind-title="Cloudflare Zaraz"><a href="https://developers.cloudflare.com/zaraz/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Zaraz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Loader that runs third-party tools in the cloud rather than on the page.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-digitalocean-spaces" data-pagefind-title="DigitalOcean Spaces"><a href="https://www.digitalocean.com/products/spaces" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DigitalOcean Spaces<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An S3-compatible object store with a delivery network.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-cloud-run" data-pagefind-title="Google Cloud Run"><a href="https://cloud.google.com/run" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Cloud Run<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Managed Google Cloud platform that runs containers and scales them to zero.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lambda-edge" data-pagefind-title="Lambda@Edge"><a href="https://aws.amazon.com/lambda/edge/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lambda@Edge<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AWS feature that runs Lambda code at CloudFront locations.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-agent-runners" data-pagefind-title="Netlify Agent Runners"><a href="https://docs.netlify.com/build/build-with-ai/agent-runners/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Agent Runners<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Netlify feature that runs coding agents on a project.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-ai-gateway" data-pagefind-title="Netlify AI Gateway"><a href="https://docs.netlify.com/build/ai-gateway/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify AI Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Netlify service for calling AI models without separate keys.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-edge-functions" data-pagefind-title="Netlify Edge Functions"><a href="https://docs.netlify.com/build/edge-functions/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Edge Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Netlify functions that run at the network edge on an open runtime standard.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-forms" data-pagefind-title="Netlify Forms"><a href="https://docs.netlify.com/manage/forms/setup/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Forms<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Netlify feature that stores HTML form submissions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-image-cdn" data-pagefind-title="Netlify Image CDN"><a href="https://docs.netlify.com/build/image-cdn/overview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify Image CDN<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Netlify service that resizes images on request.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supabase-edge-functions" data-pagefind-title="Supabase Edge Functions"><a href="https://supabase.com/docs/guides/functions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supabase Edge Functions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript functions that run globally at the edge as part of Supabase.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-drains" data-pagefind-title="Vercel Drains"><a href="https://vercel.com/docs/drains" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Drains<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel feature that sends logs, traces, and events elsewhere.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-image-optimization" data-pagefind-title="Vercel Image Optimization"><a href="https://vercel.com/docs/image-optimization" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Image Optimization<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel service that resizes and converts images on request.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-routing-middleware" data-pagefind-title="Vercel Routing Middleware"><a href="https://vercel.com/docs/routing-middleware" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Routing Middleware<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Code that runs before Vercel serves a cached page.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-runtime-cache" data-pagefind-title="Vercel Runtime Cache"><a href="https://vercel.com/docs/runtime-cache" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Runtime Cache<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A regional data cache for Vercel Functions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wasabi" data-pagefind-title="Wasabi"><a href="https://wasabi.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Wasabi<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An S3-compatible object storage service with flat pricing.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/edge-services">Cloud &amp; edge services<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/use-managed-cloud-building-blocks.md" download>Download Markdown</a>
+</div>

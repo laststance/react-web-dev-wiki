@@ -1,0 +1,1287 @@
+---
+title: "Teach a coding agent your stack"
+description: "Give coding agents current docs, browser access, and task instructions through skills and MCP servers."
+search: {"boost":3,"keywords":["Agent skills & MCP.","Teach a coding agent your stack.","Give coding agents current docs, browser access, and task instructions through skills and MCP servers.","Also: skill.md, mcp server, model context protocol, agents.md, claude skills, browser agent."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Skills and MCP servers run with your agent's permissions. Prefer official sources and pin what you install.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-typescript-sdk" data-pagefind-title="MCP TypeScript SDK"><a href="https://github.com/modelcontextprotocol/typescript-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP TypeScript SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript SDK, published by the protocol project, for building MCP servers and clients.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="99900057" title="99,900,057 weekly npm downloads for @modelcontextprotocol/sdk"><data value="99900057" aria-hidden="true">99.9M</data><span class="sr-only">99,900,057 weekly npm downloads for @modelcontextprotocol/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playwright-mcp" data-pagefind-title="Playwright MCP"><a href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Playwright MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Microsoft's MCP server that exposes Playwright browser tools to agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10028996" title="10,028,996 weekly npm downloads for @playwright/mcp"><data value="10028996" aria-hidden="true">10M</data><span class="sr-only">10,028,996 weekly npm downloads for @playwright/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tmcp" data-pagefind-title="tmcp"><a href="https://tmcp.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tmcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A composable TypeScript SDK for MCP servers with any schema library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4585161" title="4,585,161 weekly npm downloads for tmcp"><data value="4585161" aria-hidden="true">4.59M</data><span class="sr-only">4,585,161 weekly npm downloads for tmcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-skills-cli" data-pagefind-title="Vercel Skills CLI"><a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Skills CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The npx command for adding, finding, and updating agent skills across many coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3992735" title="3,992,735 weekly npm downloads for skills"><data value="3992735" aria-hidden="true">3.99M</data><span class="sr-only">3,992,735 weekly npm downloads for skills</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-storybook-mcp" data-pagefind-title="Storybook MCP"><a href="https://storybook.js.org/docs/ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Storybook MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Storybook addon that lets agents write and test component stories through MCP.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3516137" title="3,516,137 weekly npm downloads for @storybook/addon-mcp"><data value="3516137" aria-hidden="true">3.52M</data><span class="sr-only">3,516,137 weekly npm downloads for @storybook/addon-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-browser" data-pagefind-title="agent-browser"><a href="https://agent-browser.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agent-browser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel Labs command-line tool that lets agents automate a web browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3206418" title="3,206,418 weekly npm downloads for agent-browser"><data value="3206418" aria-hidden="true">3.21M</data><span class="sr-only">3,206,418 weekly npm downloads for agent-browser</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-grab" data-pagefind-title="React Grab"><a href="https://react-grab.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Grab<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A picker that copies any UI element's source context for a coding agent.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3087014" title="3,087,014 weekly npm downloads for react-grab"><data value="3087014" aria-hidden="true">3.09M</data><span class="sr-only">3,087,014 weekly npm downloads for react-grab</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chrome-devtools-mcp" data-pagefind-title="Chrome DevTools MCP"><a href="https://developer.chrome.com/docs/devtools/agents" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chrome DevTools MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Chrome DevTools for agents"></span>
+  <p class="library-bio">Chrome's MCP server and CLI that let agents inspect and drive a real Chrome instance.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2973155" title="2,973,155 weekly npm downloads for chrome-devtools-mcp"><data value="2973155" aria-hidden="true">2.97M</data><span class="sr-only">2,973,155 weekly npm downloads for chrome-devtools-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browserbase" data-pagefind-title="Browserbase"><a href="https://www.browserbase.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browserbase<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted browser infrastructure that gives AI agents access to the web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2763217" title="2,763,217 weekly npm downloads for @browserbasehq/sdk"><data value="2763217" aria-hidden="true">2.76M</data><span class="sr-only">2,763,217 weekly npm downloads for @browserbasehq/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-remote" data-pagefind-title="mcp-remote"><a href="https://github.com/punkpeye/mcp-remote" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mcp-remote<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A proxy that links local MCP clients to remote servers with OAuth.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2721377" title="2,721,377 weekly npm downloads for mcp-remote"><data value="2721377" aria-hidden="true">2.72M</data><span class="sr-only">2,721,377 weekly npm downloads for mcp-remote</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stagehand" data-pagefind-title="Stagehand"><a href="https://stagehand.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stagehand<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Browserbase's SDK for browser agents, with a Playwright-style API and self-healing selectors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2038029" title="2,038,029 weekly npm downloads for @browserbasehq/stagehand"><data value="2038029" aria-hidden="true">2.04M</data><span class="sr-only">2,038,029 weekly npm downloads for @browserbasehq/stagehand</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-handler" data-pagefind-title="mcp-handler"><a href="https://github.com/vercel-labs/mcp-handler" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mcp-handler<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An HTTP adapter from Vercel Labs that serves MCP from web frameworks such as Next.js or Nuxt.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1969593" title="1,969,593 weekly npm downloads for mcp-handler"><data value="1969593" aria-hidden="true">1.97M</data><span class="sr-only">1,969,593 weekly npm downloads for mcp-handler</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playwright-cli" data-pagefind-title="Playwright CLI"><a href="https://github.com/microsoft/playwright-cli" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Playwright CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Command-line browser control from Microsoft, built on Playwright actions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1858825" title="1,858,825 weekly npm downloads for @playwright/cli"><data value="1858825" aria-hidden="true">1.86M</data><span class="sr-only">1,858,825 weekly npm downloads for @playwright/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-browser-run" data-pagefind-title="Cloudflare Browser Run"><a href="https://developers.cloudflare.com/browser-run/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Browser Run<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Browser Rendering"></span>
+  <p class="library-bio">Headless browsers on Cloudflare, controlled from Workers through a Puppeteer-based library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1749078" title="1,749,078 weekly npm downloads for @cloudflare/puppeteer"><data value="1749078" aria-hidden="true">1.75M</data><span class="sr-only">1,749,078 weekly npm downloads for @cloudflare/puppeteer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentation" data-pagefind-title="Agentation"><a href="https://github.com/benjitaylor/agentation" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agentation<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Visual feedback tool that sends annotations on clicked page elements to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1711882" title="1,711,882 weekly npm downloads for agentation"><data value="1711882" aria-hidden="true">1.71M</data><span class="sr-only">1,711,882 weekly npm downloads for agentation</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-device" data-pagefind-title="agent-device"><a href="https://github.com/callstack/agent-device" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agent-device<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command line tool and MCP server that lets agents control real apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1691740" title="1,691,740 weekly npm downloads for agent-device"><data value="1691740" aria-hidden="true">1.69M</data><span class="sr-only">1,691,740 weekly npm downloads for agent-device</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-desktop-commander" data-pagefind-title="Desktop Commander"><a href="https://github.com/wonderwhy-er/DesktopCommanderMCP" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Desktop Commander<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server for terminal commands, file search, and edits.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1327080" title="1,327,080 weekly npm downloads for @wonderwhy-er/desktop-commander"><data value="1327080" aria-hidden="true">1.33M</data><span class="sr-only">1,327,080 weekly npm downloads for @wonderwhy-er/desktop-commander</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-context7" data-pagefind-title="Context7"><a href="https://context7.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Context7<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that feeds version-specific library docs and code examples to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1212488" title="1,212,488 weekly npm downloads for @upstash/context7-mcp"><data value="1212488" aria-hidden="true">1.21M</data><span class="sr-only">1,212,488 weekly npm downloads for @upstash/context7-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kernel" data-pagefind-title="Kernel"><a href="https://www.kernel.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kernel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud browser platform for agents with saved sessions and managed sign-in.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1034074" title="1,034,074 weekly npm downloads for @onkernel/sdk"><data value="1034074" aria-hidden="true">1.03M</data><span class="sr-only">1,034,074 weekly npm downloads for @onkernel/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dbhub" data-pagefind-title="DBHub"><a href="https://github.com/bytebase/dbhub" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DBHub<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that gives agents access to SQL databases.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1024776" title="1,024,776 weekly npm downloads for @bytebase/dbhub"><data value="1024776" aria-hidden="true">1.02M</data><span class="sr-only">1,024,776 weekly npm downloads for @bytebase/dbhub</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-inspector" data-pagefind-title="MCP Inspector"><a href="https://github.com/modelcontextprotocol/inspector" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP Inspector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official testing tool for Model Context Protocol servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="714465" title="714,465 weekly npm downloads for @modelcontextprotocol/inspector"><data value="714465" aria-hidden="true">714K</data><span class="sr-only">714,465 weekly npm downloads for @modelcontextprotocol/inspector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-add-mcp" data-pagefind-title="add-mcp"><a href="https://github.com/neon-solutions/add-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">add-mcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A single command that adds MCP servers to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="621814" title="621,814 weekly npm downloads for add-mcp"><data value="621814" aria-hidden="true">622K</data><span class="sr-only">621,814 weekly npm downloads for add-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-argent" data-pagefind-title="Argent"><a href="https://github.com/software-mansion/argent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Argent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Software Mansion toolkit for agents that test, debug, and profile apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="605870" title="605,870 weekly npm downloads for @swmansion/argent"><data value="605870" aria-hidden="true">606K</data><span class="sr-only">605,870 weekly npm downloads for @swmansion/argent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fastmcp" data-pagefind-title="FastMCP"><a href="https://github.com/punkpeye/fastmcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">FastMCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript framework for writing MCP servers, maintained on GitHub by punkpeye.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="578451" title="578,451 weekly npm downloads for fastmcp"><data value="578451" aria-hidden="true">578K</data><span class="sr-only">578,451 weekly npm downloads for fastmcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tanstack-intent" data-pagefind-title="TanStack Intent"><a href="https://tanstack.com/intent/latest" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TanStack Intent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI for library authors to generate, validate, and ship agent skills inside npm packages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="508395" title="508,395 weekly npm downloads for @tanstack/intent"><data value="508395" aria-hidden="true">508K</data><span class="sr-only">508,395 weekly npm downloads for @tanstack/intent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mongodb-mcp-server" data-pagefind-title="MongoDB MCP Server"><a href="https://www.mongodb.com/docs/mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MongoDB MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for MongoDB databases and Atlas clusters.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="505318" title="505,318 weekly npm downloads for mongodb-mcp-server"><data value="505318" aria-hidden="true">505K</data><span class="sr-only">505,318 weekly npm downloads for mongodb-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-impeccable" data-pagefind-title="Impeccable"><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Impeccable<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Design skills, a CLI, and a detector that steer coding agents on frontend work.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="498218" title="498,218 weekly npm downloads for impeccable"><data value="498218" aria-hidden="true">498K</data><span class="sr-only">498,218 weekly npm downloads for impeccable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-notion-mcp-server" data-pagefind-title="Notion MCP Server"><a href="https://github.com/makenotion/notion-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Notion MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for the Notion API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="393046" title="393,046 weekly npm downloads for @notionhq/notion-mcp-server"><data value="393046" aria-hidden="true">393K</data><span class="sr-only">393,046 weekly npm downloads for @notionhq/notion-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rulesync" data-pagefind-title="Rulesync"><a href="https://github.com/dyoshikawa/rulesync" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rulesync<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI that generates rule files for many AI coding tools from one source.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="343095" title="343,095 weekly npm downloads for rulesync"><data value="343095" aria-hidden="true">343K</data><span class="sr-only">343,095 weekly npm downloads for rulesync</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-bundles" data-pagefind-title="MCP Bundles"><a href="https://github.com/modelcontextprotocol/mcpb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP Bundles<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A package format and tools for installing local MCP servers in one click.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="338358" title="338,358 weekly npm downloads for @anthropic-ai/mcpb"><data value="338358" aria-hidden="true">338K</data><span class="sr-only">338,358 weekly npm downloads for @anthropic-ai/mcpb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcporter" data-pagefind-title="MCPorter"><a href="https://github.com/openclaw/mcporter" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCPorter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript runtime and CLI for calling MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="333237" title="333,237 weekly npm downloads for mcporter"><data value="333237" aria-hidden="true">333K</data><span class="sr-only">333,237 weekly npm downloads for mcporter</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-mem" data-pagefind-title="Claude-Mem"><a href="https://github.com/thedotmack/claude-mem" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude-Mem<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Persistent memory that captures coding sessions and injects relevant context into later ones.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="296985" title="296,985 weekly npm downloads for claude-mem"><data value="296985" aria-hidden="true">297K</data><span class="sr-only">296,985 weekly npm downloads for claude-mem</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-mcp-server" data-pagefind-title="Expo MCP Server"><a href="https://docs.expo.dev/eas/ai/mcp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Model Context Protocol server that gives AI tools access to Expo projects and services.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="262801" title="262,801 weekly npm downloads for expo-mcp"><data value="262801" aria-hidden="true">263K</data><span class="sr-only">262,801 weekly npm downloads for expo-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-next-js-devtools-mcp" data-pagefind-title="Next.js DevTools MCP"><a href="https://github.com/vercel/next-devtools-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Next.js DevTools MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vercel's MCP bridge between coding agents and a running Next.js dev server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="216274" title="216,274 weekly npm downloads for next-devtools-mcp"><data value="216274" aria-hidden="true">216K</data><span class="sr-only">216,274 weekly npm downloads for next-devtools-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sentry-mcp" data-pagefind-title="Sentry MCP"><a href="https://mcp.sentry.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sentry MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Sentry issues, traces, and projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="209925" title="209,925 weekly npm downloads for @sentry/mcp-server"><data value="209925" aria-hidden="true">210K</data><span class="sr-only">209,925 weekly npm downloads for @sentry/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitlab-mcp" data-pagefind-title="GitLab MCP"><a href="https://github.com/zereight/gitlab-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitLab MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community MCP server for GitLab projects, issues, and pipelines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="205357" title="205,357 weekly npm downloads for @zereight/mcp-gitlab"><data value="205357" aria-hidden="true">205K</data><span class="sr-only">205,357 weekly npm downloads for @zereight/mcp-gitlab</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ruler" data-pagefind-title="Ruler"><a href="https://github.com/intellectronica/ruler" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ruler<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI that copies one set of rules to many coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="201544" title="201,544 weekly npm downloads for @intellectronica/ruler"><data value="201544" aria-hidden="true">202K</data><span class="sr-only">201,544 weekly npm downloads for @intellectronica/ruler</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supabase-mcp" data-pagefind-title="Supabase MCP"><a href="https://github.com/supabase/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supabase MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">MCP access to Supabase projects for AI assistants.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="194646" title="194,646 weekly npm downloads for @supabase/mcp-server-supabase"><data value="194646" aria-hidden="true">195K</data><span class="sr-only">194,646 weekly npm downloads for @supabase/mcp-server-supabase</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browser-use" data-pagefind-title="Browser Use"><a href="https://browser-use.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browser Use<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Cloud browsers and a browser agent API for AI, with Python and TypeScript SDKs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="165550" title="165,550 weekly npm downloads for browser-use-sdk"><data value="165550" aria-hidden="true">166K</data><span class="sr-only">165,550 weekly npm downloads for browser-use-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-netlify-mcp-server" data-pagefind-title="Netlify MCP Server"><a href="https://github.com/netlify/netlify-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Netlify MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for creating and deploying Netlify projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="156910" title="156,910 weekly npm downloads for @netlify/mcp"><data value="156910" aria-hidden="true">157K</data><span class="sr-only">156,910 weekly npm downloads for @netlify/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-perplexity-mcp-server" data-pagefind-title="Perplexity MCP Server"><a href="https://docs.perplexity.ai/docs/getting-started/integrations/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Perplexity MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Perplexity search and research.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="147325" title="147,325 weekly npm downloads for @perplexity-ai/mcp-server"><data value="147325" aria-hidden="true">147K</data><span class="sr-only">147,325 weekly npm downloads for @perplexity-ai/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-framelink-mcp-for-figma" data-pagefind-title="Framelink MCP for Figma"><a href="https://github.com/GLips/Figma-Context-MCP" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Framelink MCP for Figma<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community MCP server that passes Figma layout data to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="145011" title="145,011 weekly npm downloads for figma-developer-mcp"><data value="145011" aria-hidden="true">145K</data><span class="sr-only">145,011 weekly npm downloads for figma-developer-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hyperbrowser" data-pagefind-title="Hyperbrowser"><a href="https://www.hyperbrowser.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hyperbrowser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud for browser sessions and sandboxes used by agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="134266" title="134,266 weekly npm downloads for @hyperbrowser/sdk"><data value="134266" aria-hidden="true">134K</data><span class="sr-only">134,266 weekly npm downloads for @hyperbrowser/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-devtools-cdt-mcp" data-pagefind-title="react-devtools-cdt-mcp"><a href="https://www.npmjs.com/package/react-devtools-cdt-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-devtools-cdt-mcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Browser library that adds React inspection and profiling tools to chrome-devtools-mcp.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="128867" title="128,867 weekly npm downloads for react-devtools-cdt-mcp"><data value="128867" aria-hidden="true">129K</data><span class="sr-only">128,867 weekly npm downloads for react-devtools-cdt-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-launchdarkly-mcp-server" data-pagefind-title="LaunchDarkly MCP Server"><a href="https://launchdarkly.com/docs/home/getting-started/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LaunchDarkly MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for LaunchDarkly feature flags.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="127936" title="127,936 weekly npm downloads for @launchdarkly/mcp-server"><data value="127936" aria-hidden="true">128K</data><span class="sr-only">127,936 weekly npm downloads for @launchdarkly/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firecrawl-mcp-server" data-pagefind-title="Firecrawl MCP Server"><a href="https://docs.firecrawl.dev/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firecrawl MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Firecrawl search, scraping, and crawling.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="125559" title="125,559 weekly npm downloads for firecrawl-mcp"><data value="125559" aria-hidden="true">126K</data><span class="sr-only">125,559 weekly npm downloads for firecrawl-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supergateway" data-pagefind-title="Supergateway"><a href="https://github.com/supercorp-ai/supergateway" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supergateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Node.js bridge between stdio MCP servers and HTTP transports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="109171" title="109,171 weekly npm downloads for supergateway"><data value="109171" aria-hidden="true">109K</data><span class="sr-only">109,171 weekly npm downloads for supergateway</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nx-mcp" data-pagefind-title="Nx MCP"><a href="https://nx.dev/docs/features/enhance-AI" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nx MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Nx workspace structure and tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="104375" title="104,375 weekly npm downloads for nx-mcp"><data value="104375" aria-hidden="true">104K</data><span class="sr-only">104,375 weekly npm downloads for nx-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-mcp-server" data-pagefind-title="Azure MCP Server"><a href="https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for managing Azure resources.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="102242" title="102,242 weekly npm downloads for @azure/mcp"><data value="102242" aria-hidden="true">102K</data><span class="sr-only">102,242 weekly npm downloads for @azure/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-steel" data-pagefind-title="Steel"><a href="https://steel.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Steel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source browser API that runs real browsers in the cloud for AI agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="97121" title="97,121 weekly npm downloads for steel-sdk"><data value="97121" aria-hidden="true">97.1K</data><span class="sr-only">97,121 weekly npm downloads for steel-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xcodebuildmcp" data-pagefind-title="XcodeBuildMCP"><a href="https://github.com/getsentry/MobileBuildMCP" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">XcodeBuildMCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server and command-line tool for building and testing Apple apps with agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="92060" title="92,060 weekly npm downloads for xcodebuildmcp"><data value="92060" aria-hidden="true">92.1K</data><span class="sr-only">92,060 weekly npm downloads for xcodebuildmcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-draw-io-mcp" data-pagefind-title="draw.io MCP"><a href="https://github.com/jgraph/drawio-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">draw.io MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for creating and opening draw.io diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="78082" title="78,082 weekly npm downloads for @drawio/mcp"><data value="78082" aria-hidden="true">78.1K</data><span class="sr-only">78,082 weekly npm downloads for @drawio/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shopify-ai-toolkit" data-pagefind-title="Shopify AI Toolkit"><a href="https://shopify.dev/docs/api/ai-toolkit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shopify AI Toolkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official Shopify plugins, skills, and an MCP server for developers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="74131" title="74,131 weekly npm downloads for @shopify/dev-mcp"><data value="74131" aria-hidden="true">74.1K</data><span class="sr-only">74,131 weekly npm downloads for @shopify/dev-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-framework" data-pagefind-title="mcp-framework"><a href="https://mcp-framework.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mcp-framework<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript framework for building Model Context Protocol servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="65942" title="65,942 weekly npm downloads for mcp-framework"><data value="65942" aria-hidden="true">65.9K</data><span class="sr-only">65,942 weekly npm downloads for mcp-framework</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mobile-mcp" data-pagefind-title="Mobile MCP"><a href="https://github.com/mobile-next/mobile-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mobile MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that lets coding agents control simulators, emulators, and phones.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="62692" title="62,692 weekly npm downloads for @mobilenext/mobile-mcp"><data value="62692" aria-hidden="true">62.7K</data><span class="sr-only">62,692 weekly npm downloads for @mobilenext/mobile-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xmcp" data-pagefind-title="xmcp"><a href="https://xmcp.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">xmcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">File-based MCP framework for TypeScript, with tools validated through Zod.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="52838" title="52,838 weekly npm downloads for xmcp"><data value="52838" aria-hidden="true">52.8K</data><span class="sr-only">52,838 weekly npm downloads for xmcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-use" data-pagefind-title="mcp-use"><a href="https://github.com/mcp-use/mcp-use" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mcp-use<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A full-stack framework and CLI for MCP servers and MCP Apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="47944" title="47,944 weekly npm downloads for mcp-use"><data value="47944" aria-hidden="true">47.9K</data><span class="sr-only">47,944 weekly npm downloads for mcp-use</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitnexus" data-pagefind-title="GitNexus"><a href="https://gitnexus.vercel.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitNexus<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A code graph tool for agents that also runs in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="45661" title="45,661 weekly npm downloads for gitnexus"><data value="45661" aria-hidden="true">45.7K</data><span class="sr-only">45,661 weekly npm downloads for gitnexus</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nestjs-mcp" data-pagefind-title="@nestjs/mcp"><a href="https://docs.nestjs.com/ai/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@nestjs/mcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official NestJS module for building MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="45622" title="45,622 weekly npm downloads for @nestjs/mcp"><data value="45622" aria-hidden="true">45.6K</data><span class="sr-only">45,622 weekly npm downloads for @nestjs/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-mcp-server" data-pagefind-title="ESLint MCP Server"><a href="https://eslint.org/docs/latest/use/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ESLint MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server that runs ESLint for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44520" title="44,520 weekly npm downloads for @eslint/mcp"><data value="44520" aria-hidden="true">44.5K</data><span class="sr-only">44,520 weekly npm downloads for @eslint/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-clawhub" data-pagefind-title="ClawHub"><a href="https://clawhub.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ClawHub<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A registry and CLI for publishing and installing OpenClaw skills and plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="42785" title="42,785 weekly npm downloads for clawhub"><data value="42785" aria-hidden="true">42.8K</data><span class="sr-only">42,785 weekly npm downloads for clawhub</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ant-design-cli" data-pagefind-title="Ant Design CLI"><a href="https://ant.design/docs/react/cli/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ant Design CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official command-line tool with offline Ant Design knowledge for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="42056" title="42,056 weekly npm downloads for @ant-design/cli"><data value="42056" aria-hidden="true">42.1K</data><span class="sr-only">42,056 weekly npm downloads for @ant-design/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antv-mcp-server-chart" data-pagefind-title="AntV MCP Server Chart"><a href="https://github.com/antvis/mcp-server-chart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AntV MCP Server Chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that generates chart images and maps with AntV.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="41715" title="41,715 weekly npm downloads for @antv/mcp-server-chart"><data value="41715" aria-hidden="true">41.7K</data><span class="sr-only">41,715 weekly npm downloads for @antv/mcp-server-chart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browserstack-mcp-server" data-pagefind-title="BrowserStack MCP Server"><a href="https://www.browserstack.com/docs/browserstack-mcp-server/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">BrowserStack MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for BrowserStack test and device services.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39819" title="39,819 weekly npm downloads for @browserstack/mcp-server"><data value="39819" aria-hidden="true">39.8K</data><span class="sr-only">39,819 weekly npm downloads for @browserstack/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-appium-mcp" data-pagefind-title="Appium MCP"><a href="https://appium.github.io/appium-mcp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Appium MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Appium mobile automation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="35819" title="35,819 weekly npm downloads for appium-mcp"><data value="35819" aria-hidden="true">35.8K</data><span class="sr-only">35,819 weekly npm downloads for appium-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anchor-browser" data-pagefind-title="Anchor Browser"><a href="https://anchorbrowser.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Anchor Browser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted browser service for agents with login handling.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34949" title="34,949 weekly npm downloads for anchorbrowser"><data value="34949" aria-hidden="true">34.9K</data><span class="sr-only">34,949 weekly npm downloads for anchorbrowser</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-brave-search-mcp-server" data-pagefind-title="Brave Search MCP Server"><a href="https://github.com/brave/brave-search-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Brave Search MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for the Brave Search API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="30621" title="30,621 weekly npm downloads for @brave/brave-search-mcp-server"><data value="30621" aria-hidden="true">30.6K</data><span class="sr-only">30,621 weekly npm downloads for @brave/brave-search-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-resend-mcp-server" data-pagefind-title="Resend MCP Server"><a href="https://resend.com/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Resend MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for sending and managing email with Resend.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="27389" title="27,389 weekly npm downloads for resend-mcp"><data value="27389" aria-hidden="true">27.4K</data><span class="sr-only">27,389 weekly npm downloads for resend-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firecrawl-cli" data-pagefind-title="Firecrawl CLI"><a href="https://docs.firecrawl.dev/sdks/cli" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firecrawl CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official CLI with skills for web search and scraping.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="27281" title="27,281 weekly npm downloads for firecrawl-cli"><data value="27281" aria-hidden="true">27.3K</data><span class="sr-only">27,281 weekly npm downloads for firecrawl-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-react-devtools" data-pagefind-title="Agent React DevTools"><a href="https://github.com/callstackincubator/agent-react-devtools" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent React DevTools<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Callstack CLI that exposes React component trees and performance profiles to agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="26631" title="26,631 weekly npm downloads for agent-react-devtools"><data value="26631" aria-hidden="true">26.6K</data><span class="sr-only">26,631 weekly npm downloads for agent-react-devtools</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-apify-mcp-server" data-pagefind-title="Apify MCP Server"><a href="https://mcp.apify.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Apify MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for running Apify Actors as tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="26460" title="26,460 weekly npm downloads for @apify/actors-mcp-server"><data value="26460" aria-hidden="true">26.5K</data><span class="sr-only">26,460 weekly npm downloads for @apify/actors-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-figma-console-mcp" data-pagefind-title="Figma Console MCP"><a href="https://github.com/southleft/figma-console-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Figma Console MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that reads and creates Figma design system content.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25943" title="25,943 weekly npm downloads for figma-console-mcp"><data value="25943" aria-hidden="true">25.9K</data><span class="sr-only">25,943 weekly npm downloads for figma-console-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tavily-mcp-server" data-pagefind-title="Tavily MCP Server"><a href="https://docs.tavily.com/documentation/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tavily MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Tavily search, extract, crawl, and map.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24332" title="24,332 weekly npm downloads for tavily-mcp"><data value="24332" aria-hidden="true">24.3K</data><span class="sr-only">24,332 weekly npm downloads for tavily-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-exa-mcp-server" data-pagefind-title="Exa MCP Server"><a href="https://exa.ai/docs/get-started/exa-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Exa MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Exa web search and page fetching.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23594" title="23,594 weekly npm downloads for exa-mcp-server"><data value="23594" aria-hidden="true">23.6K</data><span class="sr-only">23,594 weekly npm downloads for exa-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-skybridge" data-pagefind-title="Skybridge"><a href="https://github.com/alpic-ai/skybridge" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Skybridge<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript framework for MCP Apps and ChatGPT apps with React views.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="22916" title="22,916 weekly npm downloads for skybridge"><data value="22916" aria-hidden="true">22.9K</data><span class="sr-only">22,916 weekly npm downloads for skybridge</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-magic-ui-mcp-server" data-pagefind-title="Magic UI MCP Server"><a href="https://magicui.design/docs/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Magic UI MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for finding and installing Magic UI components.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21244" title="21,244 weekly npm downloads for @magicuidesign/mcp"><data value="21244" aria-hidden="true">21.2K</data><span class="sr-only">21,244 weekly npm downloads for @magicuidesign/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-headroom" data-pagefind-title="Headroom"><a href="https://docs.headroomlabs.ai/docs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Headroom<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library, proxy, and MCP server that compress context before model calls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21240" title="21,240 weekly npm downloads for headroom-ai"><data value="21240" aria-hidden="true">21.2K</data><span class="sr-only">21,240 weekly npm downloads for headroom-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcpjam-inspector" data-pagefind-title="MCPJam Inspector"><a href="https://www.mcpjam.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCPJam Inspector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local platform to chat with, debug, and evaluate MCP servers, MCP apps, and ChatGPT apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20488" title="20,488 weekly npm downloads for @mcpjam/inspector"><data value="20488" aria-hidden="true">20.5K</data><span class="sr-only">20,488 weekly npm downloads for @mcpjam/inspector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browser-mcp" data-pagefind-title="Browser MCP"><a href="https://browsermcp.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browser MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server and extension that control a personal Chrome browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19539" title="19,539 weekly npm downloads for @browsermcp/mcp"><data value="19539" aria-hidden="true">19.5K</data><span class="sr-only">19,539 weekly npm downloads for @browsermcp/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mui-mcp" data-pagefind-title="MUI MCP"><a href="https://mui.com/material-ui/getting-started/mcp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MUI MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Material UI docs and examples.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19117" title="19,117 weekly npm downloads for @mui/mcp"><data value="19117" aria-hidden="true">19.1K</data><span class="sr-only">19,117 weekly npm downloads for @mui/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openapi-mcp-generator" data-pagefind-title="openapi-mcp-generator"><a href="https://github.com/harsha-iiiv/openapi-mcp-generator" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">openapi-mcp-generator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that generates an MCP server from an OpenAPI file.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17545" title="17,545 weekly npm downloads for openapi-mcp-generator"><data value="17545" aria-hidden="true">17.5K</data><span class="sr-only">17,545 weekly npm downloads for openapi-mcp-generator</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-page-agent" data-pagefind-title="Page Agent"><a href="https://alibaba.github.io/page-agent/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Page Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript GUI agent from Alibaba that runs inside the web page it controls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15360" title="15,360 weekly npm downloads for page-agent"><data value="15360" aria-hidden="true">15.4K</data><span class="sr-only">15,360 weekly npm downloads for page-agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-21st-dev-mcp-server" data-pagefind-title="21st.dev MCP Server"><a href="https://21st.dev/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">21st.dev MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server for finding interface components with their code, formerly Magic MCP.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14336" title="14,336 weekly npm downloads for @21st-dev/magic"><data value="14336" aria-hidden="true">14.3K</data><span class="sr-only">14,336 weekly npm downloads for @21st-dev/magic</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playwriter" data-pagefind-title="Playwriter"><a href="https://github.com/remorses/playwriter" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Playwriter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Chrome extension and CLI that lets agents run Playwright in a signed-in browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12431" title="12,431 weekly npm downloads for playwriter"><data value="12431" aria-hidden="true">12.4K</data><span class="sr-only">12,431 weekly npm downloads for playwriter</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-auth0-mcp-server" data-pagefind-title="Auth0 MCP Server"><a href="https://auth0.com/docs/get-started/auth0-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Auth0 MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for managing an identity tenant and its applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12217" title="12,217 weekly npm downloads for @auth0/auth0-mcp-server"><data value="12217" aria-hidden="true">12.2K</data><span class="sr-only">12,217 weekly npm downloads for @auth0/auth0-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shadcn-ui-mcp-server" data-pagefind-title="shadcn-ui MCP Server"><a href="https://github.com/Jpisnice/shadcn-ui-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">shadcn-ui MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community MCP server for shadcn component source, demos, and blocks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12182" title="12,182 weekly npm downloads for @jpisnice/shadcn-ui-mcp-server"><data value="12182" aria-hidden="true">12.2K</data><span class="sr-only">12,182 weekly npm downloads for @jpisnice/shadcn-ui-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ios-simulator-mcp" data-pagefind-title="iOS Simulator MCP"><a href="https://github.com/joshuayoes/ios-simulator-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">iOS Simulator MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that controls and inspects the iOS simulator.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10695" title="10,695 weekly npm downloads for ios-simulator-mcp"><data value="10695" aria-hidden="true">10.7K</data><span class="sr-only">10,695 weekly npm downloads for ios-simulator-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-b" data-pagefind-title="MCP-B"><a href="https://docs.mcp-b.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP-B<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebMCP polyfills, React hooks, and browser transports for page tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10390" title="10,390 weekly npm downloads for @mcp-b/react-webmcp"><data value="10390" aria-hidden="true">10.4K</data><span class="sr-only">10,390 weekly npm downloads for @mcp-b/react-webmcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dembrandt" data-pagefind-title="dembrandt"><a href="https://github.com/dembrandt/dembrandt" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">dembrandt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that extracts design tokens and a DESIGN.md from a website.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9828" title="9,828 weekly npm downloads for dembrandt"><data value="9828" aria-hidden="true">9.83K</data><span class="sr-only">9,828 weekly npm downloads for dembrandt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sunpeak" data-pagefind-title="sunpeak"><a href="https://sunpeak.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">sunpeak<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework, test runner, and inspector for MCP Apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9203" title="9,203 weekly npm downloads for sunpeak"><data value="9203" aria-hidden="true">9.2K</data><span class="sr-only">9,203 weekly npm downloads for sunpeak</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-context" data-pagefind-title="Claude Context"><a href="https://github.com/zilliztech/claude-context" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Context<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that indexes a codebase for semantic search.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8581" title="8,581 weekly npm downloads for @zilliz/claude-context-mcp"><data value="8581" aria-hidden="true">8.58K</data><span class="sr-only">8,581 weekly npm downloads for @zilliz/claude-context-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-contentful-mcp-server" data-pagefind-title="Contentful MCP Server"><a href="https://github.com/contentful/contentful-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Contentful MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for the Contentful Management API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7985" title="7,985 weekly npm downloads for @contentful/mcp-server"><data value="7985" aria-hidden="true">7.99K</data><span class="sr-only">7,985 weekly npm downloads for @contentful/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ag-grid-mcp-server" data-pagefind-title="AG Grid MCP Server"><a href="https://www.ag-grid.com/react-data-grid/mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AG Grid MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for AG Grid docs and examples.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7462" title="7,462 weekly npm downloads for ag-mcp"><data value="7462" aria-hidden="true">7.46K</data><span class="sr-only">7,462 weekly npm downloads for ag-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mapbox-mcp-server" data-pagefind-title="Mapbox MCP Server"><a href="https://docs.mapbox.com/location-ai/mcp-servers/mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mapbox MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Mapbox search, routes, and map images.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6958" title="6,958 weekly npm downloads for @mapbox/mcp-server"><data value="6958" aria-hidden="true">6.96K</data><span class="sr-only">6,958 weekly npm downloads for @mapbox/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-heroui-mcp-server" data-pagefind-title="HeroUI MCP Server"><a href="https://heroui.com/en/docs/react/getting-started/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">HeroUI MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for HeroUI component docs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6731" title="6,731 weekly npm downloads for @heroui/react-mcp"><data value="6731" aria-hidden="true">6.73K</data><span class="sr-only">6,731 weekly npm downloads for @heroui/react-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-postman-mcp-server" data-pagefind-title="Postman MCP Server"><a href="https://github.com/postmanlabs/postman-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Postman MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Postman collections, specs, and environments.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6232" title="6,232 weekly npm downloads for @postman/postman-mcp-server"><data value="6232" aria-hidden="true">6.23K</data><span class="sr-only">6,232 weekly npm downloads for @postman/postman-mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lightpanda" data-pagefind-title="Lightpanda"><a href="https://github.com/lightpanda-io/browser" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lightpanda<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A headless browser written from scratch in Zig for AI agents and automation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6200" title="6,200 weekly npm downloads for @lightpanda/browser"><data value="6200" aria-hidden="true">6.2K</data><span class="sr-only">6,200 weekly npm downloads for @lightpanda/browser</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chakra-ui-mcp-server" data-pagefind-title="Chakra UI MCP Server"><a href="https://chakra-ui.com/docs/get-started/ai/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chakra UI MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Chakra UI components, themes, and migration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5995" title="5,995 weekly npm downloads for @chakra-ui/react-mcp"><data value="5995" aria-hidden="true">6K</data><span class="sr-only">5,995 weekly npm downloads for @chakra-ui/react-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-templates" data-pagefind-title="Claude Code Templates"><a href="https://www.aitmpl.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Templates<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A registry and CLI for Claude Code agents, commands, skills, and hooks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5961" title="5,961 weekly npm downloads for claude-code-templates"><data value="5961" aria-hidden="true">5.96K</data><span class="sr-only">5,961 weekly npm downloads for claude-code-templates</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-toolbox-for-databases" data-pagefind-title="MCP Toolbox for Databases"><a href="https://mcp-toolbox.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP Toolbox for Databases<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source Google MCP server with a JavaScript SDK for databases.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5560" title="5,560 weekly npm downloads for @toolbox-sdk/core"><data value="5560" aria-hidden="true">5.56K</data><span class="sr-only">5,560 weekly npm downloads for @toolbox-sdk/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-peekaboo" data-pagefind-title="Peekaboo"><a href="https://peekaboo.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Peekaboo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A macOS tool that captures the screen and controls apps for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5255" title="5,255 weekly npm downloads for @steipete/peekaboo"><data value="5255" aria-hidden="true">5.26K</data><span class="sr-only">5,255 weekly npm downloads for @steipete/peekaboo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-smithery" data-pagefind-title="Smithery"><a href="https://smithery.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Smithery<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A directory of MCP servers, now part of Arcade, with a CLI to install and list them.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4326" title="4,326 weekly npm downloads for @smithery/cli"><data value="4326" aria-hidden="true">4.33K</data><span class="sr-only">4,326 weekly npm downloads for @smithery/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openskills" data-pagefind-title="OpenSkills"><a href="https://github.com/numman-ali/openskills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenSkills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI that loads SKILL.md files into any coding agent.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4315" title="4,315 weekly npm downloads for openskills"><data value="4315" aria-hidden="true">4.32K</data><span class="sr-only">4,315 weekly npm downloads for openskills</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firefox-devtools-mcp" data-pagefind-title="Firefox DevTools MCP"><a href="https://github.com/mozilla/firefox-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firefox DevTools MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official Mozilla MCP server for controlling and debugging Firefox.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4222" title="4,222 weekly npm downloads for @mozilla/firefox-devtools-mcp"><data value="4222" aria-hidden="true">4.22K</data><span class="sr-only">4,222 weekly npm downloads for @mozilla/firefox-devtools-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcpc" data-pagefind-title="mcpc"><a href="https://github.com/apify/mcpc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mcpc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line client for MCP servers from Apify.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3985" title="3,985 weekly npm downloads for @apify/mcpc"><data value="3985" aria-hidden="true">3.99K</data><span class="sr-only">3,985 weekly npm downloads for @apify/mcpc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-motion-ai-kit" data-pagefind-title="Motion AI Kit"><a href="https://github.com/motiondivision/ai-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Motion AI Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Motion's installer for its animation skills and hosted MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3792" title="3,792 weekly npm downloads for motion-ai"><data value="3792" aria-hidden="true">3.79K</data><span class="sr-only">3,792 weekly npm downloads for motion-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browsertools-mcp" data-pagefind-title="BrowserTools MCP"><a href="https://browsertools.agentdesk.ai/installation" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">BrowserTools MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that sends console, network, and audit data from Chrome.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3283" title="3,283 weekly npm downloads for @agentdeskai/browser-tools-mcp"><data value="3283" aria-hidden="true">3.28K</data><span class="sr-only">3,283 weekly npm downloads for @agentdeskai/browser-tools-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcphub" data-pagefind-title="MCPHub"><a href="https://www.mcphub.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCPHub<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted gateway that combines many MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3068" title="3,068 weekly npm downloads for @samanhappy/mcphub"><data value="3068" aria-hidden="true">3.07K</data><span class="sr-only">3,068 weekly npm downloads for @samanhappy/mcphub</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-getdesign-md" data-pagefind-title="getdesign.md"><a href="https://getdesign.md/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">getdesign.md<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A registry and CLI for DESIGN.md files based on known products.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2449" title="2,449 weekly npm downloads for getdesign"><data value="2449" aria-hidden="true">2.45K</data><span class="sr-only">2,449 weekly npm downloads for getdesign</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-neon-mcp-server" data-pagefind-title="Neon MCP Server"><a href="https://neon.com/docs/ai/neon-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Neon MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Neon projects, branches, and queries.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1761" title="1,761 weekly npm downloads for @neondatabase/mcp-server-neon"><data value="1761" aria-hidden="true">1.76K</data><span class="sr-only">1,761 weekly npm downloads for @neondatabase/mcp-server-neon</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-figwright" data-pagefind-title="Figwright"><a href="https://github.com/awdr74100/figwright" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Figwright<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free two-way Figma MCP server that turns designs into code and pushes code back to Figma.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1713" title="1,713 weekly npm downloads for @figwright/mcp"><data value="1713" aria-hidden="true">1.71K</data><span class="sr-only">1,713 weekly npm downloads for @figwright/mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ref" data-pagefind-title="Ref"><a href="https://github.com/ref-tools/ref-tools-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ref<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that searches docs of public and private libraries.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1692" title="1,692 weekly npm downloads for ref-tools-mcp"><data value="1692" aria-hidden="true">1.69K</data><span class="sr-only">1,692 weekly npm downloads for ref-tools-mcp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-paypal-agent-toolkit" data-pagefind-title="PayPal Agent Toolkit"><a href="https://github.com/paypal/agent-toolkit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PayPal Agent Toolkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official TypeScript toolkit that exposes PayPal actions as agent tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1208" title="1,208 weekly npm downloads for @paypal/agent-toolkit"><data value="1208" aria-hidden="true">1.21K</data><span class="sr-only">1,208 weekly npm downloads for @paypal/agent-toolkit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chrome-mcp-server" data-pagefind-title="Chrome MCP Server"><a href="https://github.com/hangwin/mcp-chrome" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chrome MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Chrome extension that exposes the running browser as an MCP server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="563" title="563 weekly npm downloads for mcp-chrome-bridge"><data value="563" aria-hidden="true">563</data><span class="sr-only">563 weekly npm downloads for mcp-chrome-bridge</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-compound-engineering" data-pagefind-title="Compound Engineering"><a href="https://github.com/EveryInc/compound-engineering-plugin" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Compound Engineering<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A plugin from Every for planning, building, reviewing, and recording lessons.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="273" title="273 weekly npm downloads for @every-env/compound-plugin"><data value="273" aria-hidden="true">273</data><span class="sr-only">273 weekly npm downloads for @every-env/compound-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nia" data-pagefind-title="Nia"><a href="https://docs.trynia.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nia<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API and MCP server that index docs and repositories for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34" title="34 weekly npm downloads for nia-ai-ts"><data value="34" aria-hidden="true">34</data><span class="sr-only">34 weekly npm downloads for nia-ai-ts</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-addy-osmani-agent-skills" data-pagefind-title="Addy Osmani Agent Skills"><a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Addy Osmani Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Addy Osmani's set of production engineering skills for AI coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-package-manager" data-pagefind-title="Agent Package Manager"><a href="https://microsoft.github.io/apm/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Package Manager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft tool that declares and locks skills, plugins, and MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-skills-specification" data-pagefind-title="Agent Skills Specification"><a href="https://agentskills.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Skills Specification<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The open format that defines how skills give agents new capabilities and expertise.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-toolkit-for-aws" data-pagefind-title="Agent Toolkit for AWS"><a href="https://github.com/aws/agent-toolkit-for-aws" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Toolkit for AWS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official MCP servers, skills, and plugins for building on AWS with agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-desktop" data-pagefind-title="agent-desktop"><a href="https://github.com/vercel-labs/agent-desktop" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agent-desktop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel Labs command line tool for controlling desktop apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentmemory" data-pagefind-title="agentmemory"><a href="https://github.com/rohitg00/agentmemory" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agentmemory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A persistent memory layer for AI coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentql" data-pagefind-title="AgentQL"><a href="https://www.agentql.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AgentQL<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A query language and Playwright integration that lets AI agents read and act on web pages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agents-md" data-pagefind-title="AGENTS.md"><a href="https://agents.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AGENTS.md<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open Markdown format for project instructions that coding agents read.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-amplitude-mcp" data-pagefind-title="Amplitude MCP"><a href="https://amplitude.com/docs/amplitude-ai/amplitude-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amplitude MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for querying and creating Amplitude content.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anthony-fu-s-skills" data-pagefind-title="Anthony Fu's Skills"><a href="https://github.com/antfu/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Anthony Fu's Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A personal skill collection for Vite, Vitest, and related tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anthropic-skills" data-pagefind-title="Anthropic Skills"><a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Anthropic Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Anthropic's public GitHub repository of its own Agent Skills.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antv-chart-visualization-skills" data-pagefind-title="AntV Chart Visualization Skills"><a href="https://github.com/antvis/chart-visualization-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AntV Chart Visualization Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official AntV skills for choosing and generating charts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-apollo-mcp-server" data-pagefind-title="Apollo MCP Server"><a href="https://www.apollographql.com/docs/apollo-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Apollo MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A server that exposes GraphQL operations as MCP tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-atlassian-rovo-mcp-server" data-pagefind-title="Atlassian Rovo MCP Server"><a href="https://www.atlassian.com/platform/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Atlassian Rovo MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official remote MCP server for Jira, Confluence, and other Atlassian apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-awesome-agent-skills" data-pagefind-title="Awesome Agent Skills"><a href="https://github.com/VoltAgent/claude-code-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Awesome Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A curated list of skills from product teams and the community.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-awesome-claude-code" data-pagefind-title="Awesome Claude Code"><a href="https://github.com/hesreallyhim/awesome-claude-code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Awesome Claude Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A curated list of Claude Code skills, hooks, and tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-awesome-github-copilot" data-pagefind-title="Awesome GitHub Copilot"><a href="https://awesome-copilot.github.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Awesome GitHub Copilot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official collection of Copilot agents, instructions, and skills.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-awesome-mcp-servers" data-pagefind-title="Awesome MCP Servers"><a href="https://github.com/punkpeye/awesome-mcp-servers" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Awesome MCP Servers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A curated list of MCP servers sorted by category.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-awesome-cursorrules" data-pagefind-title="awesome-cursorrules"><a href="https://github.com/PatrickJS/awesome-cursorrules" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">awesome-cursorrules<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A collection of Cursor rule files sorted by framework.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-mcp-servers" data-pagefind-title="AWS MCP Servers"><a href="https://awslabs.github.io/mcp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS MCP Servers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A collection of open-source MCP servers for AWS services and docs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-skills" data-pagefind-title="Azure Skills"><a href="https://github.com/microsoft/azure-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official plugin with skills and MCP settings for Azure tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-basic-memory" data-pagefind-title="Basic Memory"><a href="https://basicmemory.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Basic Memory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server that stores shared memory as Markdown files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-better-auth-skills" data-pagefind-title="Better Auth Skills"><a href="https://github.com/better-auth/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Better Auth Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for setting up Better Auth.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browse" data-pagefind-title="Browse"><a href="https://github.com/anomalyco/browse" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browse<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP server and Chromium extension from the OpenCode team.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browser-harness" data-pagefind-title="Browser Harness"><a href="https://github.com/browser-use/browser-harness" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browser Harness<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool from Browser Use that connects coding agents to a real Chrome.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-browserbase-skills" data-pagefind-title="Browserbase Skills"><a href="https://github.com/browserbase/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Browserbase Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills that let coding agents browse with Browserbase.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-callstack-agent-skills" data-pagefind-title="Callstack Agent Skills"><a href="https://github.com/callstackincubator/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Callstack Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Callstack's collection of React Native skills for AI coding assistants.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-canva-mcp" data-pagefind-title="Canva MCP"><a href="https://www.canva.dev/docs/apps/mcp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Canva MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server that connects assistants to Canva designs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-plugins-directory" data-pagefind-title="Claude Code Plugins Directory"><a href="https://github.com/anthropics/claude-plugins-official" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Plugins Directory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The plugin directory that Anthropic maintains for Claude Code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-clickhouse-agent-skills" data-pagefind-title="ClickHouse Agent Skills"><a href="https://github.com/ClickHouse/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ClickHouse Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for ClickHouse schema and query design.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-mcp-servers" data-pagefind-title="Cloudflare MCP Servers"><a href="https://github.com/cloudflare/mcp-server-cloudflare" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare MCP Servers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official remote MCP servers for Cloudflare docs, logs, builds, and browser.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-skills" data-pagefind-title="Cloudflare Skills"><a href="https://github.com/cloudflare/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Cloudflare's own agent skills for building on Workers and the Agents SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudinary-mcp-servers" data-pagefind-title="Cloudinary MCP Servers"><a href="https://cloudinary.com/documentation/cloudinary_llm_mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudinary MCP Servers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official MCP servers and skills for Cloudinary media and settings.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-code-wiki" data-pagefind-title="Code Wiki"><a href="https://codewiki.google/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Code Wiki<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google service that writes and updates docs for repositories.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-code2prompt" data-pagefind-title="code2prompt"><a href="https://code2prompt.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">code2prompt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI that converts a codebase into one prompt with token counts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codebase-memory-mcp" data-pagefind-title="codebase-memory-mcp"><a href="https://github.com/DeusData/codebase-memory-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">codebase-memory-mcp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local MCP server that stores a graph of code, docs, and infrastructure.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-context-mode" data-pagefind-title="Context Mode"><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Context Mode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A plugin that keeps large tool output outside the context window.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-convex-mcp-server" data-pagefind-title="Convex MCP Server"><a href="https://docs.convex.dev/ai/convex-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Convex MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for inspecting a Convex deployment.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cursor-directory" data-pagefind-title="Cursor Directory"><a href="https://cursor.directory/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cursor Directory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community directory of rules, plugins, and MCP servers for Cursor.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cursor-plugins" data-pagefind-title="Cursor Plugins"><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cursor Plugins<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Cursor plugin specification together with Cursor's official plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-datadog-mcp-server" data-pagefind-title="Datadog MCP Server"><a href="https://docs.datadoghq.com/mcp_server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Datadog MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Datadog logs, metrics, and traces.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-deepwiki" data-pagefind-title="DeepWiki"><a href="https://deepwiki.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DeepWiki<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Auto-generated repository wikis with architecture diagrams, summaries, and links to source.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-design-md" data-pagefind-title="DESIGN.md"><a href="https://github.com/google-labs-code/design.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DESIGN.md<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A file format that describes a visual identity to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dev-browser" data-pagefind-title="dev-browser"><a href="https://github.com/SawyerHood/dev-browser" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">dev-browser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Claude skill that lets an agent drive Chrome with short JavaScript scripts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-docker-mcp-toolkit" data-pagefind-title="Docker MCP Toolkit"><a href="https://docs.docker.com/ai/mcp-catalog-and-toolkit/toolkit/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Docker MCP Toolkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Docker Desktop feature for running MCP servers in containers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-elevenlabs-skills" data-pagefind-title="ElevenLabs Skills"><a href="https://github.com/elevenlabs/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ElevenLabs Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for speech, transcription, and voice agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-emil-kowalski-skills" data-pagefind-title="Emil Kowalski Skills"><a href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Emil Kowalski Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Emil Kowalski's agent skills on interface design and animation.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-excalidraw-mcp" data-pagefind-title="Excalidraw MCP"><a href="https://github.com/excalidraw/excalidraw-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Excalidraw MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP app that draws Excalidraw diagrams inside a chat.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-skills" data-pagefind-title="Expo Skills"><a href="https://github.com/expo/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Agent skills from Expo covering Expo projects and Expo Application Services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fal-mcp-server" data-pagefind-title="fal MCP Server"><a href="https://fal.ai/docs/documentation/setting-up/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">fal MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for running media models on fal.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-figma-mcp-server" data-pagefind-title="Figma MCP Server"><a href="https://developers.figma.com/docs/figma-mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Figma MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Figma's official MCP server for reading design context and writing content back to the canvas.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firebase-agent-skills" data-pagefind-title="Firebase Agent Skills"><a href="https://github.com/firebase/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firebase Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for Firestore, authentication, hosting, and rules.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firebase-mcp-server" data-pagefind-title="Firebase MCP Server"><a href="https://firebase.google.com/docs/ai-assistance/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firebase MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Firebase projects, included in the Firebase CLI.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-frontend-slides" data-pagefind-title="Frontend Slides"><a href="https://github.com/zarazhangrui/frontend-slides" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Frontend Slides<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill that creates HTML slide decks with a coding agent.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gemini-api-skills" data-pagefind-title="Gemini API Skills"><a href="https://github.com/google-gemini/gemini-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gemini API Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for writing code against the Gemini API.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-mcp-server" data-pagefind-title="GitHub MCP Server"><a href="https://github.com/github/github-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for repositories, issues, pull requests, and Actions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitingest" data-pagefind-title="Gitingest"><a href="https://gitingest.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gitingest<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A site and CLI that turn a repository into one prompt-ready text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitmcp" data-pagefind-title="GitMCP"><a href="https://gitmcp.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitMCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free remote MCP server for the docs of any GitHub project.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-agent-skills" data-pagefind-title="Google Agent Skills"><a href="https://github.com/google/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for Google products and Google Cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-analytics-mcp-server" data-pagefind-title="Google Analytics MCP Server"><a href="https://github.com/googleanalytics/google-analytics-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Analytics MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Google Analytics reports.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-grafana-mcp-server" data-pagefind-title="Grafana MCP Server"><a href="https://github.com/grafana/mcp-grafana" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Grafana MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Grafana dashboards and data sources.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-grafana-skills" data-pagefind-title="Grafana Skills"><a href="https://github.com/grafana/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Grafana Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for Grafana dashboards, queries, and tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphify" data-pagefind-title="Graphify"><a href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Graphify<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill that turns code, schemas, and documents into a knowledge graph.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gsap-skills" data-pagefind-title="GSAP Skills"><a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GSAP Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills that teach agents correct GSAP usage.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gstack" data-pagefind-title="gstack"><a href="https://github.com/garrytan/gstack" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gstack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of agent skills for review, QA, and shipping pull requests.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hugging-face-mcp-server" data-pagefind-title="Hugging Face MCP Server"><a href="https://github.com/huggingface/hf-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hugging Face MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Hugging Face models, datasets, and Spaces.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hugging-face-skills" data-pagefind-title="Hugging Face Skills"><a href="https://github.com/huggingface/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hugging Face Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for models, datasets, and jobs on Hugging Face.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-interface-design" data-pagefind-title="Interface Design"><a href="https://interface-design.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Interface Design<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Claude Code plugin that remembers interface design decisions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kitesurf" data-pagefind-title="Kitesurf"><a href="https://kitesurf.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kitesurf<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An experimental Cloudflare browser engine that runs inside Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langchain-skills" data-pagefind-title="LangChain Skills"><a href="https://github.com/langchain-ai/langchain-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LangChain Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for LangChain, LangGraph, and Deep Agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-linear-mcp" data-pagefind-title="Linear MCP"><a href="https://linear.app/docs/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Linear MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Linear issues, projects, and comments.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-make-interfaces-feel-better" data-pagefind-title="Make Interfaces Feel Better"><a href="https://github.com/jakubkrehel/make-interfaces-feel-better" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Make Interfaces Feel Better<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill with small interface polish rules by Jakub Krehel.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-matt-pocock-skills" data-pagefind-title="Matt Pocock Skills"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Matt Pocock Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Matt Pocock's small, composable agent skills for everyday engineering work.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-reference-servers" data-pagefind-title="MCP Reference Servers"><a href="https://github.com/modelcontextprotocol/servers" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP Reference Servers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official example MCP servers for files, Git, memory, and fetch.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mcp-registry" data-pagefind-title="MCP Registry"><a href="https://registry.modelcontextprotocol.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MCP Registry<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official registry of published MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-microsoft-agent-skills" data-pagefind-title="Microsoft Agent Skills"><a href="https://microsoft.github.io/skills/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Microsoft Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills and MCP settings for Azure SDKs and Foundry.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-microsoft-learn-mcp-server" data-pagefind-title="Microsoft Learn MCP Server"><a href="https://learn.microsoft.com/en-us/training/support/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Microsoft Learn MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for searching Microsoft docs and code samples.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-miro-mcp-server" data-pagefind-title="Miro MCP Server"><a href="https://developers.miro.com/docs/miro-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Miro MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for reading and creating Miro board content.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mobbin-mcp" data-pagefind-title="Mobbin MCP"><a href="https://mobbin.com/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mobbin MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for searching shipped app screens on Mobbin.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-model-context-protocol" data-pagefind-title="Model Context Protocol"><a href="https://modelcontextprotocol.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Model Context Protocol<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open protocol for connecting AI applications to tools and data sources.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-modern-web-guidance" data-pagefind-title="Modern Web Guidance"><a href="https://github.com/GoogleChrome/modern-web-guidance-src" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Modern Web Guidance<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Skill material from the Chrome team on current web platform best practices.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mongodb-agent-skills" data-pagefind-title="MongoDB Agent Skills"><a href="https://github.com/mongodb/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MongoDB Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for MongoDB schemas, queries, and search.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-next-js-skills" data-pagefind-title="Next.js Skills"><a href="https://nextjs.org/docs/app/guides/ai-agents" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Next.js Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official Next.js guidance for coding agents, delivered as workflow skills and AGENTS.md rules.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nitrostack" data-pagefind-title="NitroStack"><a href="https://github.com/nitrocloudofficial/nitrostack" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">NitroStack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript framework for building, testing, and deploying MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openai-plugins" data-pagefind-title="OpenAI Plugins"><a href="https://github.com/openai/plugins" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenAI Plugins<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The repository of plugins that OpenAI publishes for its agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openwiki" data-pagefind-title="OpenWiki"><a href="https://github.com/langchain-ai/openwiki" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenWiki<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command line tool that writes and updates agent documentation.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-planetscale-database-skills" data-pagefind-title="PlanetScale Database Skills"><a href="https://database-skills.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PlanetScale Database Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for MySQL, Postgres, and Vitess design.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-planetscale-mcp" data-pagefind-title="PlanetScale MCP"><a href="https://planetscale.com/docs/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PlanetScale MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for PlanetScale databases and query insights.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-planning-with-files" data-pagefind-title="Planning with Files"><a href="https://planningwithfiles.tech/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Planning with Files<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill that keeps plans, findings, and progress in Markdown files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playwright-skill" data-pagefind-title="Playwright Skill"><a href="https://github.com/lackeyjb/playwright-skill" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Playwright Skill<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill that teaches coding agents to write and run Playwright scripts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-posthog-mcp" data-pagefind-title="PostHog MCP"><a href="https://posthog.com/docs/model-context-protocol" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PostHog MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for PostHog analytics, flags, and errors.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prisma-mcp-server" data-pagefind-title="Prisma MCP Server"><a href="https://www.prisma.io/docs/ai/tools/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Prisma MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Prisma Postgres and related services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-railway-mcp-server" data-pagefind-title="Railway MCP Server"><a href="https://docs.railway.com/ai/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Railway MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Railway projects and deployments.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-railway-skills" data-pagefind-title="Railway Skills"><a href="https://docs.railway.com/ai/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Railway Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for deploying and managing Railway services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-agent-skills" data-pagefind-title="React Agent Skills"><a href="https://github.com/facebook/react/tree/main/.claude/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Skills kept in the React repository for checks, tests, Flow, and feature flags.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-redis-mcp-server" data-pagefind-title="Redis MCP Server"><a href="https://github.com/redis/mcp-redis" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Redis MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for reading and searching data in Redis.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-refero-styles" data-pagefind-title="Refero Styles"><a href="https://styles.refero.design/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Refero Styles<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library of website styles with DESIGN.md files for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-remotion-skills" data-pagefind-title="Remotion Skills"><a href="https://github.com/remotion-dev/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Remotion Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official agent skills that teach best practices for Remotion video projects.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-resend-skills" data-pagefind-title="Resend Skills"><a href="https://github.com/resend/resend-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Resend Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for sending and receiving email with Resend.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reticle" data-pagefind-title="Reticle"><a href="https://www.reticle.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Reticle<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that drives a running app and returns evidence for a pass or fail.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rtk" data-pagefind-title="RTK"><a href="https://www.rtk-ai.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">RTK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line proxy that compresses shell output for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-safari-mcp-server" data-pagefind-title="Safari MCP server"><a href="https://webkit.org/blog/18136/introducing-the-safari-mcp-server-for-web-developers/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Safari MCP server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official WebKit MCP server for inspecting pages in Safari.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sanity-agent-toolkit" data-pagefind-title="Sanity Agent Toolkit"><a href="https://github.com/sanity-io/agent-toolkit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sanity Agent Toolkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official rules, skills, and plugins for Sanity projects.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sanity-mcp-server" data-pagefind-title="Sanity MCP Server"><a href="https://www.sanity.io/docs/ai/mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sanity MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for querying and editing Sanity content.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sentry-for-ai" data-pagefind-title="Sentry for AI"><a href="https://docs.sentry.io/ai/agent-plugin/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sentry for AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official Sentry plugin and skills for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-serena" data-pagefind-title="Serena"><a href="https://oraios.github.io/serena/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Serena<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An MCP toolkit that gives agents symbol-level code search and editing.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shadcn-mcp-server" data-pagefind-title="shadcn MCP Server"><a href="https://ui.shadcn.com/docs/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">shadcn MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The shadcn/ui project's MCP server for working with component registries.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-skills-sh" data-pagefind-title="skills.sh"><a href="https://skills.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">skills.sh<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A public directory for discovering and installing agent skills.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-skyvern" data-pagefind-title="Skyvern"><a href="https://www.skyvern.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Skyvern<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI browser agent that automates web workflows without relying on fixed selectors.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-slack-mcp-server" data-pagefind-title="Slack MCP Server"><a href="https://docs.slack.dev/ai/slack-mcp-server/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Slack MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for searching and posting in Slack.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-software-mansion-skills" data-pagefind-title="Software Mansion Skills"><a href="https://github.com/software-mansion-labs/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Software Mansion Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official React Native skills from Software Mansion.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sonarqube-mcp-server" data-pagefind-title="SonarQube MCP Server"><a href="https://docs.sonarsource.com/sonarqube-mcp-server" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SonarQube MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for SonarQube quality and security data.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stitch-skills" data-pagefind-title="Stitch Skills"><a href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stitch Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Agent skills from Google Labs that work with the Stitch MCP server.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stripe-agent-skills" data-pagefind-title="Stripe Agent Skills"><a href="https://docs.stripe.com/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stripe Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official Stripe instructions for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stripe-mcp" data-pagefind-title="Stripe MCP"><a href="https://docs.stripe.com/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stripe MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official remote MCP server for the Stripe API and docs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supabase-agent-skills" data-pagefind-title="Supabase Agent Skills"><a href="https://github.com/supabase/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supabase Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Skills from Supabase for agents working with its platform and Postgres.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-superclaude-framework" data-pagefind-title="SuperClaude Framework"><a href="https://github.com/SuperClaude-Org/SuperClaude_Framework" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SuperClaude Framework<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of commands, personas, and modes for Claude Code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-superpowers" data-pagefind-title="Superpowers"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Superpowers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill set that gives coding agents a full development method.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-taste-skill" data-pagefind-title="Taste Skill"><a href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Taste Skill<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Agent skills for art direction, with reference images and browser checks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tavily-skills" data-pagefind-title="Tavily Skills"><a href="https://docs.tavily.com/documentation/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tavily Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Official skills for web search, extraction, and research with Tavily.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-js-skills" data-pagefind-title="Three.js Skills"><a href="https://github.com/CloudAI-X/threejs-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Three.js Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community skills for Three.js scenes, shaders, and materials.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trail-of-bits-skills" data-pagefind-title="Trail of Bits Skills"><a href="https://github.com/trailofbits/skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Trail of Bits Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Security research and audit skills from Trail of Bits.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ui-skills" data-pagefind-title="UI Skills"><a href="https://github.com/ibelick/ui-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">UI Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Agent skills with interface rules for design engineers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ui-ux-pro-max" data-pagefind-title="UI UX Pro Max"><a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">UI UX Pro Max<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community skill that supplies UI and UX design knowledge to coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-understand-anything" data-pagefind-title="Understand Anything"><a href="https://understand-anything.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Understand Anything<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that turns a codebase into an interactive knowledge graph for agents and people.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-agent-skills" data-pagefind-title="Vercel Agent Skills"><a href="https://github.com/vercel-labs/agent-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Agent Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="react-best-practices, web-design-guidelines"></span>
+  <p class="library-bio">Vercel's skill collection on React performance, interface review, and cost audits.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-mcp" data-pagefind-title="Vercel MCP"><a href="https://vercel.com/docs/agent-resources/vercel-mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Vercel docs, projects, and deployments.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-plugin" data-pagefind-title="Vercel Plugin"><a href="https://github.com/vercel/vercel-plugin" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Plugin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A plugin that bundles Vercel knowledge, skills, and specialist agents for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-visual-explainer" data-pagefind-title="Visual Explainer"><a href="https://github.com/nicobailon/visual-explainer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Visual Explainer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A skill that turns plans, diffs, and tables into HTML pages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-web-interface-guidelines" data-pagefind-title="Web Interface Guidelines"><a href="https://vercel.com/design/guidelines" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Web Interface Guidelines<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel checklist for interactions, forms, layout, and performance.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-web-quality-skills" data-pagefind-title="Web Quality Skills"><a href="https://github.com/addyosmani/web-quality-skills" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Web Quality Skills<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Skills based on Lighthouse and Core Web Vitals by Addy Osmani.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-webflow-mcp-server" data-pagefind-title="Webflow MCP Server"><a href="https://developers.webflow.com/mcp/reference/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Webflow MCP Server<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official MCP server for Webflow sites, content, and design elements.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-webmcp" data-pagefind-title="WebMCP"><a href="https://github.com/webmachinelearning/webmcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WebMCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A proposed web API for pages to register JavaScript functions as tools that agents can call.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wshobson-agents" data-pagefind-title="wshobson/agents"><a href="https://github.com/wshobson/agents" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">wshobson/agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A plugin marketplace of agents, skills, and commands for coding tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zapier-mcp" data-pagefind-title="Zapier MCP"><a href="https://zapier.com/mcp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zapier MCP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted MCP server that exposes Zapier app actions as tools.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/agent-skills">Agent skills &amp; MCP<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/teach-a-coding-agent-your-stack.md" download>Download Markdown</a>
+</div>

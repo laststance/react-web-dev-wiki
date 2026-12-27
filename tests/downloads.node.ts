@@ -52,7 +52,7 @@ test("every category lists its entries by weekly downloads and alphabetizes ties
   }
 });
 
-test("Data fetching ranks all eleven libraries using their published npm packages", () => {
+test("Data fetching ranks its best-known libraries using their published npm packages", () => {
   // Arrange
   const expectedPackages = {
     apisauce: "apisauce",
@@ -72,18 +72,24 @@ test("Data fetching ranks all eleven libraries using their published npm package
   const rows = getRankedLibraries("data-fetching");
 
   // Assert
-  assert.deepEqual(Object.fromEntries(rows.map(({ library, npmPackage }) => [library.id, npmPackage])), expectedPackages);
-  assert.ok(rows.every(({ downloads }) => typeof downloads === "number"));
+  const rowById = new Map(rows.map((row) => [row.library.id, row]));
+  for (const [id, npmPackage] of Object.entries(expectedPackages)) {
+    assert.equal(rowById.get(id)?.npmPackage, npmPackage, id);
+    assert.equal(typeof rowById.get(id)?.downloads, "number", id);
+  }
 });
 
 test("community resources remain visible in alphabetical order without npm totals", () => {
   // Arrange
-  const names = ["Answer Overflow", "daily.dev", "DEV Community", "HackerNoon", "Hashnode", "Reactiflux", "Showwcase"];
+  const byEnglishName = new Intl.Collator("en");
+  const original = ["Answer Overflow", "daily.dev", "DEV Community", "HackerNoon", "Hashnode", "Reactiflux", "Showwcase"];
 
   // Act
   const rows = getRankedLibraries("community");
 
   // Assert
-  assert.deepEqual(rows.map(({ library }) => library.name), names);
+  const names = rows.map(({ library }) => library.name);
+  assert.deepEqual(names, names.toSorted(byEnglishName.compare));
+  assert.deepEqual(names.filter((name) => original.includes(name)), original);
   assert.ok(rows.every(({ downloads, npmPackage }) => downloads === null && npmPackage === null));
 });

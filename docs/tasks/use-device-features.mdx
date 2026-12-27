@@ -1,0 +1,951 @@
+---
+title: "Use device features"
+description: "Reach storage, camera, notifications, purchases, and other device APIs from React Native."
+search: {"boost":3,"keywords":["React Native device features.","Use device features.","Reach storage, camera, notifications, purchases, and other device APIs from React Native.","Also: expo modules, camera, push notifications, in app purchase, secure storage, native module."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Start with the Expo SDK module and add a community package when you need more control. Check the permission text for the app stores.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-constants" data-pagefind-title="Expo Constants"><a href="https://docs.expo.dev/versions/latest/sdk/constants/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Constants<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that exposes app configuration and system values.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21005459" title="21,005,459 weekly npm downloads for expo-constants"><data value="21005459" aria-hidden="true">21M</data><span class="sr-only">21,005,459 weekly npm downloads for expo-constants</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-filesystem" data-pagefind-title="Expo FileSystem"><a href="https://docs.expo.dev/versions/latest/sdk/filesystem/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo FileSystem<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Expo library for reading and writing files on the device's local file system.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20180513" title="20,180,513 weekly npm downloads for expo-file-system"><data value="20180513" aria-hidden="true">20.2M</data><span class="sr-only">20,180,513 weekly npm downloads for expo-file-system</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-keepawake" data-pagefind-title="Expo KeepAwake"><a href="https://docs.expo.dev/versions/latest/sdk/keep-awake/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo KeepAwake<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that stops the screen from sleeping.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19542569" title="19,542,569 weekly npm downloads for expo-keep-awake"><data value="19542569" aria-hidden="true">19.5M</data><span class="sr-only">19,542,569 weekly npm downloads for expo-keep-awake</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-linking" data-pagefind-title="Expo Linking"><a href="https://docs.expo.dev/versions/latest/sdk/linking/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Linking<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that creates and handles deep links.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="16435841" title="16,435,841 weekly npm downloads for expo-linking"><data value="16435841" aria-hidden="true">16.4M</data><span class="sr-only">16,435,841 weekly npm downloads for expo-linking</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-securestore" data-pagefind-title="Expo SecureStore"><a href="https://docs.expo.dev/versions/latest/sdk/securestore/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo SecureStore<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Encrypted key-value storage kept locally on the device.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14909079" title="14,909,079 weekly npm downloads for expo-secure-store"><data value="14909079" aria-hidden="true">14.9M</data><span class="sr-only">14,909,079 weekly npm downloads for expo-secure-store</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-application" data-pagefind-title="Expo Application"><a href="https://docs.expo.dev/versions/latest/sdk/application/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Application<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that returns the native app version and identifiers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13890619" title="13,890,619 weekly npm downloads for expo-application"><data value="13890619" aria-hidden="true">13.9M</data><span class="sr-only">13,890,619 weekly npm downloads for expo-application</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-webbrowser" data-pagefind-title="Expo WebBrowser"><a href="https://docs.expo.dev/versions/latest/sdk/webbrowser/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo WebBrowser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that opens pages in an in-app system browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12241436" title="12,241,436 weekly npm downloads for expo-web-browser"><data value="12241436" aria-hidden="true">12.2M</data><span class="sr-only">12,241,436 weekly npm downloads for expo-web-browser</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-notifications" data-pagefind-title="Expo Notifications"><a href="https://docs.expo.dev/versions/latest/sdk/notifications/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Notifications<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">API for push tokens and for scheduling, presenting, and handling notifications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12222270" title="12,222,270 weekly npm downloads for expo-notifications"><data value="12222270" aria-hidden="true">12.2M</data><span class="sr-only">12,222,270 weekly npm downloads for expo-notifications</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-crypto" data-pagefind-title="Expo Crypto"><a href="https://docs.expo.dev/versions/latest/sdk/crypto/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Crypto<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for hashing, random values, and encryption.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11762673" title="11,762,673 weekly npm downloads for expo-crypto"><data value="11762673" aria-hidden="true">11.8M</data><span class="sr-only">11,762,673 weekly npm downloads for expo-crypto</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-imagepicker" data-pagefind-title="Expo ImagePicker"><a href="https://docs.expo.dev/versions/latest/sdk/imagepicker/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo ImagePicker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that opens the system photo library or camera picker.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11378408" title="11,378,408 weekly npm downloads for expo-image-picker"><data value="11378408" aria-hidden="true">11.4M</data><span class="sr-only">11,378,408 weekly npm downloads for expo-image-picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-asyncstorage" data-pagefind-title="AsyncStorage"><a href="https://react-native-async-storage.github.io/latest/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AsyncStorage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Asynchronous, persistent key-value storage for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11193851" title="11,193,851 weekly npm downloads for @react-native-async-storage/async-storage"><data value="11193851" aria-hidden="true">11.2M</data><span class="sr-only">11,193,851 weekly npm downloads for @react-native-async-storage/async-storage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-haptics" data-pagefind-title="Expo Haptics"><a href="https://docs.expo.dev/versions/latest/sdk/haptics/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Haptics<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Access to the iOS haptics engine, Android vibration, and the Web Vibration API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10604172" title="10,604,172 weekly npm downloads for expo-haptics"><data value="10604172" aria-hidden="true">10.6M</data><span class="sr-only">10,604,172 weekly npm downloads for expo-haptics</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-webview" data-pagefind-title="react-native-webview"><a href="https://github.com/react-native-webview/react-native-webview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-webview<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community WebView component for iOS, Android, macOS, and Windows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9402312" title="9,402,312 weekly npm downloads for react-native-webview"><data value="9402312" aria-hidden="true">9.4M</data><span class="sr-only">9,402,312 weekly npm downloads for react-native-webview</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-updates" data-pagefind-title="Expo Updates"><a href="https://github.com/expo/expo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Updates<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Client library that fetches and manages remote updates to an app's JavaScript bundle and assets.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9078760" title="9,078,760 weekly npm downloads for expo-updates"><data value="9078760" aria-hidden="true">9.08M</data><span class="sr-only">9,078,760 weekly npm downloads for expo-updates</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-clipboard" data-pagefind-title="Expo Clipboard"><a href="https://docs.expo.dev/versions/latest/sdk/clipboard/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Clipboard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reads and writes text, images, and links on the clipboard.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8465101" title="8,465,101 weekly npm downloads for expo-clipboard"><data value="8465101" aria-hidden="true">8.47M</data><span class="sr-only">8,465,101 weekly npm downloads for expo-clipboard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-device" data-pagefind-title="Expo Device"><a href="https://docs.expo.dev/versions/latest/sdk/device/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Device<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reports the model, brand, and operating system.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8175077" title="8,175,077 weekly npm downloads for expo-device"><data value="8175077" aria-hidden="true">8.18M</data><span class="sr-only">8,175,077 weekly npm downloads for expo-device</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-sharing" data-pagefind-title="Expo Sharing"><a href="https://docs.expo.dev/versions/latest/sdk/sharing/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Sharing<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that sends files to other apps through the share sheet.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7916305" title="7,916,305 weekly npm downloads for expo-sharing"><data value="7916305" aria-hidden="true">7.92M</data><span class="sr-only">7,916,305 weekly npm downloads for expo-sharing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-buildproperties" data-pagefind-title="Expo BuildProperties"><a href="https://docs.expo.dev/versions/latest/sdk/build-properties/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo BuildProperties<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A config plugin that sets native build options during prebuild.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7848527" title="7,848,527 weekly npm downloads for expo-build-properties"><data value="7848527" aria-hidden="true">7.85M</data><span class="sr-only">7,848,527 weekly npm downloads for expo-build-properties</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-documentpicker" data-pagefind-title="Expo DocumentPicker"><a href="https://docs.expo.dev/versions/latest/sdk/document-picker/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo DocumentPicker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that opens the system file selection dialog.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7493066" title="7,493,066 weekly npm downloads for expo-document-picker"><data value="7493066" aria-hidden="true">7.49M</data><span class="sr-only">7,493,066 weekly npm downloads for expo-document-picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-url-polyfill" data-pagefind-title="react-native-url-polyfill"><a href="https://github.com/charpeni/react-native-url-polyfill" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-url-polyfill<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">URL polyfill that supplies web-standard URL support to React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7085180" title="7,085,180 weekly npm downloads for react-native-url-polyfill"><data value="7085180" aria-hidden="true">7.09M</data><span class="sr-only">7,085,180 weekly npm downloads for react-native-url-polyfill</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-audio" data-pagefind-title="Expo Audio"><a href="https://docs.expo.dev/versions/latest/sdk/audio/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Audio<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Audio playback and recording library for React Native and Expo apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6919654" title="6,919,654 weekly npm downloads for expo-audio"><data value="6919654" aria-hidden="true">6.92M</data><span class="sr-only">6,919,654 weekly npm downloads for expo-audio</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-imagemanipulator" data-pagefind-title="Expo ImageManipulator"><a href="https://docs.expo.dev/versions/latest/sdk/imagemanipulator/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo ImageManipulator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that crops, rotates, resizes, and compresses images.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6669776" title="6,669,776 weekly npm downloads for expo-image-manipulator"><data value="6669776" aria-hidden="true">6.67M</data><span class="sr-only">6,669,776 weekly npm downloads for expo-image-manipulator</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-localization" data-pagefind-title="Expo Localization"><a href="https://docs.expo.dev/versions/latest/sdk/localization/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Localization<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that returns the device locales, calendars, and units.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6448166" title="6,448,166 weekly npm downloads for expo-localization"><data value="6448166" aria-hidden="true">6.45M</data><span class="sr-only">6,448,166 weekly npm downloads for expo-localization</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-camera" data-pagefind-title="Expo Camera"><a href="https://docs.expo.dev/versions/latest/sdk/camera/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Camera<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Camera preview component for the front or back camera, with photo and video capture.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6342525" title="6,342,525 weekly npm downloads for expo-camera"><data value="6342525" aria-hidden="true">6.34M</data><span class="sr-only">6,342,525 weekly npm downloads for expo-camera</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-video" data-pagefind-title="Expo Video"><a href="https://docs.expo.dev/versions/latest/sdk/video/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Video<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Video playback library from Expo for React Native and web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5313857" title="5,313,857 weekly npm downloads for expo-video"><data value="5313857" aria-hidden="true">5.31M</data><span class="sr-only">5,313,857 weekly npm downloads for expo-video</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-network" data-pagefind-title="Expo Network"><a href="https://docs.expo.dev/versions/latest/sdk/network/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Network<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reports the IP address and connection state.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5301338" title="5,301,338 weekly npm downloads for expo-network"><data value="5301338" aria-hidden="true">5.3M</data><span class="sr-only">5,301,338 weekly npm downloads for expo-network</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-location" data-pagefind-title="Expo Location"><a href="https://docs.expo.dev/versions/latest/sdk/location/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Location<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Geolocation reader that polls the current position or subscribes to location updates.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5173573" title="5,173,573 weekly npm downloads for expo-location"><data value="5173573" aria-hidden="true">5.17M</data><span class="sr-only">5,173,573 weekly npm downloads for expo-location</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-netinfo" data-pagefind-title="React Native NetInfo"><a href="https://github.com/react-native-netinfo/react-native-netinfo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native NetInfo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Network information API that reports the connection state on Android and iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4442917" title="4,442,917 weekly npm downloads for @react-native-community/netinfo"><data value="4442917" aria-hidden="true">4.44M</data><span class="sr-only">4,442,917 weekly npm downloads for @react-native-community/netinfo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-sqlite" data-pagefind-title="Expo SQLite"><a href="https://docs.expo.dev/versions/latest/sdk/sqlite/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo SQLite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SQLite database access for Expo apps, with data kept across restarts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4440413" title="4,440,413 weekly npm downloads for expo-sqlite"><data value="4440413" aria-hidden="true">4.44M</data><span class="sr-only">4,440,413 weekly npm downloads for expo-sqlite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-appleauthentication" data-pagefind-title="Expo AppleAuthentication"><a href="https://docs.expo.dev/versions/latest/sdk/apple-authentication/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo AppleAuthentication<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for the Sign in with Apple button and flow.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4389330" title="4,389,330 weekly npm downloads for expo-apple-authentication"><data value="4389330" aria-hidden="true">4.39M</data><span class="sr-only">4,389,330 weekly npm downloads for expo-apple-authentication</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-localauthentication" data-pagefind-title="Expo LocalAuthentication"><a href="https://docs.expo.dev/versions/latest/sdk/local-authentication/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo LocalAuthentication<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for Face ID, Touch ID, and Android biometrics.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3891523" title="3,891,523 weekly npm downloads for expo-local-authentication"><data value="3891523" aria-hidden="true">3.89M</data><span class="sr-only">3,891,523 weekly npm downloads for expo-local-authentication</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-authsession" data-pagefind-title="Expo AuthSession"><a href="https://docs.expo.dev/versions/latest/sdk/auth-session/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo AuthSession<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for browser-based OAuth and OpenID Connect sign-in.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3388670" title="3,388,670 weekly npm downloads for expo-auth-session"><data value="3388670" aria-hidden="true">3.39M</data><span class="sr-only">3,388,670 weekly npm downloads for expo-auth-session</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-taskmanager" data-pagefind-title="Expo TaskManager"><a href="https://docs.expo.dev/versions/latest/sdk/task-manager/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo TaskManager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that defines and tracks tasks running in the background.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3177419" title="3,177,419 weekly npm downloads for expo-task-manager"><data value="3177419" aria-hidden="true">3.18M</data><span class="sr-only">3,177,419 weekly npm downloads for expo-task-manager</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-medialibrary" data-pagefind-title="Expo MediaLibrary"><a href="https://docs.expo.dev/versions/latest/sdk/media-library/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo MediaLibrary<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for reading and saving photos, videos, and albums.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2837334" title="2,837,334 weekly npm downloads for expo-media-library"><data value="2837334" aria-hidden="true">2.84M</data><span class="sr-only">2,837,334 weekly npm downloads for expo-media-library</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-mmkv" data-pagefind-title="react-native-mmkv"><a href="https://github.com/margelo/react-native-mmkv" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-mmkv<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Synchronous key-value storage for React Native through JSI bindings to WeChat's MMKV.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2565841" title="2,565,841 weekly npm downloads for react-native-mmkv"><data value="2565841" aria-hidden="true">2.57M</data><span class="sr-only">2,565,841 weekly npm downloads for react-native-mmkv</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-storereview" data-pagefind-title="Expo StoreReview"><a href="https://docs.expo.dev/versions/latest/sdk/storereview/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo StoreReview<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that requests an in-app store rating.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2539564" title="2,539,564 weekly npm downloads for expo-store-review"><data value="2539564" aria-hidden="true">2.54M</data><span class="sr-only">2,539,564 weekly npm downloads for expo-store-review</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-google-sign-in" data-pagefind-title="React Native Google Sign-In"><a href="https://react-native-google-signin.github.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Google Sign-In<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Library that adds Google account sign-in to React Native applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2391540" title="2,391,540 weekly npm downloads for @react-native-google-signin/google-signin"><data value="2391540" aria-hidden="true">2.39M</data><span class="sr-only">2,391,540 weekly npm downloads for @react-native-google-signin/google-signin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-firebase" data-pagefind-title="React Native Firebase"><a href="https://rnfirebase.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Firebase<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Modular React Native wrapper around the native Firebase SDKs for iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2362557" title="2,362,557 weekly npm downloads for @react-native-firebase/app"><data value="2362557" aria-hidden="true">2.36M</data><span class="sr-only">2,362,557 weekly npm downloads for @react-native-firebase/app</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-print" data-pagefind-title="Expo Print"><a href="https://docs.expo.dev/versions/latest/sdk/print/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Print<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that prints HTML and creates PDF files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2171414" title="2,171,414 weekly npm downloads for expo-print"><data value="2171414" aria-hidden="true">2.17M</data><span class="sr-only">2,171,414 weekly npm downloads for expo-print</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-maps" data-pagefind-title="React Native Maps"><a href="https://github.com/react-native-maps/react-native-maps" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Maps<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">MapView components for React Native on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1795996" title="1,795,996 weekly npm downloads for react-native-maps"><data value="1795996" aria-hidden="true">1.8M</data><span class="sr-only">1,795,996 weekly npm downloads for react-native-maps</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-speech-recognition" data-pagefind-title="Expo Speech Recognition"><a href="https://github.com/jamsch/expo-speech-recognition" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Speech Recognition<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Speech-to-text library for React Native projects that use Expo.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1727712" title="1,727,712 weekly npm downloads for expo-speech-recognition"><data value="1727712" aria-hidden="true">1.73M</data><span class="sr-only">1,727,712 weekly npm downloads for expo-speech-recognition</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-screenorientation" data-pagefind-title="Expo ScreenOrientation"><a href="https://docs.expo.dev/versions/latest/sdk/screen-orientation/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo ScreenOrientation<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reads and locks the screen orientation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1711422" title="1,711,422 weekly npm downloads for expo-screen-orientation"><data value="1711422" aria-hidden="true">1.71M</data><span class="sr-only">1,711,422 weekly npm downloads for expo-screen-orientation</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-device-info" data-pagefind-title="React Native Device Info"><a href="https://github.com/react-native-device-info/react-native-device-info" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Device Info<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Device details, such as model and system version, exposed to React Native code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1685072" title="1,685,072 weekly npm downloads for react-native-device-info"><data value="1685072" aria-hidden="true">1.69M</data><span class="sr-only">1,685,072 weekly npm downloads for react-native-device-info</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-calendar" data-pagefind-title="Expo Calendar"><a href="https://docs.expo.dev/versions/latest/sdk/calendar/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Calendar<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for system calendars, events, and reminders.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1670937" title="1,670,937 weekly npm downloads for expo-calendar"><data value="1670937" aria-hidden="true">1.67M</data><span class="sr-only">1,670,937 weekly npm downloads for expo-calendar</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-apple-targets" data-pagefind-title="Expo Apple Targets"><a href="https://github.com/EvanBacon/expo-apple-targets" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Apple Targets<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Config plugin that sets up extra Apple targets during Expo Prebuild.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1568577" title="1,568,577 weekly npm downloads for @bacons/apple-targets"><data value="1568577" aria-hidden="true">1.57M</data><span class="sr-only">1,568,577 weekly npm downloads for @bacons/apple-targets</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-backgroundtask" data-pagefind-title="Expo BackgroundTask"><a href="https://docs.expo.dev/versions/latest/sdk/background-task/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo BackgroundTask<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that schedules deferrable background work.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1414755" title="1,414,755 weekly npm downloads for expo-background-task"><data value="1414755" aria-hidden="true">1.41M</data><span class="sr-only">1,414,755 weekly npm downloads for expo-background-task</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-speech" data-pagefind-title="Expo Speech"><a href="https://docs.expo.dev/versions/latest/sdk/speech/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Speech<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reads text aloud with the system voices.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1361809" title="1,361,809 weekly npm downloads for expo-speech"><data value="1361809" aria-hidden="true">1.36M</data><span class="sr-only">1,361,809 weekly npm downloads for expo-speech</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-contacts" data-pagefind-title="Expo Contacts"><a href="https://docs.expo.dev/versions/latest/sdk/contacts/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Contacts<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for reading and editing device contacts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1350661" title="1,350,661 weekly npm downloads for expo-contacts"><data value="1350661" aria-hidden="true">1.35M</data><span class="sr-only">1,350,661 weekly npm downloads for expo-contacts</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-screencapture" data-pagefind-title="Expo ScreenCapture"><a href="https://docs.expo.dev/versions/latest/sdk/screen-capture/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo ScreenCapture<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that blocks or detects screenshots and recordings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1344325" title="1,344,325 weekly npm downloads for expo-screen-capture"><data value="1344325" aria-hidden="true">1.34M</data><span class="sr-only">1,344,325 weekly npm downloads for expo-screen-capture</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-trackingtransparency" data-pagefind-title="Expo TrackingTransparency"><a href="https://docs.expo.dev/versions/latest/sdk/tracking-transparency/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo TrackingTransparency<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for the iOS tracking permission dialog.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1299523" title="1,299,523 weekly npm downloads for expo-tracking-transparency"><data value="1299523" aria-hidden="true">1.3M</data><span class="sr-only">1,299,523 weekly npm downloads for expo-tracking-transparency</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-share" data-pagefind-title="React Native Share"><a href="https://react-native-share.github.io/react-native-share/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Share<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Module for sending text, links, and files from a React Native app to other apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1201743" title="1,201,743 weekly npm downloads for react-native-share"><data value="1201743" aria-hidden="true">1.2M</data><span class="sr-only">1,201,743 weekly npm downloads for react-native-share</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-webrtc" data-pagefind-title="React Native WebRTC"><a href="https://github.com/react-native-webrtc/react-native-webrtc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native WebRTC<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebRTC module that provides real-time media and data connections in React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1176861" title="1,176,861 weekly npm downloads for react-native-webrtc"><data value="1176861" aria-hidden="true">1.18M</data><span class="sr-only">1,176,861 weekly npm downloads for react-native-webrtc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-blob-util" data-pagefind-title="React Native Blob Util"><a href="https://github.com/RonRadtke/react-native-blob-util" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Blob Util<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">File system and transfer module with progress, resume, and background downloads.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1156000" title="1,156,000 weekly npm downloads for react-native-blob-util"><data value="1156000" aria-hidden="true">1.16M</data><span class="sr-only">1,156,000 weekly npm downloads for react-native-blob-util</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-livekit-react-native" data-pagefind-title="LiveKit React Native"><a href="https://github.com/livekit/client-sdk-react-native" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LiveKit React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The LiveKit SDK for audio and video rooms in React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1112138" title="1,112,138 weekly npm downloads for @livekit/react-native"><data value="1112138" aria-hidden="true">1.11M</data><span class="sr-only">1,112,138 weekly npm downloads for @livekit/react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-sensors" data-pagefind-title="Expo Sensors"><a href="https://docs.expo.dev/versions/latest/sdk/sensors/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Sensors<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for accelerometer, gyroscope, pedometer, and other sensors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1083905" title="1,083,905 weekly npm downloads for expo-sensors"><data value="1083905" aria-hidden="true">1.08M</data><span class="sr-only">1,083,905 weekly npm downloads for expo-sensors</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stripe-react-native" data-pagefind-title="Stripe React Native"><a href="https://github.com/stripe/stripe-react-native" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stripe React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Stripe's official SDK for React Native apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="972687" title="972,687 weekly npm downloads for @stripe/stripe-react-native"><data value="972687" aria-hidden="true">973K</data><span class="sr-only">972,687 weekly npm downloads for @stripe/stripe-react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-fbsdk-next" data-pagefind-title="react-native-fbsdk-next"><a href="https://github.com/thebergamo/react-native-fbsdk-next" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-fbsdk-next<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community-maintained wrapper around the Facebook SDKs for iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="943060" title="943,060 weekly npm downloads for react-native-fbsdk-next"><data value="943060" aria-hidden="true">943K</data><span class="sr-only">943,060 weekly npm downloads for react-native-fbsdk-next</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-intentlauncher" data-pagefind-title="Expo IntentLauncher"><a href="https://docs.expo.dev/versions/latest/sdk/intent-launcher/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo IntentLauncher<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that starts Android intents and settings screens.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="888344" title="888,344 weekly npm downloads for expo-intent-launcher"><data value="888344" aria-hidden="true">888K</data><span class="sr-only">888,344 weekly npm downloads for expo-intent-launcher</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-pdf" data-pagefind-title="React Native PDF"><a href="https://github.com/wonday/react-native-pdf" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native PDF<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">PDF view component for React Native on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="881282" title="881,282 weekly npm downloads for react-native-pdf"><data value="881282" aria-hidden="true">881K</data><span class="sr-only">881,282 weekly npm downloads for react-native-pdf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-iap" data-pagefind-title="Expo IAP"><a href="https://github.com/hyodotdev/openiap" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo IAP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">In-app purchase module for Expo apps, maintained in the OpenIAP project.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="859168" title="859,168 weekly npm downloads for expo-iap"><data value="859168" aria-hidden="true">859K</data><span class="sr-only">859,168 weekly npm downloads for expo-iap</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-vision-camera" data-pagefind-title="react-native-vision-camera"><a href="https://visioncamera.margelo.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-vision-camera<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Camera library with photo and video capture, code scanning, and per-frame processing.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="777643" title="777,643 weekly npm downloads for react-native-vision-camera"><data value="777643" aria-hidden="true">778K</data><span class="sr-only">777,643 weekly npm downloads for react-native-vision-camera</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-permissions" data-pagefind-title="React Native Permissions"><a href="https://github.com/zoontek/react-native-permissions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Permissions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Unified permissions API for React Native on iOS, Android, and Windows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="761216" title="761,216 weekly npm downloads for react-native-permissions"><data value="761216" aria-hidden="true">761K</data><span class="sr-only">761,216 weekly npm downloads for react-native-permissions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-clipboard" data-pagefind-title="React Native Clipboard"><a href="https://github.com/react-native-clipboard/clipboard" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Clipboard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Clipboard API for React Native across mobile and desktop platforms.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="743816" title="743,816 weekly npm downloads for @react-native-clipboard/clipboard"><data value="743816" aria-hidden="true">744K</data><span class="sr-only">743,816 weekly npm downloads for @react-native-clipboard/clipboard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-quick-actions" data-pagefind-title="expo-quick-actions"><a href="https://github.com/EvanBacon/expo-quick-actions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">expo-quick-actions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Home screen shortcuts and custom app icons for Expo apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="726799" title="726,799 weekly npm downloads for expo-quick-actions"><data value="726799" aria-hidden="true">727K</data><span class="sr-only">726,799 weekly npm downloads for expo-quick-actions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-battery" data-pagefind-title="Expo Battery"><a href="https://docs.expo.dev/versions/latest/sdk/battery/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Battery<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reports battery level, state, and power mode.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="686659" title="686,659 weekly npm downloads for expo-battery"><data value="686659" aria-hidden="true">687K</data><span class="sr-only">686,659 weekly npm downloads for expo-battery</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-health-connect" data-pagefind-title="React Native Health Connect"><a href="https://github.com/matinzd/react-native-health-connect" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Health Connect<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Bindings to Android's Health Connect for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="676714" title="676,714 weekly npm downloads for react-native-health-connect"><data value="676714" aria-hidden="true">677K</data><span class="sr-only">676,714 weekly npm downloads for react-native-health-connect</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-sse" data-pagefind-title="react-native-sse"><a href="https://github.com/binaryminds/react-native-sse" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-sse<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">EventSource implementation for Server-Sent Events on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="652365" title="652,365 weekly npm downloads for react-native-sse"><data value="652365" aria-hidden="true">652K</data><span class="sr-only">652,365 weekly npm downloads for react-native-sse</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-datadog-react-native-sdk" data-pagefind-title="Datadog React Native SDK"><a href="https://github.com/DataDog/dd-sdk-reactnative" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Datadog React Native SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Datadog SDK for mobile sessions, errors, and traces.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="640619" title="640,619 weekly npm downloads for @datadog/mobile-react-native"><data value="640619" aria-hidden="true">641K</data><span class="sr-only">640,619 weekly npm downloads for @datadog/mobile-react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-haptic-feedback" data-pagefind-title="react-native-haptic-feedback"><a href="https://github.com/mkuczera/react-native-haptic-feedback" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-haptic-feedback<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Haptics for iOS and Android with Core Haptics, AHAP files, and pattern notation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="631053" title="631,053 weekly npm downloads for react-native-haptic-feedback"><data value="631053" aria-hidden="true">631K</data><span class="sr-only">631,053 weekly npm downloads for react-native-haptic-feedback</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-document-picker" data-pagefind-title="React Native Document Picker"><a href="https://github.com/react-native-documents/document-picker" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Document Picker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Document picker and viewer for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="624278" title="624,278 weekly npm downloads for @react-native-documents/picker"><data value="624278" aria-hidden="true">624K</data><span class="sr-only">624,278 weekly npm downloads for @react-native-documents/picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-appintegrity" data-pagefind-title="Expo AppIntegrity"><a href="https://docs.expo.dev/versions/latest/sdk/app-integrity/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo AppIntegrity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for Apple App Attest and Google Play Integrity checks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="610651" title="610,651 weekly npm downloads for @expo/app-integrity"><data value="610651" aria-hidden="true">611K</data><span class="sr-only">610,651 weekly npm downloads for @expo/app-integrity</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-share-intent" data-pagefind-title="Expo Share Intent"><a href="https://github.com/achorein/expo-share-intent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Share Intent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Expo native module that receives content shared to an app on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="604798" title="604,798 weekly npm downloads for expo-share-intent"><data value="604798" aria-hidden="true">605K</data><span class="sr-only">604,798 weekly npm downloads for expo-share-intent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-keychain" data-pagefind-title="React Native Keychain"><a href="https://github.com/oblador/react-native-keychain" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Keychain<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Access to the secure credential storage of the device from React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="591128" title="591,128 weekly npm downloads for react-native-keychain"><data value="591128" aria-hidden="true">591K</data><span class="sr-only">591,128 weekly npm downloads for react-native-keychain</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-healthkit" data-pagefind-title="React Native HealthKit"><a href="https://github.com/kingstinct/react-native-healthkit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native HealthKit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Typed HealthKit bindings for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="583798" title="583,798 weekly npm downloads for @kingstinct/react-native-healthkit"><data value="583798" aria-hidden="true">584K</data><span class="sr-only">583,798 weekly npm downloads for @kingstinct/react-native-healthkit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-sms" data-pagefind-title="Expo SMS"><a href="https://docs.expo.dev/versions/latest/sdk/sms/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo SMS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that opens the system message composer.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="583311" title="583,311 weekly npm downloads for expo-sms"><data value="583311" aria-hidden="true">583K</data><span class="sr-only">583,311 weekly npm downloads for expo-sms</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-localize" data-pagefind-title="React Native Localize"><a href="https://github.com/zoontek/react-native-localize" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Localize<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Toolbox that provides device locale information for localizing React Native apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="566728" title="566,728 weekly npm downloads for react-native-localize"><data value="566728" aria-hidden="true">567K</data><span class="sr-only">566,728 weekly npm downloads for react-native-localize</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-maplibre-react-native" data-pagefind-title="MapLibre React Native"><a href="https://maplibre.org/maplibre-react-native/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MapLibre React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vector tile maps for Android and iOS rendered with the MapLibre Native engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="565674" title="565,674 weekly npm downloads for @maplibre/maplibre-react-native"><data value="565674" aria-hidden="true">566K</data><span class="sr-only">565,674 weekly npm downloads for @maplibre/maplibre-react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-callkeep" data-pagefind-title="react-native-callkeep"><a href="https://github.com/react-native-webrtc/react-native-callkeep" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-callkeep<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Bridge to iOS CallKit and Android ConnectionService for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="520934" title="520,934 weekly npm downloads for react-native-callkeep"><data value="520934" aria-hidden="true">521K</data><span class="sr-only">520,934 weekly npm downloads for react-native-callkeep</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-videothumbnails" data-pagefind-title="Expo VideoThumbnails"><a href="https://docs.expo.dev/versions/latest/sdk/video-thumbnails/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo VideoThumbnails<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that creates an image from a video frame.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="514752" title="514,752 weekly npm downloads for expo-video-thumbnails"><data value="514752" aria-hidden="true">515K</data><span class="sr-only">514,752 weekly npm downloads for expo-video-thumbnails</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-audio-api" data-pagefind-title="React Native Audio API"><a href="https://docs.swmansion.com/react-native-audio-api/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Audio API<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Audio engine for React Native that follows the Web Audio API specification.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="510851" title="510,851 weekly npm downloads for react-native-audio-api"><data value="510851" aria-hidden="true">511K</data><span class="sr-only">510,851 weekly npm downloads for react-native-audio-api</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-video" data-pagefind-title="React Native Video"><a href="https://docs.thewidlarzgroup.com/react-native-video/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Video<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Video player component for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="504351" title="504,351 weekly npm downloads for react-native-video"><data value="504351" aria-hidden="true">504K</data><span class="sr-only">504,351 weekly npm downloads for react-native-video</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-image-picker" data-pagefind-title="React Native Image Picker"><a href="https://github.com/react-native-image-picker/react-native-image-picker" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Image Picker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Module that opens native UI to choose media from the library or capture it with the camera.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="479268" title="479,268 weekly npm downloads for react-native-image-picker"><data value="479268" aria-hidden="true">479K</data><span class="sr-only">479,268 weekly npm downloads for react-native-image-picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-mailcomposer" data-pagefind-title="Expo MailComposer"><a href="https://docs.expo.dev/versions/latest/sdk/mail-composer/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo MailComposer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that opens the system mail form with prefilled content.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="474951" title="474,951 weekly npm downloads for expo-mail-composer"><data value="474951" aria-hidden="true">475K</data><span class="sr-only">474,951 weekly npm downloads for expo-mail-composer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-quick-crypto" data-pagefind-title="React Native Quick Crypto"><a href="https://github.com/margelo/react-native-quick-crypto" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Quick Crypto<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Implementation of the Node crypto module written in C and C++ over JSI.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="474182" title="474,182 weekly npm downloads for react-native-quick-crypto"><data value="474182" aria-hidden="true">474K</data><span class="sr-only">474,182 weekly npm downloads for react-native-quick-crypto</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-op-sqlite" data-pagefind-title="OP-SQLite"><a href="https://github.com/OP-Engineering/op-sqlite" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OP-SQLite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SQLite library for React Native focused on query speed.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="458992" title="458,992 weekly npm downloads for @op-engineering/op-sqlite"><data value="458992" aria-hidden="true">459K</data><span class="sr-only">458,992 weekly npm downloads for @op-engineering/op-sqlite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-brightness" data-pagefind-title="Expo Brightness"><a href="https://docs.expo.dev/versions/latest/sdk/brightness/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Brightness<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module that reads and changes screen brightness.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="428954" title="428,954 weekly npm downloads for expo-brightness"><data value="428954" aria-hidden="true">429K</data><span class="sr-only">428,954 weekly npm downloads for expo-brightness</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-image" data-pagefind-title="react-native-nitro-image"><a href="https://github.com/mrousavy/react-native-nitro-image" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-nitro-image<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">In-memory Image type and view component built with Nitro Modules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="420026" title="420,026 weekly npm downloads for react-native-nitro-image"><data value="420026" aria-hidden="true">420K</data><span class="sr-only">420,026 weekly npm downloads for react-native-nitro-image</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mapbox-maps-for-react-native" data-pagefind-title="Mapbox Maps for React Native"><a href="https://rnmapbox.github.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mapbox Maps for React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Community library that wraps the Mapbox native map SDKs for iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="408941" title="408,941 weekly npm downloads for @rnmapbox/maps"><data value="408941" aria-hidden="true">409K</data><span class="sr-only">408,941 weekly npm downloads for @rnmapbox/maps</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-ble-plx" data-pagefind-title="React Native BLE PLX"><a href="https://github.com/dotintent/react-native-ble-plx" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native BLE PLX<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Bluetooth Low Energy library for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="385038" title="385,038 weekly npm downloads for react-native-ble-plx"><data value="385038" aria-hidden="true">385K</data><span class="sr-only">385,038 weekly npm downloads for react-native-ble-plx</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-passkey" data-pagefind-title="React Native Passkey"><a href="https://github.com/f-23/react-native-passkey" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Passkey<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Passkey registration and sign-in support for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="381450" title="381,450 weekly npm downloads for react-native-passkey"><data value="381450" aria-hidden="true">381K</data><span class="sr-only">381,450 weekly npm downloads for react-native-passkey</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-compressor" data-pagefind-title="React Native Compressor"><a href="https://github.com/numandev1/react-native-compressor" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Compressor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Image, video, and audio compression for React Native, with automatic and manual modes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="377602" title="377,602 weekly npm downloads for react-native-compressor"><data value="377602" aria-hidden="true">378K</data><span class="sr-only">377,602 weekly npm downloads for react-native-compressor</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-voip-push-notification" data-pagefind-title="react-native-voip-push-notification"><a href="https://github.com/react-native-webrtc/react-native-voip-push-notification" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-voip-push-notification<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">PushKit integration for receiving VoIP push notifications on iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="368120" title="368,120 weekly npm downloads for react-native-voip-push-notification"><data value="368120" aria-hidden="true">368K</data><span class="sr-only">368,120 weekly npm downloads for react-native-voip-push-notification</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-config" data-pagefind-title="React Native Config"><a href="https://github.com/react-native-config/react-native-config" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Config<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Module that exposes variables from env files to React Native code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="338308" title="338,308 weekly npm downloads for react-native-config"><data value="338308" aria-hidden="true">338K</data><span class="sr-only">338,308 weekly npm downloads for react-native-config</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-google-signin" data-pagefind-title="react-native-nitro-google-signin"><a href="https://react-native-nitro-google-sign-in.github.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-nitro-google-signin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google Sign-In and One Tap on Nitro Modules, using Android Credential Manager.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="319117" title="319,117 weekly npm downloads for react-native-nitro-google-signin"><data value="319117" aria-hidden="true">319K</data><span class="sr-only">319,117 weekly npm downloads for react-native-nitro-google-signin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-bootsplash" data-pagefind-title="React Native Bootsplash"><a href="https://github.com/zoontek/react-native-bootsplash" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Bootsplash<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Splash screen module that shows during app startup and hides on command.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="314297" title="314,297 weekly npm downloads for react-native-bootsplash"><data value="314297" aria-hidden="true">314K</data><span class="sr-only">314,297 weekly npm downloads for react-native-bootsplash</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-invertase-react-native-apple-authentication" data-pagefind-title="@invertase/react-native-apple-authentication"><a href="https://github.com/invertase/react-native-apple-authentication" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@invertase/react-native-apple-authentication<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Apple Authentication services API for React Native apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="312189" title="312,189 weekly npm downloads for @invertase/react-native-apple-authentication"><data value="312189" aria-hidden="true">312K</data><span class="sr-only">312,189 weekly npm downloads for @invertase/react-native-apple-authentication</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-google-mobile-ads" data-pagefind-title="React Native Google Mobile Ads"><a href="https://docs.page/invertase/react-native-google-mobile-ads" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Google Mobile Ads<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google AdMob and Ad Manager ads for React Native and Expo apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="303151" title="303,151 weekly npm downloads for react-native-google-mobile-ads"><data value="303151" aria-hidden="true">303K</data><span class="sr-only">303,151 weekly npm downloads for react-native-google-mobile-ads</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-maps" data-pagefind-title="Expo Maps"><a href="https://docs.expo.dev/versions/latest/sdk/maps/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Maps<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Map component that uses Google Maps on Android and Apple Maps on iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="302227" title="302,227 weekly npm downloads for expo-maps"><data value="302227" aria-hidden="true">302K</data><span class="sr-only">302,227 weekly npm downloads for expo-maps</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-pulsar" data-pagefind-title="react-native-pulsar"><a href="https://github.com/software-mansion/pulsar" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-pulsar<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Software Mansion library of haptic presets with composers for custom and live patterns.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="295945" title="295,945 weekly npm downloads for react-native-pulsar"><data value="295945" aria-hidden="true">296K</data><span class="sr-only">295,945 weekly npm downloads for react-native-pulsar</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-better-pdf" data-pagefind-title="react-native-better-pdf"><a href="https://github.com/gmi-software/react-native-better-pdf" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-better-pdf<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Virtualized PDF viewer on Nitro Views, using PDFKit on iOS and PdfRenderer on Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="281215" title="281,215 weekly npm downloads for react-native-better-pdf"><data value="281215" aria-hidden="true">281K</data><span class="sr-only">281,215 weekly npm downloads for react-native-better-pdf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-onesignal-for-react-native" data-pagefind-title="OneSignal for React Native"><a href="https://github.com/OneSignal/react-native-onesignal" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OneSignal for React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SDK that connects React Native apps to the OneSignal messaging service.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="270085" title="270,085 weekly npm downloads for react-native-onesignal"><data value="270085" aria-hidden="true">270K</data><span class="sr-only">270,085 weekly npm downloads for react-native-onesignal</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-image-crop-picker" data-pagefind-title="React Native Image Crop Picker"><a href="https://github.com/ivpusic/react-native-image-crop-picker" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Image Crop Picker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Image picker for iOS and Android with camera, multiple selection, cropping, and compression.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="257518" title="257,518 weekly npm downloads for react-native-image-crop-picker"><data value="257518" aria-hidden="true">258K</data><span class="sr-only">257,518 weekly npm downloads for react-native-image-crop-picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-document-scanner-plugin" data-pagefind-title="react-native-document-scanner-plugin"><a href="https://github.com/WebsiteBeaver/react-native-document-scanner-plugin" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-document-scanner-plugin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Plugin that scans documents using Android and iOS devices.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="231820" title="231,820 weekly npm downloads for react-native-document-scanner-plugin"><data value="231820" aria-hidden="true">232K</data><span class="sr-only">231,820 weekly npm downloads for react-native-document-scanner-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-incall-manager" data-pagefind-title="react-native-incall-manager"><a href="https://github.com/react-native-webrtc/react-native-incall-manager" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-incall-manager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Manages media routes, sensors, and events during audio and video chats.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="230020" title="230,020 weekly npm downloads for react-native-incall-manager"><data value="230020" aria-hidden="true">230K</data><span class="sr-only">230,020 weekly npm downloads for react-native-incall-manager</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-notify-kit" data-pagefind-title="React Native Notify Kit"><a href="https://github.com/marcocrupi/react-native-notify-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Notify Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Maintained fork of the Notifee notification library with a compatible API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="216651" title="216,651 weekly npm downloads for react-native-notify-kit"><data value="216651" aria-hidden="true">217K</data><span class="sr-only">216,651 weekly npm downloads for react-native-notify-kit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-twilio-voice-react-native-sdk" data-pagefind-title="Twilio Voice React Native SDK"><a href="https://github.com/twilio/twilio-voice-react-native" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Twilio Voice React Native SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Twilio SDK for making and receiving calls in an app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="215285" title="215,285 weekly npm downloads for @twilio/voice-react-native-sdk"><data value="215285" aria-hidden="true">215K</data><span class="sr-only">215,285 weekly npm downloads for @twilio/voice-react-native-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-launch-arguments" data-pagefind-title="react-native-launch-arguments"><a href="https://github.com/iamolegga/react-native-launch-arguments" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-launch-arguments<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Module that reads the arguments an app was launched with.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="212602" title="212,602 weekly npm downloads for react-native-launch-arguments"><data value="212602" aria-hidden="true">213K</data><span class="sr-only">212,602 weekly npm downloads for react-native-launch-arguments</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-inappbrowser-reborn" data-pagefind-title="react-native-inappbrowser-reborn"><a href="https://github.com/proyecto26/react-native-inappbrowser" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-inappbrowser-reborn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">In-app browser using Chrome Custom Tabs on Android and Safari services on iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="205749" title="205,749 weekly npm downloads for react-native-inappbrowser-reborn"><data value="205749" aria-hidden="true">206K</data><span class="sr-only">205,749 weekly npm downloads for react-native-inappbrowser-reborn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nfc-manager" data-pagefind-title="React Native NFC Manager"><a href="https://github.com/revtel/react-native-nfc-manager" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native NFC Manager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">NFC module for React Native on Android and iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="205340" title="205,340 weekly npm downloads for react-native-nfc-manager"><data value="205340" aria-hidden="true">205K</data><span class="sr-only">205,340 weekly npm downloads for react-native-nfc-manager</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-in-app-updates" data-pagefind-title="expo-in-app-updates"><a href="https://github.com/SohelIslamImran/expo-in-app-updates" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">expo-in-app-updates<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Expo module for native in-app updates on Android and iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="204483" title="204,483 weekly npm downloads for expo-in-app-updates"><data value="204483" aria-hidden="true">204K</data><span class="sr-only">204,483 weekly npm downloads for expo-in-app-updates</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-fetch" data-pagefind-title="React Native Nitro Fetch"><a href="https://github.com/margelo/react-native-nitro-fetch" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Nitro Fetch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A native networking module for React Native with request prefetching.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="190741" title="190,741 weekly npm downloads for react-native-nitro-fetch"><data value="190741" aria-hidden="true">191K</data><span class="sr-only">190,741 weekly npm downloads for react-native-nitro-fetch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-camera-roll-camera-roll" data-pagefind-title="@react-native-camera-roll/camera-roll"><a href="https://github.com/react-native-cameraroll/react-native-cameraroll" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@react-native-camera-roll/camera-roll<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Native module giving access to the device camera roll or photo library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="185236" title="185,236 weekly npm downloads for @react-native-camera-roll/camera-roll"><data value="185236" aria-hidden="true">185K</data><span class="sr-only">185,236 weekly npm downloads for @react-native-camera-roll/camera-roll</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-alternate-app-icons" data-pagefind-title="expo-alternate-app-icons"><a href="https://github.com/pchalupa/expo-alternate-app-icons" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">expo-alternate-app-icons<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Functions for switching an Expo app between alternate icons.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="184738" title="184,738 weekly npm downloads for expo-alternate-app-icons"><data value="184738" aria-hidden="true">185K</data><span class="sr-only">184,738 weekly npm downloads for expo-alternate-app-icons</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-restart" data-pagefind-title="react-native-restart"><a href="https://github.com/avishayil/react-native-restart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-restart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Single-purpose package that reloads the app bundle at runtime.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="184643" title="184,643 weekly npm downloads for react-native-restart"><data value="184643" aria-hidden="true">185K</data><span class="sr-only">184,643 weekly npm downloads for react-native-restart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-shake" data-pagefind-title="react-native-shake"><a href="https://github.com/Doko-Demo-Doa/react-native-shake" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-shake<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Event detector that reports when the user shakes the device.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="173671" title="173,671 weekly npm downloads for react-native-shake"><data value="173671" aria-hidden="true">174K</data><span class="sr-only">173,671 weekly npm downloads for react-native-shake</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jail-monkey" data-pagefind-title="jail-monkey"><a href="https://github.com/GantMan/jail-monkey" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">jail-monkey<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Checks for rooted or jailbroken phones and mocked locations on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="170824" title="170,824 weekly npm downloads for jail-monkey"><data value="170824" aria-hidden="true">171K</data><span class="sr-only">170,824 weekly npm downloads for jail-monkey</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-iap" data-pagefind-title="React Native IAP"><a href="https://hyochan.github.io/react-native-iap/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native IAP<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Nitro-based purchase module for iOS and Android that follows the OpenIAP project.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="167824" title="167,824 weekly npm downloads for react-native-iap"><data value="167824" aria-hidden="true">168K</data><span class="sr-only">167,824 weekly npm downloads for react-native-iap</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-branch" data-pagefind-title="react-native-branch"><a href="https://github.com/BranchMetrics/react-native-branch-deep-linking-attribution" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-branch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SDK from Branch for deep linking and attribution in React Native apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="167777" title="167,777 weekly npm downloads for react-native-branch"><data value="167777" aria-hidden="true">168K</data><span class="sr-only">167,777 weekly npm downloads for react-native-branch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-preeternal-react-native-cookie-manager" data-pagefind-title="@preeternal/react-native-cookie-manager"><a href="https://github.com/Preeternal/react-native-cookie-manager" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@preeternal/react-native-cookie-manager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Cookie manager for the New Architecture, using TurboModules in Swift and Kotlin.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="167138" title="167,138 weekly npm downloads for @preeternal/react-native-cookie-manager"><data value="167138" aria-hidden="true">167K</data><span class="sr-only">167,138 weekly npm downloads for @preeternal/react-native-cookie-manager</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-in-app-review" data-pagefind-title="react-native-in-app-review"><a href="https://github.com/MinaSamir11/react-native-in-app-review" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-in-app-review<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Prompts for store ratings through the Google Play and App Store review flows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="166745" title="166,745 weekly npm downloads for react-native-in-app-review"><data value="166745" aria-hidden="true">167K</data><span class="sr-only">166,745 weekly npm downloads for react-native-in-app-review</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stripe-terminal-react-native" data-pagefind-title="Stripe Terminal React Native"><a href="https://docs.stripe.com/terminal" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stripe Terminal React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Stripe SDK for card readers and tap to pay.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="166193" title="166,193 weekly npm downloads for @stripe/stripe-terminal-react-native"><data value="166193" aria-hidden="true">166K</data><span class="sr-only">166,193 weekly npm downloads for @stripe/stripe-terminal-react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-tcp-socket" data-pagefind-title="react-native-tcp-socket"><a href="https://github.com/Rapsssito/react-native-tcp-socket" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-tcp-socket<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TCP socket API for Android, iOS, and macOS with SSL/TLS support.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="158000" title="158,000 weekly npm downloads for react-native-tcp-socket"><data value="158000" aria-hidden="true">158K</data><span class="sr-only">158,000 weekly npm downloads for react-native-tcp-socket</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sp-react-native-in-app-updates" data-pagefind-title="sp-react-native-in-app-updates"><a href="https://github.com/SudoPlz/sp-react-native-in-app-updates" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">sp-react-native-in-app-updates<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Updates the native app version from inside the app, using play-core on Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="135367" title="135,367 weekly npm downloads for sp-react-native-in-app-updates"><data value="135367" aria-hidden="true">135K</data><span class="sr-only">135,367 weekly npm downloads for sp-react-native-in-app-updates</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-sound" data-pagefind-title="react-native-sound"><a href="https://github.com/zmxv/react-native-sound" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-sound<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Sound clip playback module for iOS, Android, and Windows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="132388" title="132,388 weekly npm downloads for react-native-sound"><data value="132388" aria-hidden="true">132K</data><span class="sr-only">132,388 weekly npm downloads for react-native-sound</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dr-pogodin-react-native-fs" data-pagefind-title="@dr.pogodin/react-native-fs"><a href="https://dr.pogodin.studio/docs/react-native-file-system" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@dr.pogodin/react-native-fs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">File system access API for React Native applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="118605" title="118,605 weekly npm downloads for @dr.pogodin/react-native-fs"><data value="118605" aria-hidden="true">119K</data><span class="sr-only">118,605 weekly npm downloads for @dr.pogodin/react-native-fs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-email-link" data-pagefind-title="react-native-email-link"><a href="https://github.com/tschoffelen/react-native-email-link" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-email-link<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Opens the email app of the user's choice from React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="112114" title="112,114 weekly npm downloads for react-native-email-link"><data value="112114" aria-hidden="true">112K</data><span class="sr-only">112,114 weekly npm downloads for react-native-email-link</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-libsodium" data-pagefind-title="React Native Libsodium"><a href="https://github.com/serenity-kit/react-native-libsodium" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Libsodium<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Native binding with the libsodium-wrappers interface.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="109984" title="109,984 weekly npm downloads for react-native-libsodium"><data value="109984" aria-hidden="true">110K</data><span class="sr-only">109,984 weekly npm downloads for react-native-libsodium</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-app-intents" data-pagefind-title="Expo App Intents"><a href="https://docs.expo.dev/versions/latest/sdk/app-intents" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo App Intents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Expo library that exposes Apple App Intents to Siri, Shortcuts, Spotlight, and Apple Intelligence.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="105027" title="105,027 weekly npm downloads for expo-app-intents"><data value="105027" aria-hidden="true">105K</data><span class="sr-only">105,027 weekly npm downloads for expo-app-intents</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-html-to-pdf" data-pagefind-title="React Native HTML to PDF"><a href="https://github.com/christopherdro/react-native-html-to-pdf" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native HTML to PDF<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that converts HTML strings to PDF files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="98522" title="98,522 weekly npm downloads for react-native-html-to-pdf"><data value="98522" aria-hidden="true">98.5K</data><span class="sr-only">98,522 weekly npm downloads for react-native-html-to-pdf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agora-react-native-sdk" data-pagefind-title="Agora React Native SDK"><a href="https://github.com/AgoraIO-Extensions/react-native-agora" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agora React Native SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Agora SDK for realtime voice and video in React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="96439" title="96,439 weekly npm downloads for react-native-agora"><data value="96439" aria-hidden="true">96.4K</data><span class="sr-only">96,439 weekly npm downloads for react-native-agora</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-otp-verify" data-pagefind-title="React Native OTP Verify"><a href="https://github.com/faizalshap/react-native-otp-verify" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native OTP Verify<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for the Android SMS Retriever API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="95736" title="95,736 weekly npm downloads for react-native-otp-verify"><data value="95736" aria-hidden="true">95.7K</data><span class="sr-only">95,736 weekly npm downloads for react-native-otp-verify</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-track-player" data-pagefind-title="React Native Track Player"><a href="https://rntp.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Track Player<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Audio player module built for music apps, with queues and background playback.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="94831" title="94,831 weekly npm downloads for react-native-track-player"><data value="94831" aria-hidden="true">94.8K</data><span class="sr-only">94,831 weekly npm downloads for react-native-track-player</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-orientation-locker" data-pagefind-title="react-native-orientation-locker"><a href="https://github.com/wonday/react-native-orientation-locker" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-native-orientation-locker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Listens for device orientation changes and locks the screen to a chosen one.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="93363" title="93,363 weekly npm downloads for react-native-orientation-locker"><data value="93363" aria-hidden="true">93.4K</data><span class="sr-only">93,363 weekly npm downloads for react-native-orientation-locker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-contacts" data-pagefind-title="React Native Contacts"><a href="https://github.com/morenoh149/react-native-contacts" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Contacts<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for reading and writing the device address book.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="89849" title="89,849 weekly npm downloads for react-native-contacts"><data value="89849" aria-hidden="true">89.8K</data><span class="sr-only">89,849 weekly npm downloads for react-native-contacts</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-background-fetch" data-pagefind-title="React Native Background Fetch"><a href="https://github.com/transistorsoft/react-native-background-fetch" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Background Fetch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that wakes an app periodically in the background.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="88437" title="88,437 weekly npm downloads for react-native-background-fetch"><data value="88437" aria-hidden="true">88.4K</data><span class="sr-only">88,437 weekly npm downloads for react-native-background-fetch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-image-resizer" data-pagefind-title="React Native Image Resizer"><a href="https://github.com/bamlab/react-native-image-resizer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Image Resizer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Native module that resizes and compresses local images.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="88062" title="88,062 weekly npm downloads for @bam.tech/react-native-image-resizer"><data value="88062" aria-hidden="true">88.1K</data><span class="sr-only">88,062 weekly npm downloads for @bam.tech/react-native-image-resizer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-pdf-renderer" data-pagefind-title="React Native PDF Renderer"><a href="https://github.com/douglasjunior/react-native-pdf-renderer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native PDF Renderer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A PDF viewer that uses native Android and iOS renderers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="87490" title="87,490 weekly npm downloads for react-native-pdf-renderer"><data value="87490" aria-hidden="true">87.5K</data><span class="sr-only">87,490 weekly npm downloads for react-native-pdf-renderer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-background-geolocation" data-pagefind-title="React Native Background Geolocation"><a href="https://github.com/transistorsoft/react-native-background-geolocation" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Background Geolocation<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Background location tracking and geofencing module that uses motion detection to save battery.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="84315" title="84,315 weekly npm downloads for react-native-background-geolocation"><data value="84315" aria-hidden="true">84.3K</data><span class="sr-only">84,315 weekly npm downloads for react-native-background-geolocation</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-google-cast" data-pagefind-title="React Native Google Cast"><a href="https://github.com/react-native-google-cast/react-native-google-cast" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Google Cast<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A wrapper for the Google Cast SDK on iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="83564" title="83,564 weekly npm downloads for react-native-google-cast"><data value="83564" aria-hidden="true">83.6K</data><span class="sr-only">83,564 weekly npm downloads for react-native-google-cast</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-ssl-public-key-pinning" data-pagefind-title="React Native SSL Public Key Pinning"><a href="https://github.com/frw/react-native-ssl-public-key-pinning" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native SSL Public Key Pinning<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that pins server public keys for app requests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="69137" title="69,137 weekly npm downloads for react-native-ssl-public-key-pinning"><data value="69137" aria-hidden="true">69.1K</data><span class="sr-only">69,137 weekly npm downloads for react-native-ssl-public-key-pinning</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-ml-kit" data-pagefind-title="React Native ML Kit"><a href="https://github.com/a7medev/react-native-ml-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native ML Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Modules for Google ML Kit text, face, barcode, and translation features.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="69076" title="69,076 weekly npm downloads for @react-native-ml-kit/text-recognition"><data value="69076" aria-hidden="true">69.1K</data><span class="sr-only">69,076 weekly npm downloads for @react-native-ml-kit/text-recognition</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-zeroconf" data-pagefind-title="React Native Zeroconf"><a href="https://github.com/balthazar/react-native-zeroconf" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Zeroconf<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that discovers services on the local network.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="66449" title="66,449 weekly npm downloads for react-native-zeroconf"><data value="66449" aria-hidden="true">66.4K</data><span class="sr-only">66,449 weekly npm downloads for react-native-zeroconf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-callkit-telecom" data-pagefind-title="expo-callkit-telecom"><a href="https://github.com/mfairley/expo-callkit-telecom" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">expo-callkit-telecom<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for native call screens through CallKit and Android Core-Telecom.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="64673" title="64,673 weekly npm downloads for expo-callkit-telecom"><data value="64673" aria-hidden="true">64.7K</data><span class="sr-only">64,673 weekly npm downloads for expo-callkit-telecom</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-sse" data-pagefind-title="React Native Nitro SSE"><a href="https://github.com/IAmTester35/react-native-nitro-sse" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Nitro SSE<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A server-sent events client built with Nitro Modules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="61534" title="61,534 weekly npm downloads for react-native-nitro-sse"><data value="61534" aria-hidden="true">61.5K</data><span class="sr-only">61,534 weekly npm downloads for react-native-nitro-sse</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-zip-archive" data-pagefind-title="React Native Zip Archive"><a href="https://github.com/mockingbot/react-native-zip-archive" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Zip Archive<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that zips and unzips files on the device.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="60166" title="60,166 weekly npm downloads for react-native-zip-archive"><data value="60166" aria-hidden="true">60.2K</data><span class="sr-only">60,166 weekly npm downloads for react-native-zip-archive</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-camera-kit" data-pagefind-title="React Native Camera Kit"><a href="https://github.com/teslamotors/react-native-camera-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Camera Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A camera component with photo capture and barcode scanning.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="57536" title="57,536 weekly npm downloads for react-native-camera-kit"><data value="57536" aria-hidden="true">57.5K</data><span class="sr-only">57,536 weekly npm downloads for react-native-camera-kit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-video-trim" data-pagefind-title="React Native Video Trim"><a href="https://github.com/maitrungduc1410/react-native-video-trim" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Video Trim<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A native video trimming interface for React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="54096" title="54,096 weekly npm downloads for react-native-video-trim"><data value="54096" aria-hidden="true">54.1K</data><span class="sr-only">54,096 weekly npm downloads for react-native-video-trim</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-background-actions" data-pagefind-title="React Native Background Actions"><a href="https://github.com/Rapsssito/react-native-background-actions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Background Actions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that runs JavaScript while an app stays in the background.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48179" title="48,179 weekly npm downloads for react-native-background-actions"><data value="48179" aria-hidden="true">48.2K</data><span class="sr-only">48,179 weekly npm downloads for react-native-background-actions</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-payments" data-pagefind-title="React Native Payments"><a href="https://github.com/rnw-community/rnw-community" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Payments<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Native version of the W3C Payment Request API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="46655" title="46,655 weekly npm downloads for @rnw-community/react-native-payments"><data value="46655" aria-hidden="true">46.7K</data><span class="sr-only">46,655 weekly npm downloads for @rnw-community/react-native-payments</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-background-downloader" data-pagefind-title="React Native Background Downloader"><a href="https://github.com/kesha-antonov/react-native-background-downloader" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Background Downloader<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that transfers large files while the app is suspended.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="45602" title="45,602 weekly npm downloads for @kesha-antonov/react-native-background-downloader"><data value="45602" aria-hidden="true">45.6K</data><span class="sr-only">45,602 weekly npm downloads for @kesha-antonov/react-native-background-downloader</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-sound" data-pagefind-title="React Native Nitro Sound"><a href="https://github.com/hyochan/react-native-nitro-sound" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Nitro Sound<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An audio recorder and player module built with Nitro Modules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44854" title="44,854 weekly npm downloads for react-native-nitro-sound"><data value="44854" aria-hidden="true">44.9K</data><span class="sr-only">44,854 weekly npm downloads for react-native-nitro-sound</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wix-react-native-notifications" data-pagefind-title="Wix React Native Notifications"><a href="https://wix.github.io/react-native-notifications/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Wix React Native Notifications<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Wix module for remote and local notifications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44089" title="44,089 weekly npm downloads for react-native-notifications"><data value="44089" aria-hidden="true">44.1K</data><span class="sr-only">44,089 weekly npm downloads for react-native-notifications</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-file-access" data-pagefind-title="React Native File Access"><a href="https://github.com/alpha0010/react-native-file-access" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native File Access<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A filesystem module based on Kotlin and Swift.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="41729" title="41,729 weekly npm downloads for react-native-file-access"><data value="41729" aria-hidden="true">41.7K</data><span class="sr-only">41,729 weekly npm downloads for react-native-file-access</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-recaptcha-that-works" data-pagefind-title="React Native Recaptcha That Works"><a href="https://github.com/douglasjunior/react-native-recaptcha-that-works" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Recaptcha That Works<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A component that runs Google reCAPTCHA in a WebView.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39821" title="39,821 weekly npm downloads for react-native-recaptcha-that-works"><data value="39821" aria-hidden="true">39.8K</data><span class="sr-only">39,821 weekly npm downloads for react-native-recaptcha-that-works</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-watch-connectivity" data-pagefind-title="React Native Watch Connectivity"><a href="https://github.com/watch-connectivity/react-native-watch-connectivity" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Watch Connectivity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for messages and files between an iPhone app and an Apple Watch.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39707" title="39,707 weekly npm downloads for react-native-watch-connectivity"><data value="39707" aria-hidden="true">39.7K</data><span class="sr-only">39,707 weekly npm downloads for react-native-watch-connectivity</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expensify-react-native-wallet" data-pagefind-title="@expensify/react-native-wallet"><a href="https://github.com/Expensify/react-native-wallet" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@expensify/react-native-wallet<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for adding payment cards to Apple Pay and Google Pay.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39637" title="39,637 weekly npm downloads for @expensify/react-native-wallet"><data value="39637" aria-hidden="true">39.6K</data><span class="sr-only">39,637 weekly npm downloads for @expensify/react-native-wallet</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-store-review" data-pagefind-title="React Native Store Review"><a href="https://github.com/oblador/react-native-store-review" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Store Review<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that opens the native rating prompt.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="38636" title="38,636 weekly npm downloads for react-native-store-review"><data value="38636" aria-hidden="true">38.6K</data><span class="sr-only">38,636 weekly npm downloads for react-native-store-review</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-vision-camera-face-detector" data-pagefind-title="React Native Vision Camera Face Detector"><a href="https://github.com/luicfrr/react-native-vision-camera-face-detector" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Vision Camera Face Detector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A VisionCamera plugin that finds faces with ML Kit.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="33790" title="33,790 weekly npm downloads for react-native-vision-camera-face-detector"><data value="33790" aria-hidden="true">33.8K</data><span class="sr-only">33,790 weekly npm downloads for react-native-vision-camera-face-detector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-applovin-max" data-pagefind-title="AppLovin MAX"><a href="https://www.applovin.com/max/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AppLovin MAX<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ad mediation platform with a React Native plugin.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="32805" title="32,805 weekly npm downloads for react-native-applovin-max"><data value="32805" aria-hidden="true">32.8K</data><span class="sr-only">32,805 weekly npm downloads for react-native-applovin-max</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-maps-navigation-sdk-for-react-native" data-pagefind-title="Google Maps Navigation SDK for React Native"><a href="https://github.com/googlemaps/react-native-navigation-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Maps Navigation SDK for React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Library from Google that brings its Navigation SDK to React Native on Android and iOS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="32629" title="32,629 weekly npm downloads for @googlemaps/react-native-navigation-sdk"><data value="32629" aria-hidden="true">32.6K</data><span class="sr-only">32,629 weekly npm downloads for @googlemaps/react-native-navigation-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-file-viewer-turbo" data-pagefind-title="React Native File Viewer Turbo"><a href="https://github.com/Vadko/react-native-file-viewer-turbo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native File Viewer Turbo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that opens files in the native system viewer.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="30799" title="30,799 weekly npm downloads for react-native-file-viewer-turbo"><data value="30799" aria-hidden="true">30.8K</data><span class="sr-only">30,799 weekly npm downloads for react-native-file-viewer-turbo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-capture-protection" data-pagefind-title="React Native Capture Protection"><a href="https://github.com/wn-na/react-native-capture-protection" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Capture Protection<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that detects or blocks screenshots and recordings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="30689" title="30,689 weekly npm downloads for react-native-capture-protection"><data value="30689" aria-hidden="true">30.7K</data><span class="sr-only">30,689 weekly npm downloads for react-native-capture-protection</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-wifi-reborn" data-pagefind-title="React Native WiFi Reborn"><a href="https://github.com/JuanSeBestia/react-native-wifi-reborn" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native WiFi Reborn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for viewing and joining Wi-Fi networks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29886" title="29,886 weekly npm downloads for react-native-wifi-reborn"><data value="29886" aria-hidden="true">29.9K</data><span class="sr-only">29,886 weekly npm downloads for react-native-wifi-reborn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-pay-for-react-native" data-pagefind-title="Google Pay for React Native"><a href="https://github.com/google-pay/react-native-make-payment" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Pay for React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google library that implements the payment request interface.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29268" title="29,268 weekly npm downloads for @google/react-native-make-payment"><data value="29268" aria-hidden="true">29.3K</data><span class="sr-only">29,268 weekly npm downloads for @google/react-native-make-payment</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-executorch" data-pagefind-title="React Native ExecuTorch"><a href="https://docs.swmansion.com/react-native-executorch/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native ExecuTorch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">On-device AI inference for React Native powered by PyTorch's ExecuTorch runtime.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28856" title="28,856 weekly npm downloads for react-native-executorch"><data value="28856" aria-hidden="true">28.9K</data><span class="sr-only">28,856 weekly npm downloads for react-native-executorch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sbaiahmed1-react-native-biometrics" data-pagefind-title="@sbaiahmed1/react-native-biometrics"><a href="https://github.com/sbaiahmed1/react-native-biometrics" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@sbaiahmed1/react-native-biometrics<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A biometric authentication module with key pairs and Expo support.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28176" title="28,176 weekly npm downloads for @sbaiahmed1/react-native-biometrics"><data value="28176" aria-hidden="true">28.2K</data><span class="sr-only">28,176 weekly npm downloads for @sbaiahmed1/react-native-biometrics</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-sensors" data-pagefind-title="React Native Sensors"><a href="https://react-native-sensors.github.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Sensors<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that streams accelerometer, gyroscope, and other sensor data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25246" title="25,246 weekly npm downloads for react-native-sensors"><data value="25246" aria-hidden="true">25.2K</data><span class="sr-only">25,246 weekly npm downloads for react-native-sensors</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-calendar-events" data-pagefind-title="React Native Calendar Events"><a href="https://github.com/wmcmahan/react-native-calendar-events" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Calendar Events<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for reading and writing calendar events.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25018" title="25,018 weekly npm downloads for react-native-calendar-events"><data value="25018" aria-hidden="true">25K</data><span class="sr-only">25,018 weekly npm downloads for react-native-calendar-events</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-screenguard" data-pagefind-title="React Native ScreenGuard"><a href="https://github.com/gbumps/react-native-screenguard" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native ScreenGuard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that blocks captures with a color, blur, or image cover.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23083" title="23,083 weekly npm downloads for react-native-screenguard"><data value="23083" aria-hidden="true">23.1K</data><span class="sr-only">23,083 weekly npm downloads for react-native-screenguard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-bluetooth-classic" data-pagefind-title="React Native Bluetooth Classic"><a href="https://github.com/kenjdavidson/react-native-bluetooth-classic" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Bluetooth Classic<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for serial communication over classic Bluetooth.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23077" title="23,077 weekly npm downloads for react-native-bluetooth-classic"><data value="23077" aria-hidden="true">23.1K</data><span class="sr-only">23,077 weekly npm downloads for react-native-bluetooth-classic</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-airship" data-pagefind-title="Airship"><a href="https://www.airship.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Airship<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A customer engagement platform with a React Native push and messaging SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="22037" title="22,037 weekly npm downloads for @ua/react-native-airship"><data value="22037" aria-hidden="true">22K</data><span class="sr-only">22,037 weekly npm downloads for @ua/react-native-airship</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-foreground-service" data-pagefind-title="React Native Foreground Service"><a href="https://github.com/Raja0sama/rn-foreground-service" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Foreground Service<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that runs an Android foreground service.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21910" title="21,910 weekly npm downloads for @supersami/rn-foreground-service"><data value="21910" aria-hidden="true">21.9K</data><span class="sr-only">21,910 weekly npm downloads for @supersami/rn-foreground-service</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shopify-checkout-kit" data-pagefind-title="Shopify Checkout Kit"><a href="https://github.com/Shopify/checkout-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shopify Checkout Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Shopify library that presents checkout inside a native app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20584" title="20,584 weekly npm downloads for @shopify/checkout-sheet-kit"><data value="20584" aria-hidden="true">20.6K</data><span class="sr-only">20,584 weekly npm downloads for @shopify/checkout-sheet-kit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-nitro-sqlite" data-pagefind-title="React Native Nitro SQLite"><a href="https://sqlite.margelo.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Nitro SQLite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SQLite on Nitro Modules with sync and async queries and transactions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="16194" title="16,194 weekly npm downloads for react-native-nitro-sqlite"><data value="16194" aria-hidden="true">16.2K</data><span class="sr-only">16,194 weekly npm downloads for react-native-nitro-sqlite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-share-extension" data-pagefind-title="Expo Share Extension"><a href="https://github.com/MaxAst/expo-share-extension" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Expo Share Extension<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A config plugin for iOS share extensions with React views.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11491" title="11,491 weekly npm downloads for expo-share-extension"><data value="11491" aria-hidden="true">11.5K</data><span class="sr-only">11,491 weekly npm downloads for expo-share-extension</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-audio-waveform" data-pagefind-title="React Native Audio Waveform"><a href="https://github.com/SimformSolutionsPvtLtd/react-native-audio-waveform" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Audio Waveform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A component that draws waveforms for recordings and files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11201" title="11,201 weekly npm downloads for @simform_solutions/react-native-audio-waveform"><data value="11201" aria-hidden="true">11.2K</data><span class="sr-only">11,201 weekly npm downloads for @simform_solutions/react-native-audio-waveform</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-expo-ai" data-pagefind-title="expo-ai"><a href="https://github.com/expo/expo/tree/main/packages/expo-ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">expo-ai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Expo module for the language models built into iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8465" title="8,465 weekly npm downloads for expo-ai"><data value="8465" aria-hidden="true">8.47K</data><span class="sr-only">8,465 weekly npm downloads for expo-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-carplay" data-pagefind-title="React Native CarPlay"><a href="https://github.com/birkir/react-native-carplay" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native CarPlay<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module for CarPlay and Android Auto templates.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4946" title="4,946 weekly npm downloads for react-native-carplay"><data value="4946" aria-hidden="true">4.95K</data><span class="sr-only">4,946 weekly npm downloads for react-native-carplay</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-vlc-media-player" data-pagefind-title="React Native VLC Media Player"><a href="https://github.com/razorRun/react-native-vlc-media-player" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native VLC Media Player<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A VLC-based player that supports RTSP, RTMP, and other protocols.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4883" title="4,883 weekly npm downloads for react-native-vlc-media-player"><data value="4883" aria-hidden="true">4.88K</data><span class="sr-only">4,883 weekly npm downloads for react-native-vlc-media-player</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-multiple-image-picker" data-pagefind-title="React Native Multiple Image Picker"><a href="https://github.com/NitrogenZLab/react-native-multiple-image-picker" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Multiple Image Picker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A gallery picker that selects and crops several photos or videos.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4081" title="4,081 weekly npm downloads for @baronha/react-native-multiple-image-picker"><data value="4081" aria-hidden="true">4.08K</data><span class="sr-only">4,081 weekly npm downloads for @baronha/react-native-multiple-image-picker</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-unity" data-pagefind-title="React Native Unity"><a href="https://github.com/azesmway/react-native-unity" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Unity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A component that embeds a Unity player in React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3727" title="3,727 weekly npm downloads for @azesmway/react-native-unity"><data value="3727" aria-hidden="true">3.73K</data><span class="sr-only">3,727 weekly npm downloads for @azesmway/react-native-unity</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-share-menu" data-pagefind-title="React Native Share Menu"><a href="https://github.com/Expensify/react-native-share-menu" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Share Menu<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A module that adds an app to the system share menu.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3025" title="3,025 weekly npm downloads for react-native-share-menu"><data value="3025" aria-hidden="true">3.03K</data><span class="sr-only">3,025 weekly npm downloads for react-native-share-menu</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vonage-video-react-native" data-pagefind-title="Vonage Video React Native"><a href="https://github.com/Vonage/vonage-video-react-native-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vonage Video React Native<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Vonage SDK for video sessions in React Native.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2766" title="2,766 weekly npm downloads for @vonage/client-sdk-video-react-native"><data value="2766" aria-hidden="true">2.77K</data><span class="sr-only">2,766 weekly npm downloads for @vonage/client-sdk-video-react-native</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-godot" data-pagefind-title="React Native Godot"><a href="https://github.com/borndotcom/react-native-godot" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Godot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Native module that embeds the Godot game engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1501" title="1,501 weekly npm downloads for @borndotcom/react-native-godot"><data value="1501" aria-hidden="true">1.5K</data><span class="sr-only">1,501 weekly npm downloads for @borndotcom/react-native-godot</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qonversion" data-pagefind-title="Qonversion"><a href="https://qonversion.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qonversion<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for in-app subscriptions, entitlements, and revenue data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1455" title="1,455 weekly npm downloads for @qonversion/react-native-sdk"><data value="1455" aria-hidden="true">1.46K</data><span class="sr-only">1,455 weekly npm downloads for @qonversion/react-native-sdk</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/native-modules">React Native device features<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/use-device-features.md" download>Download Markdown</a>
+</div>

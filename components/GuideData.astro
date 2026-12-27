@@ -1,10 +1,14 @@
 ---
 import "./guide.css";
-import { guide } from "../content/guide.ts";
+import { guide, pack } from "../content/guide.ts";
 import type { CategoryId } from "../content/catalog-types.ts";
 interface Props { category?: CategoryId }
-const data = guide(Astro.props.category);
+const { category } = Astro.props;
+// The homepage downloads /guide.json instead of repeating every entry in its HTML.
+const data = category && pack(guide(category));
 ---
-<script type="application/json" data-guide set:html={JSON.stringify(data).replaceAll("<", "\\u003c")}></script>
+{data
+  ? <script type="application/json" data-guide set:html={JSON.stringify(data).replaceAll("<", "\\u003c")}></script>
+  : <link rel="preload" href="/guide.json" as="fetch" crossorigin="anonymous" />}
 <dialog class="guide-dialog details" aria-labelledby="inspect-title"></dialog>
 <dialog class="guide-dialog compare-dialog" aria-label="Compare libraries"></dialog>

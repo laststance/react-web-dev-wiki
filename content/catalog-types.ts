@@ -21,7 +21,10 @@ export interface Library {
   caveat?: string;
   implementation?: string;
   official: string;
+  /** Related terms that help a search, such as "e2e" for a browser test tool. */
   keywords: string[];
+  /** Former names and other names of this tool. An exact search for one opens the entry. */
+  aliases?: string[];
   /** Original URL numbers in the immutable migration inventory. */
   sourceIds: number[];
   references: string[];

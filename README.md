@@ -2,7 +2,7 @@
 
 An English field guide for finding libraries and tools by what you want to build. Built with Blume, Astro MDX, and static Pagefind search.
 
-Browse **563 libraries, tools, and resources in 59 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
+Browse **6,476 libraries, tools, and resources in 84 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
 
 ## Decision Cards
 
@@ -34,13 +34,17 @@ Edit `content/libraries.ts` to add or revise an entry, and `content/categories.t
 
 Each entry needs a stable `id`, category, name, short bio (`description`), use case (`goodFor`), and verified primary link (`official`). Write the bio so readers can distinguish neighboring options in the list. Prefer official documentation for a library and the original site or repository for a tool or resource. A new entry uses `sourceIds: []`. Keep existing source IDs so the migration remains auditable.
 
+Set `aliases` to former names and other names. An exact search for one opens the entry. Set `keywords` to related terms. Set `caveat` when a project is archived, renamed, or in maintenance mode. Quick view shows it as a note.
+
+`coverage/README.md` says which tools belong and lists the sources of the last review. `coverage/candidates.tsv` records the decision for each tool a source named. Add a row there when you list a tool or leave one out.
+
 `sourceStatus` records link availability at editorial review, not a maintenance or security endorsement. `unavailable` means the reviewed source returned 404; `unconfirmed` means a timeout, rate limit, or access restriction prevented verification. Recheck these fields when reviewing an entry.
 
 `pnpm content` generates category lists and task guides in `docs/`. Each library has a stable anchor in its category, for example `/data-fetching#library-tanstack-query`. A bookmark to a retired overview redirects to the same row. Edit the catalog and regenerate the MDX. The generator tracks its output in `docs/.generated.json`.
 
 ### Refresh weekly downloads
 
-Run `pnpm run downloads:refresh` to fetch a common seven-day UTC window from the official npm downloads API. Run `pnpm content` and commit the updated snapshot and generated lists together. Builds and searches read the committed data locally.
+Run `pnpm run downloads:refresh` to fetch a common seven-day UTC window from the official npm downloads API. Run `pnpm content` and commit the updated snapshot and generated lists together. Builds and searches read the committed data locally. npm limits the number of requests, so a full refresh takes 20 to 30 minutes.
 
 Map a catalog ID to its published package in `content/npm-packages.json`. Use the React binding where a project publishes several packages. For example, TanStack Query uses `@tanstack/react-query`. RTK Query ships inside `@reduxjs/toolkit` and uses that package's total. Keep an entry unmapped when there is no applicable package. Hover over a count to see the package name and full number. Equal counts sort by name. Projects without a count appear after the ranked packages, alphabetically. A dash means no count is available.
 
@@ -48,6 +52,7 @@ Map a catalog ID to its published package in `content/npm-packages.json`. Use th
 - `components/`: presentation overrides for Blume.
 - `blume.config.ts`: navigation, search, theme, and deployment metadata.
 - `theme.css`: approved visual tokens and responsive styles.
+- `coverage/`: which tools belong, and the decision for every candidate.
 - `MIGRATION.md`: source coverage, editorial decisions, corrections, and limitations.
 - `DESIGN.md`: selected themes and layout rules.
 - `design/`: approved images, earlier directions, and reference links.
@@ -71,7 +76,7 @@ Catalog tests reconcile every original source occurrence and validate publishabl
 
 ## Source migration
 
-The October 24, 2026 migration captured 201 public Notion pages and 612 saved-link occurrences. Those resolve to 577 distinct URLs and 561 distinct catalog entries. The previously approved MUI X Data Grid entry and the Cypress entry bring the total to 563. All source occurrences remain traceable in `migration/report.json`; nothing was deleted from Notion.
+The October 24, 2026 migration captured 201 public Notion pages and 612 saved-link occurrences. Those resolve to 577 distinct URLs and 561 distinct catalog entries. The previously approved MUI X Data Grid entry and the Cypress entry brought the total to 563. The ecosystem review in December 2026 added the rest. All source occurrences remain traceable in `migration/report.json`; nothing was deleted from Notion.
 
 The `migration/` directory is a read-only historical record. The scripts `fetch-notion.ts`, `check-sources.ts`, and `import-notion.ts` document the one-time process and are not part of normal development or CI. Re-running the importer overwrites canonical catalog files; do so only when intentionally rebuilding the migration from its snapshots.
 

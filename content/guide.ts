@@ -1,5 +1,6 @@
 import { categories, type CategoryId } from './catalog.ts'
 import { downloadPeriod, getRankedLibraries } from './downloads.ts'
+import { defaults } from '../components/guide-model.ts'
 import licenses from './package-licenses.json' with { type: 'json' }
 
 type PackageInfo = { license: string; version: string; react?: string }
@@ -54,6 +55,7 @@ export function guide(category?: CategoryId) {
         goodFor,
         official,
         keywords,
+        aliases = [],
         caveat,
         decision,
         kind,
@@ -69,7 +71,7 @@ export function guide(category?: CategoryId) {
         description,
         goodFor,
         official,
-        keywords,
+        keywords: [...keywords, ...aliases],
         caveat,
         pricingUrl:
           decision && (decision.pricing === 'Free + paid' || decision.pricing === 'Free')
@@ -95,3 +97,44 @@ export function guide(category?: CategoryId) {
 export type Guide = ReturnType<typeof guide>
 export type Entry = Guide['entries'][number]
 export type Topic = Guide['topics'][number]
+
+type SharedKey = keyof ReturnType<typeof defaults>
+
+/** The guide as pages embed it: entries leave out every value that {@link defaults} can supply. */
+export type PackedGuide = Omit<Guide, 'entries'> & {
+  entries: (Omit<Entry, SharedKey> & Partial<Pick<Entry, SharedKey>>)[]
+}
+
+/**
+ * Drops values that most entries share, so pages with every entry stay small.
+ *
+ * GuideData.astro calls this at build time. `unpack` in guide-model.ts restores the values.
+ *
+ * @param data - The complete guide for one category or the whole site.
+ * @returns The same guide without the values that match a category's defaults.
+ *
+ * @example
+ * ```ts
+ * JSON.stringify(pack(guide('dates')))
+ * ```
+ */
+export function pack(data: Guide): PackedGuide {
+  const sharedByCategory = new Map(data.topics.map((topic) => [topic.id, defaults(topic)]))
+  const entries = data.entries.map((entry) => {
+    const packed: PackedGuide['entries'][number] = { ...entry }
+    const shared = sharedByCategory.get(entry.category)
+    if (!shared) return packed
+    if (!entry.keywords.length) delete packed.keywords
+    if (!entry.tags.length) delete packed.tags
+    if (!Object.keys(entry.criteria).length) delete packed.criteria
+    if (entry.packageName === shared.packageName) delete packed.packageName
+    if (entry.downloads === shared.downloads) delete packed.downloads
+    if (entry.license === shared.license) delete packed.license
+    if (entry.runtime === shared.runtime) delete packed.runtime
+    if (entry.focus === shared.focus) delete packed.focus
+    if (entry.pricing === shared.pricing) delete packed.pricing
+    if (entry.avoidWhen === shared.avoidWhen) delete packed.avoidWhen
+    return packed
+  })
+  return { ...data, entries }
+}

@@ -1,0 +1,55 @@
+# Coverage
+
+The directory aims to list every tool that a React developer would look for by name. `candidates.tsv` shows how close it is: each row is a tool that a source named, with the decision made for it. A catalog test fails when a row has no decision or points to an entry that no longer exists.
+
+## What belongs
+
+A tool belongs when people who build React apps choose it by name, for the web, native apps, desktop, or the terminal. That includes the JavaScript and TypeScript tools and the hosted services around React.
+
+A tool stays out when one of these is true. The table records which one.
+
+- Another entry covers it: a plugin, a sub-package, or a module of the same SDK.
+- It works only with another UI framework.
+- Other packages pull it in, and nobody picks it for an app.
+- It is a template, a theme, or an end-user app.
+- The repository is archived, the service is closing, or the domain now shows something else.
+- It has little use so far. New work from the React, TanStack, Redux, Vercel, Cloudflare, Expo, and Vite teams is an exception.
+
+Widely used projects that went quiet stay in, with a note in Quick view.
+
+## Sources of the December 27, 2026 review
+
+| Source | What was taken |
+| --- | --- |
+| [State of JavaScript 2026](https://2026.stateofjs.com/en-US/) and [State of React 2025](https://2025.stateofreact.com/en-US/) | Every tool visible on the result pages |
+| [Best of JS](https://bestofjs.org/projects) | All 1,497 active projects |
+| [React Native Directory](https://reactnative.directory) | Packages with at least 100,000 weekly downloads, out of 2,944 |
+| [TanStack libraries](https://tanstack.com/libraries), [Cloudflare docs index](https://developers.cloudflare.com/llms.txt), [Vercel open source](https://vercel.com/oss) | Product lists |
+| [npm search](https://www.npmjs.com) | 32,945 packages under 167 keywords. The 900 most used names without an entry were read, and React packages down to 60,000 weekly downloads |
+| Web search through four providers | Two rounds: five topics, then twelve themes that the first round covered poorly |
+| GitHub search | 2,104 popular JavaScript and TypeScript repositories created since October 2025. Those above 9,000 stars were read, the rest only when they mentioned front-end work |
+| Category review | All 84 categories, one by one, looking for tools that the other sources missed |
+| Curated lists | [awesome-react](https://github.com/enaqx/awesome-react), [awesome-react-components](https://github.com/brillout/awesome-react-components), [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs), [awesome-react-native](https://github.com/jondot/awesome-react-native), and [awesome-bun](https://github.com/oven-sh/awesome-bun), used last, as a test |
+
+npm packages and GitHub search results are not listed one by one in `candidates.tsv`, because most are dependencies of other packages or unrelated apps.
+
+## How complete it is
+
+No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) They name 640 living projects with at least 1,000 stars that fit the rules above. The directory already had 599 of them, or 94%. The other 41 are listed now.
+
+New tools appear every week, most of all among coding agents, agent skills, and React Native modules. Expect those categories to fall behind first.
+
+## How each new entry was checked
+
+- The official page was opened. Pages that blocked the check were opened once in a browser or replaced with the project's repository. An entry whose page still could not be read has `sourceStatus: "unconfirmed"`.
+- The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com` and `gqty.dev`. Both entries point to the repository instead.
+- The npm package's repository was compared with the official page. Packages from third parties do not supply a product's download count.
+- The repository's archive flag and last commit were read.
+- Descriptions come from the npm manifest, the repository, or the official page.
+
+## Repeat the review
+
+1. Collect names from the sources above.
+2. Add each new name to `candidates.tsv` with a decision: `listed`, `covered`, or `excluded`.
+3. Add the entries to `content/libraries.ts`, map packages in `content/npm-packages.json`, and run `pnpm run downloads:refresh`.
+4. Run `pnpm test`.

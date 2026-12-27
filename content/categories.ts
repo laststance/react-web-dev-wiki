@@ -264,6 +264,28 @@ export const categories = [
     "related": "graphics"
   },
   {
+    "id": "accessibility",
+    "title": "Accessibility",
+    "group": "Build interfaces",
+    "icon": "accessibility",
+    "task": "Check accessibility",
+    "taskId": "check-accessibility",
+    "description": "Test pages for accessibility problems, manage focus, and announce changes.",
+    "note": "Pair automated checks with keyboard and screen reader testing. Accessible components in a UI kit reduce the work but do not replace it.",
+    "noteTitle": "Automated checks find part of the problems.",
+    "taskDescription": "Test pages for accessibility problems, manage focus, and announce changes.",
+    "criterion": "Accessibility job",
+    "aliases": [
+      "a11y",
+      "wcag",
+      "screen reader",
+      "focus trap",
+      "aria"
+    ],
+    "avoidWhen": "You need a full set of accessible components.",
+    "related": "ui-kits"
+  },
+  {
     "id": "animation",
     "title": "Animation & effects",
     "group": "Add interactions",
@@ -528,6 +550,78 @@ export const categories = [
     "related": "rich-content"
   },
   {
+    "id": "3d",
+    "title": "3D, WebGL & WebGPU",
+    "group": "Add interactions",
+    "icon": "box",
+    "task": "Build a 3D scene",
+    "taskId": "build-a-3d-scene",
+    "description": "Render 3D scenes, write shaders, and run GPU work in the browser.",
+    "note": "React Three Fiber describes a Three.js scene with components. Engines such as Babylon.js bring their own scene, physics, and editor.",
+    "noteTitle": "A React scene, or a full engine?",
+    "taskDescription": "Render 3D scenes, write shaders, and run GPU work in the browser.",
+    "criterion": "Rendering layer",
+    "aliases": [
+      "three",
+      "webgl",
+      "webgpu",
+      "shader",
+      "game engine",
+      "physics"
+    ],
+    "avoidWhen": "Your drawing is flat and fits SVG or a 2D canvas.",
+    "related": "graphics"
+  },
+  {
+    "id": "diagrams",
+    "title": "Diagrams & flow editors",
+    "group": "Add interactions",
+    "icon": "workflow",
+    "task": "Build a node editor",
+    "taskId": "build-a-node-editor",
+    "description": "Draw flowcharts, graphs, and node-based editors, or render diagrams from text.",
+    "note": "Node editors handle dragging, connecting, and zooming. Text-to-diagram tools only render a result. Large graphs may also need a layout engine.",
+    "noteTitle": "Edit the graph, or only show it?",
+    "taskDescription": "Draw flowcharts, graphs, and node-based editors, or render diagrams from text.",
+    "criterion": "Diagram model",
+    "aliases": [
+      "flowchart",
+      "node editor",
+      "graph",
+      "workflow builder",
+      "mermaid",
+      "react flow",
+      "gantt"
+    ],
+    "avoidWhen": "You plot numbers rather than relationships.",
+    "related": "graphics"
+  },
+  {
+    "id": "documents",
+    "title": "PDF & office documents",
+    "group": "Add interactions",
+    "icon": "file",
+    "task": "Create or view a PDF",
+    "taskId": "create-or-view-a-pdf",
+    "description": "Display, create, and edit PDF, Word, and spreadsheet files.",
+    "note": "Viewers render existing files. Generators build new ones from components, drawing calls, or HTML. Few libraries do both well.",
+    "noteTitle": "View a file, or generate one?",
+    "taskDescription": "Display, create, and edit PDF, Word, and spreadsheet files.",
+    "criterion": "Document job",
+    "aliases": [
+      "pdf",
+      "docx",
+      "xlsx",
+      "excel",
+      "word",
+      "spreadsheet file",
+      "print",
+      "invoice"
+    ],
+    "avoidWhen": "A print stylesheet covers the need.",
+    "related": "files"
+  },
+  {
     "id": "state",
     "title": "State management",
     "group": "Manage application data",
@@ -744,6 +838,53 @@ export const categories = [
     "related": "media"
   },
   {
+    "id": "sync",
+    "title": "Local-first & realtime sync",
+    "group": "Manage application data",
+    "icon": "refresh-cw",
+    "task": "Sync data across devices",
+    "taskId": "sync-data-across-devices",
+    "description": "Keep a local copy of data, sync it across clients, and merge concurrent edits.",
+    "note": "Sync engines mirror a server database. CRDT libraries merge edits without a central authority. Check permissions, partial sync, and conflict rules before you commit.",
+    "noteTitle": "Who owns the data?",
+    "taskDescription": "Keep a local copy of data, sync it across clients, and merge concurrent edits.",
+    "criterion": "Sync model",
+    "aliases": [
+      "local first",
+      "offline",
+      "sync engine",
+      "crdt",
+      "multiplayer",
+      "collaboration",
+      "indexeddb"
+    ],
+    "avoidWhen": "Your data only needs request and response caching.",
+    "related": "databases"
+  },
+  {
+    "id": "graphql-rpc",
+    "title": "GraphQL & typed RPC",
+    "group": "Manage application data",
+    "icon": "git-merge",
+    "task": "Call an API with shared types",
+    "taskId": "call-an-api-with-shared-types",
+    "description": "Query GraphQL APIs or call server functions with types shared across client and server.",
+    "note": "Typed RPC suits one team that owns both ends. GraphQL suits several clients with different data needs. Both add a layer to operate.",
+    "noteTitle": "A public API, or your own client?",
+    "taskDescription": "Query GraphQL APIs or call server functions with types shared across client and server.",
+    "criterion": "API contract",
+    "aliases": [
+      "graphql",
+      "rpc",
+      "trpc",
+      "type safe api",
+      "codegen",
+      "grpc"
+    ],
+    "avoidWhen": "A few REST endpoints already cover the app.",
+    "related": "data-fetching"
+  },
+  {
     "id": "auth",
     "title": "Authentication & identity",
     "group": "Connect services",
@@ -787,7 +928,11 @@ export const categories = [
       "xss",
       "sanitization",
       "sanitize",
-      "security"
+      "security",
+      "captcha",
+      "rate limiting",
+      "secrets",
+      "supply chain security"
     ],
     "avoidWhen": "You need a complete sign-in flow.",
     "related": "auth"
@@ -870,7 +1015,9 @@ export const categories = [
       "cron",
       "scheduler",
       "queues",
-      "jobs"
+      "jobs",
+      "durable workflow",
+      "queue"
     ],
     "avoidWhen": "The work belongs in a synchronous request.",
     "related": "server"
@@ -897,19 +1044,22 @@ export const categories = [
   },
   {
     "id": "email",
-    "title": "Email",
+    "title": "Email & messaging",
     "group": "Connect services",
     "icon": "mail",
     "task": "Build an email template",
     "taskId": "build-an-email-template",
-    "description": "Compose reusable email interfaces from application components.",
+    "description": "Compose email templates and send email, SMS, and in-app notifications.",
     "note": "Email clients have different rendering constraints from browsers. Test the actual generated email.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Compose reusable email interfaces from application components.",
+    "taskDescription": "Compose email templates and send email, SMS, and in-app notifications.",
     "criterion": "Message format",
     "aliases": [
       "emails",
-      "email templates"
+      "email templates",
+      "sms",
+      "transactional email",
+      "notification service"
     ],
     "avoidWhen": "You need an in-app toast.",
     "related": "notifications"
@@ -931,7 +1081,9 @@ export const categories = [
       "payment",
       "payments",
       "subscriptions",
-      "checkout"
+      "checkout",
+      "stripe",
+      "merchant of record"
     ],
     "avoidWhen": "You only need to manage user identity.",
     "related": "auth"
@@ -951,51 +1103,475 @@ export const categories = [
     "aliases": [
       "analytics",
       "metrics",
-      "product usage"
+      "product usage",
+      "product analytics",
+      "session replay",
+      "web analytics",
+      "consent"
     ],
     "avoidWhen": "You need individual error traces.",
     "related": "logging"
   },
   {
-    "id": "ai",
-    "title": "AI & conversational interfaces",
+    "id": "cms",
+    "title": "Content management",
     "group": "Connect services",
+    "icon": "newspaper",
+    "task": "Manage content without deploys",
+    "taskId": "manage-content-without-deploys",
+    "description": "Give editors a place to write and publish content that your app reads through an API or files.",
+    "note": "Hosted services remove operations. Self-hosted systems keep data in your database. Git-based editors store content beside the code.",
+    "noteTitle": "Hosted, self-hosted, or in Git?",
+    "taskDescription": "Give editors a place to write and publish content that your app reads through an API or files.",
+    "criterion": "Content storage",
+    "aliases": [
+      "headless cms",
+      "content",
+      "blog",
+      "page builder",
+      "visual editor"
+    ],
+    "avoidWhen": "Developers write all content in Markdown.",
+    "related": "documentation"
+  },
+  {
+    "id": "edge-services",
+    "title": "Cloud & edge services",
+    "group": "Connect services",
+    "icon": "cloud",
+    "task": "Use managed cloud building blocks",
+    "taskId": "use-managed-cloud-building-blocks",
+    "description": "Run functions, store files and data, and connect managed services from Cloudflare, AWS, Vercel, and others.",
+    "note": "Some services only work inside one provider. Look at regions, limits, and egress cost, and at how you run them locally.",
+    "noteTitle": "Check where the service can run.",
+    "taskDescription": "Run functions, store files and data, and connect managed services from Cloudflare, AWS, Vercel, and others.",
+    "criterion": "Service role",
+    "aliases": [
+      "cloudflare",
+      "workers",
+      "serverless",
+      "object storage",
+      "s3",
+      "edge",
+      "kv",
+      "sandbox",
+      "functions"
+    ],
+    "avoidWhen": "You want one platform that hosts the whole app.",
+    "related": "hosting"
+  },
+  {
+    "id": "infrastructure",
+    "title": "Infrastructure & deployment tools",
+    "group": "Connect services",
+    "icon": "server",
+    "task": "Define infrastructure in code",
+    "taskId": "define-infrastructure-in-code",
+    "description": "Describe cloud resources in TypeScript, deploy from the command line, or run your own platform.",
+    "note": "Infrastructure as code tracks resources in a state store. Self-hosted platforms run on your servers and give you a dashboard instead.",
+    "noteTitle": "Where does the state live?",
+    "taskDescription": "Describe cloud resources in TypeScript, deploy from the command line, or run your own platform.",
+    "criterion": "Deployment model",
+    "aliases": [
+      "iac",
+      "infrastructure as code",
+      "terraform",
+      "self host",
+      "paas",
+      "deploy cli",
+      "docker"
+    ],
+    "avoidWhen": "Your host deploys from Git and needs no other resources.",
+    "related": "hosting"
+  },
+  {
+    "id": "feature-flags",
+    "title": "Feature flags & experiments",
+    "group": "Connect services",
+    "icon": "toggle-right",
+    "task": "Release a feature gradually",
+    "taskId": "release-a-feature-gradually",
+    "description": "Turn features on for some users, run A/B tests, and roll back without a deploy.",
+    "note": "Decide who may change a flag and when to delete it. For server rendering, evaluate flags on the server to avoid layout changes.",
+    "noteTitle": "Flags add branches to your code.",
+    "taskDescription": "Turn features on for some users, run A/B tests, and roll back without a deploy.",
+    "criterion": "Evaluation",
+    "aliases": [
+      "feature toggle",
+      "ab test",
+      "experiment",
+      "rollout",
+      "remote config"
+    ],
+    "avoidWhen": "An environment variable per deploy is enough.",
+    "related": "analytics"
+  },
+  {
+    "id": "web3",
+    "title": "Web3 & wallets",
+    "group": "Connect services",
+    "icon": "wallet",
+    "task": "Connect a crypto wallet",
+    "taskId": "connect-a-crypto-wallet",
+    "description": "Connect wallets, read contracts, and send transactions from a React app.",
+    "note": "Show what the user signs, and never handle private keys in the app. Check which chains and wallets the library supports.",
+    "noteTitle": "Protect every signature.",
+    "taskDescription": "Connect wallets, read contracts, and send transactions from a React app.",
+    "criterion": "Chain access",
+    "aliases": [
+      "wallet",
+      "ethereum",
+      "solana",
+      "blockchain",
+      "smart contract"
+    ],
+    "avoidWhen": "You need card payments.",
+    "related": "commerce"
+  },
+  {
+    "id": "ai",
+    "title": "AI SDKs & models",
+    "group": "Build with AI",
     "icon": "sparkles",
     "task": "Build an AI-powered feature",
     "taskId": "build-an-ai-powered-feature",
-    "description": "Connect models, create chat interfaces, and automate tasks with AI.",
+    "description": "Call language, speech, and vision models from TypeScript, in the cloud or in the browser.",
     "note": "Distinguish model inference, application orchestration, and the conversation UI when choosing building blocks.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Connect models, create chat interfaces, and automate tasks with AI.",
+    "taskDescription": "Call language, speech, and vision models from TypeScript, in the cloud or in the browser.",
     "criterion": "AI task",
     "aliases": [
       "llm",
       "chatbot",
       "ai",
-      "agent"
+      "agent",
+      "ai sdk",
+      "openai",
+      "anthropic",
+      "speech to text"
     ],
     "avoidWhen": "A deterministic search over a known collection will do.",
     "related": "search"
   },
   {
-    "id": "api-tools",
-    "title": "API design & clients",
-    "group": "Build and ship",
-    "icon": "braces",
-    "task": "Design and test an API",
-    "taskId": "design-and-test-an-api",
-    "description": "Describe API contracts, inspect requests, generate clients, and publish references.",
-    "note": "Keep the API contract and generated artifacts aligned with the server behavior they describe.",
-    "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Describe API contracts, inspect requests, generate clients, and publish references.",
-    "criterion": "API workflow",
+    "id": "ai-agents",
+    "title": "AI agents & workflows",
+    "group": "Build with AI",
+    "icon": "bot",
+    "task": "Build an AI agent",
+    "taskId": "build-an-ai-agent",
+    "description": "Give models tools, memory, and multi-step plans, and keep long runs reliable.",
+    "note": "An agent loop costs more and fails in more ways. Add durable execution when a run must survive restarts or wait for a person.",
+    "noteTitle": "Start with a single model call.",
+    "taskDescription": "Give models tools, memory, and multi-step plans, and keep long runs reliable.",
+    "criterion": "Agent runtime",
     "aliases": [
-      "api testing",
-      "api design",
-      "openapi"
+      "agent framework",
+      "llm agent",
+      "tool calling",
+      "durable agent",
+      "multi agent"
     ],
-    "avoidWhen": "You need an HTTP client inside the application.",
-    "related": "data-fetching"
+    "avoidWhen": "One model call with a schema solves the task.",
+    "related": "ai"
+  },
+  {
+    "id": "ai-interfaces",
+    "title": "AI chat & generative UI",
+    "group": "Build with AI",
+    "icon": "message-square",
+    "task": "Build a chat interface",
+    "taskId": "build-a-chat-interface",
+    "description": "Show streaming messages, tool calls, and interfaces that a model composes.",
+    "note": "Let the model choose from components you wrote. Plan for partial output, errors, and stop buttons from the start.",
+    "noteTitle": "Limit what the model may render.",
+    "taskDescription": "Show streaming messages, tool calls, and interfaces that a model composes.",
+    "criterion": "Interface source",
+    "aliases": [
+      "chat ui",
+      "chatbot",
+      "generative ui",
+      "streaming markdown",
+      "copilot",
+      "mcp apps"
+    ],
+    "avoidWhen": "The model output never reaches the screen.",
+    "related": "ai"
+  },
+  {
+    "id": "ai-operations",
+    "title": "LLM gateways, evals & retrieval",
+    "group": "Build with AI",
+    "icon": "activity",
+    "task": "Measure and route model calls",
+    "taskId": "measure-and-route-model-calls",
+    "description": "Route requests between models, trace and score results, and search your own data.",
+    "note": "Keep a small set of real examples and score every change against it. Check what each service stores from prompts and responses.",
+    "noteTitle": "Measure before you switch models.",
+    "taskDescription": "Route requests between models, trace and score results, and search your own data.",
+    "criterion": "Operations job",
+    "aliases": [
+      "evals",
+      "llm observability",
+      "gateway",
+      "rag",
+      "vector database",
+      "embeddings",
+      "prompt management"
+    ],
+    "avoidWhen": "You are still building the first prompt.",
+    "related": "logging"
+  },
+  {
+    "id": "ai-coding",
+    "title": "AI coding agents & app builders",
+    "group": "Build with AI",
+    "icon": "code",
+    "task": "Write code with an agent",
+    "taskId": "write-code-with-an-agent",
+    "description": "Work with coding agents in the terminal, editor, or cloud, and generate apps from prompts.",
+    "note": "Terminal agents work in your repository. App builders host the result for you. Check permissions, data retention, and how you export the code.",
+    "noteTitle": "Review what the agent changes.",
+    "taskDescription": "Work with coding agents in the terminal, editor, or cloud, and generate apps from prompts.",
+    "criterion": "Where it runs",
+    "aliases": [
+      "coding agent",
+      "claude code",
+      "vibe coding",
+      "ai editor",
+      "ai ide",
+      "app builder",
+      "code review"
+    ],
+    "avoidWhen": "You want AI features inside your own product.",
+    "related": "agent-skills"
+  },
+  {
+    "id": "agent-skills",
+    "title": "Agent skills & MCP",
+    "group": "Build with AI",
+    "icon": "plug",
+    "task": "Teach a coding agent your stack",
+    "taskId": "teach-a-coding-agent-your-stack",
+    "description": "Give coding agents current docs, browser access, and task instructions through skills and MCP servers.",
+    "note": "Skills and MCP servers run with your agent's permissions. Prefer official sources and pin what you install.",
+    "noteTitle": "Read a skill before you install it.",
+    "taskDescription": "Give coding agents current docs, browser access, and task instructions through skills and MCP servers.",
+    "criterion": "Agent context",
+    "aliases": [
+      "skill.md",
+      "mcp server",
+      "model context protocol",
+      "agents.md",
+      "claude skills",
+      "browser agent"
+    ],
+    "avoidWhen": "The agent already follows your project instructions.",
+    "related": "ai-coding"
+  },
+  {
+    "id": "mobile",
+    "title": "Mobile & shared apps",
+    "group": "Go cross-platform",
+    "icon": "smartphone",
+    "task": "Share code across platforms",
+    "taskId": "share-code-across-platforms",
+    "description": "Build native apps with React, share code with the web, and test and ship releases.",
+    "note": "Check platform-specific interaction, navigation, and packaging requirements in addition to shared UI code.",
+    "noteTitle": "Choose by the job you need to do.",
+    "taskDescription": "Build native apps with React, share code with the web, and test and ship releases.",
+    "criterion": "Target platform",
+    "aliases": [
+      "mobile",
+      "react native",
+      "ios",
+      "android",
+      "expo",
+      "over the air updates"
+    ],
+    "avoidWhen": "You only need responsive CSS for the web.",
+    "related": "layout"
+  },
+  {
+    "id": "mobile-ui",
+    "title": "React Native UI & navigation",
+    "group": "Go cross-platform",
+    "icon": "smartphone",
+    "task": "Build a native screen",
+    "taskId": "build-a-native-screen",
+    "description": "Navigate between screens, render long lists, and style native components.",
+    "note": "Confirm support for your React Native and Expo versions, and for web if you share code. Native modules need a development build.",
+    "noteTitle": "Check the New Architecture.",
+    "taskDescription": "Navigate between screens, render long lists, and style native components.",
+    "criterion": "Native UI role",
+    "aliases": [
+      "react native components",
+      "react navigation",
+      "native list",
+      "bottom sheet",
+      "nativewind"
+    ],
+    "avoidWhen": "Your app runs only in the browser.",
+    "related": "mobile"
+  },
+  {
+    "id": "native-modules",
+    "title": "React Native device features",
+    "group": "Go cross-platform",
+    "icon": "camera",
+    "task": "Use device features",
+    "taskId": "use-device-features",
+    "description": "Reach storage, camera, notifications, purchases, and other device APIs from React Native.",
+    "note": "Start with the Expo SDK module and add a community package when you need more control. Check the permission text for the app stores.",
+    "noteTitle": "Expo may already cover it.",
+    "taskDescription": "Reach storage, camera, notifications, purchases, and other device APIs from React Native.",
+    "criterion": "Device feature",
+    "aliases": [
+      "expo modules",
+      "camera",
+      "push notifications",
+      "in app purchase",
+      "secure storage",
+      "native module"
+    ],
+    "avoidWhen": "A browser API covers the feature.",
+    "related": "mobile"
+  },
+  {
+    "id": "desktop",
+    "title": "Desktop apps",
+    "group": "Go cross-platform",
+    "icon": "monitor",
+    "task": "Ship a desktop app",
+    "taskId": "ship-a-desktop-app",
+    "description": "Package a web interface as a desktop app, or render native widgets with React.",
+    "note": "Electron ships its own Chromium for the same result on every system. Tauri and similar tools use the system webview for smaller downloads.",
+    "noteTitle": "Bundled browser, or system webview?",
+    "taskDescription": "Package a web interface as a desktop app, or render native widgets with React.",
+    "criterion": "App shell",
+    "aliases": [
+      "electron",
+      "tauri",
+      "desktop",
+      "windows app",
+      "mac app"
+    ],
+    "avoidWhen": "An installable web app is enough.",
+    "related": "mobile"
+  },
+  {
+    "id": "terminal-ui",
+    "title": "Terminal interfaces",
+    "group": "Go cross-platform",
+    "icon": "terminal",
+    "task": "Build a terminal interface",
+    "taskId": "build-a-terminal-interface",
+    "description": "Draw interactive terminal screens, many of them with React components.",
+    "note": "Use a prompt library for a few questions. Choose a renderer such as Ink when the screen updates while work runs.",
+    "noteTitle": "A prompt, or a full screen?",
+    "taskDescription": "Draw interactive terminal screens, many of them with React components.",
+    "criterion": "Terminal renderer",
+    "aliases": [
+      "tui",
+      "ink",
+      "terminal ui",
+      "console app",
+      "react terminal"
+    ],
+    "avoidWhen": "You only parse arguments and print lines.",
+    "related": "cli"
+  },
+  {
+    "id": "build-tools",
+    "title": "Build tools & task runners",
+    "group": "Build and ship",
+    "icon": "package",
+    "task": "Build and run a project",
+    "taskId": "build-and-run-a-project",
+    "description": "Bundle code, analyze builds, and coordinate development processes.",
+    "note": "Check runtime targets, output formats, and how tasks depend on one another.",
+    "noteTitle": "Choose by the job you need to do.",
+    "taskDescription": "Bundle code, analyze builds, and coordinate development processes.",
+    "criterion": "Build step",
+    "aliases": [
+      "build",
+      "bundler",
+      "bundling",
+      "compile",
+      "vite",
+      "compiler",
+      "monorepo"
+    ],
+    "avoidWhen": "You want a complete application framework.",
+    "related": "frameworks"
+  },
+  {
+    "id": "runtimes",
+    "title": "JavaScript runtimes",
+    "group": "Build and ship",
+    "icon": "cpu",
+    "task": "Choose a JavaScript runtime",
+    "taskId": "choose-a-javascript-runtime",
+    "description": "Run JavaScript and TypeScript on servers, at the edge, or inside another program.",
+    "note": "Most packages target Node.js. Test native addons, the package manager, and your host before you move to another runtime.",
+    "noteTitle": "Check your dependencies first.",
+    "taskDescription": "Run JavaScript and TypeScript on servers, at the edge, or inside another program.",
+    "criterion": "Runtime target",
+    "aliases": [
+      "node",
+      "bun",
+      "deno",
+      "js engine",
+      "edge runtime"
+    ],
+    "avoidWhen": "Your host already decides the runtime.",
+    "related": "server"
+  },
+  {
+    "id": "package-managers",
+    "title": "Package managers & registries",
+    "group": "Build and ship",
+    "icon": "archive",
+    "task": "Install and publish packages",
+    "taskId": "install-and-publish-packages",
+    "description": "Install dependencies, switch Node.js versions, and host or inspect packages.",
+    "note": "Pick one package manager per repository. Look at workspace support, install scripts, and minimum release age for supply chain safety.",
+    "noteTitle": "Commit the lockfile.",
+    "taskDescription": "Install dependencies, switch Node.js versions, and host or inspect packages.",
+    "criterion": "Package job",
+    "aliases": [
+      "npm",
+      "pnpm",
+      "yarn",
+      "node version manager",
+      "registry",
+      "supply chain"
+    ],
+    "avoidWhen": "You need to bundle a library for release.",
+    "related": "packages"
+  },
+  {
+    "id": "linting",
+    "title": "Linting & formatting",
+    "group": "Build and ship",
+    "icon": "list-checks",
+    "task": "Keep code consistent",
+    "taskId": "keep-code-consistent",
+    "description": "Find mistakes, apply one code style, and run checks before each commit.",
+    "note": "Rust-based tools are much faster. ESLint still has the widest plugin choice. Check type-aware rules and editor support before you switch.",
+    "noteTitle": "Speed, or plugins?",
+    "taskDescription": "Find mistakes, apply one code style, and run checks before each commit.",
+    "criterion": "Check type",
+    "aliases": [
+      "eslint",
+      "prettier",
+      "formatter",
+      "lint rules",
+      "git hooks",
+      "code style"
+    ],
+    "avoidWhen": "You need to find unused files and exports.",
+    "related": "developer-tools"
   },
   {
     "id": "testing",
@@ -1015,7 +1591,11 @@ export const categories = [
       "browser testing",
       "testing",
       "browser automation",
-      "visual regression"
+      "visual regression",
+      "component testing",
+      "storybook",
+      "visual testing",
+      "coverage"
     ],
     "avoidWhen": "You need production error monitoring.",
     "related": "logging"
@@ -1042,6 +1622,26 @@ export const categories = [
     "related": "logging"
   },
   {
+    "id": "api-tools",
+    "title": "API design & clients",
+    "group": "Build and ship",
+    "icon": "braces",
+    "task": "Design and test an API",
+    "taskId": "design-and-test-an-api",
+    "description": "Describe API contracts, inspect requests, generate clients, and publish references.",
+    "note": "Keep the API contract and generated artifacts aligned with the server behavior they describe.",
+    "noteTitle": "Choose by the job you need to do.",
+    "taskDescription": "Describe API contracts, inspect requests, generate clients, and publish references.",
+    "criterion": "API workflow",
+    "aliases": [
+      "api testing",
+      "api design",
+      "openapi"
+    ],
+    "avoidWhen": "You need an HTTP client inside the application.",
+    "related": "data-fetching"
+  },
+  {
     "id": "logging",
     "title": "Logging & observability",
     "group": "Build and ship",
@@ -1057,7 +1657,12 @@ export const categories = [
       "logs",
       "logging",
       "error tracking",
-      "monitoring"
+      "monitoring",
+      "apm",
+      "opentelemetry",
+      "uptime",
+      "real user monitoring",
+      "web vitals monitoring"
     ],
     "avoidWhen": "You want product engagement metrics.",
     "related": "analytics"
@@ -1077,31 +1682,12 @@ export const categories = [
     "aliases": [
       "command line",
       "cli",
-      "terminal"
+      "terminal",
+      "argument parser",
+      "terminal prompt"
     ],
     "avoidWhen": "You need a command menu inside the browser.",
     "related": "keyboard"
-  },
-  {
-    "id": "build-tools",
-    "title": "Build tools & task runners",
-    "group": "Build and ship",
-    "icon": "package",
-    "task": "Build and run a project",
-    "taskId": "build-and-run-a-project",
-    "description": "Bundle code, analyze builds, and coordinate development processes.",
-    "note": "Check runtime targets, output formats, and how tasks depend on one another.",
-    "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Bundle code, analyze builds, and coordinate development processes.",
-    "criterion": "Build step",
-    "aliases": [
-      "build",
-      "bundler",
-      "bundling",
-      "compile"
-    ],
-    "avoidWhen": "You want a complete application framework.",
-    "related": "frameworks"
   },
   {
     "id": "packages",
@@ -1124,6 +1710,29 @@ export const categories = [
     "related": "build-tools"
   },
   {
+    "id": "react-core",
+    "title": "React & compatible runtimes",
+    "group": "Explore the ecosystem",
+    "icon": "atom",
+    "task": "Choose a React runtime",
+    "taskId": "choose-a-react-runtime",
+    "description": "React itself, its compiler and renderers, and libraries that run React code in other ways.",
+    "note": "Smaller runtimes cover most of the React API. Test the libraries you depend on, and check support for Server Components and new hooks.",
+    "noteTitle": "Compatible does not mean identical.",
+    "taskDescription": "React itself, its compiler and renderers, and libraries that run React code in other ways.",
+    "criterion": "Runtime",
+    "aliases": [
+      "react",
+      "react dom",
+      "preact",
+      "react compiler",
+      "renderer",
+      "signals"
+    ],
+    "avoidWhen": "You are choosing a full-stack framework.",
+    "related": "frameworks"
+  },
+  {
     "id": "frameworks",
     "title": "Frameworks & starters",
     "group": "Explore the ecosystem",
@@ -1139,31 +1748,15 @@ export const categories = [
       "next.js",
       "starter",
       "framework",
-      "scaffold"
+      "scaffold",
+      "meta framework",
+      "full stack framework",
+      "tanstack start",
+      "browser extension",
+      "micro frontends"
     ],
     "avoidWhen": "Your application already has a framework and only needs routing.",
     "related": "routing"
-  },
-  {
-    "id": "mobile",
-    "title": "Mobile, desktop & shared apps",
-    "group": "Explore the ecosystem",
-    "icon": "smartphone",
-    "task": "Share code across platforms",
-    "taskId": "share-code-across-platforms",
-    "description": "Build native-style applications and coordinate shared web and mobile behavior.",
-    "note": "Check platform-specific interaction, navigation, and packaging requirements in addition to shared UI code.",
-    "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Build native-style applications and coordinate shared web and mobile behavior.",
-    "criterion": "Target platform",
-    "aliases": [
-      "mobile",
-      "react native",
-      "ios",
-      "android"
-    ],
-    "avoidWhen": "You only need responsive CSS for the web.",
-    "related": "layout"
   },
   {
     "id": "documentation",
@@ -1184,6 +1777,29 @@ export const categories = [
     ],
     "avoidWhen": "You need an editor inside your product.",
     "related": "editors"
+  },
+  {
+    "id": "seo",
+    "title": "SEO & page metadata",
+    "group": "Explore the ecosystem",
+    "icon": "search",
+    "task": "Describe pages for search engines",
+    "taskId": "describe-pages-for-search-engines",
+    "description": "Set titles and meta tags, build sitemaps, and publish structured data.",
+    "note": "Next.js, TanStack Start, React Router, and Astro have metadata support. Add a library for sitemaps, structured data, or a client-only app.",
+    "noteTitle": "Your framework may do this already.",
+    "taskDescription": "Set titles and meta tags, build sitemaps, and publish structured data.",
+    "criterion": "Metadata job",
+    "aliases": [
+      "meta tags",
+      "sitemap",
+      "structured data",
+      "json-ld",
+      "document head",
+      "llms.txt"
+    ],
+    "avoidWhen": "You only need an image for shared links.",
+    "related": "social-previews"
   },
   {
     "id": "open-source-apps",

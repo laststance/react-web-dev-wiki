@@ -154,6 +154,34 @@ for (const [query, task] of [
   });
 }
 
+test("searching a tool's former name opens the entry that replaced it", async ({ page }) => {
+  // Arrange
+  await page.goto("/");
+  await page.keyboard.press("ControlOrMeta+k");
+
+  // Act
+  await page.getByRole("combobox", { name: "Search libraries" }).fill("Windsurf");
+
+  // Assert
+  const selected = page.locator("[data-blume-search-results]").getByRole("option", { selected: true });
+  await expect(selected).toHaveAttribute("href", "/ai-coding#library-devin");
+  await expect(selected).toContainText("Also known as Windsurf");
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL("/ai-coding#library-devin");
+});
+
+test("a category alias finds the category that covers it", async ({ page }) => {
+  // Arrange
+  await page.goto("/");
+  await page.keyboard.press("ControlOrMeta+k");
+
+  // Act
+  await page.getByRole("combobox", { name: "Search libraries" }).fill("offline");
+
+  // Assert
+  await expect(page.getByRole("listbox").locator('a[href="/sync"]')).toBeVisible();
+});
+
 test("collapsed categories can be browsed and searching a library name opens its category row", async ({ page }) => {
   // Arrange
   await page.goto("/");

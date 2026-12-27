@@ -1,0 +1,329 @@
+---
+title: "Build an AI agent"
+description: "Give models tools, memory, and multi-step plans, and keep long runs reliable."
+search: {"boost":3,"keywords":["AI agents & workflows.","Build an AI agent.","Give models tools, memory, and multi-step plans, and keep long runs reliable.","Also: agent framework, llm agent, tool calling, durable agent, multi agent."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">An agent loop costs more and fails in more ways. Add durable execution when a run must survive restarts or wait for a person.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-agent-sdk" data-pagefind-title="Claude Agent SDK"><a href="https://github.com/anthropics/claude-agent-sdk-typescript" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Agent SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Anthropic's SDK that exposes Claude Code's abilities for building agents in code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23004823" title="23,004,823 weekly npm downloads for @anthropic-ai/claude-agent-sdk"><data value="23004823" aria-hidden="true">23M</data><span class="sr-only">23,004,823 weekly npm downloads for @anthropic-ai/claude-agent-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pi" data-pagefind-title="Pi"><a href="https://pi.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pi<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent toolkit with a unified LLM API, agent loop, terminal UI, and coding agent CLI.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14354369" title="14,354,369 weekly npm downloads for @earendil-works/pi-ai"><data value="14354369" aria-hidden="true">14.4M</data><span class="sr-only">14,354,369 weekly npm downloads for @earendil-works/pi-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-a2a-javascript-sdk" data-pagefind-title="A2A JavaScript SDK"><a href="https://github.com/a2aproject/a2a-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">A2A JavaScript SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official JavaScript server and client SDK for the Agent2Agent protocol.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7187342" title="7,187,342 weekly npm downloads for @a2a-js/sdk"><data value="7187342" aria-hidden="true">7.19M</data><span class="sr-only">7,187,342 weekly npm downloads for @a2a-js/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langgraph-js" data-pagefind-title="LangGraph.js"><a href="https://github.com/langchain-ai/langgraphjs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LangGraph.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A graph-based framework for stateful agents that can pause and resume.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4794433" title="4,794,433 weekly npm downloads for @langchain/langgraph"><data value="4794433" aria-hidden="true">4.79M</data><span class="sr-only">4,794,433 weekly npm downloads for @langchain/langgraph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langchain-js" data-pagefind-title="LangChain.js"><a href="https://docs.langchain.com/langchain/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LangChain.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent framework for JavaScript with model integrations, tools, prompts, and middleware.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3689908" title="3,689,908 weekly npm downloads for langchain"><data value="3689908" aria-hidden="true">3.69M</data><span class="sr-only">3,689,908 weekly npm downloads for langchain</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-agents" data-pagefind-title="Cloudflare Agents"><a href="https://developers.cloudflare.com/agents/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An SDK and host for stateful agents that run in Durable Objects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3482151" title="3,482,151 weekly npm downloads for agents"><data value="3482151" aria-hidden="true">3.48M</data><span class="sr-only">3,482,151 weekly npm downloads for agents</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-just-bash" data-pagefind-title="just-bash"><a href="https://github.com/vercel-labs/just-bash" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">just-bash<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A simulated bash environment with a virtual filesystem, made for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2831347" title="2,831,347 weekly npm downloads for just-bash"><data value="2831347" aria-hidden="true">2.83M</data><span class="sr-only">2,831,347 weekly npm downloads for just-bash</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openai-agents-sdk" data-pagefind-title="OpenAI Agents SDK"><a href="https://github.com/openai/openai-agents-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenAI Agents SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">OpenAI's framework for multi-agent and voice workflows with handoffs, guardrails, and tracing.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2095737" title="2,095,737 weekly npm downloads for @openai/agents"><data value="2095737" aria-hidden="true">2.1M</data><span class="sr-only">2,095,737 weekly npm downloads for @openai/agents</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eve" data-pagefind-title="eve"><a href="https://eve.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eve<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vercel's filesystem-first framework for durable backend agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1954031" title="1,954,031 weekly npm downloads for eve"><data value="1954031" aria-hidden="true">1.95M</data><span class="sr-only">1,954,031 weekly npm downloads for eve</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-composio" data-pagefind-title="Composio"><a href="https://composio.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Composio<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An integration layer giving agents app toolkits, managed sign-in, and sandboxed execution.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1816570" title="1,816,570 weekly npm downloads for @composio/core"><data value="1816570" aria-hidden="true">1.82M</data><span class="sr-only">1,816,570 weekly npm downloads for @composio/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-connect" data-pagefind-title="Vercel Connect"><a href="https://vercel.com/docs/connect" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Connect<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vercel's service that gives apps and agents access to third-party APIs at runtime.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1518385" title="1,518,385 weekly npm downloads for @vercel/connect"><data value="1518385" aria-hidden="true">1.52M</data><span class="sr-only">1,518,385 weekly npm downloads for @vercel/connect</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-copilot-sdk" data-pagefind-title="GitHub Copilot SDK"><a href="https://github.com/microsoft/copilot-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub Copilot SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An SDK that controls the GitHub Copilot agent from code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1297355" title="1,297,355 weekly npm downloads for @github/copilot-sdk"><data value="1297355" aria-hidden="true">1.3M</data><span class="sr-only">1,297,355 weekly npm downloads for @github/copilot-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mastra" data-pagefind-title="Mastra"><a href="https://mastra.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mastra<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript framework with agents, workflows, memory, evals, and a local Studio.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1215141" title="1,215,141 weekly npm downloads for mastra"><data value="1215141" aria-hidden="true">1.22M</data><span class="sr-only">1,215,141 weekly npm downloads for mastra</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-strands-agents" data-pagefind-title="Strands Agents"><a href="https://strandsagents.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Strands Agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A model-driven agent SDK for Python and TypeScript that uses Amazon Bedrock by default.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="968618" title="968,618 weekly npm downloads for @strands-agents/sdk"><data value="968618" aria-hidden="true">969K</data><span class="sr-only">968,618 weekly npm downloads for @strands-agents/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-microsoft-365-agents-sdk" data-pagefind-title="Microsoft 365 Agents SDK"><a href="https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Microsoft 365 Agents SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Microsoft SDK for agents in Teams, Copilot, and web chat, after Bot Framework.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="730355" title="730,355 weekly npm downloads for @microsoft/agents-hosting"><data value="730355" aria-hidden="true">730K</data><span class="sr-only">730,355 weekly npm downloads for @microsoft/agents-hosting</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-deep-agents" data-pagefind-title="Deep Agents"><a href="https://github.com/langchain-ai/deepagentsjs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Deep Agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A ready-equipped agent harness built on LangGraph.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="697702" title="697,702 weekly npm downloads for deepagents"><data value="697702" aria-hidden="true">698K</data><span class="sr-only">697,702 weekly npm downloads for deepagents</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-computer" data-pagefind-title="@cloudflare/computer"><a href="https://github.com/cloudflare/agents" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@cloudflare/computer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A SQLite-backed virtual filesystem for Durable Objects with pluggable code execution.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="610955" title="610,955 weekly npm downloads for @cloudflare/computer"><data value="610955" aria-hidden="true">611K</data><span class="sr-only">610,955 weekly npm downloads for @cloudflare/computer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zapier-sdk" data-pagefind-title="Zapier SDK"><a href="https://docs.zapier.com/sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zapier SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript SDK for calling the app integrations in Zapier.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="499065" title="499,065 weekly npm downloads for @zapier/zapier-sdk"><data value="499065" aria-hidden="true">499K</data><span class="sr-only">499,065 weekly npm downloads for @zapier/zapier-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flue" data-pagefind-title="Flue"><a href="https://www.flueframework.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Flue<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A programmable TypeScript harness for durable sandbox agents that work with any LLM.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="478015" title="478,015 weekly npm downloads for @flue/runtime"><data value="478015" aria-hidden="true">478K</data><span class="sr-only">478,015 weekly npm downloads for @flue/runtime</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-convex-agent" data-pagefind-title="Convex Agent"><a href="https://github.com/convex/agent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Convex Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Convex component for agents with saved chat threads, tool calls, streaming, and RAG.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="402137" title="402,137 weekly npm downloads for @convex-dev/agent"><data value="402137" aria-hidden="true">402K</data><span class="sr-only">402,137 weekly npm downloads for @convex-dev/agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-adk-for-typescript" data-pagefind-title="Google ADK for TypeScript"><a href="https://github.com/google/adk-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google ADK for TypeScript<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A code-first toolkit from Google for building, evaluating, and deploying agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="387055" title="387,055 weekly npm downloads for @google/adk"><data value="387055" aria-hidden="true">387K</data><span class="sr-only">387,055 weekly npm downloads for @google/adk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-amazon-bedrock-agentcore" data-pagefind-title="Amazon Bedrock AgentCore"><a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amazon Bedrock AgentCore<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AWS services for agent runtime, memory, identity, browser, and tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="358742" title="358,742 weekly npm downloads for bedrock-agentcore"><data value="358742" aria-hidden="true">359K</data><span class="sr-only">358,742 weekly npm downloads for bedrock-agentcore</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supermemory" data-pagefind-title="Supermemory"><a href="https://supermemory.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supermemory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API for agent memory that covers long-term recall, user profiles, and search.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="325089" title="325,089 weekly npm downloads for supermemory"><data value="325089" aria-hidden="true">325K</data><span class="sr-only">325,089 weekly npm downloads for supermemory</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-arcade" data-pagefind-title="Arcade"><a href="https://www.arcade.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Arcade<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A control layer that authorizes AI agent tool calls against security policies.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="296591" title="296,591 weekly npm downloads for @arcadeai/arcadejs"><data value="296591" aria-hidden="true">297K</data><span class="sr-only">296,591 weekly npm downloads for @arcadeai/arcadejs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bash-tool" data-pagefind-title="bash-tool"><a href="https://github.com/vercel-labs/bash-tool" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">bash-tool<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel Labs tool that gives AI SDK agents bash and file access.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="293284" title="293,284 weekly npm downloads for bash-tool"><data value="293284" aria-hidden="true">293K</data><span class="sr-only">293,284 weekly npm downloads for bash-tool</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-genkit" data-pagefind-title="Genkit"><a href="https://genkit.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Genkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google's open-source framework for AI apps and agents in TypeScript, Go, Python, and Dart.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="243170" title="243,170 weekly npm downloads for genkit"><data value="243170" aria-hidden="true">243K</data><span class="sr-only">243,170 weekly npm downloads for genkit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-n8n" data-pagefind-title="n8n"><a href="https://n8n.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">n8n<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Fair-code workflow automation with a visual builder, custom code, and AI steps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="225875" title="225,875 weekly npm downloads for n8n"><data value="225875" aria-hidden="true">226K</data><span class="sr-only">225,875 weekly npm downloads for n8n</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zep" data-pagefind-title="Zep"><a href="https://www.getzep.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zep<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A context layer that assembles agent memory from chat history and business data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="190743" title="190,743 weekly npm downloads for @getzep/zep-cloud"><data value="190743" aria-hidden="true">191K</data><span class="sr-only">190,743 weekly npm downloads for @getzep/zep-cloud</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mem0" data-pagefind-title="Mem0"><a href="https://mem0.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mem0<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A memory layer that keeps what agents learn about each user across sessions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="169948" title="169,948 weekly npm downloads for mem0ai"><data value="169948" aria-hidden="true">170K</data><span class="sr-only">169,948 weekly npm downloads for mem0ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-letta" data-pagefind-title="Letta"><a href="https://github.com/letta-ai/letta" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Letta<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for stateful agents whose memory persists and improves over time, formerly MemGPT.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="103082" title="103,082 weekly npm downloads for @letta-ai/letta-client"><data value="103082" aria-hidden="true">103K</data><span class="sr-only">103,082 weekly npm downloads for @letta-ai/letta-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ax-llm" data-pagefind-title="ax-llm"><a href="https://github.com/ax-llm/ax" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ax-llm<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A DSPy-style framework for declaring LLM programs in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="70303" title="70,303 weekly npm downloads for @ax-llm/ax"><data value="70303" aria-hidden="true">70.3K</data><span class="sr-only">70,303 weekly npm downloads for @ax-llm/ax</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hindsight" data-pagefind-title="Hindsight"><a href="https://hindsight.ai/oss/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hindsight<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source memory system that stores facts and reflections for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="66415" title="66,415 weekly npm downloads for @vectorize-io/hindsight-client"><data value="66415" aria-hidden="true">66.4K</data><span class="sr-only">66,415 weekly npm downloads for @vectorize-io/hindsight-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sandbox-agent-sdk" data-pagefind-title="Sandbox Agent SDK"><a href="https://rivet.dev/sandbox-agent/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sandbox Agent SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">One HTTP API for running coding agents such as Claude Code inside sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="56888" title="56,888 weekly npm downloads for sandbox-agent"><data value="56888" aria-hidden="true">56.9K</data><span class="sr-only">56,888 weekly npm downloads for sandbox-agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-scenario" data-pagefind-title="Scenario"><a href="https://github.com/langwatch/scenario" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Scenario<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A testing library where a simulated user drives conversations with the agent under test.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="54163" title="54,163 weekly npm downloads for @langwatch/scenario"><data value="54163" aria-hidden="true">54.2K</data><span class="sr-only">54,163 weekly npm downloads for @langwatch/scenario</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-voltagent" data-pagefind-title="VoltAgent"><a href="https://voltagent.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">VoltAgent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An observability-first agent framework for TypeScript, with an operations console.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44317" title="44,317 weekly npm downloads for @voltagent/core"><data value="44317" aria-hidden="true">44.3K</data><span class="sr-only">44,317 weekly npm downloads for @voltagent/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-honcho" data-pagefind-title="Honcho"><a href="https://honcho.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Honcho<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source memory service that models users across sessions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="32004" title="32,004 weekly npm downloads for @honcho-ai/sdk"><data value="32004" aria-hidden="true">32K</data><span class="sr-only">32,004 weekly npm downloads for @honcho-ai/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-inngest-agentkit" data-pagefind-title="Inngest AgentKit"><a href="https://github.com/inngest/agent-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Inngest AgentKit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript multi-agent networks from Inngest with deterministic routing and MCP tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="26632" title="26,632 weekly npm downloads for @inngest/agent-kit"><data value="26632" aria-hidden="true">26.6K</data><span class="sr-only">26,632 weekly npm downloads for @inngest/agent-kit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentfs" data-pagefind-title="AgentFS"><a href="https://www.agentfs.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AgentFS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A filesystem for agents from Turso that stores files and history in SQLite.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21021" title="21,021 weekly npm downloads for agentfs-sdk"><data value="21021" aria-hidden="true">21K</data><span class="sr-only">21,021 weekly npm downloads for agentfs-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-elizaos" data-pagefind-title="ElizaOS"><a href="https://github.com/elizaOS/eliza" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ElizaOS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source TypeScript agent runtime built around plugins, actions, and providers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10853" title="10,853 weekly npm downloads for @elizaos/core"><data value="10853" aria-hidden="true">10.9K</data><span class="sr-only">10,853 weekly npm downloads for @elizaos/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-botpress-webchat" data-pagefind-title="Botpress Webchat"><a href="https://botpress.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Botpress Webchat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An embeddable chat interface for Botpress bots, with a React component library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7457" title="7,457 weekly npm downloads for @botpress/webchat"><data value="7457" aria-hidden="true">7.46K</data><span class="sr-only">7,457 weekly npm downloads for @botpress/webchat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stately-agent" data-pagefind-title="Stately Agent"><a href="https://github.com/statelyai/agent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stately Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that runs language model agents as XState state machines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3645" title="3,645 weekly npm downloads for @statelyai/agent"><data value="3645" aria-hidden="true">3.65K</data><span class="sr-only">3,645 weekly npm downloads for @statelyai/agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cognee" data-pagefind-title="Cognee"><a href="https://www.cognee.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cognee<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source memory layer that builds a knowledge graph from documents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1089" title="1,089 weekly npm downloads for @cognee/cognee-ts"><data value="1089" aria-hidden="true">1.09K</data><span class="sr-only">1,089 weekly npm downloads for @cognee/cognee-ts</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stackone" data-pagefind-title="StackOne"><a href="https://www.stackone.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">StackOne<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A gateway that exposes business software actions as agent tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="502" title="502 weekly npm downloads for @stackone/ai"><data value="502" aria-hidden="true">502</data><span class="sr-only">502 weekly npm downloads for @stackone/ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kaibanjs" data-pagefind-title="KaibanJS"><a href="https://kaibanjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">KaibanJS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript framework for multi-agent systems, organized around a Kanban-style board.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="361" title="361 weekly npm downloads for kaibanjs"><data value="361" aria-hidden="true">361</data><span class="sr-only">361 weekly npm downloads for kaibanjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cua" data-pagefind-title="Cua"><a href="https://github.com/trycua/cua" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cua<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source drivers, sandboxes, and benchmarks for agents that operate computers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="148" title="148 weekly npm downloads for @trycua/computer"><data value="148" aria-hidden="true">148</data><span class="sr-only">148 weekly npm downloads for @trycua/computer</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-activepieces" data-pagefind-title="Activepieces"><a href="https://www.activepieces.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Activepieces<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source automation tool with TypeScript integrations, agents, and MCP servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agenta" data-pagefind-title="Agenta"><a href="https://agenta.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agenta<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source workspace for building and deploying team agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agents-cli" data-pagefind-title="Agents CLI"><a href="https://google.github.io/agents-cli/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agents CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google command-line tool and skills for building agents on Google Cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chatbase" data-pagefind-title="Chatbase"><a href="https://www.chatbase.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chatbase<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service for support agents trained on site content with an embeddable widget.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-managed-agents" data-pagefind-title="Claude Managed Agents"><a href="https://platform.claude.com/docs/en/managed-agents/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Managed Agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Anthropic service that runs a configurable agent harness in managed sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-agent-memory" data-pagefind-title="Cloudflare Agent Memory"><a href="https://developers.cloudflare.com/agent-memory/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Agent Memory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Persistent, scoped memory for agents, provided as a Cloudflare service.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-inkeep" data-pagefind-title="Inkeep"><a href="https://inkeep.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Inkeep<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent platform pairing a no-code visual builder with a developer SDK, synced both ways.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-merge-agent-handler" data-pagefind-title="Merge Agent Handler"><a href="https://www.merge.dev/merge-agent-handler" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Merge Agent Handler<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service that connects agents to third-party tools with access rules and logs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nanoclaw" data-pagefind-title="NanoClaw"><a href="https://github.com/nanocoai/nanoclaw" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">NanoClaw<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted AI assistant that runs each agent in its own container on a chosen coding harness.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-omnara" data-pagefind-title="Omnara"><a href="https://www.omnara.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Omnara<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source platform for deploying managed agents on any model and machine.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-multi-agent" data-pagefind-title="Open Multi-Agent"><a href="https://open-multi-agent.com/go/repo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open Multi-Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Self-hosted TypeScript multi-agent runtime with durable approvals and verifiable run records.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openai-agents-api" data-pagefind-title="OpenAI Agents API"><a href="https://developers.openai.com/api/docs/guides/agents-api/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenAI Agents API<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An OpenAI service for durable cloud agents on a managed Codex harness.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sim" data-pagefind-title="Sim"><a href="https://www.sim.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sim<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source visual builder for agent workflows, written in Next.js.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stream-agents" data-pagefind-title="Stream Agents"><a href="https://getstream.io/agents/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stream Agents<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source platform and SDKs for text and voice agents from Stream.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-voiceflow" data-pagefind-title="Voiceflow"><a href="https://www.voiceflow.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Voiceflow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A visual platform for designing chat and voice support agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/ai-agents">AI agents &amp; workflows<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/build-an-ai-agent.md" download>Download Markdown</a>
+</div>

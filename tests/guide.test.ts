@@ -137,7 +137,7 @@ test('the catalog matches packages and recovers from incompatible filters', asyn
   const search = guide.getByRole('searchbox')
 
   // Act
-  await search.fill('@tanstack/react-query')
+  await search.fill('@lexical/react')
   await expect(guide.getByRole('status')).toHaveText('1 result')
   await guide.getByLabel('All pricing').selectOption('Free + paid')
   await guide.getByRole('button', { name: 'Clear filters' }).click()
@@ -344,7 +344,7 @@ test('a tool has the same name link and download count on the home page and its 
   const category = await read('/data-fetching')
 
   // Assert
-  expect(home.count).toContain('28M')
+  expect(home.count).toContain('24.5M')
   expect(home).toEqual(category)
 })
 
@@ -597,4 +597,20 @@ test('small screens show the whole site name without touching the search button'
       expect.soft(searchLeft - nameRight, `Space before search on ${url} at ${width}`).toBeGreaterThanOrEqual(8)
     }
   }
+})
+
+test('the homepage offers another try when the list of tools does not load', async ({ page }) => {
+  // Arrange
+  let isOffline = true
+  await page.route('**/guide.json', (route) => (isOffline ? route.abort() : route.continue()))
+  await page.goto('/')
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toBeVisible()
+
+  // Act
+  isOffline = false
+  await page.getByRole('button', { name: 'Try again' }).click()
+
+  // Assert
+  await expect(page.locator('decision-cards .library-row').first()).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toHaveCount(0)
 })

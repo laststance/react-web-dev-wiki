@@ -36,7 +36,7 @@ The original URL check returned 544 HTTP 200 responses, 16 HTTP 404 responses, 9
 
 At migration time, four saved sources were unavailable and twelve more had unconfirmed reachability. The original results remain in `migration/report.json`. The directory now uses the authors' repositories or published package documentation for Next Docs, Next.js App Router Training, Onboarding Lib, and React CodeJar.
 
-The current site publishes 59 category lists and 59 corresponding task guides. The 563 entries, including Cypress added after migration, have row anchors in their categories. Bookmarks to the original overview URLs redirect to those rows.
+After the migration, the site published 59 category lists and 59 corresponding task guides. The 563 entries, including Cypress added after migration, have row anchors in their categories. `coverage/README.md` describes the later additions. Bookmarks to the original overview URLs redirect to those rows.
 
 The descriptions are concise editorial starting points. They do not imply a complete API, license, accessibility, performance, or security audit of all projects. Follow each source for current setup and feature details.
 

@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { guide } from '../content/guide.ts'
-import { restore, order } from '../components/guide-model.ts'
+import { guide, pack } from '../content/guide.ts'
+import { order, restore, unpack } from '../components/guide-model.ts'
 
 test('every task has a related task and every candidate has decision guidance', () => {
   // Arrange
@@ -55,4 +55,17 @@ test('editorial order and download order are independent', () => {
   // Assert
   assert.equal(ranked[0].id, 'tanstack-query')
   assert.deepEqual(popular, entries)
+})
+
+test('the smaller page data restores every detail that cards and comparisons show', () => {
+  // Arrange
+  const full = JSON.parse(JSON.stringify(guide()))
+
+  // Act
+  const embedded = JSON.stringify(pack(guide()))
+  const restored = JSON.parse(JSON.stringify(unpack(JSON.parse(embedded))))
+
+  // Assert
+  assert.deepEqual(restored, full)
+  assert.ok(embedded.length < JSON.stringify(full).length * 0.8)
 })

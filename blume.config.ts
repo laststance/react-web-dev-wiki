@@ -2,13 +2,14 @@ import { defineConfig } from "blume";
 import { pagefind } from "blume/search";
 import { categories, groups, featuredCategories, markdownRedirects, overviewRedirects } from "./content/catalog.ts";
 import { directorySearch } from "./scripts/directory-search.ts";
+import { guideData } from "./scripts/guide-data.ts";
 
 export default defineConfig({
   title: "React Web Dev Wiki",
   description: "Browse React libraries by category or task, compare weekly npm downloads, and open the official documentation.",
   content: { root: "docs" },
   logo: { image: "/logo.svg", text: "React Web Dev Wiki" },
-  integrations: [directorySearch],
+  integrations: [directorySearch, guideData],
   redirects: [...overviewRedirects, ...markdownRedirects],
   theme: {
     accent: { light: "#08795a", dark: "#6ce8bd" },
