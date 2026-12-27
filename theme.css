@@ -5,11 +5,40 @@
   --blume-muted-foreground: #5d6b70;
   --blume-border: #dfe7e4;
   --blume-accent: #08795a;
-  --blume-content-width: 58rem;
+  --blume-content-width: 66rem;
   --library-canvas: #f5f9f8;
   --library-surface: #ffffff;
   --library-tint: #e9f5ef;
   --library-header-height: 68px;
+  --library-gutter: 24px;
+  --library-measure: 42rem;
+
+  /* Edges between a resting border and an accent border, mixed from the approved tokens. */
+  --library-border-strong: color-mix(in srgb, var(--blume-border) 68%, var(--blume-muted-foreground));
+  --library-border-hover: color-mix(in srgb, var(--blume-border) 50%, var(--blume-accent));
+
+  /* One radius per role: small marks, controls, panels, dialogs, pills. */
+  --library-radius-mark: 4px;
+  --library-radius-control: 8px;
+  --library-radius-panel: 12px;
+  --library-radius-dialog: 16px;
+  --library-radius-pill: 999px;
+
+  /* Resting panels barely lift. Only layers that float over the page cast a visible shadow. */
+  --library-shadow-panel: 0 1px 2px rgb(16 32 34 / .05);
+  --library-shadow-float: 0 2px 4px rgb(16 32 34 / .05), 0 12px 28px -8px rgb(16 32 34 / .2);
+  --library-shadow-dialog: 0 24px 64px -16px rgb(16 32 34 / .3);
+  --library-backdrop: rgb(9 24 22 / .42);
+
+  /* Lucide outlines, the same set Blume draws its icons from. */
+  --library-icon-external: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 7h10v10M7 17 17 7'/%3E%3C/svg%3E");
+  --library-icon-next: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14m-7-7 7 7-7 7'/%3E%3C/svg%3E");
+  --library-icon-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v14m7-7-7 7-7-7'/%3E%3C/svg%3E");
+  --library-icon-add: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M12 5v14'/%3E%3C/svg%3E");
+  --library-icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");
+  --library-icon-remove: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");
+  /* A select cannot hold a masked element, so its chevron carries the secondary text color itself. */
+  --library-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235d6b70' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 
 :root[data-theme="dark"] {
@@ -22,12 +51,38 @@
   --library-canvas: #0d1110;
   --library-surface: #111715;
   --library-tint: #162720;
+  --library-shadow-panel: none;
+  --library-shadow-float: 0 12px 28px -8px rgb(0 0 0 / .7);
+  --library-shadow-dialog: 0 24px 64px -16px rgb(0 0 0 / .8);
+  --library-backdrop: rgb(0 0 0 / .6);
+  --library-select-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23bec7d2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 }
 
 html { scroll-padding-top: calc(var(--library-header-height) + 18px); }
-body { font-size: 15px; }
+body { font-size: 15px; accent-color: var(--blume-accent); caret-color: var(--blume-accent); }
 a, button, summary { -webkit-tap-highlight-color: transparent; }
-:focus-visible { outline: 2px solid var(--blume-accent); outline-offset: 4px; }
+:focus-visible { outline: 2px solid var(--blume-accent); outline-offset: 2px; }
+::selection { background: color-mix(in srgb, var(--blume-accent) 24%, transparent); }
+
+/* The markup keeps a text glyph as a fallback. The mask cuts the outline from the glyph's own color. */
+.library-icon, .library-external-arrow {
+  display: inline-block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+  line-height: 1;
+  vertical-align: -.125em;
+  background: currentColor;
+  mask: var(--library-icon) center / contain no-repeat;
+  forced-color-adjust: none;
+}
+.library-external-arrow, .library-icon-external { --library-icon: var(--library-icon-external); }
+.library-icon-next { --library-icon: var(--library-icon-next); margin-inline-start: 4px; }
+.library-icon-down { --library-icon: var(--library-icon-down); }
+.library-icon-add { --library-icon: var(--library-icon-add); }
+.library-icon-check { --library-icon: var(--library-icon-check); }
+.library-icon-remove { --library-icon: var(--library-icon-remove); }
 
 [data-blume-header] {
   height: var(--library-header-height);
@@ -41,16 +96,26 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   white-space: nowrap;
   font-size: 20px;
   font-weight: 650;
-  letter-spacing: -.55px;
+  letter-spacing: -.024em;
 }
+/* The artwork has 2px of empty space on its left, so pull the visible edge onto the grid. */
 .library-brand svg { color: var(--blume-accent); flex: none; }
+.library-brand svg { margin-inline-start: -2px; }
 .library-brand span { color: var(--blume-foreground); }
+/* The not-found page draws Blume's own brand link, so give it the same mark and wordmark size. */
+[data-blume-header] > div:first-child > a:not(.library-brand) { gap: 10px; font-size: 20px; font-weight: 650; letter-spacing: -.024em; }
+[data-blume-header] > div:first-child > a:not(.library-brand) > span[aria-hidden] { height: 32px; margin-inline-start: -2px; color: var(--blume-accent); }
+[data-blume-header] > div:first-child > a:not(.library-brand) svg { height: 32px; }
+/* The icon sits in the middle of a 44px target. Pull the target out so the icon meets the page gutter. */
+[data-blume-nav-toggle] { margin-inline-start: -12px; }
+[data-blume-theme-toggle] { margin-inline-end: -13px; }
 
-[data-blume-doc-grid] { max-width: 1680px; }
+/* The canvas and sidebar reach the window edges on every width, under the full-width header. */
+[data-blume-doc-grid] { max-width: none; }
 #blume-content {
   min-width: 0;
   min-height: calc(100dvh - var(--library-header-height));
-  padding-top: 44px;
+  padding-top: 36px;
   background: var(--library-canvas);
 }
 #blume-content > article,
@@ -61,44 +126,56 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .prose { font-size: 15px; line-height: 1.75; }
 .prose h1 {
   font-size: clamp(32px, 4vw, 40px);
-  letter-spacing: -.041em;
-  line-height: 1.16;
+  letter-spacing: -.032em;
+  line-height: 1.15;
   margin-bottom: 12px;
   font-weight: 650;
   text-wrap: balance;
 }
-.prose > h2 { font-size: 21px; letter-spacing: -.45px; margin-block: 32px 12px; font-weight: 650; }
-.prose > h1 + p { color: var(--blume-muted-foreground); font-size: 17px; line-height: 1.6; margin-bottom: 26px; }
+.prose > h2 { font-size: 21px; line-height: 1.3; letter-spacing: -.02em; margin-block: 36px 8px; font-weight: 650; text-wrap: balance; }
+.prose > p { max-width: var(--library-measure); }
+.prose > h1 + p { color: var(--blume-muted-foreground); font-size: 17px; line-height: 1.6; margin-bottom: 28px; }
 .prose a { text-decoration-color: color-mix(in srgb, var(--blume-accent) 40%, transparent); }
 .prose a:hover { color: var(--blume-accent); }
-.prose .task-context { max-width: 66ch; color: var(--blume-muted-foreground); }
+.prose .task-context { margin-top: -12px; color: var(--blume-muted-foreground); line-height: 1.65; }
 
 [data-blume-nav-drawer] {
   background: var(--blume-background);
-  padding: 26px 20px 24px;
+  padding: 26px 22px 32px;
   border-right: 1px solid var(--blume-border);
 }
 .library-sidebar .truncate { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
-.library-sidebar summary, .library-sidebar a { padding-top: 7px; padding-bottom: 7px; }
+.library-sidebar summary, .library-sidebar a { padding-top: 7px; padding-bottom: 7px; border-radius: var(--library-radius-control); }
+[data-blume-nav-drawer] a { min-height: 34px; display: flex; align-items: center; }
+/* Keep the icon on the first line when a label wraps. */
+.library-sidebar a > .flex { align-items: flex-start; gap: 10px; }
+.library-sidebar a svg { width: 16px; height: 16px; margin-top: 2px; }
+.library-sidebar p { font-weight: 600; }
+.library-sidebar summary { color: var(--blume-foreground); font-weight: 500; }
+/* Separate the page links from the collapsible category groups. */
+.library-sidebar li:not(:has(> details)) + li:has(> details) { margin-top: 14px; }
+/* Drop the guide line from the first letter of the group label. */
+.library-sidebar details > div { margin: 2px 0 6px 10px; padding-inline-start: 4px; }
 [data-blume-nav-drawer] a[aria-current="page"] {
   color: var(--blume-accent);
   background: var(--library-tint);
-  border-radius: 7px;
 }
-[data-blume-nav-drawer] a { min-height: 34px; display: flex; align-items: center; }
+[data-blume-nav-drawer] a[aria-current="page"] svg { color: inherit; }
 
 .library-list {
+  --library-list-inset: 16px;
   container-type: inline-size;
-  margin-block: 26px 20px;
+  margin-block: 28px 20px;
   border: 1px solid var(--blume-border);
-  border-radius: 9px;
+  border-radius: var(--library-radius-panel);
   background: var(--library-surface);
+  box-shadow: var(--library-shadow-panel);
 }
 .library-list-header, .library-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   column-gap: 16px;
-  padding-inline: clamp(12px, 3%, 22px);
+  padding-inline: var(--library-list-inset);
 }
 .library-list-header {
   align-items: center;
@@ -113,16 +190,17 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .library-list-metric { text-align: right; }
 .library-list-period {
   display: block;
-  margin-top: 3px;
-  font-size: 11px;
+  margin-top: 2px;
+  font-size: 12px;
   font-weight: 400;
 }
+.library-list-metric .library-icon { margin-inline-start: 2px; }
 .library-rows { margin: 0; padding: 0; list-style: none; }
 .library-row {
   grid-template-areas: "name downloads" "bio bio";
-  row-gap: 3px;
+  row-gap: 4px;
   align-items: baseline;
-  padding-block: 12px;
+  padding-block: 14px;
   min-height: 56px;
 }
 .library-row + .library-row { border-top: 1px solid var(--blume-border); }
@@ -133,28 +211,21 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 @media (hover: hover) {
   .library-row:hover { background: color-mix(in srgb, var(--library-tint) 48%, var(--library-surface)); }
 }
-.library-row:last-child { border-radius: 0 0 8px 8px; }
+/* The panel's own 1px border takes one pixel off the inner corner. */
+.library-list > :last-child > .library-row:last-child { border-radius: 0 0 calc(var(--library-radius-panel) - 1px) calc(var(--library-radius-panel) - 1px); }
 .library-name {
   grid-area: name;
   margin: 0;
   color: var(--blume-foreground);
   font-size: 15px;
-  font-weight: 640;
-  line-height: 1.42;
-  letter-spacing: -.012em;
+  font-weight: 650;
+  line-height: 1.4;
+  letter-spacing: -.01em;
   overflow-wrap: anywhere;
 }
 .library-name a { color: inherit; text-decoration: none; border-radius: 2px; }
 .library-name a:hover, .library-name a:focus-visible { color: var(--blume-accent); text-decoration: underline; text-underline-offset: .22em; }
-.library-external-arrow {
-  display: inline-block;
-  margin-inline-start: 5px;
-  color: var(--blume-accent);
-  font-size: .88em;
-  font-weight: 600;
-  text-decoration: none;
-  vertical-align: .08em;
-}
+.library-name .library-external-arrow { margin-inline-start: 4px; color: var(--blume-accent); }
 .library-source-unavailable {
   display: block;
   color: var(--blume-muted-foreground);
@@ -166,7 +237,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   margin: 0;
   color: var(--blume-muted-foreground);
   font-size: 14px;
-  line-height: 1.52;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 .library-downloads {
@@ -175,21 +246,22 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   white-space: nowrap;
   color: var(--blume-muted-foreground);
   font-size: 13px;
-  font-weight: 550;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   line-height: 1.4;
 }
 .library-downloads[data-downloads] { color: var(--blume-foreground); }
 .library-list-divider {
   margin: 0;
-  padding: 9px clamp(12px, 3%, 22px);
+  padding: 9px var(--library-list-inset);
   border-block: 1px solid var(--blume-border);
   background: var(--library-canvas);
   color: var(--blume-muted-foreground);
   font-size: 12px;
-  font-weight: 550;
+  font-weight: 600;
 }
 @container (min-width: 38rem) {
+  .library-list-header, .library-row, .library-list-divider { --library-list-inset: 24px; }
   .library-row {
     grid-template-columns: minmax(9.5rem, 26%) minmax(0, 1fr) 4.5rem;
     grid-template-areas: "name bio downloads";
@@ -209,22 +281,23 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 .directory-group {
   display: grid;
-  row-gap: 5px;
-  padding-block: 15px 16px;
+  row-gap: 4px;
+  padding-block: 18px;
   border-bottom: 1px solid var(--blume-border);
 }
 .prose .directory-group h2 {
   margin: 0;
-  padding-block: 8px 2px;
+  padding-block: 4px;
   font-size: 16px;
-  line-height: 1.5;
+  line-height: 24px;
   font-weight: 650;
-  letter-spacing: -.025em;
+  letter-spacing: -.015em;
 }
 .category-grid {
   display: grid;
-  column-gap: 24px;
-  margin: 0;
+  column-gap: 32px;
+  /* Hang the hover fill outside the column so icons and arrows meet the section rule's ends. */
+  margin: 0 -10px;
   padding: 0;
   list-style: none;
 }
@@ -235,25 +308,28 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   align-items: center;
   min-height: 42px;
   padding: 8px 10px;
-  border-radius: 5px;
+  border-radius: var(--library-radius-control);
   color: var(--blume-foreground);
   font-size: 14px;
-  font-weight: 530;
-  line-height: 1.35;
+  font-weight: 500;
+  line-height: 20px;
   text-decoration: none;
+  transition: background-color .14s, color .14s;
 }
 .category-entry:hover, .category-entry:focus-visible {
   background: var(--library-tint);
   color: var(--blume-accent);
 }
 .category-entry > svg { color: var(--blume-accent); }
-.category-entry > svg:last-child { opacity: .68; }
+/* A directory of links needs quiet arrows. The pointed-at row brings its own back to full strength. */
+.category-entry > svg:last-child { color: var(--blume-muted-foreground); opacity: .5; transition: opacity .14s, color .14s, translate .14s; }
+.category-entry:is(:hover, :focus-visible) > svg:last-child { color: var(--blume-accent); opacity: 1; translate: 2px 0; }
 @container (min-width: 34rem) {
   .category-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @container (min-width: 43rem) {
-  .directory-group { grid-template-columns: minmax(8rem, 23%) minmax(0, 1fr); column-gap: 22px; }
-  .prose .directory-group h2 { padding-top: 10px; }
+  .directory-group { grid-template-columns: minmax(8rem, 23%) minmax(0, 1fr); column-gap: 32px; }
+  .prose .directory-group h2 { padding-top: 9px; }
 }
 .directory-links {
   display: flex;
@@ -267,12 +343,31 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .directory-links a { width: fit-content; padding-block: 4px; text-underline-offset: .25em; }
 .directory-links a:hover { color: var(--blume-accent); }
 
-[data-blume-search-dialog] { background: var(--blume-background); border-radius: 14px; }
+[data-blume-search-dialog] {
+  background: var(--blume-background);
+  border-radius: var(--library-radius-dialog);
+  box-shadow: var(--library-shadow-dialog);
+}
+[data-blume-search-dialog]::backdrop { background: var(--library-backdrop); }
+/* The field spans the dialog's top row, so that row's rule shows focus instead of a box inside it. */
+[data-blume-search-dialog] [data-blume-search-input] { outline: none; font-size: 15px; }
+[data-blume-search-dialog] > div:first-child:has([data-blume-search-input]:focus-visible) {
+  border-bottom-color: var(--blume-accent);
+  box-shadow: inset 0 -1px var(--blume-accent);
+}
+[data-blume-search-dialog] [role="option"] { border-radius: var(--library-radius-control); }
+[data-blume-search-dialog] [role="option"][aria-selected="true"] { background: var(--library-tint); border-color: transparent; }
+[data-blume-search-dialog] [role="option"][aria-selected="true"] svg { color: var(--blume-accent); }
+[data-blume-search-dialog] mark {
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--blume-accent) 16%, transparent);
+}
 .library-search { display: block; position: relative; }
 .search-dismiss {
   min-height: 44px;
-  padding-inline: 8px;
-  border-radius: 5px;
+  padding-inline: 10px;
+  margin-inline-end: -6px;
+  border-radius: var(--library-radius-control);
   color: var(--blume-muted-foreground);
   font-size: 13px;
   cursor: pointer;
@@ -281,35 +376,45 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 .search-field-label { display: none; }
 [data-blume-search-open], [data-blume-theme-toggle], [data-blume-nav-toggle] { min-width: 44px; min-height: 44px; }
 @media (min-width: 1024px) {
-  [data-blume-header] { display: flex; padding: 0 32px; gap: 26px; }
-  [data-blume-header] > div:last-of-type { flex: 1; gap: 10px; }
+  [data-blume-header] { display: flex; padding: 0 32px; gap: 28px; }
+  [data-blume-header] > div:last-of-type { flex: 1; gap: 12px; }
   [data-blume-header] > div:last-of-type > a:first-of-type { margin-left: 0; }
-  [data-blume-header] .library-search { margin-left: auto; }
-  [data-blume-search-open] {
-    width: 238px;
-    gap: 12px;
-    padding: 0 13px;
+  /* The header links are plain actions, so the brand names the section and its link takes the text color. */
+  [data-blume-header]:has([data-section="cards"]) > div:last-of-type > a[href="/"],
+  [data-blume-header]:has([data-section="categories"]) > div:last-of-type > a[href="/categories"],
+  [data-blume-header]:has([data-section="tasks"]) > div:last-of-type > a[href="/tasks"] { color: var(--blume-foreground); font-weight: 600; }
+  /* The not-found page uses Blume's own search button, which has no wrapper of ours. */
+  [data-blume-header] :is(.library-search, blume-search:not(.library-search *) > [data-blume-search-open]) { margin-left: auto; }
+  [data-blume-search-open], [data-blume-theme-toggle] { min-width: 40px; min-height: 40px; }
+  [data-blume-theme-toggle] { margin-inline-end: -11px; }
+  .library-search [data-blume-search-open] {
+    width: 248px;
+    gap: 10px;
+    padding: 0 12px;
     justify-content: flex-start;
     border: 1px solid var(--blume-border);
-    border-radius: 8px;
+    border-radius: var(--library-radius-control);
     background: var(--library-canvas);
   }
-  :root[data-theme="dark"] [data-blume-search-open] { background: var(--library-surface); }
+  .library-search [data-blume-search-open] svg { width: 16px; height: 16px; }
+  :root[data-theme="dark"] .library-search [data-blume-search-open] { background: var(--library-surface); }
   .search-field-label {
     display: flex;
     position: absolute;
     pointer-events: none;
-    inset: 0 12px 0 42px;
+    inset: 0 9px 0 39px;
     align-items: center;
     justify-content: space-between;
-    font-size: 12px;
+    font-size: 13px;
     color: var(--blume-muted-foreground);
   }
   .search-field-label kbd {
     border: 1px solid var(--blume-border);
-    border-radius: 4px;
+    border-radius: var(--library-radius-mark);
     padding: 0 5px;
-    line-height: 22px;
+    background: var(--blume-background);
+    font-size: 12px;
+    line-height: 20px;
     font-family: inherit;
   }
   .search-field-label .ctrl-shortcut,
@@ -317,18 +422,23 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .library-search:has([data-blume-tooltip*="Ctrl"]) .ctrl-shortcut { display: inline; }
   .library-search [data-blume-search-open]:is(:hover, :focus-visible) {
     background: var(--library-tint);
-    border-color: var(--blume-accent);
+    border-color: var(--library-border-hover);
   }
-  [data-blume-doc-grid] { grid-template-columns: 248px minmax(0, 1fr); }
+  [data-blume-doc-grid] { grid-template-columns: 252px minmax(0, 1fr); }
   [data-blume-nav-drawer] { top: var(--library-header-height); height: calc(100dvh - var(--library-header-height)); }
   #blume-content { padding: 44px clamp(32px, 5vw, 72px) 56px; }
+  [data-blume-footer] { padding-inline: 32px; }
 }
 @media (max-width: 767px) {
+  :root { --library-gutter: 16px; }
+  /* Rows carry 10px of their own, so 6px here lines their text up with the page gutter. */
+  [data-blume-nav-drawer] { padding: 18px 6px 32px; }
   .library-sidebar summary, .library-sidebar a { min-height: 44px; }
   .library-brand { font-size: 18px; gap: 8px; }
-  .library-brand svg { width: 23px; }
+  .library-brand svg { width: 23px; margin-inline-start: 0; }
   #blume-content { padding: 28px 16px 40px; }
-  .prose > h1 + p { font-size: 16px; }
+  .prose > h1 + p { font-size: 16px; margin-bottom: 24px; }
+  .prose .task-context { margin-top: -8px; }
   .directory-index { margin-top: 24px; }
   .category-entry { min-height: 44px; }
 }
@@ -338,4 +448,16 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation-duration: 0s !important; }
+}
+/* An external footer link gets the same drawn arrow as the library names. */
+[data-blume-footer] a[target="_blank"]::after {
+  content: "";
+  display: inline-block;
+  width: .95em;
+  height: .95em;
+  margin-inline-start: 4px;
+  vertical-align: -.1em;
+  background: currentColor;
+  mask: var(--library-icon-external) center / contain no-repeat;
+  forced-color-adjust: none;
 }

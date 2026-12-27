@@ -36,25 +36,38 @@ const { category } = Astro.props;
 </script>
 
 <style is:global>
-  .guide [data-facets] { margin-top: 14px; }
+  .guide [data-toolbar] { gap: 8px; }
+  .guide [data-facets] { margin-top: 12px; }
   .guide .cards { list-style: none; display: grid; padding: 0; gap: 14px; grid-template-columns: repeat(auto-fit,minmax(min(100%, 380px),1fr)); }
   .guide .cards > li { margin: 0; }
+  /* Cards in one row share seven tracks, so names, rules, facts and buttons line up across them. */
   .guide .cards .library-row {
-    display: flex; align-items: stretch; flex-direction: column; gap: 12px; border: 1px solid var(--line);
-    background: var(--panel); border-radius: 12px; padding: clamp(15px, 2.2cqw, 24px);
+    display: grid; grid-template: subgrid / minmax(0,1fr); grid-row: span 7; row-gap: 0;
+    align-items: start; border: 1px solid var(--line); background: var(--panel);
+    border-radius: var(--library-radius-panel); box-shadow: var(--library-shadow-panel);
+    padding: 20px 24px; transition: border-color .14s;
   }
-  .guide .cards .library-row:is(:hover,:focus-within,:has(:target),:has([aria-pressed="true"])) { border-color: var(--accent); }
-  .guide .cards .guide-line { margin: 0; }
-  .guide .cards .library-name { font-size: 18px; line-height: 1.35; letter-spacing: -.025em; }
-  .guide .cards .library-bio { min-height: 3em; }
-  .guide .cards .guide-facts { border-top: 1px solid var(--line); padding-top: 14px; margin-bottom: 2px; }
-  .guide .cards .fact { grid-template-columns: 68px 1fr; }
-  .guide .cards .fact:first-child dt { color: var(--accent); }
-  .guide .cards .guide-actions { margin-top: auto; justify-content: space-between; }
-  .guide .cards .library-downloads { font-size: 12px; color: var(--sub); }
+  .guide .cards .library-row > * { grid-area: auto; }
+  .guide .cards .library-row:is(:hover,:focus-within) { border-color: var(--library-border-hover); }
+  /* A second pixel of accent tells a chosen card from one under the pointer. */
+  .guide .cards .library-row:is(:has(:target),:has([aria-pressed="true"])) { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .guide .cards .guide-line { margin: 0 0 4px; flex-wrap: nowrap; }
+  .guide .cards .library-name { font-size: 18px; line-height: 26px; letter-spacing: -.016em; }
+  .guide .cards .library-bio { margin-top: 4px; }
+  .guide .cards .guide-facts {
+    grid-row: span 2; grid-template-rows: subgrid; row-gap: 10px;
+    border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px;
+  }
+  .guide .cards .fact { grid-template-columns: 60px minmax(0,1fr); gap: 16px; }
+  .guide .cards .library-row > .fine { margin-top: 14px; }
+  .guide .cards .guide-actions { margin-top: 12px; justify-content: space-between; }
+  .guide .cards .library-downloads { color: var(--ink); line-height: 20px; }
   .guide .cards .library-name a { color: var(--ink); text-decoration: none; font-size: inherit; }
   .guide .cards .library-name a:hover { color: var(--accent); }
   .guide .cards .library-name { scroll-margin-top: 48px; }
-  .guide .cards .library-list-divider { grid-column: 1/-1; border: 0; list-style: none; }
-  .guide .more { margin: 20px auto; display: flex; }
+  .guide .cards .library-list-divider { grid-column: 1/-1; border: 0; padding: 12px 0 0; list-style: none; background: none; }
+  .guide .more { margin: 24px auto 0; min-height: 40px; padding-inline: 18px; display: flex; }
+  @container (max-width: 640px) {
+    .guide .cards .library-row { padding: 16px; }
+  }
 </style>

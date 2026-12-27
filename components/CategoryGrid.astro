@@ -14,9 +14,9 @@ const entries = categories.filter((category) => category.group === group);
   {entries.map((category) => (
     <li>
       <a class="category-entry" href={tasks ? `/tasks/${category.taskId}` : `/${category.id}`}>
-        <Icon name={category.icon} size={17} />
+        <Icon name={category.icon} size={18} />
         <span>{tasks ? category.task : category.title}</span>
-        <Icon name="arrow-right" size={15} />
+        <Icon name="arrow-right" size={16} />
       </a>
     </li>
   ))}
