@@ -1,4 +1,4 @@
-# React Libraries
+# React Web Dev Wiki
 
 An English field guide for finding libraries and tools by what you want to build. Built with Blume, Astro MDX, and static Pagefind search.
 

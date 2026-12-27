@@ -5,7 +5,7 @@ const { logo } = Astro.props;
 const path = Astro.url.pathname.replace(/\/$/, "");
 const section = path === "" ? "cards" : path.startsWith("/tasks") ? "tasks" : path === "/choosing-a-library" ? undefined : "categories";
 ---
-<a class="library-brand" href="/" aria-label="React Libraries home" data-section={section}>
+<a class="library-brand" href="/" aria-label="React Web Dev Wiki home" data-section={section}>
   <Fragment set:html={logo?.svg} />
-  <span>React Libraries</span>
+  <span>React Web Dev Wiki</span>
 </a>

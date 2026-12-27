@@ -561,3 +561,40 @@ test('a 320px phone shows the whole name of every sort order', async ({ page }) 
     expect.soft(room, name + ' fits').toBeGreaterThanOrEqual(0)
   }
 })
+
+test('browser tabs, shared links and the header all call the site React Web Dev Wiki', async ({ page }) => {
+  // Act
+  await page.goto('/data-fetching')
+
+  // Assert
+  await expect(page).toHaveTitle('Data fetching - React Web Dev Wiki')
+  await expect(page.locator('meta[property="og:site_name"]')).toHaveAttribute('content', 'React Web Dev Wiki')
+  await expect(page.getByRole('link', { name: 'React Web Dev Wiki home' })).toBeVisible()
+})
+
+test('small screens show the whole site name without touching the search button', async ({ page }) => {
+  // Check a normal page and the not-found page, which draws its own header
+  for (const url of ['/', '/404.html']) {
+    // Arrange
+    await page.goto(url)
+    await page.evaluate(() => document.fonts.ready)
+    const name = page.locator('header').getByText('React Web Dev Wiki', { exact: true })
+    const search = page.locator('header [data-blume-search-open]')
+
+    // Check common phone widths, narrowest first
+    for (const width of [320, 360, 390]) {
+      // Act
+      await page.setViewportSize({ width, height: 812 })
+      await expect(name).toBeVisible()
+      const nameRight = await name.evaluate((node) => {
+        const range = document.createRange()
+        range.selectNodeContents(node)
+        return range.getBoundingClientRect().right
+      })
+      const searchLeft = (await search.boundingBox())!.x
+
+      // Assert
+      expect.soft(searchLeft - nameRight, `Space before search on ${url} at ${width}`).toBeGreaterThanOrEqual(8)
+    }
+  }
+})

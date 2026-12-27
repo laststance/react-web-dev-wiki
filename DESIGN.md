@@ -1,4 +1,4 @@
-# React Libraries design
+# React Web Dev Wiki design
 
 ## Approved direction
 
