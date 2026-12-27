@@ -89,6 +89,51 @@ export class Shortlist {
           dialog.close()
       })
     }
+    // The address names the open table, so a copied link opens the same one.
+    this.modal.addEventListener('close', () => sync({ view: '' }))
+    // Astro swaps the page before it updates the address, which drops the picks carried over from the last page.
+    document.addEventListener(
+      'astro:page-load',
+      () => {
+        if (root.isConnected && this.selected.length) sync({ [key]: this.selected.map((entry) => entry.id).join(',') })
+      },
+      { once: true },
+    )
+  }
+
+  /**
+   * Opens the comparison table for a visitor who arrives through a copied comparison link.
+   *
+   * `setupCards` calls this once, after it renders the first cards and the tray.
+   */
+  openShared() {
+    const isShared = new URLSearchParams(location.search).get('view') === 'compare'
+    if (isShared && this.selected.length > 1) this.compare()
+  }
+
+  /**
+   * Opens the comparison table and records that in the address.
+   *
+   * The tray's Compare button and `openShared` call this.
+   */
+  private compare() {
+    this.modal.replaceChildren(button('Close', () => this.modal.close(), 'control close'), this.matrix())
+    this.modal.showModal()
+    sync({ view: 'compare' })
+  }
+
+  /**
+   * Builds the "Avoid if" text and labels advice that covers the whole category.
+   *
+   * Cards, Quick view, and the comparison table call this. Entries without a reviewed
+   * decision share their category's text, which is not a verdict on that one tool.
+   *
+   * @param entry - The tool the advice appears on.
+   */
+  avoidWhen(entry: Entry) {
+    const node = el('span', '', entry.avoidWhen)
+    if (entry.avoidWhen === this.topic(entry).avoidWhen) node.append(' ', el('span', 'fine', 'Category-wide advice'))
+    return node
   }
 
   topic(entry: Entry): Topic {
@@ -144,13 +189,7 @@ export class Shortlist {
     if (!this.tray) return
     const compare = button(
       'Compare (' + this.selected.length + '/3)',
-      () => {
-        this.modal.replaceChildren(
-          button('Close', () => this.modal.close(), 'control close'),
-          this.matrix(),
-        )
-        this.modal.showModal()
-      },
+      () => this.compare(),
       'control solid',
     )
     compare.disabled = this.selected.length < 2
@@ -220,7 +259,6 @@ export class Shortlist {
       description,
       focus,
       goodFor,
-      avoidWhen,
       pricing,
       license,
       runtime,
@@ -235,7 +273,7 @@ export class Shortlist {
       'dl',
       'guide-facts',
       fact('Best for', goodFor),
-      fact('Avoid if', avoidWhen),
+      fact('Avoid if', this.avoidWhen(entry)),
       fact(topic.criterion, focus),
       ...Object.entries(entry.criteria).map(([k, v]) => fact(k, v)),
       fact('Pricing', pricing),
@@ -295,7 +333,7 @@ export class Shortlist {
     }
     row(topic.criterion, (e) => e.focus)
     row('Best for', (e) => e.goodFor)
-    row('Avoid if', (e) => e.avoidWhen)
+    row('Avoid if', (e) => this.avoidWhen(e))
     for (const key of new Set(entries.flatMap((e) => Object.keys(e.criteria))))
       row(key, (e) => e.criteria[key] ?? 'Unknown')
     row('Pricing', (e) => (e.pricingUrl ? link(e.pricing, e.pricingUrl, true) : e.pricing))

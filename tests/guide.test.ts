@@ -240,6 +240,66 @@ test('cards sit the same distance apart across and down', async ({ page }) => {
   expect(Math.round(below.top - first.bottom)).toBe(14)
 })
 
+test('a copied comparison link opens the same comparison for the person who receives it', async ({ context, page }) => {
+  // Arrange
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Compare TanStack Query', exact: true }).click()
+  await page.getByRole('button', { name: 'Compare SWR', exact: true }).click()
+
+  // Act: the picks travel to the category page before the visitor copies the link.
+  await page.getByRole('main').getByRole('link', { name: 'Data fetching', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Data fetching', exact: true })).toBeVisible()
+  await page.getByRole('button', { name: 'Compare (2/3)' }).click()
+  await page.getByRole('button', { name: 'Copy link' }).click()
+  await expect(page.getByRole('button', { name: 'Copied' })).toBeVisible()
+  const copied = await page.evaluate(() => navigator.clipboard.readText())
+  const teammate = await context.newPage()
+  await teammate.goto(copied)
+
+  // Assert
+  await expect(teammate.getByRole('dialog', { name: 'Compare libraries' })).toBeVisible()
+  await expect(teammate.getByRole('button', { name: 'Details for TanStack Query' })).toBeVisible()
+  await expect(teammate.getByRole('button', { name: 'Details for SWR' })).toBeVisible()
+})
+
+test('closing a shared comparison keeps the picks and does not reopen the table on reload', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching?compare=tanstack-query,swr&view=compare')
+  await expect(page.getByRole('dialog', { name: 'Compare libraries' })).toBeVisible()
+
+  // Act
+  await page.keyboard.press('Escape')
+  await expect(page.getByRole('dialog')).toBeHidden()
+  // The browser sends `close` one frame after the table disappears, and the address changes then.
+  await expect(page).toHaveURL('/data-fetching?compare=tanstack-query%2Cswr')
+  await page.reload()
+
+  // Assert
+  await expect(page.getByRole('button', { name: 'Compare (2/3)' })).toBeEnabled()
+  await expect(page.getByRole('dialog')).toBeHidden()
+})
+
+test('advice written for a whole category does not read as a verdict on one tool', async ({ page }) => {
+  // Arrange
+  const card = (name: string) =>
+    page.locator('.cards .library-row').filter({ has: page.getByRole('button', { name: 'Quick view ' + name, exact: true }) })
+
+  // Act
+  await page.goto('/ui-kits')
+
+  // Assert: Catalyst has no reviewed decision, and shadcn/ui has one.
+  await expect(card('Catalyst').getByText('Category-wide advice')).toBeVisible()
+  await expect(card('shadcn/ui')).toBeVisible()
+  await expect(card('shadcn/ui').getByText('Category-wide advice')).toHaveCount(0)
+
+  // Act
+  await page.getByRole('button', { name: 'Quick view Catalyst', exact: true }).click()
+
+  // Assert
+  await expect(page.getByRole('dialog').getByText('Category-wide advice')).toBeVisible()
+})
+
 test('a tool has the same name link and download count on the home page and its category page', async ({ page }) => {
   // Arrange
   const read = async (path: string) => {
