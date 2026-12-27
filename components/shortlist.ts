@@ -155,6 +155,8 @@ export class Shortlist {
     )
     compare.disabled = this.selected.length < 2
     this.tray.hidden = this.selected.length === 0
+    // Rebuilding the tray drops keyboard focus, so note which control had it.
+    const focused = [...this.tray.querySelectorAll('button')].findIndex((node) => node === document.activeElement)
     const hint = el('p', 'fine', this.nextStep())
     hint.id = 'compare-hint'
     this.tray.replaceChildren(
@@ -162,6 +164,25 @@ export class Shortlist {
       button('Clear', () => this.set([]), 'text-action'),
       compare,
     )
+    if (focused >= 0) this.restoreFocus(focused)
+  }
+
+  /**
+   * Moves focus to a nearby control after a tray button removes itself.
+   *
+   * `refresh` calls this only when a tray button had focus before the rebuild.
+   *
+   * @param index - Position of the button that had focus among the old tray buttons.
+   */
+  private restoreFocus(index: number) {
+    const tokens = [...this.tray!.querySelectorAll<HTMLButtonElement>('.token')]
+    // With an empty tray, stay on screen: use the first Compare button in view.
+    const inView = [...this.root.querySelectorAll<HTMLButtonElement>('[data-pick]')].find((node) => {
+      const { left, top, width, height } = node.getBoundingClientRect()
+      return node.contains(document.elementFromPoint(left + width / 2, top + height / 2))
+    })
+    const next = tokens[Math.min(index, tokens.length - 1)] ?? inView ?? this.root.querySelector('input')
+    next?.focus({ preventScroll: true })
   }
 
   /**
@@ -173,8 +194,8 @@ export class Shortlist {
    */
   private nextStep() {
     if (!this.selected.length) return ''
-    if (this.selected.length === 3) return 'Remove a tool to add another'
     const category = this.topic(this.selected[0]).title
+    if (this.selected.length === 3) return category + ' only · Remove a tool to add another'
     return category + ' only · Add 1 more' + (this.selected.length === 1 ? ' to compare' : ' or compare now')
   }
 

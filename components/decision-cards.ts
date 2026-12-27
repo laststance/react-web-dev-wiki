@@ -179,8 +179,11 @@ export function setupCards(root: HTMLElement) {
         button(
           'Show more tools',
           () => {
+            const firstNew = limit
             limit += 24
             render()
+            // The pressed button is gone, so continue from the first tool it revealed.
+            output.querySelectorAll('.library-row')[firstNew]?.querySelector('a')?.focus()
           },
           'control more',
         ),
@@ -203,6 +206,8 @@ export function setupCards(root: HTMLElement) {
       row.scrollIntoView({ block: 'start', behavior: 'instant' })
     }
     window.addEventListener('hashchange', reveal)
+    // Opening the same search result twice keeps the hash, so Astro only sends popstate.
+    window.addEventListener('popstate', reveal)
     reveal()
   }
 }

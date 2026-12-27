@@ -182,7 +182,7 @@ test('choosing a tool tells visitors why tools from other categories cannot be c
   await guide.getByRole('button', { name: 'Compare Axios', exact: true }).click()
 
   // Assert
-  await expect(guide.getByText('Remove a tool to add another')).toBeVisible()
+  await expect(guide.getByText('Data fetching only · Remove a tool to add another')).toBeVisible()
 })
 
 test('phones show both tools of a two-tool comparison without scrolling', async ({ page }) => {
@@ -268,4 +268,81 @@ test('a tool has the same name link and download count on the home page and its 
   // Assert
   expect(home.count).toContain('28M')
   expect(home).toEqual(category)
+})
+
+test('keyboard focus stays on the page controls when tools leave the comparison', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching?compare=axios,tanstack-query,swr')
+  const guide = page.locator('decision-cards')
+  await guide.getByRole('button', { name: 'Remove TanStack Query' }).focus()
+
+  // Act
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(guide.getByRole('button', { name: 'Remove SWR' })).toBeFocused()
+
+  // Act
+  await guide.getByRole('button', { name: 'Clear', exact: true }).focus()
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(guide.locator('.tray')).toBeHidden()
+  const focused = guide.locator('[data-pick]:focus')
+  await expect(focused).toHaveText('+ Compare')
+  await expect(focused).toBeInViewport()
+})
+
+test('showing more tools with the keyboard moves focus to the first new tool', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const cards = page.locator('.cards .library-row')
+  await expect(cards).toHaveCount(12)
+  await page.getByRole('button', { name: 'Show more tools' }).focus()
+
+  // Act
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(cards).toHaveCount(36)
+  await expect(cards.nth(12).getByRole('link')).toBeFocused()
+})
+
+for (const action of ['Enter', 'click'] as const) {
+  test(`choosing a filtered-out tool in search by ${action} shows its card again`, async ({ page }) => {
+    // Arrange
+    await page.goto('/auth#library-auth-js')
+    const heading = page.locator('#library-auth-js')
+    const filter = page.locator('decision-cards').getByRole('searchbox')
+    await filter.fill('Clerk')
+    await expect(heading).toHaveCount(0)
+    await page.keyboard.press('ControlOrMeta+k')
+    await page.getByRole('combobox', { name: 'Search libraries' }).fill('next-auth')
+    const option = page.locator('[data-blume-search-results]').getByRole('option', { selected: true })
+    await expect(option).toHaveAttribute('href', '/auth#library-auth-js')
+
+    // Act
+    if (action === 'Enter') await page.keyboard.press('Enter')
+    else await option.click()
+
+    // Assert
+    await expect(heading).toBeInViewport()
+    await expect(filter).toHaveValue('')
+  })
+}
+
+test('closing search without a choice keeps the category filter', async ({ page }) => {
+  // Arrange
+  await page.goto('/auth#library-auth-js')
+  const filter = page.locator('decision-cards').getByRole('searchbox')
+  await filter.fill('Clerk')
+  await page.keyboard.press('ControlOrMeta+k')
+  await expect(page.getByRole('combobox', { name: 'Search libraries' })).toBeFocused()
+
+  // Act
+  await page.keyboard.press('Escape')
+
+  // Assert
+  await expect(page.getByRole('combobox', { name: 'Search libraries' })).toBeHidden()
+  await expect(filter).toHaveValue('Clerk')
 })
