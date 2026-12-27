@@ -2,7 +2,7 @@
 
 An English field guide for finding libraries and tools by what you want to build. Built with Blume, Astro MDX, and static Pagefind search.
 
-Browse **6,485 libraries, tools, and resources in 84 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
+Browse **7,781 libraries, tools, and resources in 84 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
 
 ## Decision Cards
 
@@ -44,7 +44,7 @@ Set `aliases` to former names and other names. An exact search for one opens the
 
 ### Refresh weekly downloads
 
-Run `pnpm run downloads:refresh` to fetch a common seven-day UTC window from the official npm downloads API. Run `pnpm content` and commit the updated snapshot and generated lists together. Builds and searches read the committed data locally. npm limits the number of requests, so a full refresh takes 20 to 30 minutes.
+Run `pnpm run downloads:refresh` to fetch a common seven-day UTC window from the official npm downloads API. Run `pnpm content` and commit the updated snapshot and generated lists together. Builds and searches read the committed data locally. npm limits the number of requests, so a full refresh takes about an hour.
 
 Map a catalog ID to its published package in `content/npm-packages.json`. Use the React binding where a project publishes several packages. For example, TanStack Query uses `@tanstack/react-query`. RTK Query ships inside `@reduxjs/toolkit` and uses that package's total. Keep an entry unmapped when there is no applicable package. Hover over a count to see the package name and full number. Equal counts sort by name. Projects without a count appear after the ranked packages, alphabetically. A dash means no count is available.
 
@@ -73,6 +73,12 @@ pnpm test
 To finish sooner, run `pnpm run build` once. Then start separate Playwright processes for different test files, each with its own `PLAYWRIGHT_PORT` and `--output test-results/<group>`. The `check`, `doctor`, and `test:catalog` scripts all regenerate `docs/`, so run them one at a time.
 
 Catalog tests reconcile every original source occurrence and validate publishable entries. Playwright checks category browsing, persistent themes, task and name search, empty-result recovery, keyboard dismissal, and mobile navigation. Videos are recorded in `test-results/`; screenshots are written to `qa/`.
+
+## Check official pages
+
+Services close, and domains change hands. `pnpm run pages:check` opens every official page and its documentation start page, and lists pages with a closing notice, a title that never names the tool, or an address that is gone. It takes about ten minutes. GitHub Actions runs it every Monday and keeps the result in one open issue.
+
+Decide each finding by hand: remove the entry, add a `caveat`, or correct the link. When the page is fine, run `pnpm run pages:check --accept`. That saves a fingerprint of the text in `coverage/reviewed-pages.json`, and later runs report only new text.
 
 ## Source migration
 

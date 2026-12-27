@@ -27,7 +27,7 @@ function utcDate(date: string): number {
 /**
  * Spaces npm requests during refresh and retries after a 429 or server error.
  *
- * The catalog needs about 900 single requests, so npm limits a full refresh several times.
+ * The catalog needs about 2,000 single requests, so npm limits a full refresh several times.
  *
  * @param path - The part of the URL after the downloads API address.
  * @returns The last response, which can still be an error after every attempt.

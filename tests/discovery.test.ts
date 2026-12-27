@@ -182,6 +182,19 @@ test("a category alias finds the category that covers it", async ({ page }) => {
   await expect(page.getByRole("listbox").locator('a[href="/sync"]')).toBeVisible();
 });
 
+test("a two-word search for a job shows the category before tools that share a word", async ({ page }) => {
+  // Arrange
+  await page.goto("/");
+  await page.keyboard.press("ControlOrMeta+k");
+
+  // Act
+  await page.getByRole("combobox", { name: "Search libraries" }).fill("send email");
+
+  // Assert
+  const selected = page.locator("[data-blume-search-results]").getByRole("option", { selected: true });
+  await expect(selected).toHaveAttribute("href", "/email");
+});
+
 test("collapsed categories can be browsed and searching a library name opens its category row", async ({ page }) => {
   // Arrange
   await page.goto("/");

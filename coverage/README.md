@@ -17,7 +17,7 @@ A tool stays out when one of these is true. The table records which one.
 
 Widely used projects that went quiet stay in, with a note in Quick view.
 
-## Sources of the December 27, 2026 review
+## Sources of the December 2026 review
 
 | Source | What was taken |
 | --- | --- |
@@ -31,21 +31,24 @@ Widely used projects that went quiet stay in, with a note in Quick view.
 | Category review | All 84 categories, one by one, looking for tools that the other sources missed |
 | Curated lists | [awesome-react](https://github.com/enaqx/awesome-react), [awesome-react-components](https://github.com/brillout/awesome-react-components), [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs), [awesome-react-native](https://github.com/jondot/awesome-react-native), and [awesome-bun](https://github.com/oven-sh/awesome-bun), used last, as a test |
 
+A second review on December 28 used sources that the first one had not opened: newsletters and launch weeks from July to December 2026, MCP and agent skill directories, marketplaces of hosting and data services, the shadcn/ui registry index, about 30 more curated lists, and the dependencies of 287 open-source apps. It found about 520 more tools. It also showed that the first review had left out about 1,100 tools in one step, all with the same reason. Each of them was read again. About 790 are listed now, and the others have their own reason.
+
 npm packages and GitHub search results are not listed one by one in `candidates.tsv`, because most are dependencies of other packages or unrelated apps.
 
 ## How complete it is
 
-No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) Counted once each, they name 563 living projects with at least 1,000 stars that fit the rules above. The directory already had 517 of them, or 92%. The other 46 are listed now.
+No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) Counted once each, they name 573 living projects with at least 1,000 stars that fit the rules above. The directory already had 517 of them, or 90%. The other 56 are listed now. The second review came later and has no such measure.
 
 New tools appear every week, most of all among coding agents, agent skills, and React Native modules. Expect those categories to fall behind first.
 
 ## How each new entry was checked
 
 - The official page was opened. Pages that blocked the check were opened once in a browser or replaced with the project's repository. An entry whose page still could not be read has `sourceStatus: "unconfirmed"`.
-- The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com` and `gqty.dev`. Both entries point to the repository instead.
+- The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com`, `gqty.dev`, and `danfo.jsdata.org`. These entries point to the repository instead.
 - The npm package's repository was compared with the official page. Packages from third parties do not supply a product's download count.
 - The repository's archive flag and last commit were read.
-- Descriptions come from the npm manifest, the repository, or the official page.
+- Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,250 that shared few words with them, or that named a company the texts did not mention, were read against the official page, and about 60 were corrected. The rest were not read one by one, so small mistakes may remain.
+- The official pages and documentation start pages were searched for closing notices. Services that close are left out, or carry a note when the open-source project continues. `pnpm run pages:check` repeats this search.
 
 ## Repeat the review
 

@@ -94,10 +94,11 @@ AI Chatbot	Vercel AI Chatbot	same
 AI Search	Cloudflare AI Search	part of
 akveo/react-native-ui-kitten	UI Kitten	same
 animir/node-rate-limiter-flexible	rate-limiter-flexible	same
-Anthropic (JS/TS) SDK	Anthropic TypeScript SDK	part of
+Anthropic (JS/TS) SDK	Anthropic TypeScript SDK	same
 anthropics/skills	Anthropic Skills	same
 Apache ECharts	ECharts	same
 apache/casbin-node-casbin	Casbin	same
+apache/couchdb-nano	Apache CouchDB	same
 archiverjs/node-archiver	Archiver	same
 ArkRegex	ArkType	part of
 Astryx	Astryx Design System	same
@@ -111,6 +112,7 @@ Background Removal	IMG.LY Background Removal	same
 BacktopJS	BackstopJS	same
 blocks	blocks.so	same
 bluesky-social/social-app	Bluesky Social App	same
+Boardgame	Boardgame.io	same
 bolt-js	Bolt for JavaScript	same
 Botpress	Botpress Webchat	same
 Browser Run	Cloudflare Browser Run	same
@@ -132,7 +134,7 @@ Cloudflare Sandbox SDK	Cloudflare Sandboxes	same
 Cloudflare Traces	Cloudflare Observability	part of
 Cloudflare Workers for Platforms	Cloudflare for Platforms	part of
 Codex	Codex CLI	same
-Create.xyz	Anything	part of
+couchbase/couchnode	Couchbase	same
 Crust	Crust (CLI framework)	same
 CrUX (Chrome UX Report)	Chrome UX Report	part of
 CrUX Vis	Chrome UX Report	part of
@@ -143,6 +145,8 @@ D3.js	D3	same
 Dan Abramov	Overreacted	part of
 data-driven-forms/react-forms	Data Driven Forms	same
 Daytona SDK	Daytona	part of
+dbdiagram	dbdiagram.io	same
+dekit (mprocs)	dekit	same
 Deno Fresh	Fresh	part of
 Deno Test Runner	Deno	part of
 Design Tokens Format (DTCG)	Design Tokens Format Module	part of
@@ -166,6 +170,7 @@ Enriched Markdown	React Native Enriched Markdown	part of
 ESLint Shell	ESLint	part of
 eslint-plugin-mobx	MobX React Plugin	part of
 ether.js	ethers.js	same
+Ethereum Remix Project	Remix IDE	same
 Expo Cloud Simulators	Expo Application Services	part of
 Expo Exact	Exact	part of
 Expo Explore	Expo Application Services	part of
@@ -209,14 +214,17 @@ Greensock	GSAP	same
 Grok Build (formerly Cursor)	Cursor	same
 gt-react-native	General Translation	part of
 Hasura GraphQL Engine	Hasura	part of
+Havok Physics	Babylon.js	part of
 HeroUI (previously NextUI)	HeroUI	same
 Highcharts React	Highcharts	part of
+HubSpot UI Extensions	HubSpot API Client	part of
 Hyperdrive	Cloudflare Hyperdrive	same
 iamacup/react-native-markdown-display	@ronradtke/react-native-markdown-display	same
 InstantSearch.js	React InstantSearch	part of
 Instructor	Instructor JS	same
 Jitsi Meet	Jitsi React SDK	same
 jprichardson/node-fs-extra	fs-extra	same
+JS Algorithms & Data Structures	JavaScript Algorithms and Data Structures	same
 KendoReact	Kendo UI for React	part of
 Kent C. Dodds	Epic React	part of
 Kilo	Kilo Code	same
@@ -231,6 +239,7 @@ LiteGraph	LiteGraph.js	same
 LiteRT-LM JavaScript API	LiteRT-LM	part of
 LiteRT-LM.js	LiteRT-LM	same
 livekit-client	LiveKit	part of
+Looker Studio	Data Studio	same
 loopbackio/loopback-next	LoopBack	same
 Lottie	Lottie React	same
 lucide-icons/lucide	Lucide React	same
@@ -241,14 +250,15 @@ margelo/nitro	Nitro Modules	same
 margelo/react-native-blur	@react-native-community/blur	same
 Markstream	markstream-react	part of
 markstream-vue	markstream-react	part of
+mashpie/i18n-node	i18n for Node.js	same
 Master.dev (ex-Frontend Masters)	Master.dev	same
 Material UI	MUI	same
 Matt Pocock	Total TypeScript	part of
 Matt Pocock's skills	Matt Pocock Skills	part of
-mattermost/mattermost-mobile	Mattermost	same
 MCP-SDK	MCP TypeScript SDK	same
 MDN	MDN Web Docs	part of
 MedusaJs	Medusa	same
+MetaMask Mobile	MetaMask Extension	part of
 microsoft/fluentui	Fluent UI React	same
 Million.js	Million	same
 mixpanel-react-native	Mixpanel	part of
@@ -271,7 +281,9 @@ NextAuth.js	Auth.js	same
 Nitro Fetch	React Native Nitro Fetch	part of
 Nitro SQLite	React Native Nitro SQLite	part of
 nitrogen	Nitro Modules	part of
+node-oracledb	Oracle Database	part of
 node-rate-limiter-flexible	rate-limiter-flexible	same
+node-redis	Redis	same
 nodeenv	nodenv	same
 nodejs/node	Node.js	same
 Nova	Nova (Panic)	same
@@ -291,12 +303,14 @@ OpenRouter	OpenRouter SDK	same
 OpenTelemetry	OpenTelemetry JS	same
 Orange0RM	Orange ORM	part of
 OTP Input for React	Input OTP	same
+overreacted.io	Overreacted	same
 p5.js	p5	same
 Pacer	TanStack Pacer	part of
 Panda	Panda CSS	same
 Perpective	Perspective	same
 pg_pinecone	Pinecone	part of
 Pipecat	Pipecat Client SDKs	same
+pkg-size	pkg-size.dev	same
 Plausible Analytics	Plausible	same
 Portkey	Portkey Gateway	part of
 posthog-react-native	PostHog	part of
@@ -352,6 +366,7 @@ shadcn AI Elements	@shadcn/react	same
 shadcn-ui/ui	shadcn/ui	same
 Sheperd	Shepherd	same
 Shepherd (React Shepherd)	Shepherd	same
+Sign in with ChatGPT DevKit	Sign in with ChatGPT	part of
 Signals	Preact Signals	part of
 Simon-He95/markstream-vue	markstream-react	same
 simplelocalize/simplelocalize-cli	SimpleLocalize	same
@@ -360,6 +375,7 @@ sindresorhus/trash	trash-cli	same
 Sinon.JS	Sinon	same
 Skeleton	Skeleton UI	same
 skills CLI	Vercel Skills CLI	same
+Snowflake Node.js Driver	Snowflake	part of
 SonarJS	eslint-plugin-sonarjs	same
 Sortable	SortableJS	same
 SortableJS/Sortable	SortableJS	same
@@ -383,6 +399,7 @@ Temporal TypeScript SDK	Temporal	same
 testcontainers-node	Testcontainers	same
 testcontainers/testcontainers-node	Testcontainers	same
 Testing Library	React Testing Library	same
+THEOplayer React Native	Dolby OptiView (THEOplayer)	part of
 TLDR	TLDR Dev	same
 tolgee/tolgee-js	Tolgee	same
 tremorlabs/tremor-raw	Tremor	same
@@ -397,6 +414,8 @@ Unistyles	react-native-unistyles	same
 Untitled UI	Untitled UI React	same
 untitleduico/react	Untitled UI React	same
 use-hotkeys	react-hotkeys-hook	same
+useHooks by ui.dev	usehooks	same
+Utimate Express	Ultimate Express	same
 VectorChord	pgvector	part of
 Vectorize	Cloudflare Vectorize	same
 Vercel AI SDK	AI SDK	same
@@ -405,11 +424,12 @@ Vercel Services	Vercel	part of
 Vercel UI SDK	UI SDK	same
 Vercel Workflow	Workflow SDK	same
 Vercel Workflows	Workflow SDK	part of
-vercel/pkg	@yao-pkg/pkg	same
+Very Good Security	VGS	same
 Victory Native XL	Victory Native	same
 vis-timelime	vis-timeline	same
 Vision Camera	react-native-vision-camera	part of
 Vue Flow	React Flow	part of
+Vue Storefront	Alokai	same
 wavetermdev/waveterm	Wave Terminal	same
 Web Features Explorer	Web Platform Status	part of
 web-platform-tests dashboard	Web Platform Status	part of

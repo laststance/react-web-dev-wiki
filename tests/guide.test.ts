@@ -137,7 +137,7 @@ test('the catalog matches packages and recovers from incompatible filters', asyn
   const search = guide.getByRole('searchbox')
 
   // Act
-  await search.fill('@lexical/react')
+  await search.fill('@xyflow/react')
   await expect(guide.getByRole('status')).toHaveText('1 result')
   await guide.getByLabel('All pricing').selectOption('Free + paid')
   await guide.getByRole('button', { name: 'Clear filters' }).click()

@@ -20,6 +20,10 @@
     "version": "0.1.21",
     "license": "MIT"
   },
+  "9router": {
+    "version": "0.6.5",
+    "license": "MIT"
+  },
   "@100mslive/react-sdk": {
     "version": "0.13.4",
     "license": "MIT",
@@ -65,6 +69,11 @@
     "license": "Apache-2.0",
     "react": "^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@absmartly/react-sdk": {
+    "version": "1.4.2",
+    "license": "Apache-2.0",
+    "react": ">=16.8.0"
+  },
   "@account-kit/react": {
     "version": "4.88.5",
     "license": "MIT",
@@ -107,6 +116,18 @@
     "version": "1.0.8",
     "license": "MIT"
   },
+  "@agent-relay/sdk": {
+    "version": "18.25.0",
+    "license": "Unknown"
+  },
+  "@agentclientprotocol/claude-agent-acp": {
+    "version": "0.120.1",
+    "license": "Apache-2.0"
+  },
+  "@agentclientprotocol/codex-acp": {
+    "version": "2.18.0",
+    "license": "Apache-2.0"
+  },
   "@agentclientprotocol/sdk": {
     "version": "2.16.1",
     "license": "Apache-2.0"
@@ -119,6 +140,10 @@
     "version": "16.3.0",
     "license": "MIT",
     "react": "^18.2.0 || ^19.0.0"
+  },
+  "@ai-coustics/aic-sdk": {
+    "version": "0.27.0",
+    "license": "Apache-2.0"
   },
   "@ai-hero/sandcastle": {
     "version": "0.20.0",
@@ -135,6 +160,10 @@
   },
   "@ai-sdk/gateway": {
     "version": "4.0.181",
+    "license": "Apache-2.0"
+  },
+  "@aiden0z/pptx-renderer": {
+    "version": "1.4.0",
     "license": "Apache-2.0"
   },
   "@aikidosec/firewall": {
@@ -158,6 +187,10 @@
     "version": "1.38.0",
     "license": "MIT"
   },
+  "@aituber-onair/core": {
+    "version": "0.26.47",
+    "license": "MIT"
+  },
   "@algolia/autocomplete-js": {
     "version": "1.19.15",
     "license": "MIT"
@@ -177,6 +210,11 @@
   "@amcharts/amcharts5": {
     "version": "5.26.0",
     "license": "SEE LICENSE IN LICENSE"
+  },
+  "@amp-labs/react": {
+    "version": "v2.18.2",
+    "license": "MIT",
+    "react": ">=18.0.0 <20.0.0"
   },
   "@amplitude/analytics-browser": {
     "version": "2.55.3",
@@ -203,6 +241,11 @@
     "version": "0.5.2",
     "license": "MIT",
     "react": "*"
+  },
+  "@animxyz/react": {
+    "version": "0.6.9",
+    "license": "MIT",
+    "react": ">= 17"
   },
   "@annotorious/react": {
     "version": "3.10.1",
@@ -278,6 +321,10 @@
     "version": "4.0.9",
     "license": "MIT"
   },
+  "@antv/f2": {
+    "version": "5.14.0",
+    "license": "MIT"
+  },
   "@antv/g2": {
     "version": "5.4.9",
     "license": "MIT"
@@ -285,6 +332,15 @@
   "@antv/g6": {
     "version": "5.1.1",
     "license": "MIT"
+  },
+  "@antv/gpt-vis": {
+    "version": "1.6.1",
+    "license": "MIT"
+  },
+  "@antv/graphin": {
+    "version": "3.0.5",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.1.0"
   },
   "@antv/infographic": {
     "version": "0.2.20",
@@ -307,6 +363,15 @@
     "version": "3.1.8",
     "license": "MIT"
   },
+  "@antv/xflow": {
+    "version": "2.2.4",
+    "license": "Unknown",
+    "react": ">=16.8.6 || >=17.0.0 || >=18.0.0"
+  },
+  "@anvilco/anvil": {
+    "version": "4.7.0",
+    "license": "MIT"
+  },
   "@aoagents/ao": {
     "version": "0.10.3",
     "license": "MIT"
@@ -319,6 +384,10 @@
   "@apideck/portman": {
     "version": "1.35.3",
     "license": "Apache-2.0"
+  },
+  "@apideck/unify": {
+    "version": "0.75.2",
+    "license": "Unknown"
   },
   "@apidevtools/json-schema-ref-parser": {
     "version": "16.1.9",
@@ -366,6 +435,15 @@
     "version": "3.9.5",
     "license": "MIT"
   },
+  "@aptabase/web": {
+    "version": "0.5.0",
+    "license": "MIT"
+  },
+  "@aptos-labs/wallet-adapter-react": {
+    "version": "10.0.1",
+    "license": "Apache-2.0",
+    "react": "^18.0.0 || ^19.0.0"
+  },
   "@ar-js-org/ar.js": {
     "version": "3.4.8",
     "license": "MIT"
@@ -401,6 +479,10 @@
   },
   "@arethetypeswrong/cli": {
     "version": "0.18.6",
+    "license": "MIT"
+  },
+  "@argo-video/cli": {
+    "version": "0.42.1",
     "license": "MIT"
   },
   "@argos-ci/playwright": {
@@ -511,6 +593,19 @@
     "license": "MIT",
     "react": "^18.0.0 || ~19.0.1 ||  ~19.1.2 || ^19.2.1"
   },
+  "@authgear/web": {
+    "version": "7.3.0",
+    "license": "Apache-2.0"
+  },
+  "@authorizerdev/authorizer-react": {
+    "version": "2.2.2",
+    "license": "MIT",
+    "react": ">=16"
+  },
+  "@authress/login": {
+    "version": "2.7.518",
+    "license": "Apache-2.0"
+  },
   "@authsignal/browser": {
     "version": "1.23.0",
     "license": "MIT"
@@ -536,10 +631,6 @@
     "version": "6.15.8",
     "license": "Apache-2.0",
     "react": "^16.14.0 || ^17.0 || ^18.0 || ^19"
-  },
-  "@aws-blocks/create-blocks-app": {
-    "version": "0.4.0",
-    "license": "Apache-2.0"
   },
   "@aws-lambda-powertools/logger": {
     "version": "2.38.0",
@@ -574,6 +665,10 @@
     "license": "Apache-2.0"
   },
   "@aws-sdk/client-lambda": {
+    "version": "3.1197.0",
+    "license": "Apache-2.0"
+  },
+  "@aws-sdk/client-lex-runtime-v2": {
     "version": "3.1197.0",
     "license": "Apache-2.0"
   },
@@ -646,6 +741,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "@azure-rest/ai-document-intelligence": {
+    "version": "1.1.0",
+    "license": "MIT"
+  },
   "@azure/ai-projects": {
     "version": "2.12.0",
     "license": "MIT"
@@ -716,6 +815,10 @@
     "version": "0.2.23",
     "license": "MIT"
   },
+  "@b9g/termdom": {
+    "version": "0.2.9",
+    "license": "MIT"
+  },
   "@babel/core": {
     "version": "8.1.9",
     "license": "MIT"
@@ -759,15 +862,41 @@
     "version": "2.0.3",
     "license": "MIT"
   },
+  "@barba/core": {
+    "version": "2.10.3",
+    "license": "MIT"
+  },
   "@baronha/react-native-multiple-image-picker": {
     "version": "2.2.5",
     "license": "MIT",
     "react": "*"
   },
+  "@base-org/account": {
+    "version": "2.6.0",
+    "license": "Apache-2.0"
+  },
   "@base-ui/react": {
     "version": "1.10.0",
     "license": "MIT",
     "react": "^17 || ^18 || ^19"
+  },
+  "@basementstudio/shader-lab": {
+    "version": "3.1.0",
+    "license": "Unknown",
+    "react": "^19.0.0"
+  },
+  "@basis-theory/react-elements": {
+    "version": "3.9.1",
+    "license": "Apache-2.0",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "@batijs/cli": {
+    "version": "0.0.702",
+    "license": "MIT"
+  },
+  "@baz-scm/cli": {
+    "version": "0.4.5",
+    "license": "AGPL-3.0-or-later"
   },
   "@bazel/bazelisk": {
     "version": "v1.28.1",
@@ -802,10 +931,18 @@
     "version": "6.0.0-alpha.1",
     "license": "MIT"
   },
+  "@biconomy/abstractjs": {
+    "version": "2.0.3",
+    "license": "MIT"
+  },
   "@billboard.js/react": {
     "version": "1.1.1",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "@billingsdk/cli": {
+    "version": "1.4.2",
+    "license": "Unknown"
   },
   "@biomejs/biome": {
     "version": "2.6.12",
@@ -836,6 +973,11 @@
     "license": "MPL-2.0",
     "react": "^18.0 || ^19.0 || >= 19.0.0-rc"
   },
+  "@blockscout/app-sdk": {
+    "version": "1.0.1",
+    "license": "SEE LICENSE IN ./LICENSE",
+    "react": "^19.0.0"
+  },
   "@blocksuite/affine": {
     "version": "0.22.4",
     "license": "MIT"
@@ -845,10 +987,19 @@
     "license": "Apache-2.0",
     "react": "^16.14 || ^17.0 || ^18.0 || ^19.0"
   },
+  "@blossom-carousel/react": {
+    "version": "1.9.1",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
   "@blueprintjs/core": {
     "version": "6.25.1",
     "license": "Apache-2.0",
     "react": "18 || 19"
+  },
+  "@bomb.sh/tab": {
+    "version": "0.0.24",
+    "license": "MIT"
   },
   "@borndotcom/react-native-godot": {
     "version": "1.0.1",
@@ -864,6 +1015,15 @@
     "version": "0.226.3",
     "license": "Apache-2.0"
   },
+  "@boxicons/react": {
+    "version": "3.0.0",
+    "license": "MIT",
+    "react": ">=16.8.0"
+  },
+  "@boxlite-ai/boxlite": {
+    "version": "0.18.0",
+    "license": "Apache-2.0"
+  },
   "@boxyhq/saml-jackson": {
     "version": "26.2.0",
     "license": "Apache 2.0"
@@ -877,6 +1037,10 @@
     "license": "MIT",
     "react": ">=18.0.0"
   },
+  "@bradygaster/squad-cli": {
+    "version": "2.0.0",
+    "license": "MIT"
+  },
   "@brave/brave-search-mcp-server": {
     "version": "2.2.0",
     "license": "MIT"
@@ -888,6 +1052,11 @@
   "@braze/web-sdk": {
     "version": "7.2.0",
     "license": "SEE LICENSE IN https://github.com/braze-inc/braze-web-sdk/blob/master/LICENSE"
+  },
+  "@brightcove/react-player-loader": {
+    "version": "1.5.1",
+    "license": "Apache-2.0",
+    "react": ">=15.0.0"
   },
   "@browser-ai/core": {
     "version": "3.0.4",
@@ -930,6 +1099,11 @@
     "version": "1.28.1",
     "license": "Apache-2.0"
   },
+  "@bucketeer/react-client-sdk": {
+    "version": "0.1.2",
+    "license": "MIT",
+    "react": ">=18.2.0 < 20.0.0"
+  },
   "@budibase/cli": {
     "version": "v4.6.0",
     "license": "GPL-3.0"
@@ -944,6 +1118,10 @@
   },
   "@bufbuild/protovalidate": {
     "version": "1.3.2",
+    "license": "Apache-2.0"
+  },
+  "@bugfender/sdk": {
+    "version": "4.1.0",
     "license": "Apache-2.0"
   },
   "@bugsnag/plugin-react": {
@@ -970,6 +1148,14 @@
   "@bytebase/dbhub": {
     "version": "2.8.0",
     "license": "MIT"
+  },
+  "@bytecodealliance/componentize-js": {
+    "version": "0.25.1",
+    "license": "Unknown"
+  },
+  "@bytecodealliance/jco": {
+    "version": "1.44.0",
+    "license": "(Apache-2.0 WITH LLVM-exception)"
   },
   "@bytemd/react": {
     "version": "1.22.0",
@@ -1003,6 +1189,11 @@
   "@callstack/react-native-brownfield": {
     "version": "6.2.0",
     "license": "MIT"
+  },
+  "@callstack/react-native-sandbox": {
+    "version": "0.7.0",
+    "license": "MIT",
+    "react": ">=19.0.0"
   },
   "@callstack/react-native-visionos": {
     "version": "0.79.6",
@@ -1064,6 +1255,11 @@
     "license": "Apache-2.0",
     "react": ">=17.0.0 <20.0.0"
   },
+  "@carbon/charts-react": {
+    "version": "1.27.28",
+    "license": "Apache-2.0",
+    "react": "^16.8.6 || ^17.0.1 || ^18.2.0 || ^19.0.0"
+  },
   "@carbon/icons-react": {
     "version": "11.94.0",
     "license": "Apache-2.0",
@@ -1077,6 +1273,10 @@
   "@cartesia/cartesia-js": {
     "version": "6.3.1",
     "license": "Apache-2.0"
+  },
+  "@cashfreepayments/cashfree-js": {
+    "version": "1.0.7",
+    "license": "MIT"
   },
   "@casl/react": {
     "version": "7.1.1",
@@ -1109,6 +1309,10 @@
     "version": "4.2.0",
     "license": "MIT"
   },
+  "@chainlink/contracts": {
+    "version": "2.0.0",
+    "license": "BUSL-1.1"
+  },
   "@chakra-ui/react": {
     "version": "3.38.0",
     "license": "MIT",
@@ -1117,6 +1321,10 @@
   "@chakra-ui/react-mcp": {
     "version": "2.1.1",
     "license": "MIT"
+  },
+  "@chamaeleonidae/chmln": {
+    "version": "1.0.1",
+    "license": "Apache-2.0"
   },
   "@changesets/cli": {
     "version": "3.2.0",
@@ -1151,6 +1359,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "@chenglou/freerange": {
+    "version": "0.0.5",
+    "license": "MIT"
+  },
   "@chenglou/pretext": {
     "version": "1.0.0",
     "license": "MIT"
@@ -1158,6 +1370,10 @@
   "@chonkiejs/core": {
     "version": "0.0.12",
     "license": "MIT"
+  },
+  "@circle-fin/w3s-pw-web-sdk": {
+    "version": "1.1.12",
+    "license": "Apache-2.0"
   },
   "@ckeditor/ckeditor5-react": {
     "version": "12.0.0",
@@ -1181,6 +1397,10 @@
     "version": "1.26.0",
     "license": "Apache-2.0"
   },
+  "@cloudamqp/amqp-client": {
+    "version": "4.1.2",
+    "license": "Apache-2.0"
+  },
   "@cloudcannon/reader": {
     "version": "1.1.6",
     "license": "ISC"
@@ -1188,6 +1408,10 @@
   "@cloudcli-ai/cloudcli": {
     "version": "1.37.15",
     "license": "AGPL-3.0-or-later"
+  },
+  "@cloudflare/ci": {
+    "version": "0.2.0",
+    "license": "Apache-2.0"
   },
   "@cloudflare/computer": {
     "version": "0.11.6",
@@ -1201,10 +1425,23 @@
     "version": "0.7.1",
     "license": "Apache-2.0"
   },
+  "@cloudflare/forge": {
+    "version": "0.5.1",
+    "license": "Apache-2.0"
+  },
   "@cloudflare/kumo": {
     "version": "2.22.0",
     "license": "MIT",
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "@cloudflare/nimbus-docs": {
+    "version": "0.21.1",
+    "license": "MIT",
+    "react": ">=19.0.0"
+  },
+  "@cloudflare/oxlint-config": {
+    "version": "0.4.0",
+    "license": "Apache-2.0"
   },
   "@cloudflare/puppeteer": {
     "version": "3.0.0",
@@ -1223,6 +1460,10 @@
     "version": "1.9.3",
     "license": "BSD-3-Clause",
     "react": ">=16"
+  },
+  "@cloudflare/telescope": {
+    "version": "1.2.1",
+    "license": "Apache-2.0"
   },
   "@cloudflare/vite-plugin": {
     "version": "2.2.3",
@@ -1255,6 +1496,10 @@
     "version": "2.0.1",
     "license": "MIT"
   },
+  "@codegenie/serverless-express": {
+    "version": "5.0.0",
+    "license": "Apache-2.0"
+  },
   "@codeherence/react-native-header": {
     "version": "1.0.1",
     "license": "MIT",
@@ -1276,6 +1521,10 @@
   "@cognee/cognee-ts": {
     "version": "0.2.0",
     "license": "MIT OR Apache-2.0"
+  },
+  "@coinbase/agentkit": {
+    "version": "0.10.4",
+    "license": "Apache-2.0"
   },
   "@coinbase/cdp-react": {
     "version": "0.0.137",
@@ -1309,6 +1558,11 @@
     "version": "5.8.0",
     "license": "https://www.cometchat.com/legal-terms-of-service",
     "react": "*"
+  },
+  "@commercelayer/react-components": {
+    "version": "5.1.0",
+    "license": "MIT",
+    "react": ">=19.0.0"
   },
   "@commercetools/platform-sdk": {
     "version": "9.11.0",
@@ -1367,6 +1621,11 @@
     "version": "5.2.0",
     "license": "MIT"
   },
+  "@contentful/f36-components": {
+    "version": "6.37.2",
+    "license": "MIT",
+    "react": "^18.3.0 || >=19.1.0"
+  },
   "@contentful/mcp-server": {
     "version": "1.24.16",
     "license": "MIT"
@@ -1374,6 +1633,15 @@
   "@contentstack/delivery-sdk": {
     "version": "5.6.2",
     "license": "MIT"
+  },
+  "@contextcompany/otel": {
+    "version": "1.1.1",
+    "license": "MIT"
+  },
+  "@convai/web-sdk": {
+    "version": "2.1.0",
+    "license": "Apache-2.0",
+    "react": "^18.0.0 || ^19.0.0"
   },
   "@convex-dev/agent": {
     "version": "0.7.14",
@@ -1394,19 +1662,23 @@
     "version": "1.62.0",
     "license": "MIT"
   },
+  "@copilotkit/channels": {
+    "version": "0.13.1",
+    "license": "MIT",
+    "react": ">=18"
+  },
   "@copilotkit/react-core": {
     "version": "1.93.2",
     "license": "MIT",
     "react": "^18 || ^19 || ^19.0.0-rc"
   },
+  "@coral-xyz/anchor": {
+    "version": "0.32.1",
+    "license": "(MIT OR Apache-2.0)"
+  },
   "@coralogix/browser": {
     "version": "5.2.3",
     "license": "Apache-2.0"
-  },
-  "@corbado/react": {
-    "version": "3.8.1",
-    "license": "ISC",
-    "react": ">=18.0.0"
   },
   "@coreui/react": {
     "version": "5.14.0",
@@ -1420,6 +1692,10 @@
   "@cosmicjs/sdk": {
     "version": "2.5.0",
     "license": "MIT"
+  },
+  "@cosmjs/stargate": {
+    "version": "0.39.0",
+    "license": "Apache-2.0"
   },
   "@cosmograph/react": {
     "version": "2.6.1",
@@ -1438,13 +1714,25 @@
     "version": "3.62.0",
     "license": "Apache-2.0"
   },
+  "@craco/craco": {
+    "version": "7.1.0",
+    "license": "Apache-2.0"
+  },
   "@craftjs/core": {
     "version": "0.2.12",
     "license": "MIT",
     "react": "^16.8.0 || ^17 || ^18 || ^19"
   },
+  "@craftzdog/react-native-buffer": {
+    "version": "6.1.3",
+    "license": "MIT"
+  },
   "@create-figma-plugin/ui": {
     "version": "4.0.3",
+    "license": "MIT"
+  },
+  "@creative-tim/ui": {
+    "version": "0.6.1",
     "license": "MIT"
   },
   "@crossmint/client-sdk-react-ui": {
@@ -1467,6 +1755,11 @@
   "@crystallize/js-api-client": {
     "version": "7.6.0",
     "license": "MIT"
+  },
+  "@cside.dev/next": {
+    "version": "1.3.0",
+    "license": "MIT",
+    "react": ">=16.2.6"
   },
   "@css-hooks/react": {
     "version": "4.0.0",
@@ -1508,6 +1801,10 @@
     "license": "Apache License 2.0",
     "react": ">=17.0.0"
   },
+  "@d-id/client-sdk": {
+    "version": "3.0.10",
+    "license": "MIT"
+  },
   "@d11/react-native-fast-image": {
     "version": "8.13.0",
     "license": "(MIT AND Apache-2.0)",
@@ -1548,6 +1845,15 @@
     "version": "4.2.3",
     "license": "Apache-2.0",
     "react": "^17.0.2 || ^18.0.0 || ^19.0.0"
+  },
+  "@databricks/lakebase": {
+    "version": "0.7.2",
+    "license": "Apache-2.0"
+  },
+  "@databuddy/sdk": {
+    "version": "3.12.28",
+    "license": "MIT",
+    "react": ">=18"
   },
   "@datadog/browser-rum": {
     "version": "7.22.0",
@@ -1610,6 +1916,10 @@
     "version": "0.3.0-rc.5",
     "license": "MIT"
   },
+  "@dekit/cli": {
+    "version": "0.12.1",
+    "license": "MIT"
+  },
   "@descope/react-sdk": {
     "version": "3.7.7",
     "license": "MIT",
@@ -1635,6 +1945,10 @@
   },
   "@dicebear/core": {
     "version": "11.2.1",
+    "license": "MIT"
+  },
+  "@didit-protocol/sdk-web": {
+    "version": "0.8.0",
     "license": "MIT"
   },
   "@didomi/react": {
@@ -1698,6 +2012,15 @@
     "version": "1.0.77",
     "license": "MIT"
   },
+  "@docx-editor.dev/react": {
+    "version": "2.46.0",
+    "license": "Apache-2.0",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "@domscribe/core": {
+    "version": "0.9.0",
+    "license": "Unknown"
+  },
   "@donedeal0/superdiff": {
     "version": "4.3.2",
     "license": "ISC"
@@ -1741,6 +2064,14 @@
     "version": "2.0.1-r.2",
     "license": "MIT"
   },
+  "@duffel/api": {
+    "version": "4.33.0",
+    "license": "MIT"
+  },
+  "@durable-streams/client": {
+    "version": "0.2.7",
+    "license": "Apache-2.0"
+  },
   "@dynamic-labs/sdk-react-core": {
     "version": "5.28.0",
     "license": "MIT",
@@ -1749,6 +2080,10 @@
   "@e18e/cli": {
     "version": "0.7.0",
     "license": "MIT"
+  },
+  "@earendil-works/gondolin": {
+    "version": "0.15.0",
+    "license": "Apache-2.0"
   },
   "@earendil-works/pi-ai": {
     "version": "1.12.0",
@@ -1842,12 +2177,20 @@
     "version": "8.1.2",
     "license": "MIT"
   },
+  "@electron-toolkit/utils": {
+    "version": "4.0.0",
+    "license": "MIT"
+  },
   "@electron/devtron": {
     "version": "2.1.1",
     "license": "MIT"
   },
   "@electron/fuses": {
     "version": "2.1.3",
+    "license": "MIT"
+  },
+  "@electron/notarize": {
+    "version": "3.1.2",
     "license": "MIT"
   },
   "@electron/packager": {
@@ -1863,8 +2206,16 @@
     "license": "MIT",
     "react": ">=16.8.0"
   },
+  "@elgato/streamdeck": {
+    "version": "3.0.9",
+    "license": "MIT"
+  },
   "@elizaos/core": {
     "version": "2.0.5",
+    "license": "MIT"
+  },
+  "@eloqnt/cli": {
+    "version": "0.9.1",
     "license": "MIT"
   },
   "@elysiajs/eden": {
@@ -1899,6 +2250,10 @@
     "license": "MIT",
     "react": ">=16.8.0"
   },
+  "@enact/core": {
+    "version": "5.7.1",
+    "license": "Apache-2.0"
+  },
   "@endevco/aube": {
     "version": "2.13.0",
     "license": "MIT"
@@ -1907,6 +2262,10 @@
     "version": "7.1.0",
     "license": "Apache-2.0",
     "react": "^18 || ^19"
+  },
+  "@ensdomains/ensjs": {
+    "version": "6.0.0",
+    "license": "MIT"
   },
   "@envelop/core": {
     "version": "6.0.2",
@@ -1960,9 +2319,21 @@
     "version": "0.3.17",
     "license": "Apache-2.0"
   },
+  "@esotericsoftware/spine-player": {
+    "version": "4.3.17",
+    "license": "LicenseRef-LICENSE"
+  },
+  "@ethereumjs/vm": {
+    "version": "10.2.0",
+    "license": "MPL-2.0"
+  },
   "@event-calendar/core": {
     "version": "5.24.4",
     "license": "MIT"
+  },
+  "@event-driven-io/emmett": {
+    "version": "0.42.5",
+    "license": "Unknown"
   },
   "@eventcatalog/core": {
     "version": "5.25.1",
@@ -1971,6 +2342,11 @@
   "@evershop/evershop": {
     "version": "2.4.0",
     "license": "GNU GENERAL PUBLIC LICENSE 3.0"
+  },
+  "@evervault/react": {
+    "version": "2.35.0",
+    "license": "MIT",
+    "react": ">=18.0.0"
   },
   "@every-env/compound-plugin": {
     "version": "3.8.3",
@@ -2045,6 +2421,10 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "@extism/extism": {
+    "version": "2.0.0-rc13",
+    "license": "BSD-3-Clause"
+  },
   "@extractus/article-extractor": {
     "version": "9.0.1",
     "license": "MIT"
@@ -2111,6 +2491,15 @@
     "version": "4.4.2",
     "license": "Apache-2.0"
   },
+  "@fastpix/fastpix-node": {
+    "version": "2.1.0",
+    "license": "Apache-2.0"
+  },
+  "@faststore/core": {
+    "version": "4.13.0",
+    "license": "MIT",
+    "react": "18.2.0"
+  },
   "@faustwp/core": {
     "version": "4.1.2",
     "license": "MIT",
@@ -2123,6 +2512,15 @@
   },
   "@feathersjs/feathers": {
     "version": "5.0.57",
+    "license": "MIT"
+  },
+  "@feathery/react": {
+    "version": "2.144.0",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "@feature-hub/core": {
+    "version": "3.9.0",
     "license": "MIT"
   },
   "@featurevisor/react": {
@@ -2140,6 +2538,10 @@
   },
   "@fetchkit/ffetch": {
     "version": "5.8.0",
+    "license": "MIT"
+  },
+  "@ff-labs/fff-node": {
+    "version": "0.12.1",
     "license": "MIT"
   },
   "@ffmpeg/ffmpeg": {
@@ -2175,6 +2577,10 @@
     "version": "3.8.0",
     "license": "Apache-2.0"
   },
+  "@fireblocks/ts-sdk": {
+    "version": "39.0.0",
+    "license": "MIT License"
+  },
   "@firecrawl/anydoc": {
     "version": "0.2.5",
     "license": "MIT"
@@ -2193,6 +2599,14 @@
     "license": "ISC",
     "react": "^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@flexprice/sdk": {
+    "version": "2.1.61",
+    "license": "Unknown"
+  },
+  "@flint.fyi/cli": {
+    "version": "0.25.0",
+    "license": "MIT"
+  },
   "@flipt-io/flipt-client-react": {
     "version": "1.3.0",
     "license": "MIT",
@@ -2207,6 +2621,11 @@
     "version": "1.0.16",
     "license": "MIT",
     "react": ">=16.8"
+  },
+  "@flows/react": {
+    "version": "1.28.4",
+    "license": "MIT",
+    "react": ">=17.0.2"
   },
   "@flue/runtime": {
     "version": "2.3.1",
@@ -2242,6 +2661,14 @@
     "version": "12.6.2",
     "license": "SEE LICENSE IN LICENSE.txt"
   },
+  "@forgerock/javascript-sdk": {
+    "version": "4.9.1",
+    "license": "MIT"
+  },
+  "@formance/formance-sdk": {
+    "version": "7.0.1",
+    "license": "Unknown"
+  },
   "@formatjs/cli": {
     "version": "6.24.8",
     "license": "MIT"
@@ -2250,10 +2677,19 @@
     "version": "5.4.0",
     "license": "MIT"
   },
+  "@formepdf/react": {
+    "version": "0.34.1",
+    "license": "MIT",
+    "react": "^18 || ^19"
+  },
   "@formily/react": {
     "version": "2.3.7",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "@formio/js": {
+    "version": "5.7.4",
+    "license": "MIT"
   },
   "@formio/react": {
     "version": "6.2.2",
@@ -2315,6 +2751,10 @@
     "license": "ELv2",
     "react": "17 - 19"
   },
+  "@frontapp/plugin-sdk": {
+    "version": "1.13.0",
+    "license": "MIT"
+  },
   "@frontegg/react": {
     "version": "7.21.2",
     "license": "MIT",
@@ -2342,15 +2782,19 @@
     "license": "MIT",
     "react": "^19.x"
   },
+  "@funstack/static": {
+    "version": "1.3.5",
+    "license": "MIT",
+    "react": "^19.2.3"
+  },
   "@fusionauth/react-sdk": {
     "version": "2.7.0",
     "license": "Apache",
     "react": ">=18.2.0"
   },
-  "@gadgetinc/react": {
-    "version": "0.25.1",
-    "license": "MIT",
-    "react": "^19.0.0"
+  "@galacean/engine": {
+    "version": "1.6.14",
+    "license": "MIT"
   },
   "@gatling.io/cli": {
     "version": "3.17.0",
@@ -2372,9 +2816,18 @@
     "version": "6.5.0",
     "license": "MIT"
   },
+  "@getgauge/cli": {
+    "version": "1.6.44",
+    "license": "Apache-2.0"
+  },
   "@getgrit/cli": {
     "version": "0.1.0-alpha.1743007075",
     "license": "MIT"
+  },
+  "@getpara/react-sdk": {
+    "version": "3.34.0",
+    "license": "Unknown",
+    "react": ">=18"
   },
   "@getpaseo/cli": {
     "version": "0.22.4",
@@ -2393,6 +2846,10 @@
     "version": "7.0.1",
     "license": "Apache-2.0",
     "react": "^19.2.0"
+  },
+  "@giro3d/giro3d": {
+    "version": "3.1.0",
+    "license": "MIT"
   },
   "@giscus/react": {
     "version": "3.1.0",
@@ -2455,8 +2912,17 @@
     "version": "1.119.0",
     "license": "Apache-2.0"
   },
+  "@gooddata/sdk-ui": {
+    "version": "11.74.0",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
+  },
   "@google-cloud/bigquery": {
     "version": "9.7.2",
+    "license": "Apache-2.0"
+  },
+  "@google-cloud/bigtable": {
+    "version": "7.6.4",
     "license": "Apache-2.0"
   },
   "@google-cloud/cloud-sql-connector": {
@@ -2469,6 +2935,10 @@
   },
   "@google-cloud/common": {
     "version": "8.3.0",
+    "license": "Apache-2.0"
+  },
+  "@google-cloud/dialogflow-cx": {
+    "version": "6.4.1",
     "license": "Apache-2.0"
   },
   "@google-cloud/documentai": {
@@ -2497,6 +2967,10 @@
   },
   "@google-cloud/secret-manager": {
     "version": "8.1.1",
+    "license": "Apache-2.0"
+  },
+  "@google-cloud/spanner": {
+    "version": "9.1.1",
     "license": "Apache-2.0"
   },
   "@google-cloud/speech": {
@@ -2570,6 +3044,10 @@
     "license": "Apache-2.0",
     "react": "*"
   },
+  "@googleworkspace/cli": {
+    "version": "0.22.5",
+    "license": "Apache-2.0"
+  },
   "@gorhom/bottom-sheet": {
     "version": "5.2.14",
     "license": "MIT",
@@ -2580,9 +3058,18 @@
     "license": "MIT",
     "react": "*"
   },
+  "@gorules/zen-engine": {
+    "version": "2.1.12",
+    "license": "MIT"
+  },
   "@gqloom/core": {
     "version": "0.17.1",
     "license": "MIT"
+  },
+  "@gr4vy/embed-react": {
+    "version": "2.44.1",
+    "license": "MIT",
+    "react": ">=18.3.1"
   },
   "@grafana/create-plugin": {
     "version": "10.2.2",
@@ -2602,6 +3089,11 @@
     "version": "100.0.0",
     "license": "Apache-2.0",
     "react": ">=19"
+  },
+  "@granite-js/react-native": {
+    "version": "1.0.45",
+    "license": "Unknown",
+    "react": "*"
   },
   "@grapesjs/react": {
     "version": "2.0.0",
@@ -2646,6 +3138,14 @@
     "version": "8.4.0",
     "license": "MIT",
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "@greenwood/cli": {
+    "version": "0.35.2",
+    "license": "MIT"
+  },
+  "@groundcover/browser": {
+    "version": "2.5.1",
+    "license": "MIT"
   },
   "@growthbook/growthbook-react": {
     "version": "2.2.0",
@@ -2736,8 +3236,24 @@
     "version": "0.0.24",
     "license": "MIT"
   },
+  "@heyputer/puter.js": {
+    "version": "2.6.5",
+    "license": "Apache-2.0"
+  },
+  "@higgsfield/client": {
+    "version": "0.2.6",
+    "license": "MIT"
+  },
+  "@hippy/react": {
+    "version": "3.3.5",
+    "license": "Apache-2.0"
+  },
   "@hocuspocus/server": {
     "version": "4.11.0",
+    "license": "MIT"
+  },
+  "@hona/strobe": {
+    "version": "0.44.1",
     "license": "MIT"
   },
   "@honcho-ai/sdk": {
@@ -2790,6 +3306,10 @@
     "version": "0.9.2",
     "license": "MIT"
   },
+  "@hookdeck/outpost-sdk": {
+    "version": "2.1.0",
+    "license": "Unknown"
+  },
   "@hookform/resolvers": {
     "version": "7.0.29",
     "license": "MIT"
@@ -2841,6 +3361,10 @@
     "version": "2.4.0",
     "license": "MIT"
   },
+  "@hypequery/clickhouse": {
+    "version": "2.16.0",
+    "license": "Apache-2.0"
+  },
   "@hyper-elements/react": {
     "version": "0.5.8",
     "license": "MIT",
@@ -2850,13 +3374,13 @@
     "version": "10.17.1",
     "license": "Apache-2.0"
   },
+  "@hyperbrowser/agent": {
+    "version": "1.1.2",
+    "license": "AGPL-3.0"
+  },
   "@hyperbrowser/sdk": {
     "version": "1.8.0",
     "license": "MIT"
-  },
-  "@hyperdx/browser": {
-    "version": "0.26.0",
-    "license": "Apache-2.0"
   },
   "@hyperjump/json-schema": {
     "version": "1.18.1",
@@ -2870,10 +3394,33 @@
     "version": "4.7.1",
     "license": "Apache-2.0"
   },
+  "@ibm-cloud/watsonx-ai": {
+    "version": "1.7.18",
+    "license": "Apache-2.0"
+  },
+  "@ice/app": {
+    "version": "3.6.5",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
   "@iconify/react": {
     "version": "6.0.5",
     "license": "MIT",
     "react": ">=18.0.0"
+  },
+  "@icons-pack/react-simple-icons": {
+    "version": "13.16.0",
+    "license": "MIT",
+    "react": "^16.13 || ^17 || ^18 || ^19"
+  },
+  "@iconscout/react-unicons": {
+    "version": "2.3.1",
+    "license": "SEE LICENSE IN LICENSE",
+    "react": ">=15.0.0 <20.0.0"
+  },
+  "@icp-sdk/core": {
+    "version": "6.1.5",
+    "license": "Apache-2.0"
   },
   "@iframe-resizer/react": {
     "version": "5.5.9",
@@ -2889,6 +3436,10 @@
     "version": "5.0.3",
     "license": "MIT",
     "react": "^16.13.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "@img-comparison-slider/react": {
+    "version": "8.0.2",
+    "license": "MIT"
   },
   "@imgly/background-removal": {
     "version": "1.7.0",
@@ -2916,6 +3467,14 @@
     "version": "0.3.2",
     "license": "MIT"
   },
+  "@inkbox/sdk": {
+    "version": "0.7.64",
+    "license": "MIT"
+  },
+  "@inkjs/ui": {
+    "version": "2.0.0",
+    "license": "MIT"
+  },
   "@inlang/paraglide-js": {
     "version": "3.5.1",
     "license": "MIT"
@@ -2930,6 +3489,10 @@
   },
   "@inquirer/prompts": {
     "version": "10.0.3",
+    "license": "MIT"
+  },
+  "@inrupt/solid-client": {
+    "version": "4.0.0",
     "license": "MIT"
   },
   "@insforge/sdk": {
@@ -2966,9 +3529,19 @@
     "version": "0.0.20",
     "license": "MIT"
   },
+  "@interfere/next": {
+    "version": "13.11.1",
+    "license": "MIT",
+    "react": "^19.0.0"
+  },
   "@internationalized/date": {
     "version": "3.12.4",
     "license": "Apache-2.0"
+  },
+  "@interopio/react-hooks": {
+    "version": "5.1.0",
+    "license": "MIT",
+    "react": ">=16.8.0"
   },
   "@invertase/react-native-apple-authentication": {
     "version": "2.5.1",
@@ -2993,6 +3566,10 @@
     "license": "MIT OR Apache-2.0",
     "react": "^18 || ^19"
   },
+  "@irys/web-upload": {
+    "version": "0.0.15",
+    "license": "MIT"
+  },
   "@isomorphic-git/lightning-fs": {
     "version": "4.10.5",
     "license": "MIT"
@@ -3001,13 +3578,30 @@
     "version": "2.4.0",
     "license": "MIT"
   },
+  "@iternio/react-native-auto-play": {
+    "version": "0.14.5",
+    "license": "MIT",
+    "react": "*"
+  },
   "@iwsdk/core": {
     "version": "1.3.0",
     "license": "MIT"
   },
+  "@j178/prek": {
+    "version": "0.6.2",
+    "license": "MIT"
+  },
+  "@jackwener/opencli": {
+    "version": "2.2.0",
+    "license": "Apache-2.0"
+  },
   "@japa/runner": {
     "version": "5.4.0",
     "license": "MIT"
+  },
+  "@jazzer.js/core": {
+    "version": "4.0.0",
+    "license": "Apache-2.0"
   },
   "@jetbrains/ring-ui": {
     "version": "7.0.138",
@@ -3058,10 +3652,28 @@
     "license": "Apache-2.0",
     "react": "^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@jwplayer/jwplayer-react": {
+    "version": "2.0.0",
+    "license": "MIT",
+    "react": ">=17.0.2"
+  },
+  "@kameleoon/react-sdk": {
+    "version": "10.32.1",
+    "license": "ISC",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
   "@kanaries/graphic-walker": {
     "version": "0.6.0",
     "license": "Apache-2.0",
     "react": ">=19.0.0"
+  },
+  "@kapso/whatsapp-cloud-api": {
+    "version": "0.4.0",
+    "license": "MIT"
+  },
+  "@keeper-security/secrets-manager-core": {
+    "version": "18.1.0",
+    "license": "MIT"
   },
   "@kepler.gl/components": {
     "version": "3.3.0-alpha.46",
@@ -3070,6 +3682,11 @@
   "@kesha-antonov/react-native-background-downloader": {
     "version": "5.3.0",
     "license": "Apache-2.0"
+  },
+  "@ketch-com/ketch-react-native": {
+    "version": "2.0.12",
+    "license": "MIT",
+    "react": ">=18.2.0"
   },
   "@keystatic/core": {
     "version": "0.6.10",
@@ -3094,6 +3711,19 @@
     "version": "16.2.0",
     "license": "MIT",
     "react": ">=19"
+  },
+  "@kitajs/html": {
+    "version": "5.0.3",
+    "license": "MIT"
+  },
+  "@kitlangton/ghui": {
+    "version": "0.9.1",
+    "license": "MIT"
+  },
+  "@kitlangton/rolling-number": {
+    "version": "0.4.1",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
   },
   "@kitware/vtk.js": {
     "version": "38.3.7",
@@ -3134,6 +3764,10 @@
     "license": "MIT",
     "react": ">=18.2.0"
   },
+  "@kurrent/kurrentdb-client": {
+    "version": "1.3.3",
+    "license": "Apache-2.0"
+  },
   "@ladle/react": {
     "version": "5.1.1",
     "license": "MIT",
@@ -3156,6 +3790,10 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@latticexyz/world": {
+    "version": "2.2.23",
+    "license": "MIT"
+  },
   "@launchdarkly/mcp-server": {
     "version": "0.7.2",
     "license": "MIT"
@@ -3168,6 +3806,14 @@
     "version": "2.8.14",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "@leafygreen-ui/button": {
+    "version": "25.2.2",
+    "license": "Apache-2.0"
+  },
+  "@leaningtech/browserpod": {
+    "version": "5.0.0",
+    "license": "SEE LICENSE IN LICENSE.txt"
   },
   "@leeoniya/ufuzzy": {
     "version": "1.0.19",
@@ -3229,6 +3875,11 @@
     "version": "0.18.0",
     "license": "MIT"
   },
+  "@lifi/widget": {
+    "version": "4.11.0",
+    "license": "Apache-2.0",
+    "react": ">=19"
+  },
   "@lightdash/sdk": {
     "version": "3.563.0",
     "license": "Unknown",
@@ -3255,6 +3906,10 @@
   "@line/bot-sdk": {
     "version": "11.5.0",
     "license": "Apache-2.0"
+  },
+  "@line/liff": {
+    "version": "2.32.1",
+    "license": "SEE LICENSE IN README.md"
   },
   "@linear/sdk": {
     "version": "104.3.0",
@@ -3335,9 +3990,18 @@
     "license": "MIT",
     "react": "^16.3.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@lob/lob-typescript-sdk": {
+    "version": "1.4.2",
+    "license": "MIT"
+  },
   "@lobehub/chat": {
     "version": "1.143.3",
     "license": "MIT"
+  },
+  "@lobehub/editor": {
+    "version": "7.5.2",
+    "license": "MIT",
+    "react": "^19.0.0"
   },
   "@lobehub/fluent-emoji": {
     "version": "5.0.1",
@@ -3366,6 +4030,10 @@
     "version": "4.2.3",
     "license": "MIT",
     "react": "*"
+  },
+  "@logdna/logger": {
+    "version": "2.6.13",
+    "license": "SEE LICENSE IN LICENSE"
   },
   "@logicflow/core": {
     "version": "2.2.5",
@@ -3401,6 +4069,11 @@
     "version": "2.0.10",
     "license": "MIT"
   },
+  "@loomhq/record-sdk": {
+    "version": "4.15.0",
+    "license": "SEE LICENSE IN license.md",
+    "react": "^18.3.1"
+  },
   "@loopback/core": {
     "version": "8.0.2",
     "license": "MIT"
@@ -3429,13 +4102,13 @@
     "license": "MIT",
     "react": ">=16.8.6"
   },
+  "@luigi-project/core": {
+    "version": "2.33.0",
+    "license": "Apache-2.0"
+  },
   "@luma.gl/core": {
     "version": "10.0.7",
     "license": "MIT"
-  },
-  "@lumigo/opentelemetry": {
-    "version": "1.53.1",
-    "license": "Apache-2.0"
   },
   "@luzmo/react-embed": {
     "version": "10.2.1",
@@ -3540,10 +4213,19 @@
     "version": "4.4.0",
     "license": "MIT"
   },
+  "@marsidev/react-turnstile": {
+    "version": "1.7.0",
+    "license": "MIT",
+    "react": "^17.0.2 || ^18.0.0 || ^19.0"
+  },
   "@maskito/react": {
     "version": "5.7.0",
     "license": "Apache-2.0",
     "react": ">=16.8"
+  },
+  "@master/css": {
+    "version": "2.3.2",
+    "license": "MIT"
   },
   "@material-table/core": {
     "version": "8.0.3",
@@ -3602,6 +4284,10 @@
     "version": "3.35.0",
     "license": "Apache-2.0"
   },
+  "@mdi/js": {
+    "version": "7.4.47",
+    "license": "Apache-2.0"
+  },
   "@mdx-js/react": {
     "version": "3.1.1",
     "license": "MIT",
@@ -3611,6 +4297,11 @@
     "version": "5.0.4",
     "license": "MIT",
     "react": ">= 18 || >= 19"
+  },
+  "@measuresh/react-native": {
+    "version": "0.7.2",
+    "license": "Apache-2.0",
+    "react": ">=18.2.0"
   },
   "@mediapipe/tasks-vision": {
     "version": "1.5.0",
@@ -3629,6 +4320,14 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "@memmachine/client": {
+    "version": "0.3.9",
+    "license": "Apache-2.0"
+  },
+  "@memorilabs/memori": {
+    "version": "0.0.11",
+    "license": "Apache-2.0"
+  },
   "@mendable/firecrawl-js": {
     "version": "4.61.0",
     "license": "MIT"
@@ -3637,6 +4336,14 @@
     "version": "1.2.0",
     "license": "Apache-2.0",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "@mercurjs/core": {
+    "version": "2.5.1",
+    "license": "MIT"
+  },
+  "@mergeapi/react-merge-link": {
+    "version": "2.4.2",
+    "license": "MIT"
   },
   "@mermaid-js/mermaid-cli": {
     "version": "12.2.0",
@@ -3650,6 +4357,15 @@
     "version": "5.20262.60",
     "license": "Commercial"
   },
+  "@meshsdk/react": {
+    "version": "2.0.0-beta.2",
+    "license": "Apache-2.0",
+    "react": ">=16.0.0 <20.0.0 || >=16.0.0-rc <20.0.0-rc || >=19.0.0-rc"
+  },
+  "@met4citizen/talkinghead": {
+    "version": "1.8.2",
+    "license": "MIT"
+  },
   "@metabase/embedding-sdk-react": {
     "version": "0.66.0",
     "license": "SEE LICENSE IN LICENSE.txt",
@@ -3658,6 +4374,10 @@
   "@metamask/connect-evm": {
     "version": "2.1.1",
     "license": "SEE LICENSE IN LICENSE"
+  },
+  "@metaplex-foundation/umi": {
+    "version": "1.6.0",
+    "license": "MIT"
   },
   "@metronome/sdk": {
     "version": "3.13.0",
@@ -3671,6 +4391,11 @@
     "version": "1.0.0-rc.33",
     "license": "MIT"
   },
+  "@microblink/blinkid-react-native": {
+    "version": "8002.0.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "@microcharts/react": {
     "version": "0.19.1",
     "license": "MIT",
@@ -3680,6 +4405,10 @@
     "version": "5.5.25",
     "license": "MIT",
     "react": ">= 17"
+  },
+  "@microsoft/agentrc": {
+    "version": "2.0.1-0",
+    "license": "MIT"
   },
   "@microsoft/agents-hosting": {
     "version": "1.10.2",
@@ -3716,6 +4445,10 @@
   "@microsoft/power-apps": {
     "version": "1.7.0",
     "license": "See license in LICENSE file"
+  },
+  "@microsoft/rayfin-core": {
+    "version": "2.1.0",
+    "license": "MIT"
   },
   "@microsoft/rush": {
     "version": "5.183.0",
@@ -3763,6 +4496,10 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "@mimo-ai/cli": {
+    "version": "0.1.18",
+    "license": "MIT"
+  },
   "@mindfoldhq/trellis": {
     "version": "0.6.17",
     "license": "AGPL-3.0-only"
@@ -3774,6 +4511,10 @@
   },
   "@mistralai/mistralai": {
     "version": "4.3.0",
+    "license": "Apache-2.0"
+  },
+  "@mixedbread/mgrep": {
+    "version": "0.1.13",
     "license": "Apache-2.0"
   },
   "@mixedbread/sdk": {
@@ -3835,6 +4576,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@moonpay/moonpay-react": {
+    "version": "1.10.8",
+    "license": "MIT",
+    "react": ">=16"
+  },
   "@moonrepo/cli": {
     "version": "2.6.10",
     "license": "MIT"
@@ -3847,9 +4593,17 @@
     "version": "2.11.1",
     "license": "MIT"
   },
+  "@moovio/sdk": {
+    "version": "26.10.2",
+    "license": "Unknown"
+  },
   "@morphllm/morphsdk": {
     "version": "0.2.207",
     "license": "MIT"
+  },
+  "@moss-dev/moss": {
+    "version": "1.7.1",
+    "license": "SEE LICENSE IN LICENSE"
   },
   "@motherduck/wasm-client": {
     "version": "2.0.1-r.1",
@@ -3956,6 +4710,10 @@
     "version": "0.72.10",
     "license": "Elastic-2.0"
   },
+  "@nanocollective/nanocoder": {
+    "version": "1.32.0",
+    "license": "MIT"
+  },
   "@nanostores/react": {
     "version": "2.0.1",
     "license": "MIT",
@@ -4000,9 +4758,21 @@
     "version": "2.2.0",
     "license": "SEE LICENSE IN 'LICENSE.txt'"
   },
+  "@neo4j/graphql": {
+    "version": "7.6.9",
+    "license": "Apache-2.0"
+  },
   "@neodrag/react": {
     "version": "2.3.1",
     "license": "MIT"
+  },
+  "@neon/functions": {
+    "version": "0.12.1",
+    "license": "Apache-2.0"
+  },
+  "@neon/realtime": {
+    "version": "0.3.1",
+    "license": "Apache-2.0"
   },
   "@neondatabase/auth": {
     "version": "0.7.0-beta",
@@ -4097,6 +4867,10 @@
     "version": "1.23.0",
     "license": "ISC"
   },
+  "@netlify/server": {
+    "version": "0.2.4",
+    "license": "MIT"
+  },
   "@neutralinojs/neu": {
     "version": "11.8.0",
     "license": "MIT"
@@ -4180,6 +4954,10 @@
     "version": "3.4.0",
     "license": "MIT"
   },
+  "@normy/react-query": {
+    "version": "0.21.0",
+    "license": "MIT"
+  },
   "@notificationapi/react": {
     "version": "2.0.1",
     "license": "Unknown",
@@ -4192,6 +4970,10 @@
   "@notionhq/notion-mcp-server": {
     "version": "2.7.0",
     "license": "MIT"
+  },
+  "@novnc/novnc": {
+    "version": "1.7.0",
+    "license": "MPL-2.0"
   },
   "@novu/react": {
     "version": "3.22.0",
@@ -4219,6 +5001,10 @@
     "version": "3.2.0-beta.1",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "@nvidia-elements/core": {
+    "version": "2.34.0",
+    "license": "Apache-2.0"
   },
   "@observablehq/framework": {
     "version": "1.13.4",
@@ -4250,6 +5036,11 @@
     "version": "5.2.1",
     "license": "MIT"
   },
+  "@onboardjs/react": {
+    "version": "1.0.0-rc.5",
+    "license": "Unknown",
+    "react": "^18.0.0 || ^19.0.0"
+  },
   "@once-ui-system/core": {
     "version": "3.9.1",
     "license": "MIT",
@@ -4259,6 +5050,10 @@
     "version": "0.7.7",
     "license": "MIT",
     "react": ">=17"
+  },
+  "@onflow/fcl": {
+    "version": "1.21.11",
+    "license": "Apache-2.0"
   },
   "@onkernel/sdk": {
     "version": "0.166.0",
@@ -4304,6 +5099,10 @@
     "version": "0.4.0",
     "license": "MIT"
   },
+  "@openai/mcp-extensions": {
+    "version": "0.3.0",
+    "license": "Apache-2.0"
+  },
   "@openapi-codegen/cli": {
     "version": "4.0.1",
     "license": "MIT"
@@ -4315,6 +5114,10 @@
   "@openauthjs/openauth": {
     "version": "0.4.3",
     "license": "Unknown"
+  },
+  "@opencomputer/sdk": {
+    "version": "3.9.0",
+    "license": "MIT"
   },
   "@opencoredev/email-sdk": {
     "version": "4.0.0",
@@ -4333,6 +5136,15 @@
   "@openfga/sdk": {
     "version": "0.9.8",
     "license": "Apache-2.0"
+  },
+  "@openfin/core": {
+    "version": "46.100.99",
+    "license": "SEE LICENSE IN LICENSE.md"
+  },
+  "@openfort/react": {
+    "version": "2.2.0",
+    "license": "BSD-2-Clause",
+    "react": ">=18.3.1 <20"
   },
   "@openmeter/sdk": {
     "version": "1.0.0-beta.242",
@@ -4397,6 +5209,10 @@
     "version": "5.6.1",
     "license": "MIT"
   },
+  "@openziti/zrok": {
+    "version": "1.1.10",
+    "license": "Apache-2.0"
+  },
   "@optimizely/cms-sdk": {
     "version": "3.1.0",
     "license": "Apache-2.0",
@@ -4423,18 +5239,44 @@
     "version": "4.0.4",
     "license": "MIT"
   },
+  "@orchetron/storm": {
+    "version": "0.2.0",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
+  },
   "@originjs/vite-plugin-federation": {
     "version": "1.4.1",
     "license": "MulanPSL-2.0"
+  },
+  "@orillusion/core": {
+    "version": "0.9.5",
+    "license": "MIT"
   },
   "@orpc/server": {
     "version": "1.17.4",
     "license": "MIT"
   },
+  "@orq-ai/node": {
+    "version": "4.19.18",
+    "license": "Unknown"
+  },
   "@ory/elements-react": {
     "version": "1.5.0",
     "license": "Apache License 2.0",
     "react": "^18.0.0 || ^19.0.0 || ^19.0.0-0"
+  },
+  "@outputai/core": {
+    "version": "0.19.0",
+    "license": "Apache-2.0"
+  },
+  "@oxreact/cli": {
+    "version": "0.6.1",
+    "license": "MIT"
+  },
+  "@p10node/office-engine": {
+    "version": "0.23.0",
+    "license": "MIT",
+    "react": ">=18"
   },
   "@pact-foundation/pact": {
     "version": "17.1.6",
@@ -4446,6 +5288,10 @@
   },
   "@pandacss/dev": {
     "version": "2.8.0",
+    "license": "MIT"
+  },
+  "@panzoom/panzoom": {
+    "version": "4.6.2",
     "license": "MIT"
   },
   "@paper-design/shaders-react": {
@@ -4460,6 +5306,11 @@
   "@park-ui/cli": {
     "version": "1.0.1",
     "license": "MIT"
+  },
+  "@particle-network/connectkit": {
+    "version": "3.0.0-alpha.5",
+    "license": "Apache-2.0",
+    "react": "17.x || 18.x || 19.x"
   },
   "@pascal-app/core": {
     "version": "1.1.6",
@@ -4571,6 +5422,14 @@
     "version": "10.1.0",
     "license": "Apache-2.0"
   },
+  "@pinggy/pinggy": {
+    "version": "0.6.1",
+    "license": "Unknown"
+  },
+  "@pintora/standalone": {
+    "version": "0.8.2",
+    "license": "MIT"
+  },
   "@pipecat-ai/client-react": {
     "version": "1.13.0",
     "license": "BSD-2-Clause",
@@ -4599,6 +5458,10 @@
     "version": "3.7.0",
     "license": "MIT"
   },
+  "@plait/core": {
+    "version": "0.94.3",
+    "license": "MIT"
+  },
   "@planetscale/database": {
     "version": "2.0.0",
     "license": "Apache-2.0"
@@ -4625,6 +5488,10 @@
     "license": "MIT",
     "react": "^18.3.1 || ^19.1.0"
   },
+  "@playcanvas/splat-transform": {
+    "version": "3.13.1",
+    "license": "MIT"
+  },
   "@playwright/cli": {
     "version": "0.1.27",
     "license": "Apache-2.0"
@@ -4650,13 +5517,34 @@
     "version": "0.6.3",
     "license": "MIT"
   },
+  "@pmndrs/glyph": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "react": ">=19.0.0 <19.3"
+  },
   "@pmndrs/timeline": {
     "version": "0.5.0",
     "license": "SEE LICENSE IN LICENSE"
   },
+  "@pnp/spfx-controls-react": {
+    "version": "3.25.0",
+    "license": "MIT"
+  },
+  "@pocketjs/framework": {
+    "version": "0.18.0",
+    "license": "MIT"
+  },
+  "@podium/layout": {
+    "version": "5.4.11",
+    "license": "MIT"
+  },
   "@polar-sh/sdk": {
     "version": "1.9.0",
     "license": "MIT"
+  },
+  "@polkadot/api": {
+    "version": "17.0.2",
+    "license": "Apache-2.0"
   },
   "@pollinations_ai/sdk": {
     "version": "4.3.1",
@@ -4680,6 +5568,10 @@
     "version": "8.0.3",
     "license": "MIT",
     "react": "^19"
+  },
+  "@portone/browser-sdk": {
+    "version": "0.2.3",
+    "license": "(MIT OR Apache-2.0)"
   },
   "@postman/postman-mcp-server": {
     "version": "2.15.0",
@@ -4719,6 +5611,14 @@
     "license": "MIT",
     "react": "*"
   },
+  "@prefresh/vite": {
+    "version": "4.0.2",
+    "license": "MIT"
+  },
+  "@prelude.so/sdk": {
+    "version": "0.16.0",
+    "license": "Apache-2.0"
+  },
   "@preprio/prepr-nextjs": {
     "version": "2.2.8",
     "license": "MIT",
@@ -4746,6 +5646,10 @@
     "version": "7.10.1",
     "license": "Apache-2.0"
   },
+  "@prisma/composer": {
+    "version": "0.47.0",
+    "license": "Apache-2.0"
+  },
   "@prisma/extension-accelerate": {
     "version": "3.0.1",
     "license": "Unknown"
@@ -4754,6 +5658,10 @@
     "version": "0.39.0",
     "license": "Apache-2.0",
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "@prismatic-io/embedded": {
+    "version": "4.15.0",
+    "license": "MIT"
   },
   "@prismicio/react": {
     "version": "3.6.0",
@@ -4776,6 +5684,10 @@
   },
   "@projectwallace/css-analyzer": {
     "version": "10.2.1",
+    "license": "MIT"
+  },
+  "@prompty/core": {
+    "version": "2.1.3",
     "license": "MIT"
   },
   "@propelauth/react": {
@@ -4809,6 +5721,14 @@
     "version": "1.1.0",
     "license": "MIT"
   },
+  "@pydantic/genai-prices": {
+    "version": "0.4.1",
+    "license": "MIT"
+  },
+  "@pyroscope/nodejs": {
+    "version": "0.7.2",
+    "license": "Apache-2.0"
+  },
   "@qdrant/js-client-rest": {
     "version": "1.21.0",
     "license": "Apache-2.0"
@@ -4822,14 +5742,42 @@
     "license": "MIT",
     "react": "^16.8.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@quackback/widget": {
+    "version": "0.1.7",
+    "license": "MIT",
+    "react": "^18 || ^19"
+  },
+  "@quantumblack/kedro-viz": {
+    "version": "12.6.0",
+    "license": "Unknown",
+    "react": "^18.2.0"
+  },
   "@questdb/nodejs-client": {
     "version": "5.0.0",
     "license": "Apache-2.0"
+  },
+  "@quickdrawjs/react": {
+    "version": "0.3.0",
+    "license": "MIT",
+    "react": ">=17"
+  },
+  "@quicknode/sdk": {
+    "version": "3.10.2",
+    "license": "MIT"
   },
   "@quidone/react-native-wheel-picker": {
     "version": "1.7.5",
     "license": "MIT",
     "react": ">=16.8"
+  },
+  "@quiltt/react": {
+    "version": "6.4.1",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "@quiverai/sdk": {
+    "version": "0.9.7",
+    "license": "Unknown"
   },
   "@quobix/vacuum": {
     "version": "0.44.0",
@@ -4955,10 +5903,19 @@
     "license": "MIT",
     "react": "*"
   },
+  "@react-native-community/geolocation": {
+    "version": "3.4.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "@react-native-community/hooks": {
     "version": "100.1.0",
     "license": "ISC",
     "react": ">=18.0.0"
+  },
+  "@react-native-community/image-editor": {
+    "version": "5.1.2",
+    "license": "MIT"
   },
   "@react-native-community/netinfo": {
     "version": "12.1.5",
@@ -5008,10 +5965,25 @@
     "license": "MIT",
     "react": "*"
   },
+  "@react-native-runtimes/core": {
+    "version": "0.1.0-alpha.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "@react-native-segmented-control/segmented-control": {
     "version": "2.8.4",
     "license": "MIT",
     "react": ">=16.0"
+  },
+  "@react-native-seoul/kakao-login": {
+    "version": "7.2.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "@react-native-seoul/naver-login": {
+    "version": "6.0.0",
+    "license": "MIT",
+    "react": "*"
   },
   "@react-native-vector-icons/common": {
     "version": "14.0.2",
@@ -5092,6 +6064,10 @@
     "license": "SEE LICENSE IN LICENSE",
     "react": ">=18"
   },
+  "@react-three/viverse": {
+    "version": "0.2.29",
+    "license": "SEE LICENSE IN LICENSE"
+  },
   "@react-three/xr": {
     "version": "6.6.32",
     "license": "SEE LICENSE IN LICENSE",
@@ -5101,6 +6077,10 @@
     "version": "3.8.0",
     "license": "MIT",
     "react": "16.x || 17.x || 18.x || 19.x"
+  },
+  "@reactpy/client": {
+    "version": "1.3.0",
+    "license": "MIT"
   },
   "@reactunity/renderer": {
     "version": "0.27.2",
@@ -5124,6 +6104,10 @@
   "@reatom/core": {
     "version": "1001.3.0",
     "license": "MIT"
+  },
+  "@recallai/desktop-sdk": {
+    "version": "2.0.50",
+    "license": "Unknown"
   },
   "@recurly/react-recurly": {
     "version": "2.0.1",
@@ -5158,6 +6142,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "@rekog/mcp-nest": {
+    "version": "2.4.0",
+    "license": "MIT"
+  },
   "@relative-ci/agent": {
     "version": "4.3.1",
     "license": "MIT"
@@ -5181,12 +6169,26 @@
     "version": "1.12.1",
     "license": "MIT"
   },
+  "@renegades/react-native-tickle": {
+    "version": "0.1.2",
+    "license": "MIT",
+    "react": "*"
+  },
   "@reown/appkit": {
     "version": "2.0.0",
     "license": "SEE LICENSE IN LICENSE.md"
   },
   "@requesty/ai-sdk": {
     "version": "3.6.7",
+    "license": "Apache-2.0"
+  },
+  "@rescript/react": {
+    "version": "0.15.0",
+    "license": "MIT",
+    "react": ">=19.2.0"
+  },
+  "@respan/tracing": {
+    "version": "1.7.3",
     "license": "Apache-2.0"
   },
   "@restatedev/restate-sdk": {
@@ -5239,6 +6241,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "@rivet-dev/agentos": {
+    "version": "0.4.9",
+    "license": "Apache-2.0"
+  },
   "@rjsf/core": {
     "version": "6.11.1",
     "license": "Apache-2.0",
@@ -5258,6 +6264,10 @@
     "license": "MIT",
     "react": ">=17.0.0"
   },
+  "@rnrepo/build-tools": {
+    "version": "0.2.2",
+    "license": "ISC"
+  },
   "@rnw-community/react-native-payments": {
     "version": "3.5.9",
     "license": "MIT",
@@ -5266,6 +6276,10 @@
   "@rnx-kit/cli": {
     "version": "2.0.8",
     "license": "MIT"
+  },
+  "@roarkanalytics/sdk": {
+    "version": "11.49.0",
+    "license": "Apache-2.0"
   },
   "@roboflow/inference-sdk": {
     "version": "0.4.0",
@@ -5286,6 +6300,10 @@
   },
   "@rolldown/perf-kit": {
     "version": "0.1.0",
+    "license": "MIT"
+  },
+  "@rollup/plugin-node-resolve": {
+    "version": "16.1.0",
     "license": "MIT"
   },
   "@ronradtke/react-native-markdown-display": {
@@ -5342,9 +6360,9 @@
     "version": "3.37.1",
     "license": "MIT"
   },
-  "@runloop/api-client": {
-    "version": "3.0.0",
-    "license": "MIT"
+  "@runanywhere/web": {
+    "version": "0.20.27",
+    "license": "SEE LICENSE IN LICENSE"
   },
   "@runware/sdk-js": {
     "version": "1.3.3",
@@ -5367,6 +6385,10 @@
     "version": "0.6.3",
     "license": "AGPL-3.0-only"
   },
+  "@s2-dev/streamstore": {
+    "version": "0.37.0",
+    "license": "MIT"
+  },
   "@saas-ui/react": {
     "version": "3.0.0",
     "license": "MIT",
@@ -5386,6 +6408,11 @@
     "license": "SEE LICENSE IN LICENSE",
     "react": "^18.2.0"
   },
+  "@salt-ds/core": {
+    "version": "1.77.0",
+    "license": "Apache-2.0",
+    "react": ">=16.14.0"
+  },
   "@samanhappy/mcphub": {
     "version": "1.4.2",
     "license": "Apache-2.0"
@@ -5403,6 +6430,10 @@
     "version": "3.22.0",
     "license": "MIT",
     "react": "^19.2.0"
+  },
+  "@sap-ai-sdk/orchestration": {
+    "version": "2.19.2",
+    "license": "Apache-2.0"
   },
   "@sapphire/framework": {
     "version": "6.0.0",
@@ -5441,6 +6472,11 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "@screeb/sdk-react": {
+    "version": "0.8.0",
+    "license": "MIT",
+    "react": ">=16.8.0"
+  },
   "@seald-io/nedb": {
     "version": "4.1.2",
     "license": "MIT"
@@ -5467,6 +6503,10 @@
     "version": "8.1.6",
     "license": "MIT"
   },
+  "@sentry/dotagents": {
+    "version": "3.5.0",
+    "license": "MIT"
+  },
   "@sentry/mcp-server": {
     "version": "4.9.0",
     "license": "FSL-1.1-ALv2"
@@ -5481,9 +6521,21 @@
     "license": "MIT",
     "react": ">=17.0.0"
   },
+  "@sentry/warden": {
+    "version": "0.58.0",
+    "license": "Apache-2.0"
+  },
+  "@seontechnologies/seon-javascript-sdk": {
+    "version": "6.13.1",
+    "license": "SEE LICENSE IN LICENSE"
+  },
   "@serenity-js/core": {
     "version": "3.50.1",
     "license": "Apache-2.0"
+  },
+  "@servicenow/sdk": {
+    "version": "4.15.0",
+    "license": "MIT"
   },
   "@serwist/next": {
     "version": "9.6.0",
@@ -5503,6 +6555,14 @@
     "version": "2.4.25",
     "license": "MIT",
     "react": "^18.2.0 || ^19.0.0"
+  },
+  "@shadscan/cli": {
+    "version": "0.17.0",
+    "license": "MIT"
+  },
+  "@shareai-lab/kode": {
+    "version": "2.2.1",
+    "license": "Apache-2.0"
   },
   "@shikijs/magic-move": {
     "version": "4.8.2",
@@ -5587,6 +6647,10 @@
     "version": "2.1.2",
     "license": "MIT"
   },
+  "@signalwire/js": {
+    "version": "4.0.0-rc.5",
+    "license": "MIT"
+  },
   "@silevis/reactgrid": {
     "version": "4.1.17",
     "license": "MIT",
@@ -5597,10 +6661,18 @@
     "license": "SEE LICENSE FILE",
     "react": "^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc"
   },
+  "@silvia-odwyer/photon": {
+    "version": "0.3.3",
+    "license": "Apache-2.0"
+  },
   "@simform_solutions/react-native-audio-waveform": {
     "version": "2.1.6",
     "license": "MIT",
     "react": "*"
+  },
+  "@simonwep/pickr": {
+    "version": "1.10.3",
+    "license": "MIT"
   },
   "@simplewebauthn/browser": {
     "version": "14.2.0",
@@ -5627,6 +6699,11 @@
     "version": "2.5.2",
     "license": "Apache-2.0",
     "react": "^19.2.1"
+  },
+  "@siteed/audio-studio": {
+    "version": "4.0.1",
+    "license": "MIT",
+    "react": ">=19.3.0"
   },
   "@skeletonlabs/skeleton-react": {
     "version": "5.0.7",
@@ -5660,6 +6737,10 @@
   "@snowplow/browser-tracker": {
     "version": "4.12.0",
     "license": "BSD-3-Clause"
+  },
+  "@socure-inc/device-risk-sdk": {
+    "version": "2.13.1",
+    "license": "SEE LICENSE IN LICENSE.txt"
   },
   "@softarc/native-federation": {
     "version": "4.14.0",
@@ -5708,6 +6789,10 @@
     "version": "2.5.0",
     "license": "MIT"
   },
+  "@speckle/viewer": {
+    "version": "2.31.14",
+    "license": "Apache-2.0"
+  },
   "@spectrum-web-components/button": {
     "version": "1.12.6",
     "license": "Apache-2.0"
@@ -5724,6 +6809,10 @@
     "version": "0.3.0",
     "license": "MIT"
   },
+  "@splidejs/react-splide": {
+    "version": "0.7.12",
+    "license": "MIT"
+  },
   "@splinetool/react-spline": {
     "version": "4.2.0",
     "license": "Unknown",
@@ -5737,6 +6826,11 @@
   "@splunk/otel-web": {
     "version": "3.3.0",
     "license": "Apache-2.0"
+  },
+  "@spotify-confidence/react": {
+    "version": "0.2.27",
+    "license": "Apache-2.0",
+    "react": "^18 || ^19"
   },
   "@spree/sdk": {
     "version": "6.1.1",
@@ -5754,9 +6848,9 @@
     "version": "3.50.4-wasm.1.0.0-sync.1.2.4-vector.1.2.0-memory.1.3.6",
     "license": "Apache-2.0"
   },
-  "@sqlitecloud/drivers": {
-    "version": "1.0.1060",
-    "license": "MIT"
+  "@squidex/squidex": {
+    "version": "2.1.0",
+    "license": "Unknown"
   },
   "@ssgoi/react": {
     "version": "8.1.0",
@@ -5781,6 +6875,10 @@
     "version": "3.1.0",
     "license": "Apache-2.0"
   },
+  "@stacks/connect": {
+    "version": "8.2.7",
+    "license": "MIT"
+  },
   "@standard-schema/spec": {
     "version": "1.1.0",
     "license": "MIT"
@@ -5803,6 +6901,10 @@
     "license": "ISC",
     "react": "^16.6.3 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "@stdlib/stdlib": {
+    "version": "0.4.1",
+    "license": "Apache-2.0 AND BSL-1.0"
+  },
   "@steipete/peekaboo": {
     "version": "4.11.1",
     "license": "MIT"
@@ -5811,6 +6913,11 @@
     "version": "9.4.0",
     "license": "MIT",
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "@stigg/react-sdk": {
+    "version": "13.9.0",
+    "license": "MIT",
+    "react": ">=17"
   },
   "@stomp/stompjs": {
     "version": "7.5.0",
@@ -5918,6 +7025,10 @@
     "version": "1.4.0",
     "license": "AGPL-3.0-or-later"
   },
+  "@struktoai/mirage-node": {
+    "version": "0.1.2",
+    "license": "Apache-2.0"
+  },
   "@stryker-mutator/core": {
     "version": "10.2.0",
     "license": "Apache-2.0"
@@ -5948,6 +7059,11 @@
     "version": "4.1.3",
     "license": "Apache-2.0"
   },
+  "@sumsub/websdk-react": {
+    "version": "3.0.0",
+    "license": "MIT",
+    "react": ">=16.8.0"
+  },
   "@supabase-cache-helpers/postgrest-react-query": {
     "version": "1.13.9",
     "license": "MIT",
@@ -5960,6 +7076,10 @@
   "@supabase/mcp-server-supabase": {
     "version": "0.23.0",
     "license": "Apache-2.0"
+  },
+  "@supabase/middleware": {
+    "version": "1.0.0",
+    "license": "MIT"
   },
   "@supabase/postgrest-js": {
     "version": "2.121.0",
@@ -5981,14 +7101,27 @@
     "version": "2.121.0",
     "license": "MIT"
   },
+  "@supadata/js": {
+    "version": "1.4.0",
+    "license": "MIT"
+  },
   "@super-calendar/dom": {
     "version": "2.23.1",
     "license": "MIT",
     "react": ">=18"
   },
+  "@superinterface/react": {
+    "version": "5.4.10",
+    "license": "ISC",
+    "react": "*"
+  },
   "@supersami/rn-foreground-service": {
     "version": "2.2.5",
     "license": "MIT"
+  },
+  "@superserve/sdk": {
+    "version": " 0.15.0",
+    "license": "Apache-2.0"
   },
   "@superset-ui/embedded-sdk": {
     "version": "0.4.0",
@@ -6071,6 +7204,11 @@
     "license": "MIT",
     "react": ">=19.1.1"
   },
+  "@swmansion/react-native-detour": {
+    "version": "2.6.0",
+    "license": "MIT",
+    "react": ">=18"
+  },
   "@swmansion/smelter": {
     "version": "0.5.0",
     "license": "MIT",
@@ -6083,6 +7221,15 @@
   "@syncfusion/ej2-react-diagrams": {
     "version": "36.1.30",
     "license": "SEE LICENSE IN license"
+  },
+  "@synckit-js/sdk": {
+    "version": "0.3.0",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
+  "@syncular/client": {
+    "version": "0.112.0",
+    "license": "Apache-2.0"
   },
   "@synthetixio/synpress": {
     "version": "4.1.2",
@@ -6126,6 +7273,11 @@
   "@tailwindcss/typography": {
     "version": "0.5.20",
     "license": "MIT"
+  },
+  "@takram/three-geospatial": {
+    "version": "0.9.1",
+    "license": "MIT",
+    "react": ">=19.0"
   },
   "@takumi-rs/core": {
     "version": "2.24.1",
@@ -6195,10 +7347,20 @@
     "license": "MIT",
     "react": ">=16.8"
   },
+  "@tanstack/react-persister": {
+    "version": "0.1.1",
+    "license": "MIT",
+    "react": ">=16.8"
+  },
   "@tanstack/react-query": {
     "version": "5.108.9",
     "license": "MIT",
     "react": "^18 || ^19"
+  },
+  "@tanstack/react-ranger": {
+    "version": "0.0.5",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
   },
   "@tanstack/react-router": {
     "version": "1.172.1",
@@ -6237,6 +7399,10 @@
     "version": "0.0.5",
     "license": "MIT"
   },
+  "@taquito/taquito": {
+    "version": "25.2.0",
+    "license": "Apache-2.0"
+  },
   "@tarekraafat/autocomplete.js": {
     "version": "10.2.11",
     "license": "Apache-2.0"
@@ -6272,6 +7438,14 @@
     "license": "MIT",
     "react": "^18.0.0"
   },
+  "@teachablemachine/image": {
+    "version": "0.8.5",
+    "license": "Apache-2.0"
+  },
+  "@team-plain/graphql": {
+    "version": "4.0.0",
+    "license": "MIT"
+  },
   "@teambit/bit": {
     "version": "2.3.38",
     "license": "Apache-2.0"
@@ -6285,12 +7459,24 @@
     "license": "MPL-2.0",
     "react": ">=16.13.1"
   },
+  "@telemetrydeck/sdk": {
+    "version": "2.0.4",
+    "license": "MIT"
+  },
+  "@tembo-io/sdk": {
+    "version": "0.44.0",
+    "license": "Apache-2.0"
+  },
   "@templatical/editor": {
     "version": "0.67.9",
     "license": "MIT"
   },
   "@temporalio/client": {
     "version": "1.28.0",
+    "license": "MIT"
+  },
+  "@tenderly/hardhat-tenderly": {
+    "version": "2.6.0",
     "license": "MIT"
   },
   "@tensorflow/tfjs": {
@@ -6331,10 +7517,19 @@
     "version": "14.6.15",
     "license": "MIT"
   },
+  "@testomatio/reporter": {
+    "version": "2.31.0",
+    "license": "MIT"
+  },
   "@textea/json-viewer": {
     "version": "4.0.1",
     "license": "MIT",
     "react": "^17 || ^18"
+  },
+  "@textjs/react": {
+    "version": "1.6.1",
+    "license": "MIT",
+    "react": "^19.0.0"
   },
   "@thatopen/components": {
     "version": "3.6.1",
@@ -6350,10 +7545,19 @@
     "license": "MIT",
     "react": "^19.0.0"
   },
+  "@theneo/cli": {
+    "version": "0.25.0",
+    "license": "MIT"
+  },
   "@thesysai/genui-sdk": {
     "version": "0.10.3",
     "license": "see LICENSE.md",
     "react": ">=17.0.0"
+  },
+  "@thoughtbot/superglue": {
+    "version": "1.0.3",
+    "license": "MIT",
+    "react": "^18 || ^19"
   },
   "@tidbcloud/serverless": {
     "version": "0.3.0",
@@ -6362,6 +7566,10 @@
   "@tigrisdata/storage": {
     "version": "3.30.0",
     "license": "MIT"
+  },
+  "@tiny-fish/sdk": {
+    "version": "0.11.1",
+    "license": "Unknown"
   },
   "@tinybirdco/sdk": {
     "version": "0.0.84",
@@ -6390,6 +7598,11 @@
     "version": "5.7.0",
     "license": "SEE LICENSE IN LICENSE.md",
     "react": "^18.2.0 || ^19.2.1"
+  },
+  "@tma.js/sdk-react": {
+    "version": "4.0.0",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
   },
   "@tobilu/qmd": {
     "version": "2.9.0",
@@ -6445,6 +7658,23 @@
     "version": "0.27.0",
     "license": "Apache-2.0"
   },
+  "@traceroot-ai/traceroot": {
+    "version": "0.9.0",
+    "license": "Apache-2.0"
+  },
+  "@tracewayapp/react": {
+    "version": "2.3.0",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
+  "@transak/ui-js-sdk": {
+    "version": "1.0.1",
+    "license": "ISC"
+  },
+  "@transcend-io/airgap.js-types": {
+    "version": "14.10.1",
+    "license": "Apache-2.0"
+  },
   "@transifex/react": {
     "version": "8.1.0",
     "license": "Apache-2.0",
@@ -6482,6 +7712,11 @@
     "version": "0.2.1",
     "license": "MIT"
   },
+  "@tryfinch/react-connect": {
+    "version": "5.0.1",
+    "license": "MIT",
+    "react": ">=16.9.0"
+  },
   "@tryghost/content-api": {
     "version": "1.12.16",
     "license": "MIT"
@@ -6507,6 +7742,10 @@
     "version": "4.6.0",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "@tsslint/cli": {
+    "version": "3.1.4",
+    "license": "MIT"
   },
   "@turbopuffer/turbopuffer": {
     "version": "2.16.0",
@@ -6620,6 +7859,23 @@
     "license": "MIT",
     "react": ">=19.2.4"
   },
+  "@unified-api/typescript-sdk": {
+    "version": "2.86.56",
+    "license": "Unknown"
+  },
+  "@uniformdev/canvas-next": {
+    "version": "20.89.1",
+    "license": "SEE LICENSE IN LICENSE.txt",
+    "react": ">= 16 || 17 || 18"
+  },
+  "@uniswap/sdk-core": {
+    "version": "7.22.1",
+    "license": "MIT"
+  },
+  "@unit-finance/unit-node-sdk": {
+    "version": "1.4.7",
+    "license": "MPLv2"
+  },
   "@univerjs/presets": {
     "version": "1.7.0",
     "license": "Apache-2.0"
@@ -6666,6 +7922,11 @@
     "license": "MIT",
     "react": "^18.0.0 || ^19.0.0"
   },
+  "@upstash/blob": {
+    "version": "0.0.16",
+    "license": "MIT",
+    "react": ">=18"
+  },
   "@upstash/box": {
     "version": "0.8.4",
     "license": "MIT"
@@ -6685,10 +7946,6 @@
   },
   "@upstash/redis": {
     "version": "1.41.1",
-    "license": "MIT"
-  },
-  "@upstash/search": {
-    "version": "0.1.9",
     "license": "MIT"
   },
   "@upstash/vector": {
@@ -6712,17 +7969,31 @@
     "license": "MIT",
     "react": ">= 16.8.0"
   },
-  "@use-tusk/drift-node-sdk": {
-    "version": "0.1.45",
-    "license": "Apache-2.0"
+  "@use-gpu/webgpu": {
+    "version": "0.21.0",
+    "license": "MIT"
   },
   "@usebruno/cli": {
     "version": "4.4.0",
     "license": "MIT"
   },
+  "@uselemma/tracing": {
+    "version": "7.20.1",
+    "license": "MIT"
+  },
   "@usemarble/sdk": {
     "version": "1.6.0",
     "license": "MIT"
+  },
+  "@useparagon/connect": {
+    "version": "4.3.0",
+    "license": "MIT",
+    "react": "^17 || ^18 || ^19"
+  },
+  "@usercentrics/react-native-sdk": {
+    "version": "2.37.0",
+    "license": "SEE LICENSE IN LICENSE",
+    "react": "*"
   },
   "@userfront/react": {
     "version": "2.0.3",
@@ -6731,6 +8002,10 @@
   },
   "@usermaven/sdk-js": {
     "version": "1.5.15",
+    "license": "MIT"
+  },
+  "@usersnap/browser": {
+    "version": "1.0.2",
     "license": "MIT"
   },
   "@usewaypoint/email-builder": {
@@ -6749,6 +8024,10 @@
   "@uxpin/merge-cli": {
     "version": "3.7.2",
     "license": "GPL-3.0-only"
+  },
+  "@vaadin/hilla-frontend": {
+    "version": "25.2.15",
+    "license": "Apache-2.0"
   },
   "@valkey/valkey-glide": {
     "version": "2.7.0",
@@ -6793,12 +8072,12 @@
     "version": "3.0.1",
     "license": "Apache-2.0"
   },
-  "@vercel/connect": {
-    "version": "3.0.8",
+  "@vercel/board": {
+    "version": "0.88.0",
     "license": "Apache-2.0"
   },
-  "@vercel/edge-config": {
-    "version": "1.5.1",
+  "@vercel/connect": {
+    "version": "3.0.8",
     "license": "Apache-2.0"
   },
   "@vercel/flags-core": {
@@ -6834,6 +8113,10 @@
     "version": "5.4.1",
     "license": "Apache-2.0"
   },
+  "@vercel/schedules": {
+    "version": "0.1.0",
+    "license": "Unknown"
+  },
   "@vercel/sdk": {
     "version": "1.28.81",
     "license": "Apache-2.0"
@@ -6851,6 +8134,19 @@
   "@verdant-web/store": {
     "version": "5.7.0",
     "license": "Unknown"
+  },
+  "@veriff/incontext-sdk": {
+    "version": "2.5.0",
+    "license": "ISC"
+  },
+  "@vfx-js/core": {
+    "version": "1.7.0",
+    "license": "MIT"
+  },
+  "@vgs/collect-js-react": {
+    "version": "2.1.1",
+    "license": "MIT",
+    "react": "^16.0 || ^17.0 || ^18.0 || ^19.0"
   },
   "@vibe/core": {
     "version": "4.5.56",
@@ -6894,6 +8190,16 @@
     "version": "1.26.9",
     "license": "MIT",
     "react": "^18.2.0 || ^19.0.0"
+  },
+  "@visual-json/react": {
+    "version": "0.4.0",
+    "license": "Apache-2.0",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "@visulima/tui": {
+    "version": "5.0.1",
+    "license": "MIT",
+    "react": "^19.2.6"
   },
   "@visx/visx": {
     "version": "4.0.0",
@@ -6945,6 +8251,11 @@
     "version": "0.41.1",
     "license": "MIT"
   },
+  "@vkontakte/vkui": {
+    "version": "8.6.0",
+    "license": "MIT",
+    "react": "^18.2.0 || ^19.0.0"
+  },
   "@vladmandic/human": {
     "version": "3.3.6",
     "license": "MIT"
@@ -6970,6 +8281,18 @@
     "version": "3.32.0",
     "license": "Apache-2.0"
   },
+  "@voucherify/sdk": {
+    "version": "3.2.0",
+    "license": "MIT"
+  },
+  "@vtsls/language-server": {
+    "version": "0.3.0",
+    "license": "MIT"
+  },
+  "@vue-storefront/sdk": {
+    "version": "3.4.2",
+    "license": "BSD-3-Clause"
+  },
   "@wakaru/cli": {
     "version": "1.20.0",
     "license": "Apache-2.0"
@@ -6977,6 +8300,10 @@
   "@waline/client": {
     "version": "3.18.0",
     "license": "MIT"
+  },
+  "@wallet-standard/core": {
+    "version": "1.1.2",
+    "license": "Apache-2.0"
   },
   "@walletconnect/ethereum-provider": {
     "version": "2.26.2",
@@ -6998,6 +8325,16 @@
   "@web/test-runner": {
     "version": "1.0.1",
     "license": "MIT"
+  },
+  "@web3-onboard/react": {
+    "version": "2.11.0",
+    "license": "MIT",
+    "react": ">=16.8"
+  },
+  "@web3auth/modal": {
+    "version": "11.5.1",
+    "license": "Unknown",
+    "react": ">=18"
   },
   "@webav/av-cliper": {
     "version": "1.2.8",
@@ -7024,6 +8361,15 @@
     "version": "3.45.1",
     "license": "MIT",
     "react": ">=18.2.0"
+  },
+  "@whop/sdk": {
+    "version": "2.8.1",
+    "license": "Unknown"
+  },
+  "@wistia/wistia-player-react": {
+    "version": "0.8.10",
+    "license": "MIT",
+    "react": ">=18.0.0 <20.0.0"
   },
   "@withgraphite/graphite-cli": {
     "version": "1.8.7",
@@ -7068,6 +8414,11 @@
     "license": "GPL-2.0-or-later",
     "react": "^18 || ^19"
   },
+  "@workday/canvas-kit-react": {
+    "version": "16.3.2",
+    "license": "Apache-2.0",
+    "react": ">=17.0"
+  },
   "@workflowbuilder/sdk": {
     "version": "4.0.0",
     "license": "Apache-2.0",
@@ -7083,6 +8434,16 @@
     "license": "MIT",
     "react": ">=17"
   },
+  "@worldcoin/idkit": {
+    "version": "4.7.0",
+    "license": "MIT",
+    "react": ">=18"
+  },
+  "@wormhole-foundation/wormhole-connect": {
+    "version": "6.0.0",
+    "license": "Unknown",
+    "react": "^18.0.0 || >=19.2.3"
+  },
   "@wp-playground/client": {
     "version": "3.1.72",
     "license": "GPL-2.0-or-later"
@@ -7091,6 +8452,11 @@
     "version": "0.6.1",
     "license": "Apache-2.0",
     "react": "^18.0.0 || ^19.0.0"
+  },
+  "@wuba/react-native-echarts": {
+    "version": "3.1.1",
+    "license": "MIT",
+    "react": "*"
   },
   "@x18n/core": {
     "version": "0.3.3",
@@ -7104,9 +8470,18 @@
     "version": "3.0.1",
     "license": "ISC"
   },
+  "@xata.io/pgroll": {
+    "version": "0.9.3",
+    "license": "Unknown"
+  },
   "@xeokit/xeokit-sdk": {
     "version": "2.6.116",
     "license": "AGPL-3.0"
+  },
+  "@xmartlabs/react-native-line": {
+    "version": "6.0.1",
+    "license": "MIT",
+    "react": "*"
   },
   "@xmtp/browser-sdk": {
     "version": "8.0.0",
@@ -7152,6 +8527,11 @@
   "@yarnpkg/cli": {
     "version": "4.19.0",
     "license": "BSD-2-Clause"
+  },
+  "@yext/search-ui-react": {
+    "version": "3.6.0",
+    "license": "BSD-3-Clause",
+    "react": "^16.14 || ^17 || ^18 || ^19"
   },
   "@yoopta/editor": {
     "version": "6.0.5",
@@ -7216,6 +8596,14 @@
     "version": "3.5.3",
     "license": "MIT"
   },
+  "@zerobounce/zero-bounce-sdk": {
+    "version": "5.1.1",
+    "license": "MIT"
+  },
+  "@zerodev/sdk": {
+    "version": "5.5.12",
+    "license": "MIT"
+  },
   "@zerops/zcli": {
     "version": "1.1.6",
     "license": "MIT"
@@ -7269,6 +8657,14 @@
     "version": "8.1.5",
     "license": "MIT"
   },
+  "abcjs": {
+    "version": "6.7.3",
+    "license": "MIT"
+  },
+  "abitype": {
+    "version": "1.3.0",
+    "license": "MIT"
+  },
   "ably": {
     "version": "2.30.0",
     "license": "Apache-2.0",
@@ -7277,6 +8673,14 @@
   "absurd-sdk": {
     "version": "0.5.1",
     "license": "Apache-2.0"
+  },
+  "accented": {
+    "version": "1.6.1",
+    "license": "MIT"
+  },
+  "accesscontrol": {
+    "version": "3.1.7",
+    "license": "MIT"
   },
   "accessibility-checker": {
     "version": "4.0.36",
@@ -7318,12 +8722,20 @@
     "version": "7.8.17",
     "license": "MIT"
   },
+  "adze": {
+    "version": "2.3.0",
+    "license": "Apache-2.0"
+  },
   "aedes": {
     "version": "2.2.1",
     "license": "MIT"
   },
   "aframe": {
     "version": "1.8.0",
+    "license": "MIT"
+  },
+  "africastalking": {
+    "version": "0.8.4",
     "license": "MIT"
   },
   "ag-charts-react": {
@@ -7365,6 +8777,10 @@
     "license": "PolyForm-Shield-1.0.0",
     "react": ">=18.0.0"
   },
+  "agentcat": {
+    "version": "2.3.0",
+    "license": "MIT"
+  },
   "agentfs-sdk": {
     "version": "0.6.4",
     "license": "MIT"
@@ -7377,6 +8793,10 @@
     "version": "0.1.0",
     "license": "MIT"
   },
+  "agentphone": {
+    "version": "1.0.29",
+    "license": "Unknown"
+  },
   "agents": {
     "version": "0.38.1",
     "license": "MIT",
@@ -7385,6 +8805,18 @@
   "agentset": {
     "version": "1.10.0",
     "license": "MIT"
+  },
+  "agnix": {
+    "version": "0.62.0",
+    "license": "MIT OR Apache-2.0"
+  },
+  "agnost": {
+    "version": "0.2.4",
+    "license": "MIT"
+  },
+  "agor-live": {
+    "version": "0.29.2",
+    "license": "BUSL-1.1"
   },
   "agora-rtc-react": {
     "version": "2.5.1",
@@ -7416,12 +8848,20 @@
     "version": "4.7.0",
     "license": "MIT"
   },
+  "ai-tokenizer": {
+    "version": "1.0.7",
+    "license": "MIT"
+  },
   "aicommits": {
     "version": "5.0.1",
     "license": "MIT"
   },
   "air-datepicker": {
     "version": "3.6.0",
+    "license": "MIT"
+  },
+  "airbridge-react-native-sdk": {
+    "version": "4.14.0",
     "license": "MIT"
   },
   "airtable": {
@@ -7438,6 +8878,10 @@
   },
   "algoliasearch": {
     "version": "5.68.0",
+    "license": "MIT"
+  },
+  "ali-oss": {
+    "version": "6.23.0",
     "license": "MIT"
   },
   "alien-signals": {
@@ -7486,10 +8930,22 @@
     "version": "10.1.0",
     "license": "Apache-2.0"
   },
+  "amazon-ivs-web-broadcast": {
+    "version": "1.43.0",
+    "license": "SEE LICENSE IN LICENSE.txt"
+  },
+  "amazon-quicksight-embedding-sdk": {
+    "version": "2.13.0",
+    "license": "Apache-2.0"
+  },
   "amis": {
     "version": "6.13.0",
     "license": "Apache-2.0",
     "react": ">=16.8.6"
+  },
+  "ammo.js": {
+    "version": "0.0.10",
+    "license": "Unknown"
   },
   "analytics": {
     "version": "0.8.19",
@@ -7498,6 +8954,10 @@
   "anchorbrowser": {
     "version": "1.0.0",
     "license": "Apache-2.0"
+  },
+  "animate.css": {
+    "version": "4.1.1",
+    "license": "MIT"
   },
   "animejs": {
     "version": "5.1.0",
@@ -7526,9 +8986,17 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "antlr4": {
+    "version": "4.13.2",
+    "license": "BSD-3-Clause"
+  },
   "antora": {
     "version": "3.2.3",
     "license": "MPL-2.0"
+  },
+  "aos": {
+    "version": "2.3.4",
+    "license": "MIT"
   },
   "apache-arrow": {
     "version": "21.2.0",
@@ -7570,6 +9038,10 @@
     "version": "30.1.0",
     "license": "BSD-3-Clause"
   },
+  "arangojs": {
+    "version": "10.7.0",
+    "license": "Apache-2.0"
+  },
   "archiver": {
     "version": "8.0.0",
     "license": "MIT"
@@ -7602,6 +9074,10 @@
     "version": "8.0.3",
     "license": "BSD-3-Clause"
   },
+  "artalk": {
+    "version": "2.11.0",
+    "license": "MIT"
+  },
   "artillery": {
     "version": "2.0.34",
     "license": "MPL-2.0"
@@ -7609,6 +9085,14 @@
   "artplayer": {
     "version": "5.4.0",
     "license": "MIT"
+  },
+  "asciichart": {
+    "version": "1.5.25",
+    "license": "MIT"
+  },
+  "asciinema-player": {
+    "version": "3.19.0",
+    "license": "Apache-2.0"
   },
   "assemblyai": {
     "version": "4.45.0",
@@ -7626,6 +9110,10 @@
     "version": "1.2.0",
     "license": "MIT"
   },
+  "astrobook": {
+    "version": "0.13.3",
+    "license": "MIT"
+  },
   "async": {
     "version": "3.2.6",
     "license": "MIT"
@@ -7634,13 +9122,25 @@
     "version": "0.5.0",
     "license": "MIT"
   },
+  "ata-validator": {
+    "version": "1.66.3",
+    "license": "MIT"
+  },
   "atrament": {
     "version": "5.1.0",
     "license": "SEE LICENSE IN LICENSE.md"
   },
+  "atropos": {
+    "version": "2.0.2",
+    "license": "MIT"
+  },
   "audit-ci": {
     "version": "8.1.1",
     "license": "Apache-2.0"
+  },
+  "authorizenet": {
+    "version": "1.0.10",
+    "license": "ISC"
   },
   "auto": {
     "version": "11.3.6",
@@ -7680,6 +9180,10 @@
   },
   "avo-inspector": {
     "version": "4.0.0",
+    "license": "MIT"
+  },
+  "avsc": {
+    "version": "5.7.9",
     "license": "MIT"
   },
   "awilix": {
@@ -7727,6 +9231,14 @@
     "version": "2.1.0",
     "license": "MIT"
   },
+  "azimutt": {
+    "version": "0.1.39",
+    "license": "MIT"
+  },
+  "azion": {
+    "version": "3.1.5",
+    "license": "MIT"
+  },
   "babel-loader": {
     "version": "10.1.1",
     "license": "MIT"
@@ -7759,6 +9271,10 @@
     "version": "7.3.1",
     "license": "MIT"
   },
+  "bandwidth-sdk": {
+    "version": "9.2.0",
+    "license": "MIT"
+  },
   "bannerbear": {
     "version": "2.0.0",
     "license": "MIT"
@@ -7786,6 +9302,14 @@
   },
   "bash-tool": {
     "version": "1.3.19",
+    "license": "MIT"
+  },
+  "basic-ftp": {
+    "version": "6.2.8",
+    "license": "MIT"
+  },
+  "bb-app": {
+    "version": "0.52.0",
     "license": "MIT"
   },
   "bcrypt": {
@@ -7822,12 +9346,20 @@
     "version": "2.0.0",
     "license": "MIT"
   },
+  "beeai-framework": {
+    "version": "0.1.33",
+    "license": "Apache-2.0"
+  },
   "beercss": {
     "version": "5.0.4",
     "license": "MIT"
   },
   "bentocache": {
     "version": "1.6.1",
+    "license": "MIT"
+  },
+  "better-all": {
+    "version": "0.0.10",
     "license": "MIT"
   },
   "better-auth": {
@@ -7877,6 +9409,10 @@
     "license": "MIT",
     "react": ">=16.0.0"
   },
+  "bitcoinjs-lib": {
+    "version": "7.0.5",
+    "license": "MIT"
+  },
   "bitecs": {
     "version": "0.4.0",
     "license": "MPL-2.0"
@@ -7890,6 +9426,11 @@
     "license": "Apache-2.0",
     "react": ">=19.2.6"
   },
+  "bland-client-js-sdk": {
+    "version": "2.1.2",
+    "license": "MIT",
+    "react": ">=18"
+  },
   "blessed": {
     "version": "0.1.81",
     "license": "MIT"
@@ -7901,6 +9442,11 @@
   "blitz": {
     "version": "3.0.2",
     "license": "MIT"
+  },
+  "blobatar": {
+    "version": "2.7.0",
+    "license": "MIT",
+    "react": ">=18"
   },
   "blockly": {
     "version": "13.5.1",
@@ -7916,6 +9462,22 @@
   },
   "bna-ui": {
     "version": "3.0.0",
+    "license": "MIT"
+  },
+  "boardgame.io": {
+    "version": "0.50.2",
+    "license": "MIT"
+  },
+  "bob-wasm": {
+    "version": "1.0.1",
+    "license": "Unknown"
+  },
+  "boldsign": {
+    "version": "4.0.1",
+    "license": "MIT"
+  },
+  "bolt-cep": {
+    "version": "2.2.3",
     "license": "MIT"
   },
   "boomerangjs": {
@@ -7971,6 +9533,15 @@
     "version": "18.33.1",
     "license": "SEE LICENSE IN LICENSE"
   },
+  "braid-design-system": {
+    "version": "34.13.0",
+    "license": "MIT",
+    "react": "^18 || ^19"
+  },
+  "braid-http": {
+    "version": "1.5.1",
+    "license": "Unknown"
+  },
   "braintree-web": {
     "version": "3.148.0",
     "license": "MIT"
@@ -7978,6 +9549,10 @@
   "braintrust": {
     "version": "4.4.0",
     "license": "MIT"
+  },
+  "brandi": {
+    "version": "5.1.0",
+    "license": "ISC"
   },
   "bree": {
     "version": "9.2.9",
@@ -8094,8 +9669,17 @@
     "version": "3.0.4",
     "license": "MIT"
   },
+  "button-sounds": {
+    "version": "1.0.2",
+    "license": "MIT",
+    "react": ">=18"
+  },
   "bwip-js": {
     "version": "4.11.4",
+    "license": "MIT"
+  },
+  "bytenode": {
+    "version": "2.3.0",
     "license": "MIT"
   },
   "c12": {
@@ -8122,6 +9706,10 @@
     "version": "4.2.5",
     "license": "MIT"
   },
+  "calendar-link": {
+    "version": "2.12.0",
+    "license": "MIT"
+  },
   "calibre": {
     "version": "7.0.0",
     "license": "MIT"
@@ -8131,12 +9719,24 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "callscript": {
+    "version": "0.1.8",
+    "license": "Apache-2.0"
+  },
   "cally": {
     "version": "0.10.1",
     "license": "MIT"
   },
   "camera-controls": {
     "version": "3.1.2",
+    "license": "MIT"
+  },
+  "camoufox-js": {
+    "version": "0.14.0",
+    "license": "MPL-2.0"
+  },
+  "cannon-es": {
+    "version": "0.20.0",
     "license": "MIT"
   },
   "canvas": {
@@ -8151,9 +9751,21 @@
     "version": "0.13.1",
     "license": "MIT"
   },
+  "capri": {
+    "version": "6.1.1",
+    "license": "MIT"
+  },
+  "capture-website": {
+    "version": "5.1.0",
+    "license": "MIT"
+  },
   "carbon-now-cli": {
     "version": "2.1.0",
     "license": "MIT"
+  },
+  "carbone": {
+    "version": "3.9.2",
+    "license": "SEE LICENSE IN LICENSE.md"
   },
   "card-validator": {
     "version": "10.0.4",
@@ -8167,12 +9779,20 @@
     "version": "0.21.1",
     "license": "Apache-2.0"
   },
+  "cassandra-driver": {
+    "version": "4.10.0",
+    "license": "Apache-2.0"
+  },
   "category-colors": {
     "version": "3.7.0",
     "license": "MIT"
   },
   "cbor-x": {
     "version": "1.6.12",
+    "license": "MIT"
+  },
+  "cc-safety-net": {
+    "version": "2.12.2",
     "license": "MIT"
   },
   "cc-sdd": {
@@ -8190,6 +9810,10 @@
   "cdk8s": {
     "version": "2.70.146",
     "license": "Apache-2.0"
+  },
+  "cdktn": {
+    "version": "0.25.3",
+    "license": "MPL-2.0"
   },
   "celebrate": {
     "version": "16.0.0",
@@ -8210,6 +9834,10 @@
   "cf": {
     "version": "1.4.0",
     "license": "MIT OR Apache-2.0"
+  },
+  "cfonts": {
+    "version": "3.3.1",
+    "license": "GPL-3.0-or-later"
   },
   "chai": {
     "version": "6.3.0",
@@ -8258,6 +9886,14 @@
   "chartist": {
     "version": "2.4.0",
     "license": "MIT OR WTFPL"
+  },
+  "chartmogul-node": {
+    "version": "3.14.0",
+    "license": "MIT"
+  },
+  "charts.css": {
+    "version": "1.2.0",
+    "license": "MIT"
   },
   "chat": {
     "version": "4.49.0",
@@ -8363,6 +9999,10 @@
     "version": "0.28.3",
     "license": "MIT"
   },
+  "cldr-core": {
+    "version": "49.1.0",
+    "license": "Unicode-3.0"
+  },
   "clean-css": {
     "version": "5.3.3",
     "license": "MIT"
@@ -8420,8 +10060,16 @@
     "version": "4.0.0-rc.4",
     "license": "MIT"
   },
+  "clipboard": {
+    "version": "2.0.11",
+    "license": "MIT"
+  },
   "clipboardy": {
     "version": "5.3.2",
+    "license": "MIT"
+  },
+  "cloudconvert": {
+    "version": "3.0.0",
     "license": "MIT"
   },
   "cloudevents": {
@@ -8465,6 +10113,10 @@
     "version": "4.0.0",
     "license": "MIT"
   },
+  "codama": {
+    "version": "1.11.1",
+    "license": "MIT"
+  },
   "code-inspector-plugin": {
     "version": "2.0.9",
     "license": "MIT"
@@ -8501,6 +10153,14 @@
     "version": "2.2.3",
     "license": "MIT"
   },
+  "codewhale": {
+    "version": "0.10.5",
+    "license": "MIT"
+  },
+  "coffeescript": {
+    "version": "2.7.1",
+    "license": "MIT"
+  },
   "cohere-ai": {
     "version": "8.3.1",
     "license": "Unknown"
@@ -8528,6 +10188,10 @@
   "comlink": {
     "version": "4.4.2",
     "license": "Apache-2.0"
+  },
+  "command-code": {
+    "version": "1.100.3",
+    "license": "UNLICENSED"
   },
   "command-line-args": {
     "version": "6.0.2",
@@ -8621,8 +10285,16 @@
     "version": "3.49.0",
     "license": "MIT"
   },
+  "contextual-client": {
+    "version": "0.11.0",
+    "license": "Apache-2.0"
+  },
   "conventional-changelog": {
     "version": "8.1.3",
+    "license": "MIT"
+  },
+  "convertapi": {
+    "version": "1.16.0",
     "license": "MIT"
   },
   "convex": {
@@ -8671,9 +10343,22 @@
     "version": "2.8.6",
     "license": "MIT"
   },
+  "corsair": {
+    "version": "0.2.211",
+    "license": "Apache-2.0",
+    "react": ">=18.0.0"
+  },
+  "cos-js-sdk-v5": {
+    "version": "1.10.1",
+    "license": "ISC"
+  },
   "cosmiconfig": {
     "version": "10.0.1",
     "license": "MIT"
+  },
+  "couchbase": {
+    "version": "4.8.1",
+    "license": "Apache-2.0"
   },
   "countly-sdk-web": {
     "version": "26.8.1",
@@ -8695,12 +10380,20 @@
     "version": "3.1.1",
     "license": "BSD-2-Clause"
   },
+  "crashcat": {
+    "version": "0.0.6",
+    "license": "MIT"
+  },
   "crawlee": {
     "version": "4.0.2",
     "license": "Apache-2.0"
   },
   "create-better-t-stack": {
     "version": "3.49.7",
+    "license": "MIT"
+  },
+  "create-bhvr": {
+    "version": "0.6.4",
     "license": "MIT"
   },
   "create-cloudflare": {
@@ -8743,6 +10436,10 @@
     "version": "4.7.5",
     "license": "Apache-2.0 OR MIT"
   },
+  "create-tui": {
+    "version": "0.0.12",
+    "license": "MIT"
+  },
   "create-typescript-app": {
     "version": "2.94.2",
     "license": "MIT"
@@ -8759,6 +10456,10 @@
     "version": "2.7.0",
     "license": "MIT"
   },
+  "creevey": {
+    "version": "0.11.7",
+    "license": "MIT"
+  },
   "crisp-sdk-web": {
     "version": "1.2.1",
     "license": "MIT"
@@ -8766,6 +10467,10 @@
   "critical": {
     "version": "9.1.0",
     "license": "Apache-2.0"
+  },
+  "critique": {
+    "version": "0.5.0",
+    "license": "MIT"
   },
   "cron": {
     "version": "5.0.1",
@@ -8782,6 +10487,10 @@
   "cronitor": {
     "version": "3.1.0",
     "license": "MIT"
+  },
+  "cronofy-elements": {
+    "version": "2.0.1",
+    "license": "ISC"
   },
   "cronstrue": {
     "version": "3.71.0",
@@ -8819,6 +10528,10 @@
     "version": "0.77.2",
     "license": "MPL-2.0"
   },
+  "css-modules-content-mapper": {
+    "version": "1.0.1",
+    "license": "MIT"
+  },
   "cssnano": {
     "version": "10.2.0",
     "license": "MIT"
@@ -8835,8 +10548,16 @@
     "version": "2.0.14",
     "license": "MIT"
   },
+  "ctrf": {
+    "version": "0.6.0",
+    "license": "MIT"
+  },
   "culori": {
     "version": "4.0.2",
+    "license": "MIT"
+  },
+  "curlconverter": {
+    "version": "5.0.0",
     "license": "MIT"
   },
   "currency.js": {
@@ -8850,6 +10571,14 @@
   "customerio-node": {
     "version": "5.14.0",
     "license": "MIT"
+  },
+  "cve-lite-cli": {
+    "version": "1.50.0",
+    "license": "MIT"
+  },
+  "cybersource-rest-client": {
+    "version": "0.0.86",
+    "license": "CyberSource"
   },
   "cypress": {
     "version": "16.7.0",
@@ -8894,6 +10623,10 @@
   "danger": {
     "version": "14.2.2",
     "license": "MIT"
+  },
+  "dark-mode-toggle": {
+    "version": "0.18.0",
+    "license": "Apache-2.0"
   },
   "dashjs": {
     "version": "5.3.0",
@@ -8940,8 +10673,20 @@
     "version": "0.4.2",
     "license": "MIT"
   },
+  "dbmate": {
+    "version": "2.39.0",
+    "license": "MIT"
+  },
+  "dc-delivery-sdk-js": {
+    "version": "1.4.0",
+    "license": "Apache-2.0"
+  },
   "debug": {
     "version": "4.4.3",
+    "license": "MIT"
+  },
+  "debugtron": {
+    "version": "0.0.4",
     "license": "MIT"
   },
   "decap-cms-app": {
@@ -9014,6 +10759,10 @@
     "version": "18.9.1",
     "license": "MIT"
   },
+  "designlang": {
+    "version": "13.4.1",
+    "license": "MIT"
+  },
   "detect-gpu": {
     "version": "5.0.70",
     "license": "MIT"
@@ -9034,6 +10783,10 @@
     "version": "26.2.3",
     "license": "SEE LICENSE IN README.md",
     "react": "^16.2.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "devframe": {
+    "version": "1.6.0",
+    "license": "MIT"
   },
   "devicon": {
     "version": "2.18.0",
@@ -9072,6 +10825,10 @@
   "diamond-types-web": {
     "version": "1.0.2",
     "license": "ISC OR Apache-2.0"
+  },
+  "diary": {
+    "version": "0.4.5",
+    "license": "MIT"
   },
   "diff": {
     "version": "10.0.1",
@@ -9160,6 +10917,10 @@
     "version": "3.11.0",
     "license": "MIT"
   },
+  "dompdf.js": {
+    "version": "2.1.0",
+    "license": "MIT"
+  },
   "dompurify": {
     "version": "3.5.2",
     "license": "(MPL-2.0 OR Apache-2.0)"
@@ -9205,6 +10966,11 @@
     "version": "0.2.0",
     "license": "MIT",
     "react": "^18 || ^19"
+  },
+  "drawably": {
+    "version": "0.4.2",
+    "license": "MIT",
+    "react": ">=18 <20"
   },
   "driver.js": {
     "version": "1.14.0",
@@ -9261,6 +11027,19 @@
     "version": "3.7.0",
     "license": "MIT"
   },
+  "durable-harness": {
+    "version": "0.0.2",
+    "license": "Apache-2.0"
+  },
+  "dva": {
+    "version": "2.4.1",
+    "license": "MIT",
+    "react": "15.x || ^16.0.0-0"
+  },
+  "dwolla-v2": {
+    "version": "3.4.2",
+    "license": "MIT"
+  },
   "dygraphs": {
     "version": "2.2.2",
     "license": "MIT"
@@ -9268,6 +11047,10 @@
   "dynamodb-toolbox": {
     "version": "2.11.2",
     "license": "MIT"
+  },
+  "dynamoose": {
+    "version": "4.2.0",
+    "license": "Unlicense"
   },
   "dynamsoft-barcode-reader-bundle": {
     "version": "11.6.6000",
@@ -9299,6 +11082,10 @@
     "version": "2.21.0",
     "license": "MIT"
   },
+  "ecc-universal": {
+    "version": "2.2.3",
+    "license": "MIT"
+  },
   "ecctrl": {
     "version": "2.0.2",
     "license": "MIT",
@@ -9313,6 +11100,10 @@
     "license": "MIT",
     "react": "^15.0.0 || >=16.0.0"
   },
+  "echogarden": {
+    "version": "3.4.0",
+    "license": "MIT AND GPL-3.0"
+  },
   "edge-runtime": {
     "version": "4.0.1",
     "license": "MIT"
@@ -9320,6 +11111,10 @@
   "edgeone": {
     "version": "1.7.15",
     "license": "Unknown"
+  },
+  "ee-core": {
+    "version": "5.0.3",
+    "license": "Apache-2.0"
   },
   "effect": {
     "version": "4.2.2",
@@ -9357,16 +11152,40 @@
     "version": "26.18.0",
     "license": "MIT"
   },
+  "electron-chrome-extensions": {
+    "version": "4.10.0",
+    "license": "MIT"
+  },
   "electron-context-menu": {
     "version": "5.1.0",
+    "license": "MIT"
+  },
+  "electron-debug": {
+    "version": "5.0.0",
+    "license": "MIT"
+  },
+  "electron-devtools-installer": {
+    "version": "4.0.0",
     "license": "MIT"
   },
   "electron-dl": {
     "version": "5.0.0",
     "license": "MIT"
   },
+  "electron-is-dev": {
+    "version": "3.0.1",
+    "license": "MIT"
+  },
+  "electron-liquid-glass": {
+    "version": "1.1.1",
+    "license": "MIT"
+  },
   "electron-log": {
     "version": "5.4.4",
+    "license": "MIT"
+  },
+  "electron-reloader": {
+    "version": "2.0.0",
     "license": "MIT"
   },
   "electron-serve": {
@@ -9381,8 +11200,16 @@
     "version": "1.0.0",
     "license": "MIT"
   },
+  "electron-util": {
+    "version": "1.0.0",
+    "license": "MIT"
+  },
   "electron-vite": {
     "version": "6.0.0",
+    "license": "MIT"
+  },
+  "electron-winstaller": {
+    "version": "5.4.4",
     "license": "MIT"
   },
   "elkjs": {
@@ -9415,6 +11242,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.1 || ^18.0.0 || ^19.0.0 || ^19.0.0-rc"
   },
+  "emblor": {
+    "version": "1.4.8",
+    "license": "MIT",
+    "react": "^18.0.0"
+  },
   "emdash": {
     "version": "1.8.0",
     "license": "MIT",
@@ -9437,6 +11269,10 @@
     "license": "MIT",
     "react": ">=16.8"
   },
+  "emojibase": {
+    "version": "18.0.0",
+    "license": "MIT"
+  },
   "emulate": {
     "version": "0.15.0",
     "license": "Apache-2.0"
@@ -9451,6 +11287,10 @@
   },
   "enquirer": {
     "version": "2.4.1",
+    "license": "MIT"
+  },
+  "entrijs": {
+    "version": "1.5.0",
     "license": "MIT"
   },
   "env-cmd": {
@@ -9473,8 +11313,16 @@
     "version": "7.21.0",
     "license": "MIT"
   },
+  "envio": {
+    "version": "3.21.0",
+    "license": "SEE LICENSE IN licenses/README.md"
+  },
   "enzyme": {
     "version": "3.11.0",
+    "license": "MIT"
+  },
+  "eoas": {
+    "version": "3.2.8",
     "license": "MIT"
   },
   "epubjs": {
@@ -9487,6 +11335,10 @@
   },
   "es-check": {
     "version": "9.9.2",
+    "license": "MIT"
+  },
+  "es-hangul": {
+    "version": "2.4.0",
     "license": "MIT"
   },
   "es-module-shims": {
@@ -9529,9 +11381,21 @@
     "version": "10.2.0",
     "license": "MIT"
   },
+  "eslint-cssicorn": {
+    "version": "0.3.0",
+    "license": "MIT"
+  },
   "eslint-import-resolver-typescript": {
     "version": "4.4.6",
     "license": "ISC"
+  },
+  "eslint-node-test": {
+    "version": "1.0.1",
+    "license": "MIT"
+  },
+  "eslint-package-json": {
+    "version": "3.0.0",
+    "license": "MIT"
   },
   "eslint-plugin-better-tailwindcss": {
     "version": "4.12.0",
@@ -9601,6 +11465,10 @@
     "version": "65.10.4",
     "license": "BSD-3-Clause"
   },
+  "eslint-plugin-jsonc": {
+    "version": "3.4.2",
+    "license": "MIT"
+  },
   "eslint-plugin-jsx-a11y": {
     "version": "6.10.2",
     "license": "MIT"
@@ -9613,12 +11481,24 @@
     "version": "18.6.0",
     "license": "MIT"
   },
+  "eslint-plugin-no-only-tests": {
+    "version": "3.4.0",
+    "license": "MIT"
+  },
   "eslint-plugin-no-relative-import-paths": {
     "version": "1.7.3",
     "license": "ISC"
   },
+  "eslint-plugin-no-unsanitized": {
+    "version": "4.1.5",
+    "license": "MPL-2.0"
+  },
   "eslint-plugin-oxlint": {
     "version": "1.99.0",
+    "license": "MIT"
+  },
+  "eslint-plugin-package-json": {
+    "version": "1.15.3",
     "license": "MIT"
   },
   "eslint-plugin-perfectionist": {
@@ -9649,6 +11529,10 @@
     "version": "7.1.1",
     "license": "MIT"
   },
+  "eslint-plugin-react-native-a11y": {
+    "version": "3.5.1",
+    "license": "MIT"
+  },
   "eslint-plugin-react-perf": {
     "version": "3.4.0",
     "license": "MIT"
@@ -9671,6 +11555,10 @@
   },
   "eslint-plugin-simple-import-sort": {
     "version": "14.0.0",
+    "license": "MIT"
+  },
+  "eslint-plugin-slop": {
+    "version": "0.1.3",
     "license": "MIT"
   },
   "eslint-plugin-sonarjs": {
@@ -9699,6 +11587,10 @@
   },
   "eslint-plugin-unused-imports": {
     "version": "4.4.1",
+    "license": "MIT"
+  },
+  "eslint-plugin-yml": {
+    "version": "3.10.1",
     "license": "MIT"
   },
   "eslint_d": {
@@ -9758,6 +11650,10 @@
   },
   "execa": {
     "version": "10.2.1",
+    "license": "MIT"
+  },
+  "executor": {
+    "version": "1.6.12",
     "license": "MIT"
   },
   "exifr": {
@@ -9859,6 +11755,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "expo-cellular": {
+    "version": "58.0.4",
+    "license": "MIT"
+  },
   "expo-clipboard": {
     "version": "58.0.4",
     "license": "MIT",
@@ -9897,12 +11797,22 @@
     "version": "58.0.5",
     "license": "MIT"
   },
+  "expo-drag-drop-content-view": {
+    "version": "0.9.2",
+    "license": "MIT",
+    "react": "*"
+  },
   "expo-file-system": {
     "version": "58.0.18",
     "license": "MIT"
   },
   "expo-font": {
     "version": "58.0.12",
+    "license": "MIT",
+    "react": "*"
+  },
+  "expo-gl": {
+    "version": "58.0.4",
     "license": "MIT",
     "react": "*"
   },
@@ -10034,6 +11944,11 @@
     "license": "MIT",
     "react": "*"
   },
+  "expo-pretext": {
+    "version": "1.2.0",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
   "expo-print": {
     "version": "58.0.9",
     "license": "MIT"
@@ -10142,10 +12057,6 @@
     "license": "MIT",
     "react": "*"
   },
-  "expo-video-thumbnails": {
-    "version": "58.0.3",
-    "license": "MIT"
-  },
   "expo-web-browser": {
     "version": "58.1.0",
     "license": "MIT"
@@ -10203,6 +12114,10 @@
     "version": "3.1.3",
     "license": "LGPL-3.0"
   },
+  "extract-design-system": {
+    "version": "0.1.11",
+    "license": "MIT"
+  },
   "fabric": {
     "version": "7.4.0",
     "license": "MIT"
@@ -10211,6 +12126,10 @@
     "version": "0.1.0",
     "license": "MIT",
     "react": ">=18 <20"
+  },
+  "failproofai": {
+    "version": "1.0.23",
+    "license": "SEE LICENSE IN LICENSE"
   },
   "fake-indexeddb": {
     "version": "6.2.9",
@@ -10287,6 +12206,10 @@
   },
   "fathom-client": {
     "version": "3.7.2",
+    "license": "MIT"
+  },
+  "favicons": {
+    "version": "7.3.1",
     "license": "MIT"
   },
   "fb-watchman": {
@@ -10416,9 +12339,18 @@
     "version": "2.4.0",
     "license": "MIT"
   },
+  "fkill-cli": {
+    "version": "9.0.0",
+    "license": "MIT"
+  },
   "flag-icons": {
     "version": "7.10.0",
     "license": "MIT"
+  },
+  "flagged": {
+    "version": "3.0.0",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
   "flags": {
     "version": "4.7.0",
@@ -10427,6 +12359,10 @@
   },
   "flashwright": {
     "version": "1.64.1-flashwright.19",
+    "license": "Apache-2.0"
+  },
+  "flatbuffers": {
+    "version": "25.9.23",
     "license": "Apache-2.0"
   },
   "flatbush": {
@@ -10463,6 +12399,10 @@
     "license": "MIT",
     "react": "^18 || ^19"
   },
+  "flowchart.js": {
+    "version": "1.18.1",
+    "license": "MIT"
+  },
   "flowtoken": {
     "version": "2.0.0",
     "license": "MIT",
@@ -10471,6 +12411,11 @@
   "fluid-framework": {
     "version": "3.17.0",
     "license": "MIT"
+  },
+  "flume": {
+    "version": "1.2.0",
+    "license": "MIT",
+    "react": "^18.2.0"
   },
   "flutterwave-react-v3": {
     "version": "1.3.3",
@@ -10514,6 +12459,15 @@
     "version": "9.2.4",
     "license": "MIT"
   },
+  "form-render": {
+    "version": "2.5.6",
+    "license": "MIT",
+    "react": ">=16.9.0"
+  },
+  "formeo": {
+    "version": "5.19.5",
+    "license": "MIT"
+  },
   "formidable": {
     "version": "3.5.4",
     "license": "MIT"
@@ -10540,8 +12494,16 @@
     "version": "2.16.11",
     "license": "MIT"
   },
+  "fraction.js": {
+    "version": "5.3.4",
+    "license": "MIT"
+  },
   "framework7-react": {
     "version": "9.4.0",
+    "license": "MIT"
+  },
+  "franken-ui": {
+    "version": "2.1.2",
     "license": "MIT"
   },
   "frappe-charts": {
@@ -10550,6 +12512,14 @@
   },
   "frappe-gantt": {
     "version": "1.4.2",
+    "license": "MIT"
+  },
+  "fre": {
+    "version": "2.8.9",
+    "license": "MIT"
+  },
+  "freebuff": {
+    "version": "0.2.39",
     "license": "MIT"
   },
   "freerasp-react-native": {
@@ -10630,6 +12600,10 @@
     "version": "1.10.0",
     "license": "OFL-1.1"
   },
+  "generator-jhipster": {
+    "version": "9.5.0",
+    "license": "Apache-2.0"
+  },
   "generouted": {
     "version": "1.20.3",
     "license": "MIT"
@@ -10657,6 +12631,10 @@
   },
   "giget": {
     "version": "3.3.2",
+    "license": "MIT"
+  },
+  "gill": {
+    "version": "0.14.0",
     "license": "MIT"
   },
   "git-cliff": {
@@ -10692,6 +12670,10 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "gleap": {
+    "version": "20.0.2",
+    "license": "MIT"
+  },
   "glide-mq": {
     "version": "0.20.0",
     "license": "Apache-2.0"
@@ -10703,6 +12685,10 @@
   "glob": {
     "version": "15.0.12",
     "license": "BlueOak-1.0.0"
+  },
+  "globalize": {
+    "version": "1.7.1",
+    "license": "MIT"
   },
   "globalping": {
     "version": "0.6.0",
@@ -10742,6 +12728,10 @@
     "version": "2.6.0",
     "license": "MIT"
   },
+  "goldie": {
+    "version": "0.5.0",
+    "license": "MIT"
+  },
   "goober": {
     "version": "2.2.0",
     "license": "MIT"
@@ -10777,6 +12767,10 @@
   },
   "gpt-tokenizer": {
     "version": "4.1.2",
+    "license": "MIT"
+  },
+  "gpu-lexer": {
+    "version": "0.0.7",
     "license": "MIT"
   },
   "gpu.js": {
@@ -10882,6 +12876,11 @@
     "version": "4.0.3",
     "license": "MIT"
   },
+  "graz": {
+    "version": "0.7.1",
+    "license": "MIT",
+    "react": ">=17"
+  },
   "gridjs": {
     "version": "6.2.0",
     "license": "MIT"
@@ -10915,6 +12914,10 @@
     "version": "3.15.1",
     "license": "Standard 'no charge' license: https://gsap.com/standard-license."
   },
+  "gsplat": {
+    "version": "1.2.9",
+    "license": "MIT"
+  },
   "gt-next": {
     "version": "12.2.1",
     "license": "MIT",
@@ -10922,6 +12925,10 @@
   },
   "gts": {
     "version": "7.0.0",
+    "license": "Apache-2.0"
+  },
+  "guarded-fetch": {
+    "version": "0.3.0",
     "license": "Apache-2.0"
   },
   "gulp": {
@@ -11001,6 +13008,10 @@
     "version": "7.2.2",
     "license": "Apache-2.0 OR MIT"
   },
+  "helius-sdk": {
+    "version": "5.0.0",
+    "license": "MIT"
+  },
   "helix-ts": {
     "version": "1.0.8",
     "license": "MIT"
@@ -11017,6 +13028,11 @@
   "helmet": {
     "version": "9.0.0",
     "license": "MIT"
+  },
+  "helux": {
+    "version": "5.5.12",
+    "license": "MIT",
+    "react": ">=16.8.0"
   },
   "hermes-engine": {
     "version": "0.11.0",
@@ -11090,6 +13106,14 @@
     "version": "3.3.0",
     "license": "Apache-2.0"
   },
+  "hostc": {
+    "version": "2.4.1",
+    "license": "Apache-2.0"
+  },
+  "hot-shots": {
+    "version": "19.0.0",
+    "license": "MIT"
+  },
   "hot-updater": {
     "version": "1.2.12",
     "license": "MIT"
@@ -11097,6 +13121,10 @@
   "hotkeys-js": {
     "version": "4.1.5",
     "license": "MIT"
+  },
+  "hotscript": {
+    "version": "1.0.13",
+    "license": "ISC"
   },
   "howler": {
     "version": "2.2.4",
@@ -11146,6 +13174,10 @@
   "html5-qrcode": {
     "version": "2.3.9",
     "license": "Apache-2.0"
+  },
+  "htmlhint": {
+    "version": "1.9.2",
+    "license": "MIT"
   },
   "htmlparser2": {
     "version": "12.0.0",
@@ -11203,6 +13235,10 @@
     "version": "0.10.78",
     "license": "Apache-2.0"
   },
+  "i18n": {
+    "version": "0.15.4",
+    "license": "MIT"
+  },
   "i18n-iso-countries": {
     "version": "7.14.0",
     "license": "MIT"
@@ -11219,9 +13255,17 @@
     "version": "1.100.0",
     "license": "MIT"
   },
+  "ibm_db": {
+    "version": "4.1.2",
+    "license": "MIT"
+  },
   "ical-generator": {
     "version": "11.1.5",
     "license": "MIT"
+  },
+  "ical.js": {
+    "version": "2.2.1",
+    "license": "MPL-2.0"
   },
   "iconoir-react": {
     "version": "7.12.2",
@@ -11232,6 +13276,10 @@
     "version": "0.0.8",
     "license": "MIT",
     "react": "*"
+  },
+  "ics": {
+    "version": "3.14.0",
+    "license": "ISC"
   },
   "idb": {
     "version": "8.0.4",
@@ -11273,6 +13321,10 @@
     "version": "0.14.12",
     "license": "Apache-2.0"
   },
+  "increase": {
+    "version": "0.612.0",
+    "license": "Apache-2.0"
+  },
   "incur": {
     "version": "0.13.0",
     "license": "MIT"
@@ -11290,6 +13342,11 @@
     "version": "8.0.0",
     "license": "MIT",
     "react": ">=19.3.0"
+  },
+  "ink-big-text": {
+    "version": "2.0.0",
+    "license": "MIT",
+    "react": ">=18"
   },
   "ink-gradient": {
     "version": "4.0.1",
@@ -11435,6 +13492,11 @@
     "version": "5.2.10",
     "license": "Unlicense"
   },
+  "isoflow": {
+    "version": "1.1.1",
+    "license": "MIT",
+    "react": ">=17"
+  },
   "isolated-vm": {
     "version": "7.0.3",
     "license": "ISC"
@@ -11456,6 +13518,10 @@
     "version": "2.4.4",
     "license": "Apache-2.0"
   },
+  "itowns": {
+    "version": "2.47.0",
+    "license": "(CECILL-B OR MIT)"
+  },
   "its-fine": {
     "version": "2.1.1",
     "license": "MIT",
@@ -11465,8 +13531,16 @@
     "version": "5.0.24",
     "license": "MIT"
   },
+  "iwer": {
+    "version": "2.10.0",
+    "license": "MIT"
+  },
   "ix": {
     "version": "7.0.0",
+    "license": "MIT"
+  },
+  "iyzipay": {
+    "version": "2.0.72",
     "license": "MIT"
   },
   "jail-monkey": {
@@ -11483,6 +13557,10 @@
   },
   "javascript-state-machine": {
     "version": "3.1.0",
+    "license": "MIT"
+  },
+  "jayson": {
+    "version": "5.1.0",
     "license": "MIT"
   },
   "jazz-tools": {
@@ -11550,6 +13628,10 @@
     "version": "5.2.0",
     "license": "MIT"
   },
+  "jigsawstack": {
+    "version": "0.4.6",
+    "license": "MIT"
+  },
   "jimp": {
     "version": "2.4.0",
     "license": "MIT"
@@ -11612,6 +13694,14 @@
     "version": "1.1.7",
     "license": "ISC"
   },
+  "js-draw": {
+    "version": "1.33.0",
+    "license": "MIT"
+  },
+  "js-sdsl": {
+    "version": "4.4.2",
+    "license": "MIT"
+  },
   "js-search": {
     "version": "2.0.1",
     "license": "MIT"
@@ -11640,6 +13730,10 @@
     "version": "5.4.4",
     "license": "MIT"
   },
+  "jscrambler": {
+    "version": "8.22.3",
+    "license": "MIT"
+  },
   "jsdoc": {
     "version": "4.0.5",
     "license": "Apache-2.0"
@@ -11654,6 +13748,10 @@
   },
   "jsencrypt": {
     "version": "3.5.4",
+    "license": "MIT"
+  },
+  "jsforce": {
+    "version": "3.13.4",
     "license": "MIT"
   },
   "jsmind": {
@@ -11717,6 +13815,10 @@
     "version": "10.4.3",
     "license": "Apache-2.0"
   },
+  "jsonld": {
+    "version": "9.0.0",
+    "license": "BSD-3-Clause"
+  },
   "jsonpath-plus": {
     "version": "11.3.0",
     "license": "MIT"
@@ -11760,6 +13862,10 @@
   "jsvectormap": {
     "version": "1.7.1",
     "license": "MIT"
+  },
+  "jsx-dom": {
+    "version": "8.1.6",
+    "license": "BSD-3-Clause"
   },
   "jsx-email": {
     "version": "3.2.1",
@@ -11885,6 +13991,10 @@
     "version": "1.2.1",
     "license": "Apache-2.0"
   },
+  "konsistent": {
+    "version": "1.0.0-beta.15",
+    "license": "Apache-2.0"
+  },
   "konsta": {
     "version": "5.6.0",
     "license": "MIT"
@@ -11897,6 +14007,10 @@
     "version": "0.6.6",
     "license": "ISC",
     "react": ">=18.0.0"
+  },
+  "kute.js": {
+    "version": "2.2.6",
+    "license": "MIT"
   },
   "ky": {
     "version": "2.3.0",
@@ -11918,6 +14032,10 @@
     "version": "v1.59.0",
     "license": "MIT"
   },
+  "landingai-ade": {
+    "version": "2.14.1",
+    "license": "Apache-2.0"
+  },
   "langchain": {
     "version": "1.6.14",
     "license": "MIT"
@@ -11938,6 +14056,10 @@
     "version": "3.5.0",
     "license": "MIT"
   },
+  "lat.md": {
+    "version": "0.13.14",
+    "license": "MIT"
+  },
   "launchdarkly-react-client-sdk": {
     "version": "3.9.4",
     "license": "Apache-2.0",
@@ -11954,6 +14076,10 @@
   "leaflet": {
     "version": "1.9.4",
     "license": "BSD-2-Clause"
+  },
+  "lebab": {
+    "version": "3.2.9",
+    "license": "MIT"
   },
   "lefthook": {
     "version": "2.3.3",
@@ -11985,8 +14111,16 @@
     "version": "10.0.0",
     "license": "MIT"
   },
+  "liblab": {
+    "version": "0.49.49",
+    "license": "MIT"
+  },
   "libphonenumber-js": {
     "version": "1.13.19",
+    "license": "MIT"
+  },
+  "libretto": {
+    "version": "0.6.45",
     "license": "MIT"
   },
   "libsodium-wrappers": {
@@ -12016,6 +14150,10 @@
   "lightningcss": {
     "version": "1.33.0",
     "license": "MPL-2.0"
+  },
+  "lightrun": {
+    "version": "1.99.4",
+    "license": "UNLICENSED"
   },
   "lightship": {
     "version": "9.1.0",
@@ -12070,6 +14208,10 @@
     "version": "17.7.1",
     "license": "MIT"
   },
+  "liquibase": {
+    "version": "4.28.1",
+    "license": "MIT"
+  },
   "liquid-gooey": {
     "version": "0.2.2",
     "license": "MIT",
@@ -12091,6 +14233,14 @@
     "version": "0.7.18",
     "license": "MIT"
   },
+  "lithic": {
+    "version": "0.152.0",
+    "license": "Apache-2.0"
+  },
+  "little-date": {
+    "version": "1.2.1",
+    "license": "MIT"
+  },
   "little-state-machine": {
     "version": "5.0.1",
     "license": "MIT",
@@ -12104,6 +14254,10 @@
     "version": "0.0.7",
     "license": "MIT",
     "react": ">=18"
+  },
+  "liwan-tracker": {
+    "version": "1.3.0",
+    "license": "MIT"
   },
   "llama.rn": {
     "version": "0.13.1",
@@ -12167,6 +14321,10 @@
     "version": "6.9.1",
     "license": "Apache-2.0"
   },
+  "logfire": {
+    "version": "0.28.4",
+    "license": "MIT"
+  },
   "loglayer": {
     "version": "9.4.0",
     "license": "MIT"
@@ -12181,6 +14339,10 @@
   },
   "loki": {
     "version": "0.35.1",
+    "license": "MIT"
+  },
+  "looks-same": {
+    "version": "10.0.1",
     "license": "MIT"
   },
   "loops": {
@@ -12289,6 +14451,10 @@
     "version": "1.5.3",
     "license": "MIT"
   },
+  "magika": {
+    "version": "1.0.0",
+    "license": "Apache-2.0"
+  },
   "magnitude-core": {
     "version": "0.3.1",
     "license": "Apache-2.0"
@@ -12305,12 +14471,20 @@
     "version": "14.1.2",
     "license": "MIT"
   },
+  "mailinator-client": {
+    "version": "1.1.2",
+    "license": "The Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)"
+  },
   "mailosaur": {
     "version": "11.2.0",
     "license": "MIT"
   },
   "mailparser": {
     "version": "3.15.15",
+    "license": "MIT"
+  },
+  "mailslurp-client": {
+    "version": "17.6.0",
     "license": "MIT"
   },
   "mailtrap": {
@@ -12393,10 +14567,22 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "markuplint": {
+    "version": "5.11.0",
+    "license": "MIT"
+  },
+  "maska": {
+    "version": "3.3.0",
+    "license": "MIT"
+  },
   "masonic": {
     "version": "4.1.0",
     "license": "MIT",
     "react": ">=16.8"
+  },
+  "masonry-layout": {
+    "version": "4.2.2",
+    "license": "MIT"
   },
   "mastra": {
     "version": "1.44.1",
@@ -12443,6 +14629,10 @@
     "version": "2.6.0",
     "license": "Apache-2.0"
   },
+  "mcp-proxy": {
+    "version": "6.11.8",
+    "license": "MIT"
+  },
   "mcp-remote": {
     "version": "0.20.0",
     "license": "MIT"
@@ -12473,6 +14663,10 @@
     "version": "10.0.0",
     "license": "SEE LICENSE IN <License.txt>",
     "react": ">=17.0.0 <20.0.0"
+  },
+  "mdui": {
+    "version": "2.1.5",
+    "license": "MIT"
   },
   "mdx-bundler": {
     "version": "10.1.1",
@@ -12546,16 +14740,37 @@
     "version": "13.0.0",
     "license": "MIT"
   },
+  "meshoptimizer": {
+    "version": "1.3.0",
+    "license": "MIT"
+  },
   "messageformat": {
     "version": "4.1.0",
     "license": "Apache-2.0"
+  },
+  "mesurer": {
+    "version": "0.2.7",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
+  "metalsmith": {
+    "version": "2.7.0",
+    "license": "MIT"
   },
   "metascraper": {
     "version": "7.0.2",
     "license": "MIT"
   },
+  "metorial": {
+    "version": "3.3.6",
+    "license": "MIT"
+  },
   "metro": {
     "version": "0.88.2",
+    "license": "MIT"
+  },
+  "metro-mcp": {
+    "version": "0.15.0",
     "license": "MIT"
   },
   "micro": {
@@ -12586,6 +14801,10 @@
     "version": "0.7.0",
     "license": "ISC"
   },
+  "microsandbox": {
+    "version": "0.8.7",
+    "license": "Apache-2.0"
+  },
   "microsoft-cognitiveservices-speech-sdk": {
     "version": "1.53.0",
     "license": "MIT"
@@ -12608,6 +14827,10 @@
   },
   "mind-elixir": {
     "version": "6.0.4",
+    "license": "MIT"
+  },
+  "mindee": {
+    "version": "5.13.0",
     "license": "MIT"
   },
   "mingcute_icon": {
@@ -12633,6 +14856,10 @@
   "minio": {
     "version": "8.0.7",
     "license": "Apache-2.0"
+  },
+  "miniplex": {
+    "version": "2.0.0",
+    "license": "MIT"
   },
   "minisearch": {
     "version": "7.3.0",
@@ -12732,12 +14959,21 @@
     "version": "0.12.1",
     "license": "Apache-2.0"
   },
+  "modelence": {
+    "version": "0.38.3",
+    "license": "SEE LICENSE IN LICENSE",
+    "react": ">=18.0.0"
+  },
   "modern-normalize": {
     "version": "3.0.1",
     "license": "MIT"
   },
   "modern-screenshot": {
     "version": "4.7.0",
+    "license": "MIT"
+  },
+  "modern-treasury": {
+    "version": "4.24.0",
     "license": "MIT"
   },
   "modernizr": {
@@ -12755,6 +14991,11 @@
   "moleculer": {
     "version": "0.15.2",
     "license": "MIT"
+  },
+  "molstar": {
+    "version": "5.14.0",
+    "license": "MIT",
+    "react": ">=16.14.0"
   },
   "moment": {
     "version": "2.31.0",
@@ -12798,6 +15039,10 @@
   },
   "monocart-reporter": {
     "version": "2.15.2",
+    "license": "MIT"
+  },
+  "moralis": {
+    "version": "2.27.2",
     "license": "MIT"
   },
   "morgan": {
@@ -12846,10 +15091,6 @@
     "version": "0.24.2",
     "license": "MIT"
   },
-  "mprocs": {
-    "version": "0.9.6",
-    "license": "MIT"
-  },
   "mqtt": {
     "version": "5.18.1",
     "license": "MIT"
@@ -12860,6 +15101,10 @@
   },
   "msgpackr": {
     "version": "2.1.6",
+    "license": "MIT"
+  },
+  "mssql": {
+    "version": "12.8.9",
     "license": "MIT"
   },
   "msw": {
@@ -12894,6 +15139,10 @@
     "version": "2.1.0",
     "license": "MIT"
   },
+  "muuri": {
+    "version": "0.9.5",
+    "license": "MIT"
+  },
   "mysql2": {
     "version": "3.27.0",
     "license": "MIT"
@@ -12902,9 +15151,21 @@
     "version": "12.0.0",
     "license": "MIT"
   },
+  "n8ao": {
+    "version": "2.1.2",
+    "license": "CC0-1.0"
+  },
   "n8n": {
     "version": "2.50.20",
     "license": "SEE LICENSE IN LICENSE.md"
+  },
+  "n8n-mcp": {
+    "version": "2.109.0",
+    "license": "MIT"
+  },
+  "nano": {
+    "version": "11.0.8",
+    "license": "Apache-2.0"
   },
   "nano-spawn": {
     "version": "3.0.0",
@@ -12927,10 +15188,22 @@
     "version": "4.2.7",
     "license": "MIT"
   },
+  "natural": {
+    "version": "8.2.6",
+    "license": "MIT"
+  },
+  "navcat": {
+    "version": "0.5.0",
+    "license": "MIT"
+  },
   "navigation-react": {
     "version": "4.28.0",
     "license": "Apache-2.0",
     "react": "*"
+  },
+  "needle": {
+    "version": "4.0.0",
+    "license": "MIT"
   },
   "neo4j-driver": {
     "version": "6.3.2",
@@ -13157,6 +15430,10 @@
     "version": "0.5.0",
     "license": "AGPL-3.0"
   },
+  "nice-grpc": {
+    "version": "2.2.0",
+    "license": "MIT"
+  },
   "nightwatch": {
     "version": "3.16.0",
     "license": "MIT"
@@ -13229,6 +15506,10 @@
     "version": "9.0.1",
     "license": "MIT"
   },
+  "node-polyglot": {
+    "version": "2.6.0",
+    "license": "BSD-2-Clause"
+  },
   "node-pty": {
     "version": "1.1.0",
     "license": "MIT"
@@ -13256,6 +15537,10 @@
   "node-vibrant": {
     "version": "4.0.4",
     "license": "MIT"
+  },
+  "node-xlsx": {
+    "version": "0.25.0",
+    "license": "Apache-2.0"
   },
   "nodebb": {
     "version": "1.4.0",
@@ -13301,6 +15586,14 @@
     "version": "3.0.2",
     "license": "MIT",
     "react": "^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "notte-sdk": {
+    "version": "1.10.50",
+    "license": "MIT"
+  },
+  "nouislider": {
+    "version": "15.8.1",
+    "license": "MIT"
   },
   "novel": {
     "version": "1.0.2",
@@ -13498,6 +15791,10 @@
     "version": "17.5.0",
     "license": "MIT"
   },
+  "oidc-client-ts": {
+    "version": "3.5.0",
+    "license": "Apache-2.0"
+  },
   "oidc-provider": {
     "version": "9.16.4",
     "license": "MIT"
@@ -13522,6 +15819,10 @@
     "version": "3.8.56",
     "license": "MIT"
   },
+  "on-change": {
+    "version": "6.0.2",
+    "license": "MIT"
+  },
   "onboarding_lib": {
     "version": "0.0.6",
     "license": "MIT"
@@ -13533,6 +15834,14 @@
   },
   "one": {
     "version": "3.26.4",
+    "license": "MIT"
+  },
+  "onfido-sdk-ui": {
+    "version": "14.92.0",
+    "license": "SEE LICENSE in LICENSE"
+  },
+  "online-3d-viewer": {
+    "version": "0.18.0",
     "license": "MIT"
   },
   "onnxruntime-web": {
@@ -13620,6 +15929,14 @@
     "version": "1.15.1",
     "license": "ISC"
   },
+  "openmeteo": {
+    "version": "1.2.3",
+    "license": "MIT"
+  },
+  "openmoji": {
+    "version": "17.0.0",
+    "license": "CC-BY-SA-4.0"
+  },
   "openpgp": {
     "version": "6.3.3",
     "license": "LGPL-3.0+"
@@ -13632,8 +15949,16 @@
     "version": "6.1.1",
     "license": "BSD-3-Clause"
   },
+  "opensheetmusicdisplay": {
+    "version": "3.0.0",
+    "license": "BSD-3-Clause"
+  },
   "openskills": {
     "version": "1.5.0",
+    "license": "Apache-2.0"
+  },
+  "opensrc": {
+    "version": "0.7.3",
     "license": "Apache-2.0"
   },
   "opentype.js": {
@@ -13664,6 +15989,10 @@
     "version": "10.0.0",
     "license": "MIT"
   },
+  "oracledb": {
+    "version": "26.2.0",
+    "license": "(Apache-2.0 OR UPL-1.0)"
+  },
   "orange-orm": {
     "version": "5.6.2",
     "license": "ISC"
@@ -13671,6 +16000,10 @@
   "orb-billing": {
     "version": "6.57.0",
     "license": "Apache-2.0"
+  },
+  "orchid-orm": {
+    "version": "1.79.0",
+    "license": "ISC"
   },
   "orval": {
     "version": "8.55.0",
@@ -13721,6 +16054,10 @@
   },
   "ow": {
     "version": "3.1.1",
+    "license": "MIT"
+  },
+  "ox": {
+    "version": "1.10.7",
     "license": "MIT"
   },
   "oxc-parser": {
@@ -13803,6 +16140,11 @@
     "version": "1.0.1",
     "license": "MIT"
   },
+  "panelui-native": {
+    "version": "1.12.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "pannellum": {
     "version": "2.5.7",
     "license": "MIT"
@@ -13817,6 +16159,10 @@
   },
   "paperclipai": {
     "version": "2026.1221.0",
+    "license": "MIT"
+  },
+  "papr": {
+    "version": "17.1.1",
     "license": "MIT"
   },
   "parallel-web": {
@@ -13848,6 +16194,10 @@
     "license": "MIT",
     "react": ">=17"
   },
+  "passkit-generator": {
+    "version": "3.7.2",
+    "license": "MIT"
+  },
   "passport": {
     "version": "0.7.0",
     "license": "MIT"
@@ -13864,6 +16214,10 @@
   "patch-package": {
     "version": "8.0.1",
     "license": "MIT"
+  },
+  "patchright": {
+    "version": "1.66.1",
+    "license": "Apache-2.0"
   },
   "path-to-regexp": {
     "version": "9.0.1",
@@ -13905,6 +16259,14 @@
     "version": "0.3.16",
     "license": "MIT"
   },
+  "pdfobject": {
+    "version": "2.3.1",
+    "license": "MIT"
+  },
+  "pdfx-cli": {
+    "version": "0.8.0",
+    "license": "MIT"
+  },
   "peaks.js": {
     "version": "4.0.0",
     "license": "LGPL-3.0"
@@ -13933,9 +16295,18 @@
     "version": "9.4.0",
     "license": "MIT"
   },
+  "permissionless": {
+    "version": "0.5.2",
+    "license": "MIT"
+  },
   "permitio": {
     "version": "3.2.0",
     "license": "MIT"
+  },
+  "persona-react": {
+    "version": "6.9.0",
+    "license": "MIT",
+    "react": "^19.0.1"
   },
   "pg": {
     "version": "8.23.1",
@@ -13965,6 +16336,10 @@
     "version": "1.8.19",
     "license": "MIT"
   },
+  "phonic": {
+    "version": "0.33.21",
+    "license": "MIT"
+  },
   "phosphor-react-native": {
     "version": "3.0.6",
     "license": "MIT",
@@ -13991,6 +16366,15 @@
     "license": "MIT",
     "react": "*"
   },
+  "pinata": {
+    "version": "2.8.0",
+    "license": "MIT",
+    "react": ">=16.8.0"
+  },
+  "pinchtab": {
+    "version": "0.15.2",
+    "license": "MIT"
+  },
   "pinme": {
     "version": "2.0.12",
     "license": "MIT"
@@ -14005,6 +16389,10 @@
   },
   "pino-pretty": {
     "version": "13.2.0",
+    "license": "MIT"
+  },
+  "pinyin-pro": {
+    "version": "3.29.5",
     "license": "MIT"
   },
   "pip-it-up": {
@@ -14148,6 +16536,10 @@
     "version": "0.5.2",
     "license": "MIT"
   },
+  "polkadot-api": {
+    "version": "3.3.2",
+    "license": "MIT"
+  },
   "polotno": {
     "version": "4.28.1",
     "license": "SEE LICENSE IN LICENSE.md",
@@ -14264,6 +16656,10 @@
     "version": "4.3.0",
     "license": "MIT"
   },
+  "prettier-plugin-packagejson": {
+    "version": "3.1.0",
+    "license": "MIT"
+  },
   "prettier-plugin-tailwindcss": {
     "version": "0.8.1",
     "license": "MIT"
@@ -14278,6 +16674,10 @@
   },
   "pretty-quick": {
     "version": "4.2.2",
+    "license": "MIT"
+  },
+  "primate": {
+    "version": "0.46.5",
     "license": "MIT"
   },
   "primereact": {
@@ -14310,6 +16710,10 @@
     "version": "14.3.7",
     "license": "ISC"
   },
+  "prodia": {
+    "version": "1.6.1",
+    "license": "ISC"
+  },
   "progress-estimator": {
     "version": "0.3.1",
     "license": "MIT"
@@ -14339,6 +16743,10 @@
     "version": "2.4.2",
     "license": "MIT"
   },
+  "prompts.chat": {
+    "version": "0.1.1",
+    "license": "MIT"
+  },
   "prop-for-that": {
     "version": "0.7.12",
     "license": "MIT"
@@ -14364,6 +16772,10 @@
     "version": "2.1.3",
     "license": "MIT"
   },
+  "psychoscript": {
+    "version": "0.21.0",
+    "license": "MIT"
+  },
   "pts": {
     "version": "1.0.3",
     "license": "Apache-2.0"
@@ -14387,6 +16799,10 @@
   "pullfrog": {
     "version": "0.1.207",
     "license": "MIT"
+  },
+  "pulsar-client": {
+    "version": "1.18.0",
+    "license": "Apache-2.0"
   },
   "puppeteer": {
     "version": "26.3.0",
@@ -14433,6 +16849,10 @@
   },
   "qr-code-styling": {
     "version": "1.9.2",
+    "license": "MIT"
+  },
+  "qr-scanner": {
+    "version": "1.4.2",
     "license": "MIT"
   },
   "qrcode": {
@@ -14494,6 +16914,11 @@
     "version": "5.0.0",
     "license": "MIT"
   },
+  "rakkasjs": {
+    "version": "0.6.20",
+    "license": "MIT",
+    "react": "18"
+  },
   "ralph-tui": {
     "version": "0.12.1",
     "license": "MIT"
@@ -14517,6 +16942,15 @@
   "rate-limiter-flexible": {
     "version": "11.9.0",
     "license": "ISC"
+  },
+  "ratex-react-native": {
+    "version": "0.1.16",
+    "license": "MIT",
+    "react": ">=19.2.0"
+  },
+  "ravendb": {
+    "version": "7.2.10",
+    "license": "MIT"
   },
   "raygun4js": {
     "version": "3.1.4",
@@ -14661,6 +17095,11 @@
     "license": "MIT",
     "react": "^16.14.0 || ^17 || ^18 || ^19"
   },
+  "react-blurhash": {
+    "version": "0.3.0",
+    "license": "MIT",
+    "react": ">=15"
+  },
   "react-bootstrap": {
     "version": "2.10.10",
     "license": "MIT",
@@ -14755,6 +17194,11 @@
     "license": "MIT",
     "react": ">=16.8.0"
   },
+  "react-command-palette": {
+    "version": "0.22.2",
+    "license": "MIT",
+    "react": "16 - 19"
+  },
   "react-compare-slider": {
     "version": "4.0.0",
     "license": "MIT",
@@ -14779,6 +17223,16 @@
     "version": "7.1.2",
     "license": "MIT",
     "react": ">=18.0.0"
+  },
+  "react-contenteditable": {
+    "version": "3.3.7",
+    "license": "Apache-2.0",
+    "react": ">=16.3"
+  },
+  "react-contexify": {
+    "version": "6.0.0",
+    "license": "MIT",
+    "react": ">=16"
   },
   "react-cookie": {
     "version": "8.1.2",
@@ -14810,10 +17264,19 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-csv": {
+    "version": "2.2.2",
+    "license": "MIT"
+  },
   "react-currency-input-field": {
     "version": "4.0.14",
     "license": "MIT",
     "react": "^16.9.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "react-custom-scrollbars-2": {
+    "version": "4.5.0",
+    "license": "MIT",
+    "react": "^0.14.0 || ^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0"
   },
   "react-cytoscapejs": {
     "version": "2.0.0",
@@ -14984,6 +17447,11 @@
     "version": "3.2.4",
     "license": "MIT"
   },
+  "react-fast-marquee": {
+    "version": "1.6.5",
+    "license": "MIT",
+    "react": ">= 16.8.0 || ^18.0.0"
+  },
   "react-fast-memo": {
     "version": "2.0.1",
     "license": "MIT",
@@ -14993,6 +17461,11 @@
     "version": "3.7.0",
     "license": "MIT",
     "react": "^19.2.0"
+  },
+  "react-feather": {
+    "version": "2.0.10",
+    "license": "MIT",
+    "react": ">=16.8.6"
   },
   "react-figma": {
     "version": "0.32.0",
@@ -15019,6 +17492,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-firebase-hooks": {
+    "version": "5.1.1",
+    "license": "Apache-2.0",
+    "react": ">= 16.8.0"
+  },
   "react-flatpickr": {
     "version": "4.1.0",
     "license": "MIT",
@@ -15033,6 +17511,11 @@
     "version": "1.49.1",
     "license": "MIT",
     "react": "*"
+  },
+  "react-form-builder2": {
+    "version": "0.20.3",
+    "license": "MIT",
+    "react": ">=18.3.1"
   },
   "react-frame-component": {
     "version": "5.3.2",
@@ -15068,6 +17551,11 @@
     "license": "ISC",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-github-calendar": {
+    "version": "5.0.12",
+    "license": "MIT",
+    "react": "^18.0.0 || ^19.0.0"
+  },
   "react-globe.gl": {
     "version": "2.38.0",
     "license": "MIT",
@@ -15092,6 +17580,10 @@
     "version": "3.1.0",
     "license": "MIT",
     "react": ">= 16.3.0"
+  },
+  "react-gtm-module": {
+    "version": "2.0.11",
+    "license": "MIT"
   },
   "react-h5-audio-player": {
     "version": "3.10.2",
@@ -15268,6 +17760,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-katex": {
+    "version": "3.1.0",
+    "license": "MIT",
+    "react": ">=15.3.2 <20"
+  },
   "react-konva": {
     "version": "19.3.2",
     "license": "MIT",
@@ -15332,6 +17829,11 @@
     "license": "MIT",
     "react": ">=18"
   },
+  "react-masonry-css": {
+    "version": "1.0.16",
+    "license": "MIT",
+    "react": ">=16.0.0"
+  },
   "react-materialize": {
     "version": "5.0.0",
     "license": "MIT",
@@ -15391,6 +17893,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-moveable": {
+    "version": "0.56.0",
+    "license": "MIT"
+  },
   "react-multistep-wizard": {
     "version": "3.1.0",
     "license": "MIT",
@@ -15427,6 +17933,10 @@
     "version": "0.26.1",
     "license": "MIT",
     "react": "*"
+  },
+  "react-native-animatable": {
+    "version": "1.4.0",
+    "license": "MIT"
   },
   "react-native-animateable-text": {
     "version": "0.19.3",
@@ -15471,6 +17981,10 @@
     "license": "MIT",
     "react": ">=19.0.0"
   },
+  "react-native-autocomplete-input": {
+    "version": "5.5.6",
+    "license": "MIT"
+  },
   "react-native-autolink": {
     "version": "4.2.4",
     "license": "MIT",
@@ -15497,6 +18011,11 @@
   "react-native-background-geolocation": {
     "version": "5.10.0",
     "license": "MIT"
+  },
+  "react-native-better-maps": {
+    "version": "1.2.1",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-better-pdf": {
     "version": "1.3.1",
@@ -15559,6 +18078,10 @@
     "version": "0.44.2",
     "license": "MIT"
   },
+  "react-native-bundle-discovery": {
+    "version": "2.14.1",
+    "license": "MIT"
+  },
   "react-native-bundle-visualizer": {
     "version": "4.0.0",
     "license": "MIT"
@@ -15577,6 +18100,11 @@
   },
   "react-native-camera-kit": {
     "version": "18.0.1",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-canvas-kit": {
+    "version": "1.2.1",
     "license": "MIT",
     "react": "*"
   },
@@ -15615,6 +18143,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-native-confetti-cannon": {
+    "version": "1.5.2",
+    "license": "Unknown"
+  },
   "react-native-config": {
     "version": "1.7.2",
     "license": "MIT",
@@ -15635,6 +18167,11 @@
     "license": "MIT",
     "react": "^16.8.1 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-native-continued-task": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-controlled-mentions": {
     "version": "3.2.0",
     "license": "MIT"
@@ -15654,6 +18191,10 @@
     "license": "MIT",
     "react": ">=19.0.0"
   },
+  "react-native-create-thumbnail": {
+    "version": "2.2.0",
+    "license": "MIT"
+  },
   "react-native-credit-card-input": {
     "version": "1.0.0",
     "license": "MIT",
@@ -15664,10 +18205,29 @@
     "license": "MIT",
     "react": ">=19"
   },
+  "react-native-data-detector": {
+    "version": "0.3.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-data-scanner": {
+    "version": "0.1.2",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-date-picker": {
     "version": "5.0.13",
     "license": "MIT",
     "react": ">= 17.0.1"
+  },
+  "react-native-default-preference": {
+    "version": "1.4.4",
+    "license": "MIT"
+  },
+  "react-native-device-activity": {
+    "version": "0.6.1",
+    "license": "MIT",
+    "react": ">=18.3"
   },
   "react-native-device-info": {
     "version": "15.0.2",
@@ -15691,6 +18251,11 @@
     "license": "ISC",
     "react": "*"
   },
+  "react-native-draglist": {
+    "version": "3.11.2",
+    "license": "MIT",
+    "react": ">=17.0.1"
+  },
   "react-native-drawer-layout": {
     "version": "4.2.14",
     "license": "MIT",
@@ -15705,6 +18270,10 @@
     "version": "5.4.6",
     "license": "MIT",
     "react": "*"
+  },
+  "react-native-dropdownalert": {
+    "version": "5.2.0",
+    "license": "MIT"
   },
   "react-native-ease": {
     "version": "0.10.0",
@@ -15757,6 +18326,11 @@
   },
   "react-native-fast-confetti": {
     "version": "2.0.2",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-fast-shimmer": {
+    "version": "1.3.5",
     "license": "MIT",
     "react": "*"
   },
@@ -15833,9 +18407,19 @@
     "version": "1.7.0",
     "license": "MIT"
   },
+  "react-native-header-motion": {
+    "version": "1.0.1",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-health-connect": {
     "version": "6.0.0",
     "license": "MIT",
+    "react": "*"
+  },
+  "react-native-hole-view": {
+    "version": "5.0.0",
+    "license": "ISC",
     "react": "*"
   },
   "react-native-html-to-pdf": {
@@ -15890,6 +18474,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-native-keyboard-aware-scroll-view": {
+    "version": "0.9.5",
+    "license": "MIT"
+  },
   "react-native-keyboard-controller": {
     "version": "1.25.1",
     "license": "MIT",
@@ -15899,6 +18487,11 @@
     "version": "11.0.0",
     "license": "MIT",
     "react": ">=19.1.1"
+  },
+  "react-native-keys": {
+    "version": "0.7.13",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-launch-arguments": {
     "version": "4.1.1",
@@ -15968,6 +18561,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-native-mmkv-storage": {
+    "version": "13.1.0",
+    "license": "MIT"
+  },
   "react-native-modal": {
     "version": "14.0.0-rc.1",
     "license": "MIT",
@@ -15985,6 +18582,10 @@
     "version": "3.7.4",
     "license": "MIT",
     "react": ">=16.8.3"
+  },
+  "react-native-moengage": {
+    "version": "13.2.1",
+    "license": "SEE LICENSE IN LICENSE.md"
   },
   "react-native-nano-icons": {
     "version": "1.1.0",
@@ -16005,6 +18606,11 @@
     "version": "4.3.1",
     "license": "MIT",
     "react": ">=18.2"
+  },
+  "react-native-nitro-cloud-uploader": {
+    "version": "3.0.2",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-nitro-fetch": {
     "version": "1.11.0",
@@ -16069,6 +18675,11 @@
     "version": "10.11.0",
     "license": "Apache-2.0"
   },
+  "react-native-numeric-text": {
+    "version": "0.3.1",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-onboarding-swiper": {
     "version": "1.4.0",
     "license": "MIT",
@@ -16127,6 +18738,10 @@
     "version": "3.2.0",
     "license": "MIT"
   },
+  "react-native-pell-rich-editor": {
+    "version": "1.10.0",
+    "license": "MIT"
+  },
   "react-native-performance": {
     "version": "7.0.0",
     "license": "MIT"
@@ -16145,6 +18760,11 @@
     "license": "MIT",
     "react": ">=18.0.0"
   },
+  "react-native-plain-text": {
+    "version": "0.9.5",
+    "license": "MIT",
+    "react": ">=19.1"
+  },
   "react-native-popover-view": {
     "version": "6.1.0",
     "license": "MIT"
@@ -16153,8 +18773,17 @@
     "version": "0.19.0",
     "license": "ISC"
   },
+  "react-native-progress": {
+    "version": "5.0.1",
+    "license": "MIT"
+  },
   "react-native-pulsar": {
     "version": "1.7.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-purchasely": {
+    "version": "6.4.1",
     "license": "MIT",
     "react": "*"
   },
@@ -16250,6 +18879,11 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-native-sensitive-info": {
+    "version": "6.1.6",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-sensors": {
     "version": "7.3.6",
     "license": "MIT"
@@ -16280,6 +18914,15 @@
     "version": "5.1.2",
     "license": "MIT"
   },
+  "react-native-simple-toast": {
+    "version": "3.3.2",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-size-matters": {
+    "version": "0.4.2",
+    "license": "MIT"
+  },
   "react-native-snackbar": {
     "version": "3.0.1",
     "license": "MIT",
@@ -16294,6 +18937,10 @@
     "version": "0.13.0",
     "license": "MIT",
     "react": "*"
+  },
+  "react-native-splash-screen": {
+    "version": "3.5.0",
+    "license": "MIT"
   },
   "react-native-spotlight-tour": {
     "version": "4.0.0",
@@ -16313,6 +18960,21 @@
     "version": "2.5.0",
     "license": "MIT",
     "react": "*"
+  },
+  "react-native-star-io10": {
+    "version": "1.15.1",
+    "license": "SEE LICENSE IN LICENSE",
+    "react": "*"
+  },
+  "react-native-star-rating-widget": {
+    "version": "1.11.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-sticky-parallax-header": {
+    "version": "1.1.1",
+    "license": "MIT",
+    "react": ">=17.0.0"
   },
   "react-native-store-review": {
     "version": "0.5.0",
@@ -16342,9 +19004,18 @@
     "license": "MIT",
     "react": ">=18.0.0"
   },
+  "react-native-swiper": {
+    "version": "1.6.0",
+    "license": "MIT"
+  },
   "react-native-swiper-flatlist": {
     "version": "3.2.5",
     "license": "Apache-2.0"
+  },
+  "react-native-system-navigation-bar": {
+    "version": "3.1.0",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-tab-view": {
     "version": "4.3.6",
@@ -16360,6 +19031,11 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-native-tenjin": {
+    "version": "1.9.1",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-native-test-app": {
     "version": "5.4.17",
     "license": "MIT",
@@ -16368,6 +19044,11 @@
   "react-native-text-ticker": {
     "version": "1.16.0",
     "license": "MIT"
+  },
+  "react-native-timeline-flatlist": {
+    "version": "1.0.1",
+    "license": "MIT",
+    "react": ">= 17.0.0"
   },
   "react-native-timer-picker": {
     "version": "2.7.1",
@@ -16383,6 +19064,11 @@
     "version": "4.1.2",
     "license": "Apache-2.0",
     "react": ">=16.8.6"
+  },
+  "react-native-transformer-text-input": {
+    "version": "0.4.2",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-turbo-image": {
     "version": "1.24.5",
@@ -16418,8 +19104,16 @@
     "version": "4.0.0",
     "license": "MIT"
   },
+  "react-native-ux-cam": {
+    "version": "6.1.1",
+    "license": "BSD-3-Clause"
+  },
   "react-native-vector-image": {
     "version": "0.6.1",
+    "license": "MIT"
+  },
+  "react-native-version-check": {
+    "version": "3.5.0",
     "license": "MIT"
   },
   "react-native-video": {
@@ -16455,9 +19149,24 @@
     "version": "3.4.0",
     "license": "ISC"
   },
+  "react-native-volume-manager": {
+    "version": "2.2.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "react-native-wagmi-charts": {
+    "version": "3.1.0",
+    "license": "Unknown",
+    "react": "*"
+  },
   "react-native-walkthrough-tooltip": {
     "version": "1.7.0",
     "license": "MIT"
+  },
+  "react-native-wallet-manager": {
+    "version": "2.2.0",
+    "license": "MIT",
+    "react": "*"
   },
   "react-native-watch-connectivity": {
     "version": "3.0.1",
@@ -16482,6 +19191,10 @@
     "version": "17.2.0",
     "license": "MIT",
     "react": "*"
+  },
+  "react-native-wechat-lib": {
+    "version": "1.1.27",
+    "license": "MIT"
   },
   "react-native-wifi-reborn": {
     "version": "4.14.1",
@@ -16551,6 +19264,11 @@
     "version": "3.6.1",
     "license": "MIT"
   },
+  "react-onsenui": {
+    "version": "1.13.3",
+    "license": "Apache-2.0",
+    "react": "^18.0.0"
+  },
   "react-openlayers": {
     "version": "10.5.1",
     "license": "MIT",
@@ -16560,6 +19278,15 @@
     "version": "2.2.1",
     "license": "MIT",
     "react": ">= 16.12.0"
+  },
+  "react-otp-input": {
+    "version": "3.1.1",
+    "license": "MIT",
+    "react": ">=16.8.6 || ^17.0.0 || ^18.0.0"
+  },
+  "react-pageflip": {
+    "version": "2.0.3",
+    "license": "MIT"
   },
   "react-paginate": {
     "version": "8.3.0",
@@ -16581,6 +19308,11 @@
     "license": "MIT",
     "react": "^19.0.0"
   },
+  "react-phone-input-2": {
+    "version": "2.15.1",
+    "license": "MIT",
+    "react": "^16.12.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0"
+  },
   "react-phone-number-input": {
     "version": "3.4.18",
     "license": "MIT",
@@ -16595,6 +19327,11 @@
     "version": "1.2.7",
     "license": "Apache-2.0",
     "react": ">=16.8.0"
+  },
+  "react-photoswipe-gallery": {
+    "version": "4.1.2",
+    "license": "MIT",
+    "react": ">= 16.8.0"
   },
   "react-pivottable": {
     "version": "0.11.1",
@@ -16631,6 +19368,11 @@
     "license": "MIT",
     "react": "*"
   },
+  "react-qrcode-logo": {
+    "version": "4.2.1",
+    "license": "MIT",
+    "react": ">=18.0.0"
+  },
   "react-query-kit": {
     "version": "3.4.1",
     "license": "MIT"
@@ -16649,6 +19391,11 @@
     "version": "3.8.3",
     "license": "MIT",
     "react": "^16 || ^17 || ^18 || ^19"
+  },
+  "react-range": {
+    "version": "1.10.0",
+    "license": "MIT",
+    "react": "*"
   },
   "react-reader": {
     "version": "2.0.15",
@@ -16682,6 +19429,11 @@
     "version": "2.3.9",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "react-render-to-markdown": {
+    "version": "19.2.0",
+    "license": "MIT",
+    "react": ">=19"
   },
   "react-render-tracker": {
     "version": "0.7.8",
@@ -16756,6 +19508,11 @@
     "license": "ISC",
     "react": "^19.3.0"
   },
+  "react-rutter-link": {
+    "version": "1.2.2",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
   "react-scan": {
     "version": "0.5.7",
     "license": "MIT",
@@ -16795,6 +19552,10 @@
     "version": "0.7.11",
     "license": "MIT",
     "react": "^16.14.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "react-selecto": {
+    "version": "1.26.3",
+    "license": "MIT"
   },
   "react-shadow": {
     "version": "20.6.0",
@@ -16861,6 +19622,11 @@
     "license": "MIT",
     "react": ">=18.0.0"
   },
+  "react-sketchapp": {
+    "version": "3.2.6",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-slick": {
     "version": "0.31.0",
     "license": "MIT",
@@ -16896,6 +19662,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17 || ^18 || ^19"
   },
+  "react-sparklines": {
+    "version": "1.7.0",
+    "license": "MIT",
+    "react": "*"
+  },
   "react-speech-recognition": {
     "version": "4.0.1",
     "license": "MIT",
@@ -16915,6 +19686,11 @@
     "version": "0.10.1",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "react-spreadsheet-import": {
+    "version": "4.7.1",
+    "license": "MIT",
+    "react": ">=18"
   },
   "react-spring-lightbox": {
     "version": "1.10.0",
@@ -17019,6 +19795,10 @@
     "version": "8.5.9",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "react-tggl-client": {
+    "version": "4.0.1",
+    "license": "ISC"
   },
   "react-three-map": {
     "version": "1.0.2",
@@ -17167,10 +19947,20 @@
     "license": "MIT",
     "react": ">=16 || >=17 || >= 18 || >= 19"
   },
+  "react-vnc": {
+    "version": "3.2.0",
+    "license": "Unknown",
+    "react": ">=19.0.0"
+  },
   "react-voice-visualizer": {
     "version": "2.1.0",
     "license": "MIT",
     "react": "^18.2.0 || ^19.0.0"
+  },
+  "react-vtk-js": {
+    "version": "2.0.2",
+    "license": "BSD-3-Clause",
+    "react": "^18.2.0"
   },
   "react-webcam": {
     "version": "7.2.0",
@@ -17192,6 +19982,11 @@
     "license": "MIT",
     "react": ">=16.8.0 || ^17.0.0 || ^18"
   },
+  "react-x11": {
+    "version": "3.17.0",
+    "license": "MIT",
+    "react": "^19.3.0"
+  },
   "react-xarrows": {
     "version": "2.2.1",
     "license": "MIT",
@@ -17200,6 +19995,11 @@
   "react-xtermjs": {
     "version": "1.0.12",
     "license": "ISC"
+  },
+  "react-youtube": {
+    "version": "10.1.0",
+    "license": "MIT",
+    "react": ">=0.14.1"
   },
   "react-zoom-pan-pinch": {
     "version": "4.4.0",
@@ -17215,6 +20015,10 @@
     "version": "0.2.10",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "react_ujs": {
+    "version": "3.3.1",
+    "license": "Unknown"
   },
   "reactfire": {
     "version": "4.4.0",
@@ -17233,6 +20037,11 @@
   "reactotron-react-native": {
     "version": "5.3.1",
     "license": "MIT"
+  },
+  "reactstrap": {
+    "version": "9.2.3",
+    "license": "MIT",
+    "react": ">=16.8.0"
   },
   "reactylon": {
     "version": "3.6.0",
@@ -17294,10 +20103,22 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "recheck": {
+    "version": "4.6.2",
+    "license": "MIT"
+  },
   "recoil": {
     "version": "0.7.7",
     "license": "MIT",
     "react": ">=16.13.1"
+  },
+  "recombee-js-api-client": {
+    "version": "6.2.1",
+    "license": "MIT"
+  },
+  "recordrtc": {
+    "version": "5.6.2",
+    "license": "MIT"
   },
   "recyclerlistview": {
     "version": "4.2.3",
@@ -17353,6 +20174,10 @@
     "version": "3.0.3",
     "license": "Unknown"
   },
+  "refiner-js": {
+    "version": "1.3.6",
+    "license": "MIT"
+  },
   "reflect-metadata": {
     "version": "0.2.2",
     "license": "Apache-2.0"
@@ -17393,6 +20218,10 @@
     "version": "1.2.7",
     "license": "MIT",
     "react": ">=16.8.0"
+  },
+  "relation-graph": {
+    "version": "2.2.11",
+    "license": "MIT"
   },
   "release-it": {
     "version": "21.3.0",
@@ -17489,6 +20318,10 @@
     "version": "1.19.0",
     "license": "MIT"
   },
+  "rescript": {
+    "version": "12.3.1",
+    "license": "(LGPL-3.0-or-later AND MIT)"
+  },
   "reselect": {
     "version": "5.4.0",
     "license": "MIT"
@@ -17519,6 +20352,19 @@
     "version": "12.1.0",
     "license": "MIT"
   },
+  "restty": {
+    "version": "0.3.2",
+    "license": "MIT"
+  },
+  "restyle": {
+    "version": "3.4.3",
+    "license": "MIT",
+    "react": ">=19.2.6"
+  },
+  "resumable-stream": {
+    "version": "2.2.13",
+    "license": "ISC"
+  },
   "rete": {
     "version": "2.0.6",
     "license": "MIT"
@@ -17531,9 +20377,18 @@
     "version": "6.1.3",
     "license": "Apache-2.0"
   },
+  "retouche-dev": {
+    "version": "0.1.11",
+    "license": "MIT",
+    "react": "^19.0.0"
+  },
   "retypeapp": {
     "version": "4.6.0",
     "license": "See LICENSE IN LICENSE"
+  },
+  "revai-node-sdk": {
+    "version": "3.8.5",
+    "license": "MIT"
   },
   "rewire": {
     "version": "9.0.1",
@@ -17547,6 +20402,11 @@
     "version": "1.4.0",
     "license": "MIT"
   },
+  "rich-textarea": {
+    "version": "0.28.0",
+    "license": "MIT",
+    "react": ">=16.14.0"
+  },
   "rifm": {
     "version": "1.1.0",
     "license": "MIT",
@@ -17559,6 +20419,15 @@
   "rivetkit": {
     "version": "3.1.6",
     "license": "Apache-2.0"
+  },
+  "rn-swiper-list": {
+    "version": "3.0.0",
+    "license": "MIT",
+    "react": "*"
+  },
+  "rnv": {
+    "version": "1.9.1",
+    "license": "MIT"
   },
   "roarr": {
     "version": "7.21.7",
@@ -17588,6 +20457,10 @@
     "version": "1.6.0",
     "license": "MIT"
   },
+  "rollipop": {
+    "version": "1.0.0-alpha.31",
+    "license": "MIT"
+  },
   "rollup": {
     "version": "5.2.1",
     "license": "MIT"
@@ -17595,6 +20468,14 @@
   "rollup-plugin-dts": {
     "version": "6.5.1",
     "license": "LGPL-3.0-only"
+  },
+  "rollup-plugin-esbuild": {
+    "version": "6.2.1",
+    "license": "MIT"
+  },
+  "rollup-plugin-typescript2": {
+    "version": "0.37.0",
+    "license": "MIT"
   },
   "rollup-plugin-visualizer": {
     "version": "7.3.0",
@@ -17625,6 +20506,10 @@
     "version": "0.11.3",
     "license": "MIT"
   },
+  "rox-browser": {
+    "version": "6.0.17",
+    "license": "SEE LICENSE IN LICENSE"
+  },
   "rrule": {
     "version": "2.8.1",
     "license": "BSD-3-Clause"
@@ -17644,6 +20529,10 @@
   },
   "rtlcss": {
     "version": "4.6.0",
+    "license": "MIT"
+  },
+  "ruflo": {
+    "version": "3.88.1",
     "license": "MIT"
   },
   "rulesync": {
@@ -17675,6 +20564,18 @@
   "rxjs": {
     "version": "7.8.2",
     "license": "Apache-2.0"
+  },
+  "s3mini": {
+    "version": "1.0.3",
+    "license": "MIT"
+  },
+  "sa-sdk-javascript": {
+    "version": "1.29.1",
+    "license": "Apache-2.0"
+  },
+  "sa11y": {
+    "version": "5.2.2",
+    "license": "GPL-2.0-or-later"
   },
   "safety-agent": {
     "version": "0.1.7",
@@ -17712,12 +20613,25 @@
     "version": "17.2.0",
     "license": "MIT"
   },
+  "satcheljs": {
+    "version": "4.3.1",
+    "license": "MIT",
+    "react": ">=15.4.0"
+  },
   "satori": {
     "version": "0.67.1",
     "license": "MPL-2.0"
   },
+  "sats-connect": {
+    "version": "4.2.1",
+    "license": "MIT"
+  },
   "satteri": {
     "version": "0.12.0",
+    "license": "MIT"
+  },
+  "scalingo": {
+    "version": "0.24.11",
     "license": "MIT"
   },
   "scanbot-web-sdk": {
@@ -17732,13 +20646,25 @@
     "version": "2.1.0",
     "license": "Apache-2.0"
   },
+  "scorecard-ai": {
+    "version": "3.6.1",
+    "license": "Apache-2.0"
+  },
   "scrapegraph-js": {
     "version": "2.2.1",
     "license": "MIT"
   },
+  "scrapfly-sdk": {
+    "version": "3.0.0",
+    "license": "BSD"
+  },
   "scrapingbee": {
     "version": "2.0.0",
     "license": "ISC"
+  },
+  "screen-relay": {
+    "version": "0.2.0",
+    "license": "Apache-2.0"
   },
   "screenfull": {
     "version": "6.0.2",
@@ -17748,6 +20674,11 @@
     "version": "1.3.0",
     "license": "MIT"
   },
+  "scrivito": {
+    "version": "1.65.0",
+    "license": "LGPL-3.0",
+    "react": "^18.0.0 || ^19.1.0"
+  },
   "scroll-into-view-if-needed": {
     "version": "3.2.1",
     "license": "MIT"
@@ -17755,6 +20686,10 @@
   "scrollama": {
     "version": "3.2.0",
     "license": "MIT"
+  },
+  "scrollmagic": {
+    "version": "2.0.9",
+    "license": "(MIT OR GPL-3.0+)"
   },
   "scrollreveal": {
     "version": "4.0.9",
@@ -17788,6 +20723,11 @@
     "version": "26.0.3",
     "license": "MIT"
   },
+  "semantic-ui-react": {
+    "version": "2.1.5",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
   "semiotic": {
     "version": "3.15.3",
     "license": "Apache-2.0",
@@ -17796,6 +20736,10 @@
   "semver": {
     "version": "7.8.6",
     "license": "ISC"
+  },
+  "sendblue": {
+    "version": "3.24.16",
+    "license": "Apache-2.0"
   },
   "seneca": {
     "version": "3.38.0",
@@ -17837,6 +20781,10 @@
   "serverless": {
     "version": "4.50.0",
     "license": "Unknown"
+  },
+  "serverless-http": {
+    "version": "4.0.0",
+    "license": "MIT"
   },
   "serverless-offline": {
     "version": "14.8.8",
@@ -17949,6 +20897,10 @@
     "version": "3.2.0",
     "license": "MIT"
   },
+  "simlock": {
+    "version": "0.12.0",
+    "license": "MIT"
+  },
   "simple-git": {
     "version": "4.3.0",
     "license": "MIT"
@@ -17970,6 +20922,10 @@
     "license": "MIT",
     "react": ">=17.0.0"
   },
+  "simple-peer": {
+    "version": "9.11.1",
+    "license": "MIT"
+  },
   "simple-statistics": {
     "version": "8.0.1",
     "license": "ISC"
@@ -17986,6 +20942,11 @@
   "single-spa": {
     "version": "6.0.3",
     "license": "MIT"
+  },
+  "singular-react-native": {
+    "version": "4.3.1",
+    "license": "Unknown",
+    "react": ">=16.0.0"
   },
   "sinon": {
     "version": "22.1.0",
@@ -18043,6 +21004,10 @@
     "license": "MIT",
     "react": ">=18.2.0"
   },
+  "slickgrid": {
+    "version": "6.1.1",
+    "license": "MIT"
+  },
   "slim-select": {
     "version": "4.8.0",
     "license": "MIT",
@@ -18070,6 +21035,10 @@
     "license": "MIT",
     "react": "^19.2.0"
   },
+  "smartystreets-javascript-sdk": {
+    "version": "13.3.0",
+    "license": "Apache-2.0"
+  },
   "smee-client": {
     "version": "5.0.0",
     "license": "ISC"
@@ -18081,6 +21050,14 @@
   "smtp2go-nodejs": {
     "version": "1.0.0",
     "license": "MIT"
+  },
+  "snapsvg": {
+    "version": "0.5.1",
+    "license": "Apache-2.0"
+  },
+  "snowflake-sdk": {
+    "version": "3.5.0",
+    "license": "Apache-2.0"
   },
   "snyk": {
     "version": "1.1310.0",
@@ -18102,8 +21079,20 @@
     "version": "21.1.0",
     "license": "MIT"
   },
+  "socraticode": {
+    "version": "1.16.2",
+    "license": "AGPL-3.0-only"
+  },
   "sofa-api": {
     "version": "0.18.10",
+    "license": "MIT"
+  },
+  "solana-agent-kit": {
+    "version": "2.0.10",
+    "license": "Apache-2.0"
+  },
+  "solc": {
+    "version": "0.9.0",
     "license": "MIT"
   },
   "solito": {
@@ -18132,6 +21121,10 @@
     "version": "1.15.7",
     "license": "MIT"
   },
+  "source-map-explorer": {
+    "version": "2.5.3",
+    "license": "Apache-2.0"
+  },
   "sourcey": {
     "version": "3.9.6",
     "license": "AGPL-3.0-only"
@@ -18159,6 +21152,10 @@
     "version": "0.9.33",
     "license": "MIT"
   },
+  "spectrum-ts": {
+    "version": "12.19.0",
+    "license": "Apache-2.0"
+  },
   "speedscope": {
     "version": "1.25.0",
     "license": "MIT"
@@ -18171,6 +21168,10 @@
     "version": "2.0.1",
     "license": "MIT",
     "react": ">=17.0.1"
+  },
+  "split.js": {
+    "version": "1.6.5",
+    "license": "MIT"
   },
   "spoiled": {
     "version": "0.5.1",
@@ -18206,9 +21207,17 @@
     "version": "2.4.11",
     "license": "MIT"
   },
+  "squirrelscan": {
+    "version": "0.0.199",
+    "license": "MIT"
+  },
   "srvx": {
     "version": "1.0.11",
     "license": "MIT"
+  },
+  "ssh2": {
+    "version": "2.0.0",
+    "license": "Unknown"
   },
   "sst": {
     "version": "4.17.2",
@@ -18226,12 +21235,24 @@
     "version": "25.3.77",
     "license": "MIT"
   },
+  "starknet": {
+    "version": "11.14.2",
+    "license": "MIT"
+  },
   "start-server-and-test": {
     "version": "3.0.13",
     "license": "MIT"
   },
+  "state-machine-cat": {
+    "version": "15.0.14",
+    "license": "MIT"
+  },
   "staticrypt": {
     "version": "3.5.4",
+    "license": "MIT"
+  },
+  "stats-gl": {
+    "version": "4.2.3",
     "license": "MIT"
   },
   "stats.js": {
@@ -18244,6 +21265,10 @@
   },
   "steiger": {
     "version": "0.11.1",
+    "license": "MIT"
+  },
+  "stim": {
+    "version": "2.6.0",
     "license": "MIT"
   },
   "store2": {
@@ -18267,6 +21292,10 @@
     "version": "5.0.0",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "storycap": {
+    "version": "5.0.1",
+    "license": "MIT"
   },
   "stream-chat-react": {
     "version": "15.3.0",
@@ -18298,6 +21327,11 @@
     "version": "6.7.0",
     "license": "MIT",
     "react": ">= 16.8.0"
+  },
+  "styled-icons": {
+    "version": "10.47.1",
+    "license": "MIT",
+    "react": "*"
   },
   "styled-jsx": {
     "version": "5.1.7",
@@ -18339,6 +21373,10 @@
   "sugar-high": {
     "version": "2.9.0",
     "license": "MIT"
+  },
+  "suncalc": {
+    "version": "2.1.4",
+    "license": "Unknown"
   },
   "suneditor": {
     "version": "3.4.3",
@@ -18407,6 +21445,10 @@
   "sury": {
     "version": "11.1.0",
     "license": "MIT"
+  },
+  "svg-pan-zoom": {
+    "version": "3.6.2",
+    "license": "BSD-2-Clause"
   },
   "svgo": {
     "version": "4.1.0",
@@ -18488,6 +21530,10 @@
   "tabbable": {
     "version": "6.5.3",
     "license": "MIT"
+  },
+  "table": {
+    "version": "6.10.4",
+    "license": "BSD-3-Clause"
   },
   "tabster": {
     "version": "8.9.0",
@@ -18571,6 +21617,15 @@
     "license": "MIT",
     "react": ">=16.13.1"
   },
+  "tealium-react-native": {
+    "version": "2.7.0",
+    "license": "Commercial",
+    "react": ">=18.2.0 <20.0.0"
+  },
+  "tedious": {
+    "version": "20.6.0",
+    "license": "MIT"
+  },
   "tegaki": {
     "version": "1.1.0",
     "license": "MIT",
@@ -18618,9 +21673,17 @@
     "version": "5.0.0",
     "license": "MIT"
   },
+  "terminui": {
+    "version": "0.3.1",
+    "license": "Apache-2.0"
+  },
   "terra-draw": {
     "version": "1.42.1",
     "license": "MIT"
+  },
+  "terriajs": {
+    "version": "8.13.0",
+    "license": "Apache-2.0"
   },
   "terser": {
     "version": "5.51.4",
@@ -18629,6 +21692,10 @@
   "tesseract.js": {
     "version": "7.0.0",
     "license": "Apache-2.0"
+  },
+  "tessl": {
+    "version": "0.131.0",
+    "license": "SEE LICENSE.md"
   },
   "test-renderer": {
     "version": "1.3.4",
@@ -18655,6 +21722,10 @@
     "version": "9.9.0",
     "license": "MIT"
   },
+  "tevm": {
+    "version": "1.0.0-next.149",
+    "license": "MIT"
+  },
   "textlint": {
     "version": "16.2.2",
     "license": "MIT"
@@ -18663,6 +21734,10 @@
     "version": "0.17.4",
     "license": "MIT",
     "react": ">=18"
+  },
+  "theoplayer": {
+    "version": "11.18.0",
+    "license": "SEE LICENSE AT https://www.theoplayer.com/terms"
   },
   "thirdweb": {
     "version": "5.122.1",
@@ -18687,6 +21762,10 @@
     "license": "MIT",
     "react": "^19.0.0"
   },
+  "three-live": {
+    "version": "2.0.1",
+    "license": "Apache-2.0"
+  },
   "three-mesh-bvh": {
     "version": "0.10.1",
     "license": "MIT"
@@ -18698,6 +21777,10 @@
   "three.quarks": {
     "version": "0.18.0",
     "license": "MIT"
+  },
+  "thrift": {
+    "version": "0.25.0",
+    "license": "Apache-2.0"
   },
   "thumbhash": {
     "version": "0.1.1",
@@ -18724,6 +21807,18 @@
     "version": "3.15.4",
     "license": "Apache-2.0",
     "react": ">=16.14.0"
+  },
+  "tinbase": {
+    "version": "0.25.1",
+    "license": "MIT"
+  },
+  "tinify": {
+    "version": "2.1.0",
+    "license": "MIT"
+  },
+  "tinte": {
+    "version": "1.3.0",
+    "license": "MIT"
   },
   "tinybase": {
     "version": "10.1.0",
@@ -18758,6 +21853,10 @@
     "version": "3.0.0",
     "license": "ISC"
   },
+  "tla-ts": {
+    "version": "0.0.31",
+    "license": "MIT"
+  },
   "tldr": {
     "version": "3.5.0",
     "license": "MIT"
@@ -18779,6 +21878,11 @@
     "version": "4.2.0",
     "license": "MIT"
   },
+  "toastify-react-native": {
+    "version": "7.2.3",
+    "license": "MIT",
+    "react": "*"
+  },
   "together-ai": {
     "version": "1.4.0",
     "license": "Apache-2.0"
@@ -18789,6 +21893,10 @@
   },
   "tokenlens": {
     "version": "1.3.1",
+    "license": "MIT"
+  },
+  "tokscale": {
+    "version": "4.28.0",
     "license": "MIT"
   },
   "toldo": {
@@ -18840,12 +21948,20 @@
     "version": "3.0.1",
     "license": "MIT"
   },
+  "trianglify": {
+    "version": "4.1.1",
+    "license": "GPL-3.0"
+  },
   "trix": {
     "version": "2.1.21",
     "license": "MIT"
   },
   "troika-three-text": {
     "version": "0.54.0",
+    "license": "MIT"
+  },
+  "tronweb": {
+    "version": "6.5.3",
     "license": "MIT"
   },
   "trpc-cli": {
@@ -18855,6 +21971,10 @@
   "trpc-to-openapi": {
     "version": "3.8.0",
     "license": "MIT"
+  },
+  "trtc-sdk-v5": {
+    "version": "5.22.1",
+    "license": "ISC"
   },
   "true-myth": {
     "version": "9.4.0",
@@ -18977,6 +22097,10 @@
     "version": "8.0.0",
     "license": "MIT"
   },
+  "tsuml2": {
+    "version": "0.18.0",
+    "license": "MIT"
+  },
   "tsup": {
     "version": "9.0.0",
     "license": "MIT"
@@ -18997,8 +22121,16 @@
     "version": "0.5.3",
     "license": "Apache-2.0"
   },
+  "tuistory": {
+    "version": "0.12.0",
+    "license": "MIT"
+  },
   "turbo": {
     "version": "2.11.17",
+    "license": "MIT"
+  },
+  "turborepo-remote-cache": {
+    "version": "3.0.8",
     "license": "MIT"
   },
   "turbowatch": {
@@ -19021,6 +22153,10 @@
     "version": "2.0.0",
     "license": "SEE LICENSE IN <License.txt>"
   },
+  "tw-fade": {
+    "version": "0.14.3",
+    "license": "MIT"
+  },
   "tweakpane": {
     "version": "4.0.5",
     "license": "MIT"
@@ -19037,6 +22173,10 @@
     "version": "7.0.6",
     "license": "MIT"
   },
+  "twikoo": {
+    "version": "2.0.22",
+    "license": "MIT"
+  },
   "twilio": {
     "version": "6.4.1",
     "license": "MIT"
@@ -19048,6 +22188,10 @@
   "twin.macro": {
     "version": "3.4.1",
     "license": "MIT"
+  },
+  "twitter-api-v2": {
+    "version": "1.31.0",
+    "license": "Apache-2.0"
   },
   "two.js": {
     "version": "v0.8.26",
@@ -19077,6 +22221,10 @@
     "version": "8.0.2",
     "license": "MIT"
   },
+  "type-route": {
+    "version": "1.1.0",
+    "license": "MIT"
+  },
   "typechat": {
     "version": "0.2.0",
     "license": "MIT"
@@ -19084,6 +22232,10 @@
   "typed-css-modules": {
     "version": "0.9.1",
     "license": "MIT"
+  },
+  "typed-inject": {
+    "version": "5.0.0",
+    "license": "Apache-2.0"
   },
   "typed-openapi": {
     "version": "4.1.0",
@@ -19108,6 +22260,10 @@
   "typeid-js": {
     "version": "1.2.0",
     "license": "Apache-2.0"
+  },
+  "typeit": {
+    "version": "8.8.7",
+    "license": "GPL-3.0"
   },
   "typeorm": {
     "version": "1.1.4",
@@ -19145,6 +22301,27 @@
     "version": "3.3.0",
     "license": "Apache-2.0"
   },
+  "typeslayer": {
+    "version": "0.1.32",
+    "license": "MIT"
+  },
+  "typestat": {
+    "version": "0.8.18",
+    "license": "MIT"
+  },
+  "typesync": {
+    "version": "0.15.0",
+    "license": "MIT"
+  },
+  "typeui.sh": {
+    "version": "0.7.1",
+    "license": "MIT License"
+  },
+  "typewriter-effect": {
+    "version": "3.3.0",
+    "license": "MIT",
+    "react": ">=17.0.0"
+  },
   "typia": {
     "version": "15.7.0",
     "license": "MIT"
@@ -19165,9 +22342,21 @@
     "version": "1.6.4",
     "license": "MIT"
   },
+  "uikit": {
+    "version": "3.25.34",
+    "license": "MIT"
+  },
+  "uiohook-napi": {
+    "version": "1.5.5",
+    "license": "MIT"
+  },
   "ulid": {
     "version": "3.0.2",
     "license": "MIT"
+  },
+  "ultimate-express": {
+    "version": "2.2.4",
+    "license": "Apache-2.0"
   },
   "ultracite": {
     "version": "8.4.2",
@@ -19230,6 +22419,10 @@
     "license": "MIT",
     "react": "^18.0.0 || ^17.0.0 || ^16.8.0"
   },
+  "unipile-node-sdk": {
+    "version": "1.10.0",
+    "license": "ISC"
+  },
   "universal-cookie": {
     "version": "8.1.2",
     "license": "MIT"
@@ -19242,6 +22435,10 @@
     "version": "1.14.1",
     "license": "MIT",
     "react": ">=19.0.0"
+  },
+  "unkernel": {
+    "version": "0.3.0-261211-8c60aa6",
+    "license": "MIT AND GPL-2.0-only"
   },
   "unlighthouse": {
     "version": "0.20.0",
@@ -19375,6 +22572,11 @@
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "use-webmcp-tool": {
+    "version": "0.5.0",
+    "license": "Apache-2.0",
+    "react": ">=18"
+  },
   "usearch": {
     "version": "2.26.5",
     "license": "Apache 2.0"
@@ -19450,8 +22652,16 @@
     "version": "3.3.1",
     "license": "MIT"
   },
+  "vanilla-jsoneditor": {
+    "version": "3.13.1",
+    "license": "ISC"
+  },
   "vanilla-lazyload": {
     "version": "19.2.0",
+    "license": "MIT"
+  },
+  "vanta": {
+    "version": "0.5.24",
     "license": "MIT"
   },
   "varlock": {
@@ -19471,6 +22681,11 @@
     "version": "4.0.1",
     "license": "MIT"
   },
+  "veaury": {
+    "version": "2.6.3",
+    "license": "ISC",
+    "react": ">= 16.4.0"
+  },
   "vectara": {
     "version": "0.1.8",
     "license": "Unknown"
@@ -19481,6 +22696,10 @@
   },
   "velite": {
     "version": "0.4.0",
+    "license": "MIT"
+  },
+  "velopack": {
+    "version": "1.3.39-g8d2844f",
     "license": "MIT"
   },
   "vercel": {
@@ -19497,6 +22716,10 @@
   },
   "vest": {
     "version": "6.3.5",
+    "license": "MIT"
+  },
+  "vexflow": {
+    "version": "5.12.0",
     "license": "MIT"
   },
   "vibe-kanban": {
@@ -19570,6 +22793,10 @@
   },
   "vite-bundle-analyzer": {
     "version": "1.3.9",
+    "license": "MIT"
+  },
+  "vite-express": {
+    "version": "0.22.1",
     "license": "MIT"
   },
   "vite-imagetools": {
@@ -19656,6 +22883,10 @@
     "version": "1.6.0",
     "license": "MIT"
   },
+  "vite-plugin-wasm": {
+    "version": "3.6.0",
+    "license": "MIT"
+  },
   "vite-plugin-web-extension": {
     "version": "4.5.1",
     "license": "MIT"
@@ -19709,6 +22940,15 @@
   "vitest-mock-extended": {
     "version": "6.0.1",
     "license": "MIT"
+  },
+  "vitest-native": {
+    "version": "0.16.2",
+    "license": "MIT",
+    "react": ">=19"
+  },
+  "vivagraphjs": {
+    "version": "0.12.0",
+    "license": "BSD-3-Clause"
   },
   "vizzu": {
     "version": "0.18.0",
@@ -19770,9 +23010,21 @@
     "license": "MIT",
     "react": "~19.3.1"
   },
+  "wasm-pack": {
+    "version": "0.15.2",
+    "license": "MIT OR Apache-2.0"
+  },
   "wattpm": {
     "version": "3.84.0",
     "license": "Apache-2.0"
+  },
+  "wavedrom": {
+    "version": "3.11.1",
+    "license": "MIT"
+  },
+  "wavespeed": {
+    "version": "0.3.5",
+    "license": "MIT"
   },
   "weave": {
     "version": "0.16.11",
@@ -19819,8 +23071,16 @@
     "version": "2.3.1",
     "license": "MIT"
   },
+  "webcola": {
+    "version": "3.4.0",
+    "license": "MIT"
+  },
   "webcrack": {
     "version": "2.16.0",
+    "license": "MIT"
+  },
+  "webdav": {
+    "version": "5.12.1",
     "license": "MIT"
   },
   "webdriverio": {
@@ -19863,12 +23123,33 @@
     "version": "3.0.0",
     "license": "MIT"
   },
+  "webpackbar": {
+    "version": "7.0.0",
+    "license": "MIT"
+  },
+  "webreel": {
+    "version": "0.1.4",
+    "license": "Apache-2.0"
+  },
   "webstudio": {
     "version": "0.317.0",
     "license": "AGPL-3.0-or-later"
   },
   "webtorrent": {
     "version": "3.0.21",
+    "license": "MIT"
+  },
+  "webview-bun": {
+    "version": "2.4.0",
+    "license": "MIT"
+  },
+  "welcome-ui": {
+    "version": "10.7.9",
+    "license": "MIT",
+    "react": "^18.3.1 || ^19.0.0"
+  },
+  "wetty": {
+    "version": "5.1.1",
     "license": "MIT"
   },
   "wgpu-matrix": {
@@ -19888,6 +23169,10 @@
     "license": "MIT",
     "react": "*"
   },
+  "whistle": {
+    "version": "2.10.16",
+    "license": "MIT"
+  },
   "why-is-node-running": {
     "version": "3.2.3",
     "license": "MIT"
@@ -19895,6 +23180,10 @@
   "windmill-client": {
     "version": "1.921.2",
     "license": "Apache 2.0"
+  },
+  "wink-nlp": {
+    "version": "2.4.0",
+    "license": "MIT"
   },
   "winston": {
     "version": "3.19.0",
@@ -19941,9 +23230,18 @@
     "license": "Unlicense",
     "react": ">=16.8.0"
   },
+  "wowjs": {
+    "version": "2.5.2",
+    "license": "MIT",
+    "react": ">=16.8"
+  },
   "wrangler": {
     "version": "4.177.0",
     "license": "MIT OR Apache-2.0"
+  },
+  "wreq-js": {
+    "version": "3.3.0",
+    "license": "MIT"
   },
   "wretch": {
     "version": "3.1.3",
@@ -19973,8 +23271,16 @@
     "version": "0.21.5",
     "license": "MIT"
   },
-  "xcodebuildmcp": {
-    "version": "2.7.0",
+  "xendit-node": {
+    "version": "7.0.0",
+    "license": "Unknown"
+  },
+  "xero-node": {
+    "version": "21.0.0",
+    "license": "MIT"
+  },
+  "xgplayer": {
+    "version": "3.0.27",
     "license": "MIT"
   },
   "xior": {
@@ -20005,6 +23311,10 @@
   "xo": {
     "version": "5.0.1",
     "license": "MIT"
+  },
+  "xrpl": {
+    "version": "6.0.0",
+    "license": "ISC"
   },
   "xsai": {
     "version": "1.0.0-beta.15",
@@ -20067,6 +23377,10 @@
     "version": "3.2.1",
     "license": "MIT"
   },
+  "yoti": {
+    "version": "4.16.2",
+    "license": "MIT"
+  },
   "youch": {
     "version": "4.1.1",
     "license": "MIT"
@@ -20091,6 +23405,14 @@
     "version": "3.4.2",
     "license": "MIT",
     "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "zdog": {
+    "version": "1.1.3",
+    "license": "MIT"
+  },
+  "zebar": {
+    "version": "3.3.1",
+    "license": "GPL-3.0-only"
   },
   "zeego": {
     "version": "3.0.6",
@@ -20118,6 +23440,10 @@
     "license": "MIT",
     "react": ">=15.0.0"
   },
+  "zipyai": {
+    "version": "1.7.45",
+    "license": "ISC"
+  },
   "zod": {
     "version": "4.6.7",
     "license": "MIT"
@@ -20125,6 +23451,10 @@
   "zod-compiler": {
     "version": "2.0.14",
     "license": "BSD-3-Clause"
+  },
+  "zod-openapi": {
+    "version": "6.0.3",
+    "license": "MIT"
   },
   "zod-prisma-types": {
     "version": "3.3.11",
@@ -20155,6 +23485,10 @@
     "version": "5.1.1",
     "license": "MIT",
     "react": ">=18.0.0"
+  },
+  "zustand-x": {
+    "version": "6.2.1",
+    "license": "MIT"
   },
   "zx": {
     "version": "8.8.5",
