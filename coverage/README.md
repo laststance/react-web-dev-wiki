@@ -1,6 +1,6 @@
 # Coverage
 
-The directory aims to list every tool that a React developer would look for by name. `candidates.tsv` shows how close it is: each row is a tool that a source named, with the decision made for it. A catalog test fails when a row has no decision or points to an entry that no longer exists.
+The directory aims to list every tool that a React developer would look for by name. `candidates.tsv` shows how close it is: each row is a tool that a source named, with the decision made for it. `other-names.tsv` lists the rows whose tool has a different name in the directory. A person read each pair. A catalog test fails when a row has no decision, points to an entry that does not exist, or points to a differently named entry that is not in that list.
 
 ## What belongs
 
@@ -35,7 +35,7 @@ npm packages and GitHub search results are not listed one by one in `candidates.
 
 ## How complete it is
 
-No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) They name 640 living projects with at least 1,000 stars that fit the rules above. The directory already had 599 of them, or 94%. The other 41 are listed now.
+No review can prove that nothing is missing. The five curated lists give a measure, because they came last. (Web searches had already opened two of them, awesome-react-components and awesome-react-native, so the result may run a little high.) Counted once each, they name 563 living projects with at least 1,000 stars that fit the rules above. The directory already had 517 of them, or 92%. The other 46 are listed now.
 
 New tools appear every week, most of all among coding agents, agent skills, and React Native modules. Expect those categories to fall behind first.
 

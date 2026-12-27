@@ -1,4 +1,4 @@
-import { button, choice, compact, el, fact, Shortlist } from './shortlist.ts'
+import { button, choice, compact, el, fact, Shortlist, type Visit } from './shortlist.ts'
 import { matches, order } from './guide-model.ts'
 import type { Entry, Guide } from '../content/guide.ts'
 import { loadGuide } from './guide-data.ts'
@@ -43,19 +43,19 @@ function weeklyCount(entry: Entry) {
  * `<decision-cards>` calls this each time a page with cards opens.
  *
  * @param root - The `<decision-cards>` element.
- * @param pageLoad - Settles when Astro finishes the visit. A second try passes on the first promise.
+ * @param visit - The address and page load of this visit. A second try passes on the first one, so picks survive.
  *
  * @example
  * ```ts
  * void startCards(document.querySelector('decision-cards')!)
  * ```
  */
-export async function startCards(root: HTMLElement, pageLoad: Promise<unknown> = nextPageLoad()) {
+export async function startCards(root: HTMLElement, visit: Visit = { search: location.search, pageLoad: nextPageLoad() }) {
   try {
     const data = await loadGuide(root)
-    if (root.isConnected) setupCards(root, data, pageLoad)
+    if (root.isConnected) setupCards(root, data, visit)
   } catch {
-    if (root.isConnected) showLoadError(root, () => startCards(root, pageLoad))
+    if (root.isConnected) showLoadError(root, () => startCards(root, visit))
   }
 }
 
@@ -81,8 +81,8 @@ function showLoadError(root: HTMLElement, retry: () => Promise<void>) {
   )
 }
 
-function setupCards(root: HTMLElement, data: Guide, pageLoad: Promise<unknown>) {
-  const list = new Shortlist(root, data, pageLoad)
+function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
+  const list = new Shortlist(root, data, visit)
   const { entries, period, topics } = list.data
   const fixed = root.dataset.category
   const toolbar = root.querySelector<HTMLElement>('[data-toolbar]')!

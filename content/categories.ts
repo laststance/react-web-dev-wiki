@@ -1400,7 +1400,7 @@ export const categories = [
     "task": "Build a native screen",
     "taskId": "build-a-native-screen",
     "description": "Navigate between screens, render long lists, and style native components.",
-    "note": "Confirm support for your React Native and Expo versions, and for web if you share code. Native modules need a development build.",
+    "note": "Confirm support for your React Native and Expo versions, and for web if you share code. Native modules that Expo Go does not include need a development build.",
     "noteTitle": "Check the New Architecture.",
     "taskDescription": "Navigate between screens, render long lists, and style native components.",
     "criterion": "Native UI role",

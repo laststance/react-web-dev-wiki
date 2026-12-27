@@ -614,3 +614,43 @@ test('the homepage offers another try when the list of tools does not load', asy
   await expect(page.locator('decision-cards .library-row').first()).toBeVisible()
   await expect(page.getByRole('heading', { name: 'The list did not load' })).toHaveCount(0)
 })
+
+test('picks from a category page stay in the comparison when the homepage list arrives late', async ({ page }) => {
+  // Arrange
+  let releaseList = () => {}
+  const isAddressUpdated = new Promise<void>((resolve) => (releaseList = resolve))
+  await page.route('**/guide.json', async (route) => {
+    await isAddressUpdated
+    await route.continue()
+  })
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+
+  // Act
+  await page.getByRole('banner').getByRole('link', { name: 'Decision Cards' }).click()
+  await expect(page).toHaveURL('/')
+  releaseList()
+
+  // Assert
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove TanStack Query' })).toBeVisible()
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+  await expect(page).toHaveURL('/?compare=tanstack-query%2Cswr')
+})
+
+test('picks from a category page survive a failed homepage download and a second try', async ({ page }) => {
+  // Arrange
+  let isOffline = true
+  await page.route('**/guide.json', (route) => (isOffline ? route.abort() : route.continue()))
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+  await page.getByRole('banner').getByRole('link', { name: 'Decision Cards' }).click()
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toBeVisible()
+  await expect(page).toHaveURL('/')
+  isOffline = false
+
+  // Act
+  await page.getByRole('button', { name: 'Try again' }).click()
+
+  // Assert
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+  await expect(page).toHaveURL('/?compare=tanstack-query%2Cswr')
+})

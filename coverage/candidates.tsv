@@ -15,7 +15,7 @@ candidate	found in	decision	entry or reason
 @backpackapp-io/react-native-toast	Category review	listed	@backpackapp-io/react-native-toast
 @bacons/apple-targets	React Native Directory	listed	Expo Apple Targets
 @better-auth/expo	React Native Directory	covered	Better Auth
-@braze/expo-plugin	React Native Directory	covered	Plugin of @braze/react-native-sdk, added above
+@braze/expo-plugin	React Native Directory	covered	@braze/react-native-sdk
 @braze/react-native-sdk	React Native Directory	listed	@braze/react-native-sdk
 @bsky.app/expo-scroll-edge-effect	React Native Directory	excluded	low-level dependency, not chosen by name
 @bsky.app/react-native-uitextview	React Native Directory	listed	@bsky.app/react-native-uitextview
@@ -40,11 +40,11 @@ candidate	found in	decision	entry or reason
 @eslint/markdown	Category review	listed	@eslint/markdown
 @expensify/react-native-wallet	Category review	listed	@expensify/react-native-wallet
 @expo/app-integrity	React Native Directory	listed	Expo AppIntegrity
-@expo/dom-webview	React Native Directory	covered	Expo Router
+@expo/dom-webview	React Native Directory	covered	Expo
 @expo/fingerprint	React Native Directory	listed	Expo Fingerprint
 @expo/html-elements	React Native Directory	listed	Expo HTML Elements
 @expo/material-symbols	React Native Directory	covered	Material Symbols
-@expo/metro-runtime	React Native Directory	covered	Expo Router
+@expo/metro-runtime	React Native Directory	covered	Expo
 @expo/react-native-action-sheet	React Native Directory	listed	@expo/react-native-action-sheet
 @expo/router-server	React Native Directory	covered	Expo Router
 @expo/vector-icons	React Native Directory	listed	Expo Vector Icons
@@ -54,7 +54,7 @@ candidate	found in	decision	entry or reason
 @fastify/swagger	Category review	listed	@fastify/swagger
 @fastify/vite	Category review	listed	@fastify/vite
 @fastify/websocket	Category review	listed	@fastify/websocket
-@formily/core	State of React 2025	listed	AdonisJS
+@formily/core	State of React 2025	listed	Formily
 @fortawesome/fontawesome-svg-core	React Native Directory	covered	Font Awesome
 @fortawesome/free-brands-svg-icons	React Native Directory	covered	Font Awesome
 @fortawesome/free-regular-svg-icons	React Native Directory	covered	Font Awesome
@@ -148,16 +148,16 @@ candidate	found in	decision	entry or reason
 @react-native-picker/picker	React Native Directory	listed	@react-native-picker/picker
 @react-native-segmented-control/segmented-control	React Native Directory	listed	@react-native-segmented-control/segmented-control
 @react-native/normalize-colors	React Native Directory	excluded	low-level dependency, not chosen by name
-@react-navigation/bottom-tabs	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/core	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/devtools	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/drawer	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/elements	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/material-top-tabs	React Native Directory	covered	React Native Drawer Layout
+@react-navigation/bottom-tabs	React Native Directory	covered	React Navigation
+@react-navigation/core	React Native Directory	covered	React Navigation
+@react-navigation/devtools	React Native Directory	covered	React Navigation
+@react-navigation/drawer	React Native Directory	covered	React Navigation
+@react-navigation/elements	React Native Directory	covered	React Navigation
+@react-navigation/material-top-tabs	React Native Directory	covered	React Navigation
 @react-navigation/native	React Native Directory	listed	React Navigation
-@react-navigation/native-stack	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/routers	React Native Directory	covered	React Native Drawer Layout
-@react-navigation/stack	React Native Directory	covered	React Native Drawer Layout
+@react-navigation/native-stack	React Native Directory	covered	React Navigation
+@react-navigation/routers	React Native Directory	covered	React Navigation
+@react-navigation/stack	React Native Directory	covered	React Navigation
 @react-three/a11y	Category review	listed	@react-three/a11y
 @react-three/csg	Category review	listed	@react-three/csg
 @react-three/handle	Category review	listed	@react-three/handle
@@ -165,7 +165,7 @@ candidate	found in	decision	entry or reason
 @react-three/uikit	Category review	listed	@react-three/uikit
 @react-three/xr	Web search	listed	react-xr
 @reactuses/core	Web search	listed	@reactuses/core
-@reduxjs/toolkit	React Native Directory	listed	Redux Toolkit
+@reduxjs/toolkit	React Native Directory	covered	Redux Toolkit
 @ricky0123/vad	Category review	listed	@ricky0123/vad
 @rive-app/react-native	React Native Directory	listed	Rive React Native
 @rn-primitives/accordion	React Native Directory	covered	RN Primitives
@@ -229,11 +229,11 @@ candidate	found in	decision	entry or reason
 @tamagui/themes	React Native Directory	covered	Tamagui
 @tamagui/toast	React Native Directory	covered	Tamagui
 @tanstack/eslint-plugin-query	Category review	listed	@tanstack/eslint-plugin-query
-@tanstack/query-async-storage-persister	React Native Directory	covered	@tanstack/eslint-plugin-query
-@tanstack/query-persist-client-core	React Native Directory	covered	@tanstack/eslint-plugin-query
+@tanstack/query-async-storage-persister	React Native Directory	covered	TanStack Query
+@tanstack/query-persist-client-core	React Native Directory	covered	TanStack Query
 @tanstack/react-form	React Native Directory	listed	TanStack Form
 @tanstack/react-query	React Native Directory	listed	TanStack Query
-@tanstack/react-query-persist-client	React Native Directory	covered	@tanstack/eslint-plugin-query
+@tanstack/react-query-persist-client	React Native Directory	covered	TanStack Query
 @testing-library/react-native	React Native Directory	listed	React Native Testing Library
 @textea/json-viewer	Category review	listed	@textea/json-viewer
 @trivago/prettier-plugin-sort-imports	Category review	listed	@trivago/prettier-plugin-sort-imports
@@ -337,9 +337,9 @@ aeagle/react-spaces	awesome-react-components	listed	React Spaces
 Aedes	Category review	listed	Aedes
 aelassas/bookcars	awesome-react	excluded	little use: 653 stars
 aerospike/aerospike-client-nodejs	awesome-nodejs	excluded	little use: 206 stars
-aesthetic-suite/framework	awesome-react-components	listed	Deepkit
+aesthetic-suite/framework	awesome-react-components	excluded	no commits since 2021-07
 affectUI	Web search	listed	AffectUI
-AFFiNE	Best of JS	listed	Blocksuite
+AFFiNE	Best of JS	listed	AFFiNE
 Affirm	Category review	listed	Affirm
 AG Charts	Best of JS	listed	AG Charts
 AG Grid	Best of JS	listed	AG Grid
@@ -358,7 +358,7 @@ Agent Payments Protocol	Category review	listed	Agent Payments Protocol
 Agent React DevTools	Web search	listed	Agent React DevTools
 Agent Scan	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Agent Sim	Web search	excluded	little use so far
-Agent Skills	Best of JS, Web search	listed	Google Agent Skills
+Agent Skills	Best of JS, Web search	listed	Agent Skills Specification
 Agent Toolkit for AWS	Category review	listed	Agent Toolkit for AWS
 agent-browser	Best of JS, Web search	listed	agent-browser
 agent-desktop	Web search	listed	agent-desktop
@@ -669,7 +669,7 @@ Arize AX	Category review	listed	Arize AX
 Arize Phoenix	Web search	listed	Arize Phoenix
 Ark UI	Best of JS, State of React 2025	listed	Ark UI
 ArkEnv	Best of JS	listed	ArkEnv
-ArkRegex	Best of JS	covered	@arktype/attest
+ArkRegex	Best of JS	covered	ArkType
 ArkType	Best of JS, State of React 2025	listed	ArkType
 arnaudambro/react-swipe-to-delete-ios	awesome-react-components	excluded	little use: 53 stars
 Arquero	Best of JS	listed	Arquero
@@ -731,7 +731,7 @@ Auth0 Next.js SDK	Category review	listed	Auth0 Next.js SDK
 Authelia	Category review	excluded	general-purpose tool, not specific to JavaScript work
 authentik	Category review	listed	authentik
 Authgear	Category review	excluded	general-purpose tool, not specific to JavaScript work
-AuthKit	Best of JS	listed	IntegrationOS AuthKit
+AuthKit	Best of JS	listed	AuthKit
 Authorize.net	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Authsignal	Category review	listed	Authsignal
 Autify	Category review	listed	Autify
@@ -776,7 +776,7 @@ Awesome TUIs	Category review	excluded	general-purpose tool, not specific to Java
 Awesome Vite	Category review	listed	Awesome Vite
 Awesome Web Performance	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Awilix	Best of JS	listed	Awilix
-AWS	State of JavaScript 2026, State of React 2025	listed	OpenNext
+AWS	State of JavaScript 2026, State of React 2025	listed	AWS SDK for JavaScript
 AWS AppConfig	Category review	listed	AWS AppConfig
 AWS AppSync	Category review	listed	AWS AppSync
 AWS Blocks	Web search	listed	AWS Blocks
@@ -908,7 +908,7 @@ Bati	Category review	excluded	general-purpose tool, not specific to JavaScript w
 Baz	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Bazel	Category review	listed	Bazel
 bbc/sqs-consumer	awesome-nodejs	listed	SQS Consumer
-bcms/cms	awesome-react-components	listed	Optimizely CMS
+bcms/cms	awesome-react-components	excluded	little use: 465 stars
 bcoe/awesome-cross-platform-nodejs	awesome-nodejs	excluded	a list of links; its tools were checked one by one
 Beachball	Category review	listed	Beachball
 Beads	Category review	listed	Beads
@@ -961,7 +961,7 @@ bhrott/react-native-masked-text	awesome-react-native	excluded	no commits since 2
 BHVR	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Biconomy	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Bifrost	Web search	listed	Bifrost
-Big Calendar	Best of JS	listed	React Big Calendar
+Big Calendar	Best of JS	listed	Big Calendar
 big-AGI	Category review	listed	big-AGI
 big.js	Category review	listed	big.js
 BigBlueButton	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -981,7 +981,7 @@ Bitbucket	Category review	listed	Bitbucket
 bitcoinjs-lib	Category review	excluded	general-purpose tool, not specific to JavaScript work
 bitcoinjs/bitcoinjs-lib	awesome-nodejs	excluded	general-purpose tool, not specific to JavaScript work
 bitECS	Category review	listed	bitECS
-bitjson/qr-code	awesome-react-components	listed	node-qrcode
+bitjson/qr-code	awesome-react-components	excluded	no commits since 2023-02
 Bitmovin Player	Category review	listed	Bitmovin Player
 bitpay/bitcore	awesome-nodejs	excluded	general-purpose tool, not specific to JavaScript work
 Bitrise	Web search	listed	Bitrise
@@ -996,14 +996,14 @@ BlazeDiff	Best of JS	listed	BlazeDiff
 BlazeMeter	Category review	excluded	general-purpose tool, not specific to JavaScript work
 bleenco/abstruse	awesome-nodejs	excluded	little use: 964 stars
 Blender	Category review	excluded	general-purpose tool, not specific to JavaScript work
-Blessed	Best of JS	listed	blessed-contrib
+Blessed	Best of JS	listed	Blessed
 blessed-contrib	Category review	listed	blessed-contrib
 Blink	Category review	listed	Blink
 BlinkID	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Blinko	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Blockly	Category review	listed	Blockly
 BlockNote	Best of JS	listed	BlockNote
-blocks	Best of JS	listed	Airtable Blocks
+blocks	Best of JS	listed	blocks.so
 blocks.so	Web search	listed	blocks.so
 Blockscout	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Blocksuite	Category review	listed	Blocksuite
@@ -1059,7 +1059,7 @@ Braze	Category review	listed	Braze
 Bree	Best of JS	listed	Bree
 breejs/bree	awesome-nodejs	listed	Bree
 Brevo	Category review	listed	Brevo
-brianc/node-postgres	awesome-nodejs	listed	PostgreSQL
+brianc/node-postgres	awesome-nodejs	listed	node-postgres
 Bright Data	Category review	listed	Bright Data
 brillout/awesome-react-components	awesome-react	listed	Awesome React Components
 bringking/react-web-animation	awesome-react-components	excluded	no commits since 2018-04
@@ -1073,7 +1073,6 @@ Brocli	Best of JS	listed	Brocli
 brocoders/extensive-react-boilerplate	awesome-react-components	excluded	little use: 511 stars
 broken-link-checker	Category review	listed	broken-link-checker
 Browse	Category review	listed	Browse
-Browser	State of JavaScript 2026	listed	Whereby
 Browser MCP	Category review	listed	Browser MCP
 Browser Run	Web search	listed	Cloudflare Browser Run
 Browser Use	Web search	listed	Browser Use
@@ -1164,7 +1163,7 @@ c15t	Web search	listed	c15t
 cables.gl	Category review	excluded	general-purpose tool, not specific to JavaScript work
 CAC	Best of JS	listed	CAC
 cache-manager	Category review	listed	cache-manager
-Cacheable	Best of JS	listed	cache-manager
+Cacheable	Best of JS	listed	Cacheable
 Cachet	Category review	excluded	general-purpose tool, not specific to JavaScript work
 cachified	Web search	listed	cachified
 Cactus	Category review	excluded	archived repository
@@ -1195,7 +1194,7 @@ Canva Apps SDK	Category review	listed	Canva Apps SDK
 Canva MCP	Category review	listed	Canva MCP
 Canvas UI	Best of JS	listed	Canvas UI
 caolan/highland	awesome-nodejs	excluded	no commits since 2020-06
-Cap	Best of JS	listed	Cap Captcha
+Cap	Best of JS	listed	Cap
 Cap Captcha	Category review	listed	Cap Captcha
 Cap'n Web	Best of JS	listed	Cap'n Web
 Capacitor	Best of JS, State of React 2025, Web search	listed	Capacitor
@@ -1285,7 +1284,7 @@ ChartGPU	Web search	listed	ChartGPU
 Chartist	Best of JS	listed	Chartist
 chartshq/react-muze	awesome-react-components	excluded	no commits since 2020-10
 Chat SDK	Best of JS, Web search	listed	Chat SDK
-Chat UI Kit React	Web search	listed	CometChat
+Chat UI Kit React	Web search	listed	Chat UI Kit React
 Chatbase	Category review	listed	Chatbase
 Chatbox	Category review	listed	Chatbox
 ChatGPT	State of JavaScript 2026	covered	Codex CLI
@@ -1309,7 +1308,7 @@ Chevrotain	Best of JS	listed	Chevrotain
 Chevrotain/chevrotain	awesome-nodejs	listed	Chevrotain
 Chicane	Category review	listed	Chicane
 Chii	Category review	listed	Chii
-childrentime/reactuse	awesome-react	listed	react-use
+childrentime/reactuse	awesome-react	listed	@reactuses/core
 Chili3D	Category review	excluded	general-purpose tool, not specific to JavaScript work
 chjj/blessed	awesome-nodejs	listed	Blessed
 Chocolatey	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -1345,7 +1344,7 @@ Civet	Best of JS	listed	Civet
 civiccc/react-waypoint	awesome-react-components	excluded	no commits since 2022-06
 ckalgos/react-chat-bot	awesome-react-components	excluded	no commits since 2022-09
 CKEditor 5	Best of JS, Web search	listed	CKEditor 5
-CKEditor 5 React	Web search	listed	CKEditor 5
+CKEditor 5 React	Web search	covered	CKEditor 5
 ckeditor/ckeditor4-react	awesome-react-components	excluded	little use: 104 stars
 ckeditor/ckeditor5-react	awesome-react-components	listed	CKEditor 5
 Clack	Best of JS	listed	Clack
@@ -1400,7 +1399,7 @@ Cloud Storage for Firebase	Category review	listed	Cloud Storage for Firebase
 CloudCannon	Category review	listed	CloudCannon
 CloudCLI	Category review	listed	CloudCLI
 CloudEvents	Category review	listed	CloudEvents
-Cloudflare	State of JavaScript 2026, State of React 2025	listed	Cloudflare CLI
+Cloudflare	State of JavaScript 2026, State of React 2025	listed	Cloudflare Workers
 Cloudflare Access	Category review	listed	Cloudflare Access
 Cloudflare Agent Memory	Web search	listed	Cloudflare Agent Memory
 Cloudflare Agents	Web search	listed	Cloudflare Agents
@@ -1660,7 +1659,7 @@ Craft.js	Web search	listed	Craft.js
 Crank.js	Best of JS	excluded	little use so far
 crashcat	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Crawl4AI	Category review	excluded	general-purpose tool, not specific to JavaScript work
-Crawlee	Best of JS	listed	Apify
+Crawlee	Best of JS	listed	Crawlee
 Create Expo Stack	Best of JS	listed	Create Expo Stack
 Create React App	State of React 2025	listed	Create React App
 create-cloudflare	Category review	listed	create-cloudflare
@@ -1767,7 +1766,7 @@ DaisyUI	Best of JS, State of React 2025	listed	daisyUI
 Dan Abramov	State of React 2025	covered	Overreacted
 Danfo.js	Category review	listed	Danfo.js
 Danger	Best of JS	listed	Danger
-danielstjules/pjs	awesome-nodejs	listed	Pts
+danielstjules/pjs	awesome-nodejs	excluded	no commits since 2023-02
 danilowoz/react-content-loader	awesome-react-components	listed	React Content Loader
 dantrain/react-stonecutter	awesome-react-components	excluded	no commits since 2019-12
 Dash	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -1975,7 +1974,6 @@ docsify	Best of JS	listed	docsify
 docsifyjs/docsify	awesome-nodejs	listed	docsify
 Docsy	Category review	listed	Docsy
 Document360	Category review	listed	Document360
-Documentation	State of React 2025	listed	Documentation.js
 documentationjs/documentation	awesome-nodejs	listed	Documentation.js
 Docus	Best of JS	listed	Docus
 Docusaurus	Best of JS, State of JavaScript 2026, State of React 2025	listed	Docusaurus
@@ -2140,14 +2138,14 @@ electron-util	Category review	excluded	general-purpose tool, not specific to Jav
 electron-vite	Best of JS, Web search	listed	electron-vite
 electron-winstaller	Category review	excluded	general-purpose tool, not specific to JavaScript work
 elegantframework/elegant-cli	awesome-react-components	excluded	no commits since 2025-02
-eleith/emailjs	awesome-nodejs	listed	EmailJS
+eleith/emailjs	awesome-nodejs	listed	emailjs (SMTP client)
 Element Plus	Best of JS	excluded	made for another UI framework
 Element Web	Category review	listed	Element Web
 ElevenLabs Agents	Web search	covered	ElevenLabs
 ElevenLabs Skills	Category review	listed	ElevenLabs Skills
 Eleventy	Best of JS, State of JavaScript 2026	listed	Build Awesome (Eleventy)
 ElizaOS	Web search	listed	ElizaOS
-Elk	Best of JS	listed	ELK.js
+Elk	Best of JS	excluded	outside React app development
 elkjs	Web search	listed	ELK.js
 Elm	Best of JS, State of JavaScript 2026	excluded	made for another UI framework
 Eloquent JavaScript	State of JavaScript 2026	listed	Eloquent JavaScript
@@ -2166,7 +2164,7 @@ EmailEngine	Category review	listed	EmailEngine
 EmailJS	Category review	listed	EmailJS
 Embeddable	Category review	listed	Embeddable
 Embedding Atlas	Category review	listed	Embedding Atlas
-EmbedJs	Web search	listed	Looker Embed SDK
+EmbedJs	Web search	excluded	little use so far
 Embedly	Category review	listed	Embedly
 EmbedPDF	Best of JS, Web search	listed	EmbedPDF
 Ember	State of JavaScript 2026	excluded	made for another UI framework
@@ -2348,16 +2346,16 @@ Expo Snack	Category review	listed	Expo Snack
 Expo Tools for VS Code	Category review	listed	Expo Tools for VS Code
 Expo Tutorial	Category review	listed	Expo Tutorial
 Expo UI	Web search	listed	Expo UI
-expo-age-range	React Native Directory	covered	Expo Router
+expo-age-range	React Native Directory	covered	Expo
 expo-ai	Web search	listed	expo-ai
 expo-alternate-app-icons	React Native Directory	listed	expo-alternate-app-icons
 expo-apple-authentication	React Native Directory	listed	Expo AppleAuthentication
 expo-application	React Native Directory	listed	Expo Application
-expo-asset	React Native Directory	covered	Expo Router
+expo-asset	React Native Directory	covered	Expo
 expo-atlas	React Native Directory	listed	Expo Atlas
 expo-audio	React Native Directory	listed	Expo Audio
 expo-auth-session	React Native Directory	listed	Expo AuthSession
-expo-background-fetch	React Native Directory	covered	Expo Router
+expo-background-fetch	React Native Directory	covered	Expo
 expo-background-task	React Native Directory	listed	Expo BackgroundTask
 expo-battery	React Native Directory	listed	Expo Battery
 expo-blur	React Native Directory	listed	Expo BlurView
@@ -2366,7 +2364,7 @@ expo-build-properties	React Native Directory	listed	Expo BuildProperties
 expo-calendar	React Native Directory	listed	Expo Calendar
 expo-callkit-telecom	Category review	listed	expo-callkit-telecom
 expo-camera	React Native Directory	listed	Expo Camera
-expo-checkbox	React Native Directory	covered	Expo Router
+expo-checkbox	React Native Directory	covered	Expo
 expo-clipboard	React Native Directory	listed	Expo Clipboard
 expo-constants	React Native Directory	listed	Expo Constants
 expo-contacts	React Native Directory	listed	Expo Contacts
@@ -2378,19 +2376,19 @@ expo-document-picker	React Native Directory	listed	Expo DocumentPicker
 expo-file-system	React Native Directory	listed	Expo FileSystem
 expo-foldables	Web search	covered	Expo
 expo-font	React Native Directory	listed	Expo Font
-expo-gl	React Native Directory	covered	Expo Router
+expo-gl	React Native Directory	covered	Expo
 expo-glass-effect	React Native Directory	listed	Expo Glass Effect
 expo-haptics	React Native Directory	listed	Expo Haptics
 expo-helium	React Native Directory	listed	expo-helium
-expo-hinge	React Native Directory, Web search	covered	Expo Router
+expo-hinge	React Native Directory, Web search	covered	Expo
 expo-iap	React Native Directory	listed	Expo IAP
 expo-image	React Native Directory	listed	Expo Image
 expo-image-manipulator	React Native Directory	listed	Expo ImageManipulator
 expo-image-picker	React Native Directory	listed	Expo ImagePicker
 expo-in-app-updates	React Native Directory	listed	expo-in-app-updates
-expo-insights	React Native Directory	covered	Expo Router
+expo-insights	React Native Directory	covered	Expo
 expo-intent-launcher	React Native Directory	listed	Expo IntentLauncher
-expo-json-utils	React Native Directory	covered	Expo Router
+expo-json-utils	React Native Directory	covered	Expo
 expo-keep-awake	React Native Directory	listed	Expo KeepAwake
 expo-linear-gradient	React Native Directory	listed	Expo LinearGradient
 expo-linking	React Native Directory	listed	Expo Linking
@@ -2398,11 +2396,11 @@ expo-local-authentication	React Native Directory	listed	Expo LocalAuthentication
 expo-localization	React Native Directory	listed	Expo Localization
 expo-location	React Native Directory	listed	Expo Location
 expo-mail-composer	React Native Directory	listed	Expo MailComposer
-expo-manifests	React Native Directory	covered	Expo Router
+expo-manifests	React Native Directory	covered	Expo
 expo-maps	React Native Directory	listed	Expo Maps
 expo-media-library	React Native Directory	listed	Expo MediaLibrary
 expo-mesh-gradient	React Native Directory	listed	Expo MeshGradient
-expo-modules-jsi	React Native Directory	covered	Expo Router
+expo-modules-jsi	React Native Directory	covered	Expo
 expo-navigation-bar	React Native Directory	listed	Expo NavigationBar
 expo-network	React Native Directory	listed	Expo Network
 expo-notifications	React Native Directory	listed	Expo Notifications
@@ -2425,7 +2423,7 @@ expo-splash-screen	React Native Directory	listed	Expo SplashScreen
 expo-sqlite	React Native Directory	listed	Expo SQLite
 expo-status-bar	React Native Directory	listed	Expo StatusBar
 expo-store-review	React Native Directory	listed	Expo StoreReview
-expo-structured-headers	React Native Directory	covered	Expo Router
+expo-structured-headers	React Native Directory	covered	Expo
 expo-symbols	React Native Directory	listed	Expo Symbols
 expo-system-ui	React Native Directory	listed	Expo SystemUI
 expo-task-manager	React Native Directory	listed	Expo TaskManager
@@ -2739,7 +2737,7 @@ Frigate	Category review	excluded	general-purpose tool, not specific to JavaScrip
 Frill	Category review	listed	Frill
 Frimousse	Best of JS	listed	Frimousse
 fritx/react-drag-sizing	awesome-react-components	excluded	no commits since 2022-09
-fritx/react-editor	awesome-react-components	listed	Magnolia
+fritx/react-editor	awesome-react-components	excluded	no commits since 2022-08
 fritx/react-threejs	awesome-react-components	excluded	no commits since 2019-11
 Front End Happy Hour	State of JavaScript 2026, State of React 2025	excluded	outside React app development
 Front Matter	Category review	listed	Front Matter
@@ -2781,7 +2779,7 @@ FusionAuth	State of React 2025	listed	FusionAuth
 FusionCharts	Web search	listed	FusionCharts
 Future AGI	Category review	listed	Future AGI
 fuzzysort	Best of JS	listed	fuzzysort
-fx	Best of JS	listed	Vercel fx
+fx	Best of JS	listed	fx (JSON viewer)
 G2	Best of JS	listed	G2
 G6	Best of JS	listed	AntV G6
 Gadget	Category review	listed	Gadget
@@ -2841,7 +2839,7 @@ Gestalt	Best of JS	listed	Gestalt
 get-shit-done	Best of JS	excluded	archived repository
 getdesign.md	Category review	listed	getdesign.md
 getsentry/sentry-react-native	awesome-react-native	listed	Sentry for React Native
-ggordan/react-infinite-grid	awesome-react-components	listed	InfiniteGrid
+ggordan/react-infinite-grid	awesome-react-components	excluded	no commits since 2020-07
 gh-dash	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Ghost	Best of JS, Web search	listed	Ghost
 Ghost Inspector	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -2872,7 +2870,7 @@ GitHub	Category review	listed	GitHub
 GitHub Advanced Security	Category review	excluded	general-purpose tool, not specific to JavaScript work
 GitHub Agentic Workflows	Category review	listed	GitHub Agentic Workflows
 GitHub Codespaces	Category review	listed	GitHub Codespaces
-GitHub Copilot	State of JavaScript 2026, Web search	listed	GitHub Copilot SDK
+GitHub Copilot	State of JavaScript 2026, Web search	listed	GitHub Copilot
 GitHub Desktop	Category review	listed	GitHub Desktop
 GitHub Discussions	Category review	listed	GitHub Discussions
 GitHub MCP Server	Category review	listed	GitHub MCP Server
@@ -2930,7 +2928,7 @@ gluestack-ui	Best of JS, Web search	listed	gluestack-ui
 gluestack/gluestack-ui	awesome-react-native	listed	gluestack-ui
 Glyph	Web search	excluded	little use so far
 glyphhanger	Web search	listed	glyphhanger
-Go	State of React 2025	listed	GoJS
+Go	State of React 2025	excluded	outside React app development
 GO Feature Flag	Category review	listed	GO Feature Flag
 GoatCounter	Category review	listed	GoatCounter
 GoCardless	Category review	listed	GoCardless
@@ -2976,7 +2974,7 @@ Google Developer Documentation Style Guide	Category review	listed	Google Develop
 Google Document AI	Category review	listed	Google Document AI
 Google Drive API	Category review	listed	Google Drive API
 Google Fonts	Category review	listed	Google Fonts
-Google Gemini	State of JavaScript 2026	listed	Gemini CLI
+Google Gemini	State of JavaScript 2026	listed	Google Gen AI SDK
 Google Gen AI SDK	Web search	listed	Google Gen AI SDK
 Google Hosted Libraries	Category review	listed	Google Hosted Libraries
 Google I/O	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -3077,7 +3075,7 @@ Gravity UI AIKit	Web search	listed	Gravity UI AIKit
 Graylog	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Graz	Category review	excluded	general-purpose tool, not specific to JavaScript work
 gre/gl-react-v2	awesome-react-components	listed	gl-react
-greena13/react-hotkeys	awesome-react-components	listed	TanStack Hotkeys
+greena13/react-hotkeys	awesome-react-components	excluded	no commits since 2023-01
 Greensock	Best of JS	listed	GSAP
 Greenwood	Category review	excluded	general-purpose tool, not specific to JavaScript work
 gregberge/loadable-components	awesome-react	listed	Loadable Components
@@ -3659,7 +3657,7 @@ jsQR	Category review	listed	jsQR
 JSR	Web search	listed	JSR
 JSS	Category review	listed	JSS
 JsStore	Category review	listed	JsStore
-jstrace/chart	awesome-nodejs	listed	Chart.js
+jstrace/chart	awesome-nodejs	excluded	no commits since 2022-05
 jsVectorMap	Category review	listed	jsVectorMap
 JSX email	Best of JS, Web search	listed	JSX email
 JSX Slack	Category review	listed	JSX Slack
@@ -3805,7 +3803,7 @@ Kotlin React	Category review	excluded	general-purpose tool, not specific to Java
 Koyeb	Web search	listed	Koyeb
 KrakenD	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Kreya	Category review	excluded	general-purpose tool, not specific to JavaScript work
-kriasoft/isomorphic-style-loader	awesome-react-components	listed	React Starter Kit
+kriasoft/isomorphic-style-loader	awesome-react-components	listed	isomorphic-style-loader
 kriasoft/universal-router	awesome-react-components	listed	Universal Router
 kristerkari/react-native-svg-transformer	awesome-react-native	listed	React Native SVG Transformer
 Kroki	Best of JS	listed	Kroki
@@ -3820,7 +3818,7 @@ KurrentDB	Category review	excluded	general-purpose tool, not specific to JavaScr
 kvdex	Web search	excluded	little use so far
 Ky	Best of JS, State of React 2025	listed	Ky
 KyleAMathews/react-headroom	awesome-react-components	listed	react-headroom
-KyleAMathews/typography.js	awesome-react-components	listed	Tailwind CSS Typography
+KyleAMathews/typography.js	awesome-react-components	listed	Typography.js
 Kysely	Best of JS	listed	Kysely
 kysely-codegen	Web search	listed	kysely-codegen
 L7	Best of JS	listed	L7
@@ -3971,7 +3969,7 @@ LiteGraph	Best of JS	listed	LiteGraph.js
 LiteLLM	Web search	listed	LiteLLM
 LiteParse	Category review	listed	LiteParse
 LiteRT-LM	Category review	listed	LiteRT-LM
-LiteRT-LM JavaScript API	Web search	covered	LiteRT.js
+LiteRT-LM JavaScript API	Web search	covered	LiteRT-LM
 LiteRT-LM.js	Web search	listed	LiteRT-LM
 LiteRT.js	Web search	listed	LiteRT.js
 Litestream	Category review	listed	Litestream
@@ -4083,7 +4081,7 @@ Lucia	State of React 2025	listed	Lucia
 luciancaetano/lens-ui	awesome-react-components	excluded	no commits since 2023-07
 Lucid	Category review	listed	Lucid
 Lucidchart	Category review	listed	Lucidchart
-Lucide	Best of JS	listed	Lucide React
+Lucide	Best of JS	listed	Lucide
 Lucide Animated	Category review	listed	Lucide Animated
 lucide-icons/lucide	awesome-react, awesome-react-components	listed	Lucide React
 lucide-react-native	React Native Directory	listed	Lucide React Native
@@ -4429,7 +4427,7 @@ Microsoft Learn MCP Server	Category review	listed	Microsoft Learn MCP Server
 Microsoft SQL Server	Category review	listed	Microsoft SQL Server
 Microsoft Teams SDK	Category review	listed	Microsoft Teams SDK
 Microsoft Writing Style Guide	Category review	listed	Microsoft Writing Style Guide
-microsoft/fluentui	awesome-react, awesome-react-components	listed	Fluent 2 Web Components
+microsoft/fluentui	awesome-react, awesome-react-components	listed	Fluent UI React
 microsoft/nodejs-guidelines	awesome-nodejs	excluded	archived repository
 microsoft/playwright	awesome-react, awesome-react-components, awesome-nodejs	listed	Playwright
 microsoft/react-native-macos	awesome-react-native	listed	React Native macOS
@@ -4503,7 +4501,7 @@ mkosir/react-hook-mighty-mouse	awesome-react-components	excluded	no commits sinc
 mkosir/react-parallax-tilt	awesome-react, awesome-react-components	listed	React Parallax Tilt
 mkuczera/react-native-haptic-feedback	awesome-react-native	listed	react-native-haptic-feedback
 ml5.js	Web search	listed	ml5.js
-mlaanderson/database-js	awesome-nodejs	listed	PlanetScale
+mlaanderson/database-js	awesome-nodejs	excluded	little use: 80 stars
 MLflow	Web search	listed	MLflow
 mlut	Best of JS	excluded	little use so far
 Mnemonist	Best of JS	listed	Mnemonist
@@ -4511,7 +4509,7 @@ mo.js	Best of JS	listed	mo.js
 moarwick/react-mt-svg-lines	awesome-react-components	excluded	no commits since 2019-01
 Mobbin	Category review	listed	Mobbin
 Mobbin MCP	Category review	listed	Mobbin MCP
-Mobile Dev	Web search	covered	Likely same as Mobile Dev (Margelo), added below
+Mobile Dev	Web search	excluded	little use so far
 Mobile Dev (Margelo)	Web search	excluded	little use so far
 Mobile MCP	Category review	listed	Mobile MCP
 mobile-agent	Web search	excluded	little use so far
@@ -4625,7 +4623,7 @@ MUI MCP	Category review	listed	MUI MCP
 MUI X	Best of JS	listed	MUI X Data Grid
 MUI X Charts	Web search	listed	MUI X Charts
 MUI X Chat	Web search	listed	MUI X Chat
-mui/material-ui	awesome-react	listed	Material Icons
+mui/material-ui	awesome-react	listed	MUI
 mui/mui-x	awesome-react-components	listed	MUI X Data Grid
 MuleSoft Anypoint Platform	Category review	listed	MuleSoft Anypoint Platform
 Multer	Best of JS	listed	Multer
@@ -4682,7 +4680,7 @@ navcat	Category review	excluded	general-purpose tool, not specific to JavaScript
 Naver Login	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Naver Search Advisor	Category review	listed	Naver Search Advisor
 naver/egjs-flicking	awesome-react-components	listed	Flicking
-naver/egjs-infinitegrid	awesome-react-components	excluded	general-purpose tool, not specific to JavaScript work
+naver/egjs-infinitegrid	awesome-react-components	listed	InfiniteGrid
 Navigation API	Category review	listed	Navigation API
 ncc	Best of JS	listed	@vercel/ncc
 NDC Conferences	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -4706,7 +4704,7 @@ Neon	Best of JS, State of React 2025, Web search	listed	Neon
 Neon (Rust bindings)	Category review	listed	Neon (Rust bindings)
 Neon Auth	Category review	listed	Neon Auth
 Neon MCP Server	Category review	listed	Neon MCP Server
-neon-bindings/neon	awesome-nodejs	listed	Neon
+neon-bindings/neon	awesome-nodejs	listed	Neon (Rust bindings)
 neostandard	Category review	listed	neostandard
 Neovim	State of JavaScript 2026	listed	Neovim
 Nest	Best of JS	listed	NestJS
@@ -5153,7 +5151,7 @@ OpenSkills	Category review	listed	OpenSkills
 OpenSpec	Best of JS, Web search	listed	OpenSpec
 OpenSSF Scorecard	Web search	listed	OpenSSF Scorecard
 OpenStatus	Web search	listed	OpenStatus
-OpenTelemetry	Web search	listed	Lumigo
+OpenTelemetry	Web search	listed	OpenTelemetry JS
 OpenTelemetry Collector	Category review	listed	OpenTelemetry Collector
 OpenTelemetry JS	Web search	listed	OpenTelemetry JS
 OpenTofu	Web search	listed	OpenTofu
@@ -5781,7 +5779,7 @@ React DevTools	Web search	listed	React DevTools
 React Digest	State of React 2025	listed	React Digest
 React DnD TreeView	Category review	listed	React DnD TreeView
 React Doctor	Best of JS, Web search	listed	React Doctor
-React DOM	Web search	covered	React Agent Skills
+React DOM	Web search	covered	React
 React Dropdown Select	Category review	listed	React Dropdown Select
 React Email	Best of JS, State of React 2025	listed	React Email
 React Email Editor	Best of JS	listed	React Email Editor
@@ -5814,8 +5812,8 @@ React Miami	Category review	listed	React Miami
 React Modern Audio Player	Best of JS	listed	React Modern Audio Player
 React Motion	State of React 2025	excluded	archived, replaced, or shut down
 React Native	Best of JS, State of React 2025, Web search	listed	React Native
-React Native (Android)	State of React 2025	listed	@braze/react-native-sdk
-React Native (iOS)	State of React 2025	listed	@braze/react-native-sdk
+React Native (Android)	State of React 2025	listed	React Native
+React Native (iOS)	State of React 2025	listed	React Native
 React Native (macOS)	State of React 2025, Web search	listed	React Native macOS
 React Native Advanced Input Mask	Category review	listed	React Native Advanced Input Mask
 React Native AI	Web search	listed	React Native AI
@@ -6052,7 +6050,7 @@ react-chartjs-2	Web search	listed	react-chartjs-2
 react-chat-elements	Category review	listed	react-chat-elements
 react-checkbox-tree	Category review	listed	react-checkbox-tree
 react-colorful	Web search	listed	react-colorful
-react-compiler-runtime	React Native Directory, Web search	covered	React Agent Skills
+react-compiler-runtime	React Native Directory, Web search	covered	React Compiler
 react-complex-tree	Web search	listed	React Complex Tree
 react-component-meta	Web search	excluded	low-level dependency, not chosen by name
 react-concurrent-store	Web search	excluded	little use so far
@@ -6140,7 +6138,7 @@ react-native-async-storage/async-storage	awesome-react-native	listed	AsyncStorag
 react-native-audio-api	React Native Directory, Web search	listed	React Native Audio API
 react-native-auth0	React Native Directory	covered	Auth0
 react-native-better-pdf	React Native Directory, Web search	listed	react-native-better-pdf
-react-native-ble-manager	React Native Directory	covered	React Native BLE PLX
+react-native-ble-manager	React Native Directory	listed	react-native-ble-manager
 react-native-ble-plx	React Native Directory	listed	React Native BLE PLX
 react-native-blob-util	React Native Directory	listed	React Native Blob Util
 react-native-body-highlighter	React Native Directory	excluded	no official page
@@ -6295,9 +6293,9 @@ react-oidc-context	Best of JS	listed	react-oidc-context
 react-organizational-chart	Category review	listed	react-organizational-chart
 react-page	Category review	listed	react-page
 react-parallax	Category review	listed	react-parallax
-React-pdf	State of React 2025, Web search	listed	react-pdf (renderer)
-react-pdf-viewer	Web search	listed	EmbedPDF
-react-pdf-viewer/react-pdf-viewer	awesome-react-components	listed	react-pdf (viewer)
+React-pdf	State of React 2025, Web search	listed	react-pdf (viewer)
+react-pdf-viewer	Web search	excluded	archived, replaced, or shut down
+react-pdf-viewer/react-pdf-viewer	awesome-react-components	excluded	archived repository
 react-phone-input-2	Category review	excluded	no commits since 2024-08
 react-photo-album	Web search	listed	React Photo Album
 react-photo-view	Category review	listed	react-photo-view
@@ -6349,7 +6347,7 @@ react-table-library	Category review	listed	react-table-library
 react-tags/react-tags	awesome-react-components	listed	React Tags
 react-tailwindcss-datepicker	Category review	listed	react-tailwindcss-datepicker
 react-terminal-ui	Category review	listed	react-terminal-ui
-react-test-renderer	Web search	covered	React Agent Skills
+react-test-renderer	Web search	covered	React
 react-textarea-autosize	Web search	listed	react-textarea-autosize
 react-three-fiber	Best of JS, State of React 2025, Web search	listed	React Three Fiber
 react-three-map	Category review	listed	react-three-map
@@ -6377,7 +6375,7 @@ react-zxing	Category review	listed	react-zxing
 react.gg	State of React 2025	listed	react.gg
 React.js Examples	Category review	excluded	general-purpose tool, not specific to JavaScript work
 react/create-react-app	awesome-react-components	listed	Create React App
-react/react	awesome-react	listed	React Documentation
+react/react	awesome-react	listed	React
 react/react-native	awesome-react	listed	React Native
 react/react-native-web	awesome-react-native	listed	React Native for Web
 react18-json-view	Category review	listed	react18-json-view
@@ -6385,7 +6383,7 @@ React95	Best of JS	excluded	no commits since 2024-01
 ReactBench	Web search	listed	ReactBench
 reactchartjs/react-chartjs-2	awesome-react-components	listed	react-chartjs-2
 ReactFire	Category review	listed	ReactFire
-ReactGrid	Web search	listed	SVAR React DataGrid
+ReactGrid	Web search	listed	ReactGrid
 Reacticx	Category review	listed	Reacticx
 Reactiflux	State of React 2025	listed	Reactiflux
 Reactiive	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -6440,12 +6438,12 @@ recyclerlistview	React Native Directory	listed	recyclerlistview
 redact	Best of JS, Web search	listed	TanStack Redact
 Redash	Category review	listed	Redash
 redfin/react-server	awesome-react-components	excluded	no commits since 2021-03
-Redis	State of React 2025, Web search	listed	Upstash
+Redis	State of React 2025, Web search	listed	Redis
 Redis Cloud	Web search	covered	Redis
 Redis Insight	Category review	listed	Redis Insight
 Redis MCP Server	Category review	listed	Redis MCP Server
 Redis OM	Category review	listed	Redis OM
-redis/ioredis	awesome-nodejs	listed	Redis
+redis/ioredis	awesome-nodejs	listed	ioredis
 Redoc	Best of JS	listed	Redoc
 Redocusaurus	Category review	listed	Redocusaurus
 Redpanda	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -6926,7 +6924,7 @@ Shopware	Category review	listed	Shopware
 short-uuid	Category review	listed	short-uuid
 Shortcut	Category review	listed	Shortcut
 Shotstack	Category review	listed	Shotstack
-shoutem/ui	awesome-react-native	listed	React Awesome Query Builder
+shoutem/ui	awesome-react-native	excluded	little use so far
 Shovel	Best of JS	listed	Shovel
 Showdown	Category review	listed	Showdown
 siddharthkp/auto-install	awesome-nodejs	excluded	older project with a listed successor or alternative
@@ -6945,7 +6943,7 @@ Signals	Best of JS	covered	Preact Signals
 Signature Pad	Best of JS	listed	Signature Pad
 SigNoz	Web search	listed	SigNoz
 Sigstore	Category review	listed	Sigstore
-silevis/reactgrid	awesome-react-components	listed	SVAR React DataGrid
+silevis/reactgrid	awesome-react-components	listed	ReactGrid
 SiliconFlow	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Silvery	Web search	excluded	little use so far
 Sim	Category review	listed	Sim
@@ -6979,7 +6977,7 @@ sindresorhus/camelcase	awesome-nodejs	excluded	little use: 703 stars
 sindresorhus/cat-names	awesome-nodejs	excluded	no commits since 2024-04
 sindresorhus/cli-cursor	awesome-nodejs	listed	cli-cursor
 sindresorhus/cli-truncate	awesome-nodejs	excluded	little use: 99 stars
-sindresorhus/clipboard-cli	awesome-nodejs	listed	React Native Clipboard
+sindresorhus/clipboard-cli	awesome-nodejs	excluded	little use: 511 stars
 sindresorhus/clipboardy	awesome-nodejs	listed	clipboardy
 sindresorhus/conf	awesome-nodejs	listed	conf
 sindresorhus/cows	awesome-nodejs	excluded	no commits since 2024-07
@@ -7775,7 +7773,7 @@ tjallingt/react-youtube	awesome-react-components	excluded	no commits since 2023-
 Tjatse/node-readability	awesome-nodejs	excluded	no commits since 2018-08
 tkh44/data-driven-motion	awesome-react-components	excluded	no commits since 2017-06
 tkwant/react-steps	awesome-react-components	excluded	no commits since 2022-08
-TLDR	State of JavaScript 2026	listed	tldr pages
+TLDR	State of JavaScript 2026	listed	TLDR Dev
 TLDR Dev	Category review	listed	TLDR Dev
 tldraw	Best of JS	listed	tldraw
 tldraw sync	Category review	listed	tldraw sync
@@ -8235,14 +8233,14 @@ Vercel Skills CLI	Best of JS	listed	Vercel Skills CLI
 Vercel Speed Insights	Web search	listed	Vercel Speed Insights
 Vercel Templates	Category review	listed	Vercel Templates
 Vercel Toolbar	Category review	listed	Vercel Toolbar
-Vercel UI SDK	Web search	listed	React Awesome Query Builder
+Vercel UI SDK	Web search	listed	UI SDK
 Vercel Web Analytics	Web search	listed	Vercel Web Analytics
-Vercel Workflow	Web search	listed	Upstash Workflow
-Vercel Workflows	Web search	listed	Google Cloud Workflows
+Vercel Workflow	Web search	listed	Workflow SDK
+Vercel Workflows	Web search	covered	Workflow SDK
 vercel/ai	awesome-react, awesome-react-native	listed	AI SDK
 vercel/micro	awesome-nodejs	listed	Micro
 vercel/ms	awesome-nodejs	listed	ms
-vercel/next.js	awesome-react, awesome-nodejs	listed	Next Bundle Analyzer
+vercel/next.js	awesome-react, awesome-nodejs	listed	Next.js
 vercel/pkg	awesome-nodejs	listed	@yao-pkg/pkg
 vercel/swr	awesome-react	listed	SWR
 Verdaccio	Best of JS, Web search	listed	Verdaccio
@@ -8268,7 +8266,7 @@ Victory	Best of JS, State of React 2025, Web search	listed	Victory
 Victory Native XL	Web search	listed	Victory Native
 victory-native	React Native Directory	listed	Victory Native
 Vidact	Best of JS	excluded	little use so far
-video-react/video-react	awesome-react-components	listed	Stream Video
+video-react/video-react	awesome-react-components	excluded	archived, replaced, or shut down
 Video.js	Best of JS, Web search	listed	Video.js
 VideoSDK	Category review	listed	VideoSDK
 Vidstack	Best of JS, Web search	listed	Vidstack
@@ -8301,7 +8299,7 @@ Visual Studio Live Share	Category review	listed	Visual Studio Live Share
 VisuAlgo	Category review	excluded	general-purpose tool, not specific to JavaScript work
 visx	Best of JS, State of React 2025	listed	visx
 vitaly-t/pg-promise	awesome-nodejs	listed	pg-promise
-Vite	Best of JS, State of JavaScript 2026, State of React 2025, Web search	listed	@fastify/vite
+Vite	Best of JS, State of JavaScript 2026, State of React 2025, Web search	listed	Vite
 Vite DevTools	Web search	listed	Vite DevTools
 Vite Land	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Vite Library Mode	Category review	listed	Vite Library Mode
@@ -8437,7 +8435,7 @@ Wave Terminal	Category review	excluded	general-purpose tool, not specific to Jav
 WaveDrom	Category review	excluded	general-purpose tool, not specific to JavaScript work
 WaveSpeedAI	Category review	excluded	general-purpose tool, not specific to JavaScript work
 wavesurfer.js	Best of JS, Web search	listed	wavesurfer.js
-wavetermdev/waveterm	awesome-react	listed	WAVE
+wavetermdev/waveterm	awesome-react	listed	Wave Terminal
 Wawa Sensei	Category review	excluded	general-purpose tool, not specific to JavaScript work
 wcandillon/react-native-skia	awesome-react-native	listed	React Native Skia
 WeAreDevelopers World Congress	Category review	excluded	general-purpose tool, not specific to JavaScript work
@@ -8577,7 +8575,7 @@ wobsoriano/bun-wifi-name	awesome-bun	excluded	no commits since 2023-09
 wobsoriano/bunbot	awesome-bun	excluded	no commits since 2023-09
 wobsoriano/siopao	awesome-bun	excluded	archived repository
 wojtekmaj/react-calendar	awesome-react-components	listed	react-calendar
-wojtekmaj/react-date-picker	awesome-react-components	listed	React Datepicker
+wojtekmaj/react-date-picker	awesome-react-components	listed	react-date-picker (wojtekmaj)
 wojtekmaj/react-pdf	awesome-react-components	listed	react-pdf (viewer)
 wojtekmaj/react-pdf	Best of JS	listed	react-pdf (viewer)
 WooCommerce	Category review	listed	WooCommerce
@@ -8778,7 +8776,7 @@ zoontek/react-native-edge-to-edge	awesome-react-native	listed	React Native Edge-
 zoontek/react-native-localize	awesome-react-native	listed	React Native Localize
 zoontek/react-native-permissions	awesome-react-native	listed	React Native Permissions
 zoxide	Category review	excluded	general-purpose tool, not specific to JavaScript work
-zpao/qrcode.react	awesome-react, awesome-react-components	listed	react-qr-code
+zpao/qrcode.react	awesome-react, awesome-react-components	listed	qrcode.react
 Zread	Category review	excluded	general-purpose tool, not specific to JavaScript work
 zrok	Category review	excluded	general-purpose tool, not specific to JavaScript work
 Zuora	Category review	listed	Zuora

@@ -5587,6 +5587,11 @@
     "version": "2.1.2",
     "license": "MIT"
   },
+  "@silevis/reactgrid": {
+    "version": "4.1.17",
+    "license": "MIT",
+    "react": "^16.13.1 || ^17.0.0 || ^18.2.0"
+  },
   "@silk-hq/components": {
     "version": "0.11.0",
     "license": "SEE LICENSE FILE",
@@ -9392,6 +9397,10 @@
     "version": "13.0.1",
     "license": "MIT"
   },
+  "emailjs": {
+    "version": "6.1.0",
+    "license": "MIT"
+  },
   "emailmd": {
     "version": "0.13.4",
     "license": "MIT"
@@ -10587,6 +10596,10 @@
     "version": "4.1.0",
     "license": "MIT"
   },
+  "fx": {
+    "version": "40.0.2",
+    "license": "MIT"
+  },
   "fzf": {
     "version": "0.5.2",
     "license": "BSD-3-Clause"
@@ -11433,6 +11446,11 @@
   "isomorphic-git": {
     "version": "1.45.16",
     "license": "MIT"
+  },
+  "isomorphic-style-loader": {
+    "version": "6.0.0",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
   "itemsjs": {
     "version": "2.4.4",
@@ -14832,6 +14850,11 @@
     "license": "MIT",
     "react": "^15.0.0 || ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
+  "react-date-picker": {
+    "version": "12.1.0",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
   "react-datepicker": {
     "version": "9.1.0",
     "license": "MIT",
@@ -15483,6 +15506,11 @@
   "react-native-big-calendar": {
     "version": "4.19.0",
     "license": "MIT",
+    "react": "*"
+  },
+  "react-native-ble-manager": {
+    "version": "14.1.0",
+    "license": "Apache-2.0",
     "react": "*"
   },
   "react-native-ble-plx": {
@@ -16996,6 +17024,11 @@
     "version": "1.0.2",
     "license": "MIT",
     "react": ">=18.0"
+  },
+  "react-time-picker": {
+    "version": "8.1.0",
+    "license": "MIT",
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
   },
   "react-timeago": {
     "version": "8.3.0",
@@ -19114,6 +19147,10 @@
   },
   "typia": {
     "version": "15.7.0",
+    "license": "MIT"
+  },
+  "typography": {
+    "version": "0.16.24",
     "license": "MIT"
   },
   "ua-parser-js": {
