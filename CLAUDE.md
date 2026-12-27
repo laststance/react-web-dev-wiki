@@ -1,4 +1,4 @@
-# React Libraries
+# React Web Dev Wiki
 
 Use English for code, documentation, and editorial content. Preserve the approved light/dark tokens in DESIGN.md.
 

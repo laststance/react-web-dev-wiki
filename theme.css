@@ -434,7 +434,7 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   /* Rows carry 10px of their own, so 6px here lines their text up with the page gutter. */
   [data-blume-nav-drawer] { padding: 18px 6px 32px; }
   .library-sidebar summary, .library-sidebar a { min-height: 44px; }
-  .library-brand { font-size: 18px; gap: 8px; }
+  .library-brand, [data-blume-header] > div:first-child > a:not(.library-brand) { font-size: 18px; gap: 8px; }
   .library-brand svg { width: 23px; margin-inline-start: 0; }
   #blume-content { padding: 28px 16px 40px; }
   .prose > h1 + p { font-size: 16px; margin-bottom: 24px; }
@@ -443,8 +443,9 @@ a, button, summary { -webkit-tap-highlight-color: transparent; }
   .category-entry { min-height: 44px; }
 }
 @media (max-width: 359px) {
-  .library-brand { font-size: 16px; gap: 6px; }
-  .library-brand span { white-space: normal; line-height: 1.1; }
+  .library-brand, [data-blume-header] > div:first-child > a:not(.library-brand) { font-size: 16px; gap: 6px; }
+  /* The name takes two lines here. Balance keeps "Wiki" from sitting alone on the second. */
+  .library-brand span { white-space: normal; text-wrap: balance; line-height: 1.1; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0s !important; animation-duration: 0s !important; }

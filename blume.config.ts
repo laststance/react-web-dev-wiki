@@ -4,10 +4,10 @@ import { categories, groups, featuredCategories, markdownRedirects, overviewRedi
 import { directorySearch } from "./scripts/directory-search.ts";
 
 export default defineConfig({
-  title: "React Libraries",
+  title: "React Web Dev Wiki",
   description: "Browse React libraries by category or task, compare weekly npm downloads, and open the official documentation.",
   content: { root: "docs" },
-  logo: { image: "/logo.svg", text: "React Libraries" },
+  logo: { image: "/logo.svg", text: "React Web Dev Wiki" },
   integrations: [directorySearch],
   redirects: [...overviewRedirects, ...markdownRedirects],
   theme: {
