@@ -8,7 +8,7 @@ Browse **563 libraries, tools, and resources in 59 categories**. Each name opens
 
 See where each library fits, what to watch for, and when to choose another tool. Visit `/` to start. The complete category index is at `/categories`.
 
-The guide reads reviewed decisions from `content/libraries.ts` and task aliases from `content/categories.ts`. Unreviewed entries use the category boundary for the counter-condition. Unknown values do not count as free or unsupported. Package licenses and React peer ranges in `content/package-licenses.json` come from the versioned npm package manifests. They apply only to the package, independently of service plans. Weekly counts use the existing snapshot. Cypress has no count in that snapshot.
+The guide reads reviewed decisions from `content/libraries.ts` and task aliases from `content/categories.ts`. Unreviewed entries use the category boundary for the counter-condition, and the site labels it "Category-wide advice". Unknown values do not count as free or unsupported. Package licenses and React peer ranges in `content/package-licenses.json` come from the versioned npm package manifests. They apply only to the package, independently of service plans. Weekly counts use the existing snapshot. Cypress has no count in that snapshot.
 
 Set `PLAYWRIGHT_PORT` to a distinct local port for concurrent browser tests in different worktrees.
 

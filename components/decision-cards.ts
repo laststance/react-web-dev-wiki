@@ -82,7 +82,7 @@ export function setupCards(root: HTMLElement) {
       el('div', 'guide-line', el('span', 'eyebrow', fixed ? entry.focus : list.topic(entry).title), count),
       name,
       bio,
-      el('dl', 'guide-facts', fact('Best for', entry.goodFor), fact('Avoid if', entry.avoidWhen)),
+      el('dl', 'guide-facts', fact('Best for', entry.goodFor), fact('Avoid if', list.avoidWhen(entry))),
       el(
         'div',
         'fine',
