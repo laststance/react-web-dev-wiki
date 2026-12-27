@@ -1,0 +1,9 @@
+## Pattern: Maintain download-ranked directory rows and searchable anchors
+
+**Context**: Category and task pages display the same projects in a static Blume site. A reader may know a task, a project name, an npm handle, or only an old bookmark.
+
+**Solution**: Keep the stable catalog ID, editorial name/bio, official destination, and optional npm package mapping in the source catalog. Fetch package totals for one common seven-day UTC window and commit the dated snapshot. Sort numeric totals descending, break ties by English name, and put entries with unavailable counts at the end in alphabetical order. Keep missing counts distinct from zero. Render the source link on the name and give the row heading a stable category anchor. Pagefind indexes task guides and canonical category rows. Name and package searches resolve to those anchors. A local lookup gives exact npm handles a match even if Pagefind enrichment is slow or unavailable. Redirect former per-library HTML routes to the matching row and former Markdown exports to the category export.
+
+**Example**: `@tanstack/react-query` maps to TanStack Query. Its official docs open from `/data-fetching#library-tanstack-query`; a bookmark to `/data-fetching/tanstack-query` reaches that row via HTTP 308. RTK Query's count belongs to the containing package `@reduxjs/toolkit`. A task search for `sortable filterable table` opens `/tasks/explore-a-large-dataset`.
+
+**When to use**: When adding or renaming a catalog entry, changing a package mapping, or refreshing counts. Edit `content/libraries.ts` and `content/npm-packages.json` as applicable. From the repository root, run `pnpm run downloads:refresh` for new counts, then `pnpm content`. Review the snapshot and generated lists together, run catalog tests, and exercise a name search, package search, task search and a bookmarked row.

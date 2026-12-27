@@ -49,7 +49,9 @@ Map a catalog ID to its published package in `content/npm-packages.json`. Use th
 - `blume.config.ts`: navigation, search, theme, and deployment metadata.
 - `theme.css`: approved visual tokens and responsive styles.
 - `MIGRATION.md`: source coverage, editorial decisions, corrections, and limitations.
-- `DESIGN.md`: selected themes and saved reference-gallery location.
+- `DESIGN.md`: selected themes and layout rules.
+- `design/`: approved images, earlier directions, and reference links.
+- `.serena/memories/`: working notes on the catalog, search, and releases.
 
 ## Validate changes
 
@@ -62,6 +64,8 @@ pnpm run validate
 pnpm run build
 pnpm test
 ```
+
+To finish sooner, run `pnpm run build` once. Then start separate Playwright processes for different test files, each with its own `PLAYWRIGHT_PORT` and `--output test-results/<group>`. The `check`, `doctor`, and `test:catalog` scripts all regenerate `docs/`, so run them one at a time.
 
 Catalog tests reconcile every original source occurrence and validate publishable entries. Playwright checks category browsing, persistent themes, task and name search, empty-result recovery, keyboard dismissal, and mobile navigation. Videos are recorded in `test-results/`; screenshots are written to `qa/`.
 

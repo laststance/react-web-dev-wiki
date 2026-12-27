@@ -1,0 +1,25 @@
+{
+  "approved_variant": "C",
+  "approved_path": "variant-C-L2.png",
+  "approved_variants": {
+    "light": {
+      "variant": "C",
+      "label": "L2",
+      "path": "variant-C-L2.png",
+      "rating": 5,
+      "feedback": "ライトテーマはこれ。"
+    },
+    "dark": {
+      "variant": "B",
+      "label": "D1",
+      "path": "variant-B-D1.png",
+      "rating": 5,
+      "feedback": "ダークテーマはこれ。"
+    }
+  },
+  "feedback": "ライトとダークのデザインをそれぞれ選びました。",
+  "authorization": "User asked to proceed with the selected light and dark designs after submitting board feedback.",
+  "date": "2026-10-24",
+  "screen": "React Libraries category documentation",
+  "boardId": "b-20261023-193239-movhwy"
+}

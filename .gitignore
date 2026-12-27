@@ -12,3 +12,5 @@ qa/
 .gstack/review-reports/
 .vercel
 .env*.local
+# Track the working notes even when a personal global gitignore skips .serena
+!.serena/

@@ -8,13 +8,15 @@ The user selected both themes in round 02 on October 24, 2026:
 - Dark: **D1 / Option B — Familiar Docs**, rated 5/5, “This is the dark theme.” (translated)
 
 Source board: `b-20261023-193239-movhwy`.
-Maintainer-local approval record (not bundled with this repository): `~/.gstack/projects/laststance/designs/react-library-directions-20261024/round-02/approved.json`.
+Approval record: `design/react-library-directions-20261024/round-02/approved.json`.
+
+On December 27, 2026 the user compared four working builds, `decision-cards`, `stack-finder`, `compare-workspace`, and `integrated`, and chose `decision-cards`. Pull request #6 shipped it. Do not add the task finder or the editable comparison table from the other builds unless the user asks.
 
 ## Layout
 
 - English interface and editorial content.
 - Persistent category navigation on desktop; accessible drawer on mobile.
-- The homepage and category pages use decision cards. Each card contains the linked name, a one-sentence bio, weekly npm downloads, “Best for”, “Avoid if”, and the price, license, and runtime. Cards sit 14px apart in both directions.
+- The homepage and category pages use decision cards. Each card contains the linked name, a one-sentence bio, weekly npm downloads, “Best for”, “Avoid if”, and the price, license, and runtime. Cards sit 14px apart in both directions. Blume's prose styles add margins to `li`, `dt`, and `dd`, so reset them inside `.guide` and measure the gap on screen.
 - Quick view opens the full facts in a drawer. Compare holds up to three tools from one category; the tray names that category and the next step.
 - On narrow screens a two-tool comparison fits both columns when their words allow it. A three-tool comparison cuts off a column on purpose to show that the table scrolls.
 - Task pages use a single list. Each row contains the linked name, a one-sentence bio, and weekly npm downloads. The list header gives the dates for those counts.
@@ -39,15 +41,8 @@ Dark colors were calibrated against the approved D1 image after the user's Octob
 
 Use Blume's Inter font, 15px linked names, 14px bios, and tabular numerals for counts. Keep desktop page titles at 40px and preserve visible keyboard focus and reduced-motion settings.
 
-## Reference archive
+## Design records
 
-The original ten concepts, both selected images, and the 15-image reference gallery remain in `~/.gstack/projects/laststance/designs/react-library-directions-20261024/`.
+`design/README.md` shows the ten original directions, the second round, and the two approved images. It also lists the source of every reference screen.
 
-Reusable offline gallery: `reference-library-archive/index.html`.
-Portable archive: `react-library-design-references-20261024.zip`.
-
-Reference screenshots informed layout and interaction decisions; they are not shipped as site assets.
-
-Open `index.html` in the October archive to compare the ten original directions and the approved light and dark images.
-
-The category directory follows the name-and-bio structure of Awesome React. Raycast and the Canva and v0 app directories on Mobbin informed the category navigation and alignment of rows. The November archive includes six screenshots and their source links, covering the Raycast homepage, Store, and GitHub extension. Open `index.html` in `~/.gstack/projects/laststance-react-web-dev-wiki/designs/category-directory-20261118/` or download `directory-references.zip` from the same folder.
+The category directory follows the name-and-bio structure of Awesome React. Raycast and the Canva and v0 app directories on Mobbin informed the category navigation and alignment of rows.
