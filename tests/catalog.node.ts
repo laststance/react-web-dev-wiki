@@ -28,7 +28,7 @@ test("all 612 original bookmarks remain traceable to a published catalog entry",
   assert.equal(seen.size, 612);
   assert.equal(report.mapping.length, 577);
   assert.equal(libraries.filter((entry) => entry.sourceIds.length).length, 561);
-  assert.equal(libraries.length, 7956);
+  assert.equal(libraries.length, 8383);
   assert.deepEqual(report.omittedOccurrences, []);
 });
 
@@ -53,7 +53,7 @@ test("the generated catalog contains category, task, and index pages", async () 
   assert.deepEqual(pagePaths.sort(), expectedRoutes);
 });
 
-test("all 7,956 libraries have one category row with a linked name and a short bio", async () => {
+test("all 8,383 libraries have one category row with a linked name and a short bio", async () => {
   // Arrange
   const categoryIds = new Set<string>(categories.map((category) => category.id));
   const entryById = new Map(libraries.map((entry) => [entry.id, entry]));
@@ -66,7 +66,7 @@ test("all 7,956 libraries have one category row with a linked name and a short b
 
   // Assert
   assert.equal(categoryIds.size, 84);
-  assert.equal(entryById.size, 7956);
+  assert.equal(entryById.size, 8383);
   for (const entry of libraries) {
     assert.ok(categoryIds.has(entry.category), entry.name);
     assert.ok(entry.description.length >= 25 && entry.goodFor.length >= 25, entry.name);
@@ -95,7 +95,7 @@ test("all 7,956 libraries have one category row with a linked name and a short b
       assert.match(row, /<p class="library-bio">[^<]+<\/p>/u, entry.name);
     }
   }
-  assert.equal(seen.size, 7956);
+  assert.equal(seen.size, 8383);
 });
 
 test("legacy library URLs permanently redirect to the corresponding category row", () => {
