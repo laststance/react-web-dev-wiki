@@ -10,7 +10,16 @@ export const categories = [
     "description": "Format, parse, and compare dates across locales and time zones.",
     "note": "Date calculations and formatting are separate from the calendar UI used to choose a date.",
     "noteTitle": "Working with dates, or choosing a date?",
-    "taskDescription": "Format dates for display, compare dates, and parse values in different time zones."
+    "taskDescription": "Format dates for display, compare dates, and parse values in different time zones.",
+    "criterion": "Date operations",
+    "aliases": [
+      "date formatting",
+      "timezone",
+      "time zone",
+      "parse dates"
+    ],
+    "avoidWhen": "You need a calendar control for selecting dates.",
+    "related": "calendars"
   },
   {
     "id": "drag-and-drop",
@@ -22,7 +31,19 @@ export const categories = [
     "description": "Reorder a list, move cards between columns, or build a custom drop interaction.",
     "note": "Choose between list-oriented components and lower-level drag-and-drop primitives. Plan keyboard alternatives from the start.",
     "noteTitle": "Start with the interaction you need.",
-    "taskDescription": "Reorder a list, move cards between columns, or build a custom drop interaction."
+    "taskDescription": "Reorder a list, move cards between columns, or build a custom drop interaction.",
+    "criterion": "Drag behavior",
+    "aliases": [
+      "sortable drag list",
+      "sortable list",
+      "drag drop",
+      "kanban",
+      "reorder",
+      "reordering",
+      "dnd"
+    ],
+    "avoidWhen": "You need a complete board with persistence.",
+    "related": "state"
   },
   {
     "id": "data-tables",
@@ -34,7 +55,24 @@ export const categories = [
     "description": "Display a large dataset in a table with searching, sorting, filtering, and cell editing.",
     "note": "Display data in a table people can search, sort, and filter. Use headless table logic to design the rows and controls, or a complete grid for built-in editors and keyboard navigation.",
     "noteTitle": "Table logic, or a complete grid?",
-    "taskDescription": "Build a searchable, sortable, filterable table for a large dataset. Compare grids with built-in editors and headless tools for custom controls."
+    "taskDescription": "Build a searchable, sortable, filterable table for a large dataset. Compare grids with built-in editors and headless tools for custom controls.",
+    "criterion": "Table design",
+    "aliases": [
+      "large table",
+      "huge table",
+      "100k rows",
+      "50k rows",
+      "spreadsheet",
+      "data grid",
+      "table for lots of data",
+      "table",
+      "large dataset",
+      "virtualization",
+      "sorting",
+      "filtering"
+    ],
+    "avoidWhen": "Your users only need a static HTML table.",
+    "related": "data-fetching"
   },
   {
     "id": "forms",
@@ -46,7 +84,17 @@ export const categories = [
     "description": "Manage form state, validate fields, and guide users through submissions.",
     "note": "Compare field-state management, schema-driven generation, and progressive enhancement against the forms you actually need.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Manage form state, validate fields, and guide users through submissions."
+    "taskDescription": "Manage form state, validate fields, and guide users through submissions.",
+    "criterion": "Form model",
+    "aliases": [
+      "forms",
+      "form validation",
+      "submit form",
+      "multi step form",
+      "form state"
+    ],
+    "avoidWhen": "You only need to parse data outside the UI.",
+    "related": "validation"
   },
   {
     "id": "inputs",
@@ -58,7 +106,16 @@ export const categories = [
     "description": "Collect values with selects, autocomplete, sliders, tags, and specialized inputs.",
     "note": "Check keyboard behavior, labels, and validation alongside the visual input style.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Collect values with selects, autocomplete, sliders, tags, and specialized inputs."
+    "taskDescription": "Collect values with selects, autocomplete, sliders, tags, and specialized inputs.",
+    "criterion": "Input control",
+    "aliases": [
+      "picker",
+      "autocomplete",
+      "select field",
+      "otp"
+    ],
+    "avoidWhen": "You need full form state and submission handling.",
+    "related": "forms"
   },
   {
     "id": "calendars",
@@ -70,7 +127,16 @@ export const categories = [
     "description": "Select dates and ranges, display appointments, and navigate event calendars.",
     "note": "A date picker collects a value; an event calendar displays and manages schedules. Choose the interaction before the visual style.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Select dates and ranges, display appointments, and navigate event calendars."
+    "taskDescription": "Select dates and ranges, display appointments, and navigate event calendars.",
+    "criterion": "Date selection",
+    "aliases": [
+      "date picker",
+      "date range",
+      "calendar",
+      "schedule"
+    ],
+    "avoidWhen": "You only need to format a timestamp.",
+    "related": "dates"
   },
   {
     "id": "ui-kits",
@@ -82,7 +148,18 @@ export const categories = [
     "description": "Find complete component libraries, headless primitives, and copyable UI blocks.",
     "note": "Headless primitives give you styling control. Styled kits provide a coordinated visual system. Copyable components become code you maintain.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Find complete component libraries, headless primitives, and copyable UI blocks."
+    "taskDescription": "Find complete component libraries, headless primitives, and copyable UI blocks.",
+    "criterion": "UI delivery",
+    "aliases": [
+      "ui",
+      "component library",
+      "design system",
+      "ui primitives",
+      "accessible components",
+      "ui kit"
+    ],
+    "avoidWhen": "You need a single behavior with no design system.",
+    "related": "styling"
   },
   {
     "id": "styling",
@@ -94,7 +171,16 @@ export const categories = [
     "description": "Compose CSS classes, create design tokens, and build reusable component styles.",
     "note": "Check whether styles are generated at build time or runtime and how the approach fits your rendering setup.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Compose CSS classes, create design tokens, and build reusable component styles."
+    "taskDescription": "Compose CSS classes, create design tokens, and build reusable component styles.",
+    "criterion": "Styling approach",
+    "aliases": [
+      "css",
+      "style",
+      "theming",
+      "dark mode"
+    ],
+    "avoidWhen": "You need a full set of interactive controls.",
+    "related": "ui-kits"
   },
   {
     "id": "layout",
@@ -106,7 +192,15 @@ export const categories = [
     "description": "Create resizable panels, responsive layouts, and growing content grids.",
     "note": "Test resizing, content overflow, and small screens with realistic data.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Create resizable panels, responsive layouts, and growing content grids."
+    "taskDescription": "Create resizable panels, responsive layouts, and growing content grids.",
+    "criterion": "Layout behavior",
+    "aliases": [
+      "split view",
+      "panels",
+      "layout"
+    ],
+    "avoidWhen": "You only need a static CSS grid.",
+    "related": "styling"
   },
   {
     "id": "overlays",
@@ -118,7 +212,16 @@ export const categories = [
     "description": "Build dialogs, contextual menus, popovers, and anchored tooltips.",
     "note": "Positioning utilities and complete dialogs solve different parts of the problem. Include focus management in your choice.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Build dialogs, contextual menus, popovers, and anchored tooltips."
+    "taskDescription": "Build dialogs, contextual menus, popovers, and anchored tooltips.",
+    "criterion": "Overlay behavior",
+    "aliases": [
+      "tooltip",
+      "modal",
+      "dialog",
+      "popover"
+    ],
+    "avoidWhen": "A nonblocking status message is enough.",
+    "related": "notifications"
   },
   {
     "id": "notifications",
@@ -130,7 +233,15 @@ export const categories = [
     "description": "Display toasts, loading indicators, desktop alerts, and browser push notifications.",
     "note": "Choose feedback that matches the task's urgency and duration without interrupting unrelated work.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Display toasts, loading indicators, desktop alerts, and browser push notifications."
+    "taskDescription": "Display toasts, loading indicators, desktop alerts, and browser push notifications.",
+    "criterion": "Feedback type",
+    "aliases": [
+      "toast",
+      "progress",
+      "notification"
+    ],
+    "avoidWhen": "The user must confirm before continuing.",
+    "related": "overlays"
   },
   {
     "id": "icons",
@@ -142,7 +253,15 @@ export const categories = [
     "description": "Find reusable icon collections and React icon components.",
     "note": "Choose a consistent visual style and import only the icons your interface needs.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Find reusable icon collections and React icon components."
+    "taskDescription": "Find reusable icon collections and React icon components.",
+    "criterion": "Icon source",
+    "aliases": [
+      "icon pack",
+      "svg icons",
+      "icons"
+    ],
+    "avoidWhen": "You need original illustrations.",
+    "related": "graphics"
   },
   {
     "id": "animation",
@@ -154,7 +273,16 @@ export const categories = [
     "description": "Create transitions, gesture effects, parallax, and expressive interface elements.",
     "note": "Use motion to explain state changes, and support people who prefer reduced motion.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Create transitions, gesture effects, parallax, and expressive interface elements."
+    "taskDescription": "Create transitions, gesture effects, parallax, and expressive interface elements.",
+    "criterion": "Motion model",
+    "aliases": [
+      "animation",
+      "transitions",
+      "motion",
+      "confetti"
+    ],
+    "avoidWhen": "A CSS hover transition covers the interaction.",
+    "related": "styling"
   },
   {
     "id": "media",
@@ -166,7 +294,16 @@ export const categories = [
     "description": "Display galleries, play audio, generate video, and process images.",
     "note": "Check supported media formats, loading behavior, and any server or hosted service requirements.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Display galleries, play audio, generate video, and process images."
+    "taskDescription": "Display galleries, play audio, generate video, and process images.",
+    "criterion": "Media format",
+    "aliases": [
+      "carousel",
+      "images",
+      "video",
+      "gallery"
+    ],
+    "avoidWhen": "You need editable vector drawing tools.",
+    "related": "graphics"
   },
   {
     "id": "graphics",
@@ -178,7 +315,15 @@ export const categories = [
     "description": "Create drawings, diagrams, shader effects, and three-dimensional interactions.",
     "note": "Decide whether you need a full editor, scene-graph primitives, or a visual effect before selecting a library.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Create drawings, diagrams, shader effects, and three-dimensional interactions."
+    "taskDescription": "Create drawings, diagrams, shader effects, and three-dimensional interactions.",
+    "criterion": "Drawing surface",
+    "aliases": [
+      "canvas",
+      "drawing",
+      "diagrams"
+    ],
+    "avoidWhen": "You need a standard statistical chart.",
+    "related": "charts"
   },
   {
     "id": "charts",
@@ -190,7 +335,16 @@ export const categories = [
     "description": "Explain data with charts, heatmaps, timelines, and custom visualizations.",
     "note": "Ready-made charts accelerate common cases; lower-level primitives allow more control over presentation and interaction.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Explain data with charts, heatmaps, timelines, and custom visualizations."
+    "taskDescription": "Explain data with charts, heatmaps, timelines, and custom visualizations.",
+    "criterion": "Chart model",
+    "aliases": [
+      "graphs",
+      "charts",
+      "charting",
+      "visualization"
+    ],
+    "avoidWhen": "Exact row values matter more than trends.",
+    "related": "data-tables"
   },
   {
     "id": "maps",
@@ -202,7 +356,15 @@ export const categories = [
     "description": "Render maps, place markers, and work with location or postal data.",
     "note": "Check the mapping provider, data source, and supported coordinate or address formats.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Render maps, place markers, and work with location or postal data."
+    "taskDescription": "Render maps, place markers, and work with location or postal data.",
+    "criterion": "Location data",
+    "aliases": [
+      "mapping",
+      "geolocation",
+      "maps"
+    ],
+    "avoidWhen": "A plain address field is enough.",
+    "related": "inputs"
   },
   {
     "id": "editors",
@@ -214,7 +376,16 @@ export const categories = [
     "description": "Add rich-text, Markdown, JSON, and code-editing experiences.",
     "note": "Choose the document model and storage format before adding editor features and toolbar controls.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Add rich-text, Markdown, JSON, and code-editing experiences."
+    "taskDescription": "Add rich-text, Markdown, JSON, and code-editing experiences.",
+    "criterion": "Editing model",
+    "aliases": [
+      "editor",
+      "rich text",
+      "markdown",
+      "wysiwyg"
+    ],
+    "avoidWhen": "You only need read-only rich content.",
+    "related": "rich-content"
   },
   {
     "id": "code-highlighting",
@@ -226,7 +397,15 @@ export const categories = [
     "description": "Highlight source code and create annotated or animated walkthroughs.",
     "note": "Check rendering targets, language support, and the amount of interactive explanation your content needs.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Highlight source code and create annotated or animated walkthroughs."
+    "taskDescription": "Highlight source code and create annotated or animated walkthroughs.",
+    "criterion": "Code display",
+    "aliases": [
+      "syntax highlighting",
+      "highlight code",
+      "code blocks"
+    ],
+    "avoidWhen": "Users need to edit and save code.",
+    "related": "editors"
   },
   {
     "id": "search",
@@ -238,7 +417,15 @@ export const categories = [
     "description": "Find approximate text matches, index documents, and build suggestion interfaces.",
     "note": "In-memory search fits local datasets. A search service handles a separate index. Autocomplete UI still needs a source of suggestions.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Find approximate text matches, index documents, and build suggestion interfaces."
+    "taskDescription": "Find approximate text matches, index documents, and build suggestion interfaces.",
+    "criterion": "Search scope",
+    "aliases": [
+      "full text",
+      "fuzzy search",
+      "search index"
+    ],
+    "avoidWhen": "You only need to sort a short table.",
+    "related": "data-tables"
   },
   {
     "id": "keyboard",
@@ -250,7 +437,15 @@ export const categories = [
     "description": "Bind shortcuts and build keyboard-friendly command interfaces.",
     "note": "Keep shortcuts discoverable and avoid conflicts with browser, operating-system, and text-entry commands.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Bind shortcuts and build keyboard-friendly command interfaces."
+    "taskDescription": "Bind shortcuts and build keyboard-friendly command interfaces.",
+    "criterion": "Keyboard interaction",
+    "aliases": [
+      "hotkeys",
+      "keyboard shortcuts",
+      "command menu"
+    ],
+    "avoidWhen": "You need search ranking across documents.",
+    "related": "search"
   },
   {
     "id": "scrolling",
@@ -262,7 +457,15 @@ export const categories = [
     "description": "Bring content into view and customize scroll containers.",
     "note": "Prefer native scrolling behavior where possible and check that overlays do not shift the page.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Bring content into view and customize scroll containers."
+    "taskDescription": "Bring content into view and customize scroll containers.",
+    "criterion": "Scroll behavior",
+    "aliases": [
+      "scroll lock",
+      "scrollbar",
+      "scrolling"
+    ],
+    "avoidWhen": "You need to virtualize a large grid.",
+    "related": "data-tables"
   },
   {
     "id": "onboarding",
@@ -274,7 +477,15 @@ export const categories = [
     "description": "Introduce features with guided tours and multi-step onboarding.",
     "note": "Match guidance to a user's immediate task and let experienced users move through it quickly.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Introduce features with guided tours and multi-step onboarding."
+    "taskDescription": "Introduce features with guided tours and multi-step onboarding.",
+    "criterion": "Guidance pattern",
+    "aliases": [
+      "product tour",
+      "onboarding",
+      "tutorial"
+    ],
+    "avoidWhen": "One inline hint will explain the interaction.",
+    "related": "overlays"
   },
   {
     "id": "rich-content",
@@ -286,7 +497,15 @@ export const categories = [
     "description": "Highlight matching text, balance headings, and embed external content.",
     "note": "Check how generated markup and embedded content behave with your rendering and content policies.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Highlight matching text, balance headings, and embed external content."
+    "taskDescription": "Highlight matching text, balance headings, and embed external content.",
+    "criterion": "Rendering task",
+    "aliases": [
+      "render links",
+      "tweets",
+      "rich content"
+    ],
+    "avoidWhen": "Users need to author the content.",
+    "related": "editors"
   },
   {
     "id": "social-previews",
@@ -298,7 +517,15 @@ export const categories = [
     "description": "Generate social-sharing images and display cards for pasted URLs.",
     "note": "Metadata fetching may need a server or external service even when the preview is rendered in React.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Generate social-sharing images and display cards for pasted URLs."
+    "taskDescription": "Generate social-sharing images and display cards for pasted URLs.",
+    "criterion": "Preview format",
+    "aliases": [
+      "open graph",
+      "unfurl",
+      "link preview"
+    ],
+    "avoidWhen": "Plain clickable links are enough.",
+    "related": "rich-content"
   },
   {
     "id": "state",
@@ -310,7 +537,17 @@ export const categories = [
     "description": "Coordinate local state, shared stores, URL state, and persistent client data.",
     "note": "Separate UI state from server data. Compare the update model and debugging experience with your team's needs.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Coordinate local state, shared stores, URL state, and persistent client data."
+    "taskDescription": "Coordinate local state, shared stores, URL state, and persistent client data.",
+    "criterion": "State model",
+    "aliases": [
+      "state management",
+      "global state",
+      "client state",
+      "shared state",
+      "store"
+    ],
+    "avoidWhen": "Most state lives in a remote API cache.",
+    "related": "data-fetching"
   },
   {
     "id": "data-fetching",
@@ -322,7 +559,24 @@ export const categories = [
     "description": "Call APIs, keep server data fresh in React, and validate updates sent from the UI.",
     "note": "Start with an HTTP client for sending requests. Add a server-state library when several screens need to share cached results or refresh after an update.",
     "noteTitle": "HTTP requests and shared caches",
-    "taskDescription": "Request data from an API, keep cached results current, and send updates from React."
+    "taskDescription": "Request data from an API, keep cached results current, and send updates from React.",
+    "criterion": "Primary job",
+    "aliases": [
+      "fetch",
+      "fetch data",
+      "api client",
+      "api requests",
+      "http",
+      "requests",
+      "server state",
+      "cache",
+      "caching",
+      "rest api",
+      "data fetching",
+      "mutations"
+    ],
+    "avoidWhen": "You only need local component state.",
+    "related": "state"
   },
   {
     "id": "routing",
@@ -334,7 +588,16 @@ export const categories = [
     "description": "Connect URLs, navigation state, and application rendering.",
     "note": "Check route typing, data-loading conventions, and compatibility with your existing application framework.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Connect URLs, navigation state, and application rendering."
+    "taskDescription": "Connect URLs, navigation state, and application rendering.",
+    "criterion": "Route definition",
+    "aliases": [
+      "router",
+      "routing",
+      "navigation",
+      "routes"
+    ],
+    "avoidWhen": "You only need to share filters in a URL.",
+    "related": "state"
   },
   {
     "id": "validation",
@@ -346,7 +609,17 @@ export const categories = [
     "description": "Check forms, API payloads, and configuration against explicit schemas.",
     "note": "Runtime validation checks external values; TypeScript types alone do not validate data at runtime.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Check forms, API payloads, and configuration against explicit schemas."
+    "taskDescription": "Check forms, API payloads, and configuration against explicit schemas.",
+    "criterion": "Schema style",
+    "aliases": [
+      "schema",
+      "validation",
+      "validate",
+      "json schema",
+      "parse data"
+    ],
+    "avoidWhen": "You need form inputs and submission handling.",
+    "related": "forms"
   },
   {
     "id": "typescript",
@@ -358,7 +631,15 @@ export const categories = [
     "description": "Express complex types, test declarations, and model application logic.",
     "note": "Choose utilities that make your domain easier to understand rather than adding type complexity without a clear benefit.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Express complex types, test declarations, and model application logic."
+    "taskDescription": "Express complex types, test declarations, and model application logic.",
+    "criterion": "Type tooling",
+    "aliases": [
+      "typescript",
+      "types",
+      "type safety"
+    ],
+    "avoidWhen": "You need runtime checks on untrusted data.",
+    "related": "validation"
   },
   {
     "id": "utilities",
@@ -370,7 +651,15 @@ export const categories = [
     "description": "Reuse helpers for collections, identifiers, browser behavior, and React integrations.",
     "note": "Prefer focused utilities for a concrete operation and check their runtime assumptions.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Reuse helpers for collections, identifiers, browser behavior, and React integrations."
+    "taskDescription": "Reuse helpers for collections, identifiers, browser behavior, and React integrations.",
+    "criterion": "Transformation",
+    "aliases": [
+      "helpers",
+      "utility",
+      "format money"
+    ],
+    "avoidWhen": "The built-in language primitives already cover the task.",
+    "related": "typescript"
   },
   {
     "id": "serialization",
@@ -382,7 +671,15 @@ export const categories = [
     "description": "Serialize richer JavaScript values and prepare JSON payloads.",
     "note": "Confirm which value types survive serialization and how the receiving environment reconstructs them.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Serialize richer JavaScript values and prepare JSON payloads."
+    "taskDescription": "Serialize richer JavaScript values and prepare JSON payloads.",
+    "criterion": "Data format",
+    "aliases": [
+      "serialization",
+      "serialize",
+      "json encoding"
+    ],
+    "avoidWhen": "You need to validate a payload before use.",
+    "related": "validation"
   },
   {
     "id": "i18n",
@@ -394,7 +691,16 @@ export const categories = [
     "description": "Organize localized messages and language-specific routes.",
     "note": "Check message typing, locale loading, and how translated routes work with your rendering strategy.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Organize localized messages and language-specific routes."
+    "taskDescription": "Organize localized messages and language-specific routes.",
+    "criterion": "Localization model",
+    "aliases": [
+      "localization",
+      "translations",
+      "i18n",
+      "translate"
+    ],
+    "avoidWhen": "You only need a locale-aware date format.",
+    "related": "dates"
   },
   {
     "id": "performance",
@@ -406,7 +712,15 @@ export const categories = [
     "description": "Virtualize long lists, reduce repeated work, and inspect rendering costs.",
     "note": "Measure a realistic interaction first, then choose the tool that addresses the observed bottleneck.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Virtualize long lists, reduce repeated work, and inspect rendering costs."
+    "taskDescription": "Virtualize long lists, reduce repeated work, and inspect rendering costs.",
+    "criterion": "Performance focus",
+    "aliases": [
+      "performance",
+      "lazy load",
+      "speed"
+    ],
+    "avoidWhen": "You need to fix an API caching issue.",
+    "related": "data-fetching"
   },
   {
     "id": "files",
@@ -418,7 +732,16 @@ export const categories = [
     "description": "Upload files, export CSV, create archives, and work with file paths.",
     "note": "Browser file selection, server parsing, storage, and downloadable exports are separate stages of a file workflow.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Upload files, export CSV, create archives, and work with file paths."
+    "taskDescription": "Upload files, export CSV, create archives, and work with file paths.",
+    "criterion": "File operation",
+    "aliases": [
+      "upload",
+      "file upload",
+      "download",
+      "export csv"
+    ],
+    "avoidWhen": "You only need to display media.",
+    "related": "media"
   },
   {
     "id": "auth",
@@ -430,7 +753,23 @@ export const categories = [
     "description": "Integrate sign-in, sessions, organizations, and enterprise identity.",
     "note": "Choose between a hosted identity service and an application-owned authentication layer based on your requirements.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Integrate sign-in, sessions, organizations, and enterprise identity."
+    "taskDescription": "Integrate sign-in, sessions, organizations, and enterprise identity.",
+    "criterion": "Account flow",
+    "aliases": [
+      "auth",
+      "authentication",
+      "login",
+      "log in",
+      "user accounts",
+      "sign in",
+      "sign up",
+      "oauth",
+      "sso",
+      "account",
+      "saas login"
+    ],
+    "avoidWhen": "You only need a public read-only page.",
+    "related": "databases"
   },
   {
     "id": "security",
@@ -442,7 +781,16 @@ export const categories = [
     "description": "Sanitize markup and work with password hashing or cryptographic formats.",
     "note": "Use the library within a complete application design and follow its documented security assumptions.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Sanitize markup and work with password hashing or cryptographic formats."
+    "taskDescription": "Sanitize markup and work with password hashing or cryptographic formats.",
+    "criterion": "Protection goal",
+    "aliases": [
+      "xss",
+      "sanitization",
+      "sanitize",
+      "security"
+    ],
+    "avoidWhen": "You need a complete sign-in flow.",
+    "related": "auth"
   },
   {
     "id": "databases",
@@ -454,7 +802,17 @@ export const categories = [
     "description": "Choose a database platform, query builder, or object-relational mapper.",
     "note": "A database service hosts data; a query builder or ORM controls how application code accesses it.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Choose a database platform, query builder, or object-relational mapper."
+    "taskDescription": "Choose a database platform, query builder, or object-relational mapper.",
+    "criterion": "Query model",
+    "aliases": [
+      "database",
+      "db",
+      "orm",
+      "sql",
+      "persistence"
+    ],
+    "avoidWhen": "The data only needs to live in the current view.",
+    "related": "state"
   },
   {
     "id": "backend",
@@ -466,7 +824,15 @@ export const categories = [
     "description": "Add databases, content management, APIs, storage, and realtime features.",
     "note": "Compare which services you need, where data lives, and the operational work you will own.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Add databases, content management, APIs, storage, and realtime features."
+    "taskDescription": "Add databases, content management, APIs, storage, and realtime features.",
+    "criterion": "Backend scope",
+    "aliases": [
+      "backend",
+      "baas",
+      "graphql"
+    ],
+    "avoidWhen": "You only need a query builder for an existing database.",
+    "related": "databases"
   },
   {
     "id": "server",
@@ -478,7 +844,15 @@ export const categories = [
     "description": "Handle requests, create WebSocket services, and collect webpage data.",
     "note": "Check supported runtimes and deployment targets before building around a server abstraction.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Handle requests, create WebSocket services, and collect webpage data."
+    "taskDescription": "Handle requests, create WebSocket services, and collect webpage data.",
+    "criterion": "Server model",
+    "aliases": [
+      "http server",
+      "web server",
+      "websocket"
+    ],
+    "avoidWhen": "You only need a browser HTTP client.",
+    "related": "data-fetching"
   },
   {
     "id": "background-jobs",
@@ -490,7 +864,16 @@ export const categories = [
     "description": "Schedule recurring tasks, queue jobs, process webhooks, and offload computation.",
     "note": "Choose between an in-process scheduler, a worker pool, and durable background infrastructure based on failure and retry needs.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Schedule recurring tasks, queue jobs, process webhooks, and offload computation."
+    "taskDescription": "Schedule recurring tasks, queue jobs, process webhooks, and offload computation.",
+    "criterion": "Job type",
+    "aliases": [
+      "cron",
+      "scheduler",
+      "queues",
+      "jobs"
+    ],
+    "avoidWhen": "The work belongs in a synchronous request.",
+    "related": "server"
   },
   {
     "id": "hosting",
@@ -502,7 +885,15 @@ export const categories = [
     "description": "Host frontends, run server applications, and configure cloud infrastructure.",
     "note": "Match the deployment model to your runtime, storage, region, and operational requirements.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Host frontends, run server applications, and configure cloud infrastructure."
+    "taskDescription": "Host frontends, run server applications, and configure cloud infrastructure.",
+    "criterion": "Deployment target",
+    "aliases": [
+      "hosting",
+      "cloud",
+      "deploy"
+    ],
+    "avoidWhen": "You only need to build a local bundle.",
+    "related": "build-tools"
   },
   {
     "id": "email",
@@ -514,7 +905,14 @@ export const categories = [
     "description": "Compose reusable email interfaces from application components.",
     "note": "Email clients have different rendering constraints from browsers. Test the actual generated email.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Compose reusable email interfaces from application components."
+    "taskDescription": "Compose reusable email interfaces from application components.",
+    "criterion": "Message format",
+    "aliases": [
+      "emails",
+      "email templates"
+    ],
+    "avoidWhen": "You need an in-app toast.",
+    "related": "notifications"
   },
   {
     "id": "commerce",
@@ -526,7 +924,17 @@ export const categories = [
     "description": "Connect storefronts, payments, billing, and customer conversations.",
     "note": "Separate the visual interface from payment processing, subscription state, and service integration.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Connect storefronts, payments, billing, and customer conversations."
+    "taskDescription": "Connect storefronts, payments, billing, and customer conversations.",
+    "criterion": "Checkout flow",
+    "aliases": [
+      "billing",
+      "payment",
+      "payments",
+      "subscriptions",
+      "checkout"
+    ],
+    "avoidWhen": "You only need to manage user identity.",
+    "related": "auth"
   },
   {
     "id": "analytics",
@@ -538,7 +946,15 @@ export const categories = [
     "description": "Explore traffic, session behavior, and product adoption.",
     "note": "Decide what question you need to answer before collecting events or adding session replay.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Explore traffic, session behavior, and product adoption."
+    "taskDescription": "Explore traffic, session behavior, and product adoption.",
+    "criterion": "Reporting focus",
+    "aliases": [
+      "analytics",
+      "metrics",
+      "product usage"
+    ],
+    "avoidWhen": "You need individual error traces.",
+    "related": "logging"
   },
   {
     "id": "ai",
@@ -550,7 +966,16 @@ export const categories = [
     "description": "Connect models, create chat interfaces, and automate tasks with AI.",
     "note": "Distinguish model inference, application orchestration, and the conversation UI when choosing building blocks.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Connect models, create chat interfaces, and automate tasks with AI."
+    "taskDescription": "Connect models, create chat interfaces, and automate tasks with AI.",
+    "criterion": "AI task",
+    "aliases": [
+      "llm",
+      "chatbot",
+      "ai",
+      "agent"
+    ],
+    "avoidWhen": "A deterministic search over a known collection will do.",
+    "related": "search"
   },
   {
     "id": "api-tools",
@@ -562,7 +987,15 @@ export const categories = [
     "description": "Describe API contracts, inspect requests, generate clients, and publish references.",
     "note": "Keep the API contract and generated artifacts aligned with the server behavior they describe.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Describe API contracts, inspect requests, generate clients, and publish references."
+    "taskDescription": "Describe API contracts, inspect requests, generate clients, and publish references.",
+    "criterion": "API workflow",
+    "aliases": [
+      "api testing",
+      "api design",
+      "openapi"
+    ],
+    "avoidWhen": "You need an HTTP client inside the application.",
+    "related": "data-fetching"
   },
   {
     "id": "testing",
@@ -574,7 +1007,18 @@ export const categories = [
     "description": "Automate browsers, compare screenshots, mock APIs, and generate fixtures.",
     "note": "Test observable behavior with representative data and use mocks where they make failures easier to understand.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Automate browsers, compare screenshots, mock APIs, and generate fixtures."
+    "taskDescription": "Automate browsers, compare screenshots, mock APIs, and generate fixtures.",
+    "criterion": "Test scope",
+    "aliases": [
+      "e2e",
+      "end to end",
+      "browser testing",
+      "testing",
+      "browser automation",
+      "visual regression"
+    ],
+    "avoidWhen": "You need production error monitoring.",
+    "related": "logging"
   },
   {
     "id": "developer-tools",
@@ -586,7 +1030,16 @@ export const categories = [
     "description": "Inspect components, analyze dependencies, generate files, and apply code checks.",
     "note": "Choose tools that expose a concrete maintenance problem and integrate with your existing development workflow.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Inspect components, analyze dependencies, generate files, and apply code checks."
+    "taskDescription": "Inspect components, analyze dependencies, generate files, and apply code checks.",
+    "criterion": "Development task",
+    "aliases": [
+      "lint",
+      "codebase",
+      "devtools",
+      "refactor"
+    ],
+    "avoidWhen": "You need a production monitoring tool.",
+    "related": "logging"
   },
   {
     "id": "logging",
@@ -598,7 +1051,16 @@ export const categories = [
     "description": "Collect structured logs, track errors, and inspect recorded sessions.",
     "note": "Choose diagnostic signals that help explain real failures while controlling what application data is recorded.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Collect structured logs, track errors, and inspect recorded sessions."
+    "taskDescription": "Collect structured logs, track errors, and inspect recorded sessions.",
+    "criterion": "Diagnostic signal",
+    "aliases": [
+      "logs",
+      "logging",
+      "error tracking",
+      "monitoring"
+    ],
+    "avoidWhen": "You want product engagement metrics.",
+    "related": "analytics"
   },
   {
     "id": "cli",
@@ -610,7 +1072,15 @@ export const categories = [
     "description": "Parse arguments, prompt users, run processes, and format terminal output.",
     "note": "Support both interactive use and non-interactive automation where the command needs to run in CI.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Parse arguments, prompt users, run processes, and format terminal output."
+    "taskDescription": "Parse arguments, prompt users, run processes, and format terminal output.",
+    "criterion": "Terminal workflow",
+    "aliases": [
+      "command line",
+      "cli",
+      "terminal"
+    ],
+    "avoidWhen": "You need a command menu inside the browser.",
+    "related": "keyboard"
   },
   {
     "id": "build-tools",
@@ -622,7 +1092,16 @@ export const categories = [
     "description": "Bundle code, analyze builds, and coordinate development processes.",
     "note": "Check runtime targets, output formats, and how tasks depend on one another.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Bundle code, analyze builds, and coordinate development processes."
+    "taskDescription": "Bundle code, analyze builds, and coordinate development processes.",
+    "criterion": "Build step",
+    "aliases": [
+      "build",
+      "bundler",
+      "bundling",
+      "compile"
+    ],
+    "avoidWhen": "You want a complete application framework.",
+    "related": "frameworks"
   },
   {
     "id": "packages",
@@ -634,7 +1113,15 @@ export const categories = [
     "description": "Build packages, inspect dependencies, validate exports, and automate releases.",
     "note": "Test a packed package in a consumer project before publishing it.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Build packages, inspect dependencies, validate exports, and automate releases."
+    "taskDescription": "Build packages, inspect dependencies, validate exports, and automate releases.",
+    "criterion": "Package workflow",
+    "aliases": [
+      "npm",
+      "package manager",
+      "publish package"
+    ],
+    "avoidWhen": "You only need a local application build.",
+    "related": "build-tools"
   },
   {
     "id": "frameworks",
@@ -646,7 +1133,16 @@ export const categories = [
     "description": "Compare application frameworks, starter kits, and specialized project scaffolds.",
     "note": "A framework sets long-lived conventions. Try a small feature that exercises routing, data, and deployment before committing.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Compare application frameworks, starter kits, and specialized project scaffolds."
+    "taskDescription": "Compare application frameworks, starter kits, and specialized project scaffolds.",
+    "criterion": "Application model",
+    "aliases": [
+      "next.js",
+      "starter",
+      "framework",
+      "scaffold"
+    ],
+    "avoidWhen": "Your application already has a framework and only needs routing.",
+    "related": "routing"
   },
   {
     "id": "mobile",
@@ -658,7 +1154,16 @@ export const categories = [
     "description": "Build native-style applications and coordinate shared web and mobile behavior.",
     "note": "Check platform-specific interaction, navigation, and packaging requirements in addition to shared UI code.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Build native-style applications and coordinate shared web and mobile behavior."
+    "taskDescription": "Build native-style applications and coordinate shared web and mobile behavior.",
+    "criterion": "Target platform",
+    "aliases": [
+      "mobile",
+      "react native",
+      "ios",
+      "android"
+    ],
+    "avoidWhen": "You only need responsive CSS for the web.",
+    "related": "layout"
   },
   {
     "id": "documentation",
@@ -670,7 +1175,15 @@ export const categories = [
     "description": "Create documentation, technical blogs, and navigable Markdown content.",
     "note": "Compare authoring workflows, content structure, search, and the hosting model your project needs.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Create documentation, technical blogs, and navigable Markdown content."
+    "taskDescription": "Create documentation, technical blogs, and navigable Markdown content.",
+    "criterion": "Publishing model",
+    "aliases": [
+      "docs",
+      "documentation",
+      "docs site"
+    ],
+    "avoidWhen": "You need an editor inside your product.",
+    "related": "editors"
   },
   {
     "id": "open-source-apps",
@@ -682,7 +1195,15 @@ export const categories = [
     "description": "Explore real applications and reference implementations.",
     "note": "Use a repository to study concrete patterns, then check its license and current project status before reuse.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Explore real applications and reference implementations."
+    "taskDescription": "Explore real applications and reference implementations.",
+    "criterion": "Reference project",
+    "aliases": [
+      "examples",
+      "reference app",
+      "open source apps"
+    ],
+    "avoidWhen": "You need a drop-in library.",
+    "related": "frameworks"
   },
   {
     "id": "learning",
@@ -694,7 +1215,15 @@ export const categories = [
     "description": "Find documentation, tutorials, architecture examples, and practice resources.",
     "note": "Use current official documentation to confirm version-specific details found in tutorials and older examples.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Find documentation, tutorials, architecture examples, and practice resources."
+    "taskDescription": "Find documentation, tutorials, architecture examples, and practice resources.",
+    "criterion": "Learning goal",
+    "aliases": [
+      "learn",
+      "course",
+      "tutorials"
+    ],
+    "avoidWhen": "You need a production dependency.",
+    "related": "frameworks"
   },
   {
     "id": "community",
@@ -706,6 +1235,14 @@ export const categories = [
     "description": "Find technical communities, discussion spaces, and developer publishing platforms.",
     "note": "Choose a community or publishing workflow that matches the topics and depth you want to explore.",
     "noteTitle": "Choose by the job you need to do.",
-    "taskDescription": "Find technical communities, discussion spaces, and developer publishing platforms."
+    "taskDescription": "Find technical communities, discussion spaces, and developer publishing platforms.",
+    "criterion": "Discussion topic",
+    "aliases": [
+      "forum",
+      "community",
+      "discussion"
+    ],
+    "avoidWhen": "You need a step-by-step tutorial.",
+    "related": "learning"
   }
 ] as const;

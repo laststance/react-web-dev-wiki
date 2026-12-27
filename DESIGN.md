@@ -14,11 +14,14 @@ Maintainer-local approval record (not bundled with this repository): `~/.gstack/
 
 - English interface and editorial content.
 - Persistent category navigation on desktop; accessible drawer on mobile.
-- Category and task pages use a single list. Each row contains the linked name, a one-sentence bio, and weekly npm downloads. The category header gives the dates for those counts.
+- The homepage and category pages use decision cards. Each card contains the linked name, a one-sentence bio, weekly npm downloads, “Best for”, “Avoid if”, and the price, license, and runtime. Cards sit 14px apart in both directions.
+- Quick view opens the full facts in a drawer. Compare holds up to three tools from one category; the tray names that category and the next step.
+- On narrow screens a two-tool comparison fits both columns when their words allow it. A three-tool comparison cuts off a column on purpose to show that the table scrolls.
+- Task pages use a single list. Each row contains the linked name, a one-sentence bio, and weekly npm downloads. The list header gives the dates for those counts.
 - The name opens the project's primary source in a new tab. A small arrow marks external links. A fine rule separates rows, and the hover and focus treatments use the theme accent.
-- Wide screens align names, bios, and right-aligned counts in columns. On narrow screens the bio wraps below the name and count.
+- Wide screens align the names, bios, and right-aligned counts of a list in columns. On narrow screens the bio wraps below the name and count.
 - Pagefind supports Cmd/Ctrl K, keyboard result navigation, and Escape. A name result scrolls to its row. A task result opens the related guide.
-- The homepage and sidebar expose category navigation. The homepage groups category links by the kind of work the developer is doing.
+- The homepage and sidebar expose category navigation. The `/categories` page groups category links by the kind of work the developer is doing.
 
 ## Tokens
 

@@ -1,0 +1,9 @@
+---
+interface Props { placeholder: string; label?: string }
+// Screen readers get the full label when the visible hint is shortened for small screens.
+const { placeholder, label = placeholder } = Astro.props;
+---
+<label class="field">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+  <input type="search" aria-label={label} placeholder={placeholder} autocomplete="off" />
+</label>

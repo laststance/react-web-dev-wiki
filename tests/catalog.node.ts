@@ -28,7 +28,7 @@ test("all 612 original bookmarks remain traceable to a published catalog entry",
   assert.equal(seen.size, 612);
   assert.equal(report.mapping.length, 577);
   assert.equal(libraries.filter((entry) => entry.sourceIds.length).length, 561);
-  assert.equal(libraries.length, 562);
+  assert.equal(libraries.length, 563);
   assert.deepEqual(report.omittedOccurrences, []);
 });
 
@@ -37,6 +37,7 @@ test("the generated catalog contains category, task, and index pages", async () 
   const routes = JSON.parse(await readFile(new URL("../docs/.generated.json", import.meta.url), "utf8"));
   const expectedRoutes = [
     "index.mdx",
+    "categories.mdx",
     "tasks.mdx",
     "choosing-a-library.mdx",
     ...categories.flatMap((category) => [`${category.id}.mdx`, `tasks/${category.taskId}.mdx`]),
@@ -46,13 +47,13 @@ test("the generated catalog contains category, task, and index pages", async () 
   const files = await readdir(new URL("../docs/", import.meta.url), { recursive: true });
 
   // Assert
-  assert.equal(expectedRoutes.length, 121);
+  assert.equal(expectedRoutes.length, 122);
   assert.deepEqual(routes.sort(), expectedRoutes);
   const pagePaths = files.filter((file) => file.endsWith(".mdx")).map((file) => file.split(sep).join("/"));
   assert.deepEqual(pagePaths.sort(), expectedRoutes);
 });
 
-test("all 562 libraries have one category row with a linked name and a short bio", async () => {
+test("all 563 libraries have one category row with a linked name and a short bio", async () => {
   // Arrange
   const categoryIds = new Set<string>(categories.map((category) => category.id));
   const entryById = new Map(libraries.map((entry) => [entry.id, entry]));
@@ -65,7 +66,7 @@ test("all 562 libraries have one category row with a linked name and a short bio
 
   // Assert
   assert.equal(categoryIds.size, 59);
-  assert.equal(entryById.size, 562);
+  assert.equal(entryById.size, 563);
   for (const entry of libraries) {
     assert.ok(categoryIds.has(entry.category), entry.name);
     assert.ok(entry.description.length >= 25 && entry.goodFor.length >= 25, entry.name);
@@ -94,7 +95,7 @@ test("all 562 libraries have one category row with a linked name and a short bio
       assert.match(row, /<p class="library-bio">[^<]+<\/p>/u, entry.name);
     }
   }
-  assert.equal(seen.size, 562);
+  assert.equal(seen.size, 563);
 });
 
 test("legacy library URLs permanently redirect to the corresponding category row", () => {
@@ -105,7 +106,7 @@ test("legacy library URLs permanently redirect to the corresponding category row
   const byLegacyPath = new Map(overviewRedirects.map((redirect) => [redirect.from, redirect]));
 
   // Assert
-  assert.equal(overviewRedirects.length, 562);
+  assert.equal(overviewRedirects.length, 563);
   assert.equal(byLegacyPath.size, overviewRedirects.length);
   assert.deepEqual(byLegacyPath.get(tanstackOverview), { from: tanstackOverview, to: "/data-fetching#library-tanstack-query", status: 308 });
   for (const { category, id } of libraries) {

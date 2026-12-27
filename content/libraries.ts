@@ -16,7 +16,17 @@ export const libraries: Library[] = [
       332
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "List reordering",
+      "runtime": "React",
+      "avoidWhen": "The interaction is a free-form canvas with no lists.",
+      "tags": [
+        "Sortable",
+        "Lists"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "internationalized-date",
@@ -128,7 +138,16 @@ export const libraries: Library[] = [
       154
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "TypeScript concepts",
+      "runtime": "Reading",
+      "avoidWhen": "You want a visual introduction to algorithms.",
+      "tags": [
+        "TypeScript concepts"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "ag-grid",
@@ -151,8 +170,30 @@ export const libraries: Library[] = [
     "sourceIds": [
       376
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://www.ag-grid.com/react-data-grid/community-vs-enterprise/"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Integrated data grid",
+      "runtime": "React",
+      "avoidWhen": "You need advanced grouping without an enterprise license.",
+      "tags": [
+        "Ready-made",
+        "Virtualization",
+        "Editing",
+        "Sorting",
+        "Filtering",
+        "Pagination"
+      ],
+      "pricing": "Free + paid",
+      "criteria": {
+        "Rendering": "Grid UI",
+        "Virtualization": "Built in",
+        "Editing": "Cell editors",
+        "Grouping": "Enterprise"
+      }
+    }
   },
   {
     "id": "ai-sdk",
@@ -168,7 +209,16 @@ export const libraries: Library[] = [
       181
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Model integration",
+      "runtime": "TypeScript",
+      "avoidWhen": "You only need to run a local classifier.",
+      "tags": [
+        "Model integration"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "algolia-autocomplete",
@@ -200,7 +250,16 @@ export const libraries: Library[] = [
       135
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Algorithms",
+      "runtime": "Browser",
+      "avoidWhen": "Your goal is to understand TypeScript types.",
+      "tags": [
+        "Algorithms"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "allan-lasser-s-website",
@@ -216,7 +275,16 @@ export const libraries: Library[] = [
       412
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Personal site",
+      "runtime": "Web",
+      "avoidWhen": "You need an example of a multi-user productivity tool.",
+      "tags": [
+        "Personal site"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "amazon-web-services",
@@ -267,7 +335,16 @@ export const libraries: Library[] = [
     "references": [
       "https://www.answeroverflow.com/"
     ],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Community support",
+      "runtime": "Web",
+      "avoidWhen": "You want a personal reading feed.",
+      "tags": [
+        "Community support"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "ant-design",
@@ -299,7 +376,16 @@ export const libraries: Library[] = [
       157
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "API review",
+      "runtime": "TypeScript",
+      "avoidWhen": "You only need a development server.",
+      "tags": [
+        "API review"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "apicurio",
@@ -347,7 +433,19 @@ export const libraries: Library[] = [
       61
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Response handling",
+      "runtime": "JavaScript",
+      "avoidWhen": "You already have a standard way to model request failures.",
+      "tags": [
+        "Response handling"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Transport": "Axios"
+      }
+    }
   },
   {
     "id": "appwrite",
@@ -443,7 +541,17 @@ export const libraries: Library[] = [
       361
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Content site",
+      "runtime": "Build / server",
+      "avoidWhen": "Every part of the page shares a single interactive UI state.",
+      "tags": [
+        "Content",
+        "Server rendering"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "astryx-design-system",
@@ -510,7 +618,22 @@ export const libraries: Library[] = [
     "references": [
       "https://next-auth.js.org/"
     ],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Provider sessions",
+      "runtime": "Server / Next.js",
+      "avoidWhen": "You need a managed directory with an admin console.",
+      "tags": [
+        "Self-hosted",
+        "Social login"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Hosting": "Your application",
+        "Sign-in UI": "Default or custom pages",
+        "Social login": "Providers"
+      }
+    }
   },
   {
     "id": "auth0",
@@ -525,8 +648,27 @@ export const libraries: Library[] = [
     "sourceIds": [
       12
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://auth0.com/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Centralized identity",
+      "runtime": "Web / mobile",
+      "avoidWhen": "You want all identity data and sessions in your own database.",
+      "tags": [
+        "Managed",
+        "Social login",
+        "Organizations"
+      ],
+      "pricing": "Free + paid",
+      "criteria": {
+        "Hosting": "Managed",
+        "Sign-in UI": "Universal Login",
+        "Social login": "Connections",
+        "Organizations": "Plan dependent"
+      }
+    }
   },
   {
     "id": "awesome-shadcn-ui",
@@ -558,7 +700,23 @@ export const libraries: Library[] = [
       63
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "HTTP client",
+      "runtime": "Browser / Node.js",
+      "avoidWhen": "You need synchronized query state across components.",
+      "tags": [
+        "HTTP client",
+        "Interceptors",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Cache": "Bring your own",
+        "Updates": "HTTP requests",
+        "Transport": "Built in"
+      }
+    }
   },
   {
     "id": "axios-hooks",
@@ -574,7 +732,20 @@ export const libraries: Library[] = [
       318
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Component requests",
+      "runtime": "React",
+      "avoidWhen": "You need a transport independent of Axios.",
+      "tags": [
+        "Hooks",
+        "Interceptors"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Transport": "Axios"
+      }
+    }
   },
   {
     "id": "bcrypt-for-node-js",
@@ -622,7 +793,25 @@ export const libraries: Library[] = [
       294
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Application accounts",
+      "runtime": "TypeScript server",
+      "avoidWhen": "You want a vendor to operate the identity service for you.",
+      "tags": [
+        "Self-hosted",
+        "Social login",
+        "Organizations",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Hosting": "Your application",
+        "Sign-in UI": "Bring your UI",
+        "Social login": "Providers",
+        "Organizations": "Plugin"
+      }
+    }
   },
   {
     "id": "better-fetch",
@@ -638,7 +827,20 @@ export const libraries: Library[] = [
       65
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Typed requests",
+      "runtime": "Fetch API",
+      "avoidWhen": "You need a React query cache out of the box.",
+      "tags": [
+        "Typed API",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Transport": "Fetch"
+      }
+    }
   },
   {
     "id": "better-upload",
@@ -736,8 +938,20 @@ export const libraries: Library[] = [
     "sourceIds": [
       339
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://www.blocknotejs.org/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Block editing",
+      "runtime": "React",
+      "avoidWhen": "You only need an unformatted text area.",
+      "tags": [
+        "Ready-made",
+        "Rich text"
+      ],
+      "pricing": "Free + paid"
+    }
   },
   {
     "id": "bulletproof-react",
@@ -866,7 +1080,16 @@ export const libraries: Library[] = [
       129
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Celebration effect",
+      "runtime": "Browser",
+      "avoidWhen": "You need a general-purpose animation library.",
+      "tags": [
+        "Canvas"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "canvasjs",
@@ -914,7 +1137,16 @@ export const libraries: Library[] = [
       199
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Video application",
+      "runtime": "Web / desktop",
+      "avoidWhen": "You need a minimal personal website example.",
+      "tags": [
+        "Video application"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "catalyst",
@@ -962,7 +1194,17 @@ export const libraries: Library[] = [
       308
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Canvas charts",
+      "runtime": "Browser",
+      "avoidWhen": "Every data point must be a DOM element.",
+      "tags": [
+        "Canvas",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "chroma-js",
@@ -994,7 +1236,16 @@ export const libraries: Library[] = [
       77
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Natural language",
+      "runtime": "JavaScript",
+      "avoidWhen": "Your input must follow a strict timestamp format.",
+      "tags": [
+        "Parsing"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "clack",
@@ -1041,8 +1292,28 @@ export const libraries: Library[] = [
     "sourceIds": [
       13
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://clerk.com/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Embedded accounts",
+      "runtime": "React SDK",
+      "avoidWhen": "You must operate the identity service yourself.",
+      "tags": [
+        "Managed",
+        "Ready-made",
+        "Social login",
+        "Organizations"
+      ],
+      "pricing": "Free + paid",
+      "criteria": {
+        "Hosting": "Managed",
+        "Sign-in UI": "Prebuilt components",
+        "Social login": "Connections",
+        "Organizations": "Built in"
+      }
+    }
   },
   {
     "id": "clerk-billing",
@@ -1157,7 +1428,16 @@ export const libraries: Library[] = [
     "references": [
       "https://cmdk.paco.me/"
     ],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Command palette",
+      "runtime": "React",
+      "avoidWhen": "You just need to bind a single shortcut.",
+      "tags": [
+        "Command palette"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "code-hike",
@@ -1224,7 +1504,16 @@ export const libraries: Library[] = [
       433
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Scroll alignment",
+      "runtime": "Browser",
+      "avoidWhen": "A native anchor already scrolls to the right place.",
+      "tags": [
+        "Scroll alignment"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "concurrently",
@@ -1256,7 +1545,20 @@ export const libraries: Library[] = [
       355
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Native submission",
+      "runtime": "React",
+      "avoidWhen": "The form never posts to a server.",
+      "tags": [
+        "Progressive enhancement",
+        "Validation"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Field binding": "HTML attributes"
+      }
+    }
   },
   {
     "id": "content-disposition-header",
@@ -1337,7 +1639,16 @@ export const libraries: Library[] = [
       56
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Recurring schedules",
+      "runtime": "JavaScript",
+      "avoidWhen": "The job needs CPU isolation from the main thread.",
+      "tags": [
+        "Recurring schedules"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "cronicle",
@@ -1417,7 +1728,16 @@ export const libraries: Library[] = [
       38
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Developer news",
+      "runtime": "Web",
+      "avoidWhen": "You need to publish searchable support discussions.",
+      "tags": [
+        "Developer news"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "daisyui",
@@ -1456,7 +1776,17 @@ export const libraries: Library[] = [
       70
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Date functions",
+      "runtime": "JavaScript",
+      "avoidWhen": "You want a chainable date object.",
+      "tags": [
+        "Formatting",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "dayjs",
@@ -1479,7 +1809,17 @@ export const libraries: Library[] = [
       67
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Chainable dates",
+      "runtime": "JavaScript",
+      "avoidWhen": "You prefer to avoid configuring plugins.",
+      "tags": [
+        "Formatting",
+        "Lightweight"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "deep-equal-json",
@@ -1559,7 +1899,16 @@ export const libraries: Library[] = [
       93
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "State transfer",
+      "runtime": "JavaScript",
+      "avoidWhen": "Your API contract mandates plain JSON.",
+      "tags": [
+        "State transfer"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "digitalocean",
@@ -1631,7 +1980,17 @@ export const libraries: Library[] = [
       334
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Custom drag behavior",
+      "runtime": "React",
+      "avoidWhen": "You want the library to supply the finished list UI.",
+      "tags": [
+        "Sortable",
+        "Headless"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "doctoc",
@@ -1663,7 +2022,16 @@ export const libraries: Library[] = [
       564
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Documentation site",
+      "runtime": "React",
+      "avoidWhen": "You want to embed a single example in an existing app.",
+      "tags": [
+        "Documentation site"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "dompurify",
@@ -1679,7 +2047,16 @@ export const libraries: Library[] = [
       110
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "HTML sanitization",
+      "runtime": "DOM",
+      "avoidWhen": "You can render the input as plain text.",
+      "tags": [
+        "HTML sanitization"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "downloadjs",
@@ -1759,7 +2136,16 @@ export const libraries: Library[] = [
       117
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Guided walkthroughs",
+      "runtime": "Browser",
+      "avoidWhen": "A single inline tip explains the feature.",
+      "tags": [
+        "Guided walkthroughs"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "drizzle-orm",
@@ -1775,7 +2161,22 @@ export const libraries: Library[] = [
       261
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "SQL-like queries",
+      "runtime": "TypeScript",
+      "avoidWhen": "You prefer a generated client driven by a separate schema file.",
+      "tags": [
+        "SQL",
+        "TypeScript"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Schema": "TypeScript",
+        "Queries": "SQL-like or relational",
+        "Migrations": "Drizzle Kit"
+      }
+    }
   },
   {
     "id": "dub",
@@ -1807,7 +2208,16 @@ export const libraries: Library[] = [
       568
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Typed workflows",
+      "runtime": "TypeScript",
+      "avoidWhen": "You only need a reusable type alias.",
+      "tags": [
+        "Typed workflows"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "elevenlabs-ui",
@@ -1839,7 +2249,16 @@ export const libraries: Library[] = [
       306
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Swipeable galleries",
+      "runtime": "Browser",
+      "avoidWhen": "You just need a static grid of thumbnails.",
+      "tags": [
+        "Swipeable galleries"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "emoji-mart",
@@ -1887,7 +2306,16 @@ export const libraries: Library[] = [
       476
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "CSS in JavaScript",
+      "runtime": "React",
+      "avoidWhen": "Your design system only accepts prebuilt static CSS.",
+      "tags": [
+        "CSS-in-JS"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "enforce-unique",
@@ -1999,7 +2427,16 @@ export const libraries: Library[] = [
       234
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Subprocesses",
+      "runtime": "Node.js",
+      "avoidWhen": "You only need to style terminal messages.",
+      "tags": [
+        "Subprocesses"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "expressive-code",
@@ -2031,7 +2468,16 @@ export const libraries: Library[] = [
       253
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Fixture generation",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need to drive a browser rather than create inputs.",
+      "tags": [
+        "Test data"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "falso",
@@ -2079,7 +2525,16 @@ export const libraries: Library[] = [
       122
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Schema-based JSON",
+      "runtime": "Node.js",
+      "avoidWhen": "Your response shape is unpredictable.",
+      "tags": [
+        "Schema-based JSON"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "filesaver-js",
@@ -2095,7 +2550,16 @@ export const libraries: Library[] = [
       75
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "File download",
+      "runtime": "Browser",
+      "avoidWhen": "You need to send files to a server.",
+      "tags": [
+        "File download"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "filterql",
@@ -2175,7 +2639,16 @@ export const libraries: Library[] = [
       506
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Anchored popovers",
+      "runtime": "React",
+      "avoidWhen": "You only need a centered confirmation dialog.",
+      "tags": [
+        "Anchored popovers"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "flowbite-react",
@@ -2271,7 +2744,20 @@ export const libraries: Library[] = [
       351
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Controlled forms",
+      "runtime": "React",
+      "avoidWhen": "Native form submission is the core of your workflow.",
+      "tags": [
+        "Validation",
+        "Components"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Field binding": "Props and components"
+      }
+    }
   },
   {
     "id": "found",
@@ -2334,8 +2820,19 @@ export const libraries: Library[] = [
     "sourceIds": [
       303
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://fullcalendar.io/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Event schedule",
+      "runtime": "React",
+      "avoidWhen": "All you need is a birthday field.",
+      "tags": [
+        "Event schedule"
+      ],
+      "pricing": "Free + paid"
+    }
   },
   {
     "id": "fusionauth",
@@ -2367,7 +2864,16 @@ export const libraries: Library[] = [
       106
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Fuzzy matching",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need to index and search long documents.",
+      "tags": [
+        "Fuzzy matching"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "g9",
@@ -2450,7 +2956,22 @@ export const libraries: Library[] = [
       377
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Spreadsheet grid",
+      "runtime": "React",
+      "avoidWhen": "You want each cell rendered as standard HTML.",
+      "tags": [
+        "Canvas",
+        "Editing",
+        "Virtualization"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Rendering": "Canvas",
+        "Editing": "Custom cells"
+      }
+    }
   },
   {
     "id": "glob",
@@ -2594,7 +3115,21 @@ export const libraries: Library[] = [
       500
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "UI primitives",
+      "runtime": "React",
+      "avoidWhen": "You want a fully themed component library.",
+      "tags": [
+        "Headless",
+        "Primitives"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Styling": "Unstyled",
+        "Delivery": "Packages"
+      }
+    }
   },
   {
     "id": "heat-js",
@@ -2642,7 +3177,17 @@ export const libraries: Library[] = [
       389
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Outline and solid icons",
+      "runtime": "React",
+      "avoidWhen": "You need a custom illustration system.",
+      "tags": [
+        "SVG",
+        "Components"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "heroku",
@@ -2690,7 +3235,16 @@ export const libraries: Library[] = [
       279
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "HTTP endpoints",
+      "runtime": "JavaScript",
+      "avoidWhen": "You already have a framework routing every API request.",
+      "tags": [
+        "HTTP endpoints"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "hookdeck",
@@ -2738,7 +3292,16 @@ export const libraries: Library[] = [
       391
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Image export",
+      "runtime": "Browser",
+      "avoidWhen": "You need to render an interactive gallery.",
+      "tags": [
+        "Image export"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "hydrogen-react",
@@ -2754,7 +3317,16 @@ export const libraries: Library[] = [
       337
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Shopify storefront",
+      "runtime": "React",
+      "avoidWhen": "You only need a hosted payment link.",
+      "tags": [
+        "Shopify storefront"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "hygen",
@@ -2866,7 +3438,16 @@ export const libraries: Library[] = [
       443
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Verification codes",
+      "runtime": "React",
+      "avoidWhen": "You need to pick from a list of accounts.",
+      "tags": [
+        "Verification codes"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "insomnia",
@@ -2978,7 +3559,16 @@ export const libraries: Library[] = [
       209
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Syntax analysis",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need a project-wide unused dependency report.",
+      "tags": [
+        "Syntax analysis"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "is-unicode-supported",
@@ -3090,7 +3680,22 @@ export const libraries: Library[] = [
       452
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Atomic state",
+      "runtime": "React",
+      "avoidWhen": "Your team wants a single action log for every change.",
+      "tags": [
+        "Lightweight",
+        "Atoms"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Updates": "Write atoms",
+        "Reading": "Subscribe to atoms",
+        "Structure": "Compose dependencies"
+      }
+    }
   },
   {
     "id": "journey-js",
@@ -3173,7 +3778,16 @@ export const libraries: Library[] = [
       98
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Barcodes",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need users to draw or edit shapes.",
+      "tags": [
+        "Barcodes"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "jsdiff",
@@ -3269,7 +3883,16 @@ export const libraries: Library[] = [
       210
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Unused code",
+      "runtime": "CLI",
+      "avoidWhen": "You need a helper inside your own syntax tree traversal.",
+      "tags": [
+        "Unused code"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "konva",
@@ -3285,7 +3908,16 @@ export const libraries: Library[] = [
       50
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Interactive canvas",
+      "runtime": "Browser",
+      "avoidWhen": "You need a single generated barcode.",
+      "tags": [
+        "Interactive canvas"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "kuma-ui",
@@ -3317,7 +3949,23 @@ export const libraries: Library[] = [
       64
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Fetch wrapper",
+      "runtime": "Fetch API",
+      "avoidWhen": "You want hooks that track shared loading and error states.",
+      "tags": [
+        "HTTP client",
+        "Lightweight",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Cache": "Fetch options",
+        "Updates": "HTTP requests",
+        "Transport": "Fetch"
+      }
+    }
   },
   {
     "id": "kysely",
@@ -3333,7 +3981,20 @@ export const libraries: Library[] = [
       262
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Typed query builder",
+      "runtime": "TypeScript",
+      "avoidWhen": "You need a full object mapping layer.",
+      "tags": [
+        "SQL",
+        "TypeScript"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Queries": "Query builder"
+      }
+    }
   },
   {
     "id": "leetcode",
@@ -3365,7 +4026,17 @@ export const libraries: Library[] = [
       338
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Editor framework",
+      "runtime": "Browser",
+      "avoidWhen": "You need a finished document toolbar on day one.",
+      "tags": [
+        "Headless",
+        "Rich text"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "lightbox2",
@@ -3445,7 +4116,16 @@ export const libraries: Library[] = [
       115
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Clickable text",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need to highlight arbitrary search terms.",
+      "tags": [
+        "Clickable text"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "litegraph-js",
@@ -3525,7 +4205,16 @@ export const libraries: Library[] = [
       84
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Collection utilities",
+      "runtime": "JavaScript",
+      "avoidWhen": "The native array methods already cover every operation.",
+      "tags": [
+        "Collection utilities"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "log-symbols",
@@ -3654,7 +4343,17 @@ export const libraries: Library[] = [
       388
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Line icons",
+      "runtime": "React",
+      "avoidWhen": "You need to mix several distinct icon families.",
+      "tags": [
+        "SVG",
+        "Components"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "luxe",
@@ -3878,8 +4577,19 @@ export const libraries: Library[] = [
     "sourceIds": [
       287
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://clarity.microsoft.com/"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Session recordings",
+      "runtime": "Browser",
+      "avoidWhen": "You need an in-app product tour.",
+      "tags": [
+        "Session recordings"
+      ],
+      "pricing": "Free"
+    }
   },
   {
     "id": "midscene-js",
@@ -3946,7 +4656,16 @@ export const libraries: Library[] = [
       107
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Full-text index",
+      "runtime": "Browser / Node.js",
+      "avoidWhen": "Your data cannot be indexed on the client.",
+      "tags": [
+        "Full-text index"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "mistcss",
@@ -3978,7 +4697,22 @@ export const libraries: Library[] = [
       456
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Observable models",
+      "runtime": "JavaScript",
+      "avoidWhen": "Your team prefers explicit immutable updates.",
+      "tags": [
+        "Observables",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Updates": "Actions",
+        "Reading": "Tracked dependencies",
+        "Structure": "Observable models"
+      }
+    }
   },
   {
     "id": "mobx-router",
@@ -4077,7 +4811,16 @@ export const libraries: Library[] = [
     "references": [
       "https://www.framer.com/motion/"
     ],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "UI transitions",
+      "runtime": "React / JavaScript",
+      "avoidWhen": "A single CSS transition is enough.",
+      "tags": [
+        "Interaction"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "msw-auto-mock",
@@ -4109,7 +4852,21 @@ export const libraries: Library[] = [
       543
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Component suite",
+      "runtime": "React",
+      "avoidWhen": "You want a bare behavior layer without a visual system.",
+      "tags": [
+        "Ready-made",
+        "Material"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Styling": "Material Design",
+        "Delivery": "Packages"
+      }
+    }
   },
   {
     "id": "mui-data-grid",
@@ -4130,8 +4887,30 @@ export const libraries: Library[] = [
       "editing"
     ],
     "sourceIds": [],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://mui.com/x/react-data-grid/"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Material data grid",
+      "runtime": "React",
+      "avoidWhen": "You want a custom design without adopting Material UI.",
+      "tags": [
+        "Ready-made",
+        "Virtualization",
+        "Editing",
+        "Sorting",
+        "Filtering",
+        "Pagination"
+      ],
+      "pricing": "Free + paid",
+      "criteria": {
+        "Rendering": "Material UI",
+        "Virtualization": "Built in",
+        "Editing": "Cell and row",
+        "Grouping": "Premium"
+      }
+    }
   },
   {
     "id": "nano-id",
@@ -4147,7 +4926,16 @@ export const libraries: Library[] = [
       275
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "ID generation",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need to transform an existing set of records.",
+      "tags": [
+        "ID generation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "nano-id-collision-calculator",
@@ -4261,7 +5049,16 @@ export const libraries: Library[] = [
     ],
     "references": [],
     "sourceStatus": "available",
-    "caveat": "This snapshot records the project under its original name. The active project is Fumadocs."
+    "caveat": "This snapshot records the project under its original name. The active project is Fumadocs.",
+    "decision": {
+      "focus": "Next.js documentation",
+      "runtime": "Next.js",
+      "avoidWhen": "You need a publishing workflow independent of Next.js.",
+      "tags": [
+        "Next.js documentation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "next-cache-toolbar",
@@ -4293,7 +5090,16 @@ export const libraries: Library[] = [
       184
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Static export",
+      "runtime": "Next.js",
+      "avoidWhen": "Your strategy depends on a running request server.",
+      "tags": [
+        "Static export"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "next-image-export-optimizer",
@@ -4341,7 +5147,16 @@ export const libraries: Library[] = [
       177
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Localized routes",
+      "runtime": "Next.js",
+      "avoidWhen": "You need translations outside a Next.js project.",
+      "tags": [
+        "Localized routes"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "next-lazy-hydration-on-scroll",
@@ -4389,7 +5204,20 @@ export const libraries: Library[] = [
       183
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Validated actions",
+      "runtime": "Next.js",
+      "avoidWhen": "The API must also work independently of Next.js actions.",
+      "tags": [
+        "Next.js actions",
+        "Typed API"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Transport": "Server actions"
+      }
+    }
   },
   {
     "id": "next-themes",
@@ -4437,7 +5265,17 @@ export const libraries: Library[] = [
       356
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Full-stack app",
+      "runtime": "React",
+      "avoidWhen": "You only need a small widget on an existing page.",
+      "tags": [
+        "Routing",
+        "Server rendering"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "next-js-app-router-training",
@@ -4697,7 +5535,19 @@ export const libraries: Library[] = [
       169
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "URL state",
+      "runtime": "React",
+      "avoidWhen": "The data should stay out of the address bar.",
+      "tags": [
+        "Query string"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Structure": "URL parameters"
+      }
+    }
   },
   {
     "id": "onboarding-lib",
@@ -4746,7 +5596,16 @@ export const libraries: Library[] = [
       168
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Serverless adapter",
+      "runtime": "Next.js",
+      "avoidWhen": "You want a provider to manage the full deployment.",
+      "tags": [
+        "Serverless adapter"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "opensauced",
@@ -4827,7 +5686,16 @@ export const libraries: Library[] = [
       265
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Client generation",
+      "runtime": "TypeScript",
+      "avoidWhen": "You want a reference website for your API.",
+      "tags": [
+        "Client generation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "overlayscrollbars",
@@ -4907,7 +5775,16 @@ export const libraries: Library[] = [
       509
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Product guidance",
+      "runtime": "Web",
+      "avoidWhen": "You only need a small internal usage report.",
+      "tags": [
+        "Product guidance"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "picocolors",
@@ -4923,7 +5800,16 @@ export const libraries: Library[] = [
       229
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Terminal colors",
+      "runtime": "JavaScript",
+      "avoidWhen": "You need to run other programs and manage their output.",
+      "tags": [
+        "Terminal colors"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "pigment-css",
@@ -4955,7 +5841,16 @@ export const libraries: Library[] = [
       249
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Structured logs",
+      "runtime": "Node.js",
+      "avoidWhen": "You need a hosted issue tracker for application errors.",
+      "tags": [
+        "Structured logs"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "pkgroll",
@@ -4987,7 +5882,16 @@ export const libraries: Library[] = [
       74
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Certificates",
+      "runtime": "Web Crypto",
+      "avoidWhen": "Your task is to render a user-supplied HTML fragment.",
+      "tags": [
+        "Certificates"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "plane",
@@ -5051,7 +5955,24 @@ export const libraries: Library[] = [
       562
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Cross-browser tests",
+      "runtime": "Node.js",
+      "avoidWhen": "You only need isolated tests of pure functions.",
+      "tags": [
+        "End-to-end",
+        "Multi-browser",
+        "Automation"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Interaction": "Async locators",
+        "Debugging": "Trace viewer",
+        "Isolation": "Browser contexts",
+        "Runner": "Playwright Test"
+      }
+    }
   },
   {
     "id": "playwright-persona",
@@ -5269,7 +6190,22 @@ export const libraries: Library[] = [
       263
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Generated client",
+      "runtime": "Node.js",
+      "avoidWhen": "You want to write schema definitions directly in TypeScript.",
+      "tags": [
+        "SQL",
+        "TypeScript"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Schema": "Prisma schema",
+        "Queries": "Generated client",
+        "Migrations": "Prisma Migrate"
+      }
+    }
   },
   {
     "id": "prismic",
@@ -5429,7 +6365,21 @@ export const libraries: Library[] = [
       544
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "UI primitives",
+      "runtime": "React",
+      "avoidWhen": "You expect finished visual styles out of the box.",
+      "tags": [
+        "Headless",
+        "Primitives"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Styling": "Unstyled",
+        "Delivery": "Packages"
+      }
+    }
   },
   {
     "id": "rag-web-ui",
@@ -5687,7 +6637,21 @@ export const libraries: Library[] = [
       378
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Editable grid",
+      "runtime": "React",
+      "avoidWhen": "You want to design the entire rendering layer yourself.",
+      "tags": [
+        "Editing",
+        "Ready-made"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Rendering": "Grid UI",
+        "Editing": "Cell editors"
+      }
+    }
   },
   {
     "id": "react-datepicker",
@@ -5703,7 +6667,16 @@ export const libraries: Library[] = [
       324
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Date field",
+      "runtime": "React",
+      "avoidWhen": "You need to show meetings across an entire week.",
+      "tags": [
+        "Date field"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-dnd",
@@ -5719,7 +6692,16 @@ export const libraries: Library[] = [
       330
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Drag sources and targets",
+      "runtime": "React",
+      "avoidWhen": "You need a sortable list with minimal setup.",
+      "tags": [
+        "Custom targets"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-documentation",
@@ -5751,7 +6733,16 @@ export const libraries: Library[] = [
       342
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Component templates",
+      "runtime": "React",
+      "avoidWhen": "The message only needs plain text.",
+      "tags": [
+        "Component templates"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-filepond",
@@ -5831,7 +6822,16 @@ export const libraries: Library[] = [
       518
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Search highlights",
+      "runtime": "React",
+      "avoidWhen": "You need to recognize links and mentions.",
+      "tags": [
+        "Search highlights"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-hook-form",
@@ -5847,7 +6847,21 @@ export const libraries: Library[] = [
       352
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Field registration",
+      "runtime": "React",
+      "avoidWhen": "You want all field values controlled by React state by default.",
+      "tags": [
+        "Hooks",
+        "Validation",
+        "Lightweight"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Field binding": "Register inputs"
+      }
+    }
   },
   {
     "id": "react-hot-toast",
@@ -5927,7 +6941,16 @@ export const libraries: Library[] = [
       369
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Leaflet layers",
+      "runtime": "React",
+      "avoidWhen": "Your team already depends on a MapLibre style.",
+      "tags": [
+        "Leaflet layers"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "react-link-preview",
@@ -5975,7 +6998,16 @@ export const libraries: Library[] = [
       400
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Modal dialogs",
+      "runtime": "React",
+      "avoidWhen": "Users must keep interacting with the rest of the page.",
+      "tags": [
+        "Modal dialogs"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-native-reanimated",
@@ -5991,7 +7023,16 @@ export const libraries: Library[] = [
       576
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Native animation",
+      "runtime": "React Native",
+      "avoidWhen": "You need shared navigation across native and web clients.",
+      "tags": [
+        "Native animation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-oauth-for-google",
@@ -6007,7 +7048,19 @@ export const libraries: Library[] = [
       300
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Google sign-in",
+      "runtime": "React",
+      "avoidWhen": "You need to manage multiple identity providers in one place.",
+      "tags": [
+        "Google login"
+      ],
+      "pricing": "Unknown",
+      "criteria": {
+        "Social login": "Google"
+      }
+    }
   },
   {
     "id": "react-resizable-panels",
@@ -6023,7 +7076,16 @@ export const libraries: Library[] = [
       417
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Resizable groups",
+      "runtime": "React",
+      "avoidWhen": "A fixed grid of columns fits every workspace.",
+      "tags": [
+        "Resizable groups"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-router",
@@ -6039,7 +7101,17 @@ export const libraries: Library[] = [
       430
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Route components",
+      "runtime": "React",
+      "avoidWhen": "The application framework already owns all routing.",
+      "tags": [
+        "Routes",
+        "Components"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-scan",
@@ -6071,7 +7143,16 @@ export const libraries: Library[] = [
       444
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Searchable options",
+      "runtime": "React",
+      "avoidWhen": "An ordinary native select already covers every choice.",
+      "tags": [
+        "Searchable options"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-simple-animate",
@@ -6135,7 +7216,16 @@ export const libraries: Library[] = [
       416
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Split panes",
+      "runtime": "React",
+      "avoidWhen": "Your layout calls for floating windows.",
+      "tags": [
+        "Split panes"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-stripe-js",
@@ -6151,7 +7241,16 @@ export const libraries: Library[] = [
       420
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Payment fields",
+      "runtime": "React",
+      "avoidWhen": "You need a product catalog and storefront.",
+      "tags": [
+        "Payment fields"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "react-tags",
@@ -6330,7 +7429,16 @@ export const libraries: Library[] = [
       333
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "File selection",
+      "runtime": "React",
+      "avoidWhen": "You need an upload dashboard with progress controls.",
+      "tags": [
+        "File selection"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-fast-memo",
@@ -6410,7 +7518,16 @@ export const libraries: Library[] = [
       371
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "MapLibre or Mapbox",
+      "runtime": "React",
+      "avoidWhen": "You need a specific Leaflet plugin.",
+      "tags": [
+        "MapLibre or Mapbox"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-multistep-wizard",
@@ -6458,7 +7575,16 @@ export const libraries: Library[] = [
       435
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Scroll locking",
+      "runtime": "React",
+      "avoidWhen": "You need to align a target inside a scrollable region.",
+      "tags": [
+        "Scroll locking"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-slider",
@@ -6506,7 +7632,16 @@ export const libraries: Library[] = [
       405
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "URL cards",
+      "runtime": "React",
+      "avoidWhen": "You need to generate the image for your own social post.",
+      "tags": [
+        "URL cards"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "react-tour-onboarding",
@@ -6570,7 +7705,16 @@ export const libraries: Library[] = [
       508
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "React tours",
+      "runtime": "React",
+      "avoidWhen": "Your walkthrough needs to run outside a React tree.",
+      "tags": [
+        "React tours"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "recharts",
@@ -6586,7 +7730,17 @@ export const libraries: Library[] = [
       310
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Chart components",
+      "runtime": "React",
+      "avoidWhen": "You need full control of every drawing primitive.",
+      "tags": [
+        "Ready-made",
+        "Components"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "recoil",
@@ -6618,7 +7772,20 @@ export const libraries: Library[] = [
       62
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Fetch wrapper",
+      "runtime": "Fetch API",
+      "avoidWhen": "Your first requirement is a shared cache across screens.",
+      "tags": [
+        "HTTP client",
+        "Lightweight"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Transport": "Fetch"
+      }
+    }
   },
   {
     "id": "redocly",
@@ -6634,7 +7801,16 @@ export const libraries: Library[] = [
       10
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "API documentation",
+      "runtime": "CLI",
+      "avoidWhen": "You need a generated TypeScript API client.",
+      "tags": [
+        "API documentation"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "redux-toolkit",
@@ -6650,7 +7826,23 @@ export const libraries: Library[] = [
       457
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Action-based store",
+      "runtime": "JavaScript",
+      "avoidWhen": "You only need to share a handful of values across siblings.",
+      "tags": [
+        "Redux",
+        "Store",
+        "Selectors"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Updates": "Dispatch actions",
+        "Reading": "Selectors",
+        "Structure": "Slices and reducers"
+      }
+    }
   },
   {
     "id": "redwoodjs-redwoodsdk",
@@ -6907,7 +8099,16 @@ export const libraries: Library[] = [
       213
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Bundling",
+      "runtime": "Build time",
+      "avoidWhen": "You only need to execute a development script.",
+      "tags": [
+        "Bundling"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "roosterjs",
@@ -6971,7 +8172,23 @@ export const libraries: Library[] = [
       319
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Redux API slice",
+      "runtime": "Redux Toolkit",
+      "avoidWhen": "Your team wants to avoid adding a Redux store.",
+      "tags": [
+        "Server state",
+        "Mutations",
+        "Redux"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Cache": "Endpoints and arguments",
+        "Updates": "Invalidate tags",
+        "Transport": "Fetch base query or custom"
+      }
+    }
   },
   {
     "id": "saas-ui",
@@ -7051,7 +8268,16 @@ export const libraries: Library[] = [
       345
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Error monitoring",
+      "runtime": "React SDK",
+      "avoidWhen": "You only need to print local development logs.",
+      "tags": [
+        "Error monitoring"
+      ],
+      "pricing": "Unknown"
+    }
   },
   {
     "id": "sequelize",
@@ -7099,7 +8325,22 @@ export const libraries: Library[] = [
       483
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Editable components",
+      "runtime": "React",
+      "avoidWhen": "You prefer to update components through a single package.",
+      "tags": [
+        "Ready-made",
+        "Tailwind",
+        "Source code"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Styling": "Customizable",
+        "Delivery": "Copy source"
+      }
+    }
   },
   {
     "id": "shiki",
@@ -7115,7 +8356,16 @@ export const libraries: Library[] = [
       488
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Editor themes",
+      "runtime": "JavaScript",
+      "avoidWhen": "You only need an unstyled code block.",
+      "tags": [
+        "Editor themes"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "shiki-magic-move",
@@ -7291,7 +8541,16 @@ export const libraries: Library[] = [
       577
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Shared navigation",
+      "runtime": "React Native / Next.js",
+      "avoidWhen": "The app targets only one platform.",
+      "tags": [
+        "Shared navigation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "sonner",
@@ -7307,7 +8566,16 @@ export const libraries: Library[] = [
       502
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Toasts",
+      "runtime": "React",
+      "avoidWhen": "The user needs to receive updates after closing the page.",
+      "tags": [
+        "Toasts"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "spacetime",
@@ -7355,7 +8623,16 @@ export const libraries: Library[] = [
       116
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Inline highlighting",
+      "runtime": "JavaScript",
+      "avoidWhen": "Your team already has a build-time highlighting pipeline.",
+      "tags": [
+        "Inline highlighting"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "spin-delay",
@@ -7450,8 +8727,19 @@ export const libraries: Library[] = [
     "sourceIds": [
       24
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://supabase.com/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "SQL backend",
+      "runtime": "JavaScript SDK",
+      "avoidWhen": "You only need an ephemeral cache.",
+      "tags": [
+        "SQL backend"
+      ],
+      "pricing": "Free + paid"
+    }
   },
   {
     "id": "supabase-ui-library",
@@ -7531,7 +8819,16 @@ export const libraries: Library[] = [
       320
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Rendering boundaries",
+      "runtime": "React",
+      "avoidWhen": "You need the client that actually sends the requests.",
+      "tags": [
+        "Suspense"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "swagger",
@@ -7595,7 +8892,23 @@ export const libraries: Library[] = [
       321
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Read & revalidate",
+      "runtime": "React",
+      "avoidWhen": "You want a centrally defined set of Redux endpoints.",
+      "tags": [
+        "Server state",
+        "Mutations",
+        "Lightweight"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Cache": "Shared by key",
+        "Updates": "Mutate and revalidate",
+        "Transport": "Bring a fetcher"
+      }
+    }
   },
   {
     "id": "t3-env",
@@ -7643,7 +8956,17 @@ export const libraries: Library[] = [
       482
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Utility classes",
+      "runtime": "Build time",
+      "avoidWhen": "The team prefers to keep styles in component-specific stylesheets.",
+      "tags": [
+        "Utilities",
+        "Framework-agnostic"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "tailwind-plus",
@@ -7707,7 +9030,21 @@ export const libraries: Library[] = [
       350
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Typed form state",
+      "runtime": "React",
+      "avoidWhen": "A simple native form already handles your use case.",
+      "tags": [
+        "Headless",
+        "Validation",
+        "TypeScript"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Field binding": "Field components"
+      }
+    }
   },
   {
     "id": "tanstack-pacer",
@@ -7739,7 +9076,23 @@ export const libraries: Library[] = [
       322
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Server-state cache",
+      "runtime": "React",
+      "avoidWhen": "You just need an HTTP request with custom headers.",
+      "tags": [
+        "Server state",
+        "Mutations",
+        "Pagination"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Cache": "Query keys",
+        "Updates": "Invalidate or patch queries",
+        "Transport": "Bring a fetcher"
+      }
+    }
   },
   {
     "id": "tanstack-router",
@@ -7755,7 +9108,17 @@ export const libraries: Library[] = [
       426
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Typed routes",
+      "runtime": "React",
+      "avoidWhen": "You only need simple links between static pages.",
+      "tags": [
+        "Routes",
+        "TypeScript"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "tanstack-table",
@@ -7779,7 +9142,25 @@ export const libraries: Library[] = [
       490
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Headless table",
+      "runtime": "React",
+      "avoidWhen": "You need an editable grid with a finished UI on day one.",
+      "tags": [
+        "Headless",
+        "Sorting",
+        "Filtering",
+        "Pagination"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Rendering": "Your markup",
+        "Virtualization": "Separate library",
+        "Editing": "Build cell controls",
+        "Grouping": "Row model"
+      }
+    }
   },
   {
     "id": "tanstack-virtual",
@@ -7795,7 +9176,16 @@ export const libraries: Library[] = [
       491
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Virtualization",
+      "runtime": "React",
+      "avoidWhen": "Your bottleneck is repeated network requests while typing.",
+      "tags": [
+        "Virtualization"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "the-design-system-guide",
@@ -7859,7 +9249,16 @@ export const libraries: Library[] = [
       393
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Key bindings",
+      "runtime": "Browser",
+      "avoidWhen": "You need a rendered menu of searchable commands.",
+      "tags": [
+        "Key bindings"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "tinyqueue",
@@ -8003,7 +9402,16 @@ export const libraries: Library[] = [
       113
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Local inference",
+      "runtime": "JavaScript",
+      "avoidWhen": "You want to delegate model execution to a hosted endpoint.",
+      "tags": [
+        "Local inference"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "tremor",
@@ -8153,7 +9561,16 @@ export const libraries: Library[] = [
       164
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Package bundling",
+      "runtime": "Build time",
+      "avoidWhen": "You want to review API changes without creating a bundle.",
+      "tags": [
+        "Package bundling"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "tsx",
@@ -8169,7 +9586,16 @@ export const libraries: Library[] = [
       571
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Script execution",
+      "runtime": "Node.js",
+      "avoidWhen": "You need to ship a bundled library to consumers.",
+      "tags": [
+        "Script execution"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "turso",
@@ -8235,7 +9661,16 @@ export const libraries: Library[] = [
       513
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Utility types",
+      "runtime": "TypeScript",
+      "avoidWhen": "You need runtime data checks.",
+      "tags": [
+        "Utility types"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "typechat",
@@ -8427,7 +9862,16 @@ export const libraries: Library[] = [
       349
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Upload interface",
+      "runtime": "React",
+      "avoidWhen": "A single native file input covers the upload.",
+      "tags": [
+        "Upload interface"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "upstash",
@@ -8442,8 +9886,19 @@ export const libraries: Library[] = [
     "sourceIds": [
       23
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://upstash.com/pricing/redis"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Redis service",
+      "runtime": "JavaScript SDK",
+      "avoidWhen": "You need a relational data model.",
+      "tags": [
+        "Redis service"
+      ],
+      "pricing": "Free + paid"
+    }
   },
   {
     "id": "use-context-menu",
@@ -8475,7 +9930,16 @@ export const libraries: Library[] = [
       380
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Debouncing",
+      "runtime": "React",
+      "avoidWhen": "All input changes must take effect immediately.",
+      "tags": [
+        "Debouncing"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "usehooks",
@@ -8619,8 +10083,19 @@ export const libraries: Library[] = [
     "sourceIds": [
       35
     ],
-    "references": [],
-    "sourceStatus": "available"
+    "references": [
+      "https://vercel.com/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Managed deployments",
+      "runtime": "Cloud",
+      "avoidWhen": "You must run every deployment on your own infrastructure.",
+      "tags": [
+        "Managed deployments"
+      ],
+      "pricing": "Free + paid"
+    }
   },
   {
     "id": "vercel-ai-chatbot",
@@ -8668,7 +10143,16 @@ export const libraries: Library[] = [
       203
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Image generation",
+      "runtime": "Server",
+      "avoidWhen": "You need to preview an external page in your feed.",
+      "tags": [
+        "Image generation"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "vercel-platforms-starter-kit",
@@ -8735,7 +10219,17 @@ export const libraries: Library[] = [
       373
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Visualization primitives",
+      "runtime": "React",
+      "avoidWhen": "You want a finished chart with minimal assembly.",
+      "tags": [
+        "Headless",
+        "Custom charts"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "vits-web",
@@ -8831,7 +10325,16 @@ export const libraries: Library[] = [
       276
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Browser push",
+      "runtime": "Node.js",
+      "avoidWhen": "A brief message in the current tab will do.",
+      "tags": [
+        "Browser push"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "web-dev",
@@ -8879,7 +10382,16 @@ export const libraries: Library[] = [
       554
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Worker pools",
+      "runtime": "Browser / Node.js",
+      "avoidWhen": "You only need a timer to start a small background task.",
+      "tags": [
+        "Worker pools"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "workos",
@@ -8911,7 +10423,16 @@ export const libraries: Library[] = [
       280
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "WebSocket connections",
+      "runtime": "Node.js",
+      "avoidWhen": "A short HTTP request covers each interaction.",
+      "tags": [
+        "WebSocket connections"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "wxt",
@@ -8991,7 +10512,17 @@ export const libraries: Library[] = [
       125
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Transform and validate",
+      "runtime": "JavaScript",
+      "avoidWhen": "You only need compile-time types.",
+      "tags": [
+        "Validation",
+        "Parsing"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "zenstack",
@@ -9039,7 +10570,17 @@ export const libraries: Library[] = [
       128
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Inferred schemas",
+      "runtime": "TypeScript",
+      "avoidWhen": "You already have a schema standard shared with other languages.",
+      "tags": [
+        "TypeScript",
+        "Parsing"
+      ],
+      "pricing": "Open source"
+    }
   },
   {
     "id": "zod-mock",
@@ -9087,7 +10628,23 @@ export const libraries: Library[] = [
       454
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "External store",
+      "runtime": "React / JavaScript",
+      "avoidWhen": "You need a prescribed action and reducer structure across teams.",
+      "tags": [
+        "Lightweight",
+        "Store",
+        "Selectors"
+      ],
+      "pricing": "Open source",
+      "criteria": {
+        "Updates": "Store functions",
+        "Reading": "Selectors",
+        "Structure": "Choose your own"
+      }
+    }
   },
   {
     "id": "zx",
@@ -9104,5 +10661,42 @@ export const libraries: Library[] = [
     ],
     "references": [],
     "sourceStatus": "available"
+  },
+  {
+    "id": "cypress",
+    "name": "Cypress",
+    "category": "testing",
+    "description": "Run end-to-end and component tests in a browser and inspect each step in a command log.",
+    "goodFor": "Debugging a checkout flow interactively as you write the test.",
+    "monogram": "Cy",
+    "kind": "Testing tool",
+    "official": "https://docs.cypress.io/app/get-started/why-cypress",
+    "keywords": [
+      "e2e",
+      "component testing",
+      "cypress"
+    ],
+    "sourceIds": [],
+    "references": [
+      "https://www.cypress.io/pricing"
+    ],
+    "sourceStatus": "available",
+    "decision": {
+      "focus": "Interactive tests",
+      "runtime": "Browser / Node.js",
+      "avoidWhen": "You need to control multiple isolated browser contexts in one test.",
+      "tags": [
+        "End-to-end",
+        "Component tests",
+        "Interactive"
+      ],
+      "pricing": "Free + paid",
+      "criteria": {
+        "Interaction": "Queued commands",
+        "Debugging": "Interactive command log",
+        "Isolation": "Test isolation",
+        "Runner": "Cypress App"
+      }
+    }
   }
 ];

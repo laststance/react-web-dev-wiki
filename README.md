@@ -2,7 +2,15 @@
 
 An English field guide for finding libraries and tools by what you want to build. Built with Blume, Astro MDX, and static Pagefind search.
 
-Browse **562 libraries, tools, and resources in 59 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
+Browse **563 libraries, tools, and resources in 59 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
+
+## Decision Cards
+
+See where each library fits, what to watch for, and when to choose another tool. Visit `/` to start. The complete category index is at `/categories`.
+
+The guide reads reviewed decisions from `content/libraries.ts` and task aliases from `content/categories.ts`. Unreviewed entries use the category boundary for the counter-condition. Unknown values do not count as free or unsupported. Package licenses and React peer ranges in `content/package-licenses.json` come from the versioned npm package manifests. They apply only to the package, independently of service plans. Weekly counts use the existing snapshot. Cypress has no count in that snapshot.
+
+Set `PLAYWRIGHT_PORT` to a distinct local port for concurrent browser tests in different worktrees.
 
 ## Run locally
 
@@ -59,7 +67,7 @@ Catalog tests reconcile every original source occurrence and validate publishabl
 
 ## Source migration
 
-The October 24, 2026 migration captured 201 public Notion pages and 612 saved-link occurrences. Those resolve to 577 distinct URLs and 561 distinct catalog entries. The previously approved MUI X Data Grid entry brings the total to 562. All source occurrences remain traceable in `migration/report.json`; nothing was deleted from Notion.
+The October 24, 2026 migration captured 201 public Notion pages and 612 saved-link occurrences. Those resolve to 577 distinct URLs and 561 distinct catalog entries. The previously approved MUI X Data Grid entry and the Cypress entry bring the total to 563. All source occurrences remain traceable in `migration/report.json`; nothing was deleted from Notion.
 
 The `migration/` directory is a read-only historical record. The scripts `fetch-notion.ts`, `check-sources.ts`, and `import-notion.ts` document the one-time process and are not part of normal development or CI. Re-running the importer overwrites canonical catalog files; do so only when intentionally rebuilding the migration from its snapshots.
 

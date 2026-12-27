@@ -120,7 +120,11 @@ ${sections.join("\n")}
 for (const category of categories) {
   const entries = getRankedLibraries(category.id);
   const taskRoute = `tasks/${category.taskId}`;
-  await page(category.id, category.title, category.description, `${libraryList(entries, false)}
+  await page(category.id, category.title, category.description, `<DecisionCards category="${category.id}">
+
+${libraryList(entries, false)}
+
+</DecisionCards>
 
 <div class="directory-links not-prose" data-pagefind-ignore>
   <a href="/${category.id}.md" download>Download Markdown</a>
@@ -138,7 +142,8 @@ ${libraryList(entries, true)}
 // Lead with the application data categories so data fetching is visible from the top of the directory.
 const dataGroup = categories.find((category) => category.id === "data-fetching")?.group;
 const homeGroups = dataGroup ? [dataGroup, ...groups.filter((group) => group !== dataGroup)] : groups;
-await page("", "Browse libraries", `A curated directory of ${libraries.length} libraries and tools for building React apps.`, `<div class="directory-index">
+await page("", "Decision Cards", "See where each library fits, what to watch for, and when to choose another tool.", `<DecisionCards />`);
+await page("categories", "Browse libraries", `A curated directory of ${libraries.length} libraries and tools for building React apps.`, `<div class="directory-index">
   ${homeGroups.map((group) => `<section class="directory-group">
     <h2>${escapeMdx(group)}</h2>
     <CategoryGrid group=${JSON.stringify(group)} />
@@ -170,11 +175,11 @@ Weekly npm downloads provide one signal for packages on npm. Automated installs 
 
 [Find a task →](/tasks)
 
-[Browse all categories →](/)`);
+[Browse all categories →](/categories)`);
 
 // Remove only obsolete files recorded by an earlier generation.
 for (const path of previous) {
   if (!generated.includes(path) && /^[a-z0-9/-]+\.mdx$/.test(path)) await rm(new URL(`../docs/${path}`, import.meta.url), { force: true });
 }
 await writeFile(manifest, JSON.stringify(generated, null, 2) + "\n");
-console.log(`Generated ${categories.length} categories, ${categories.length} task pages, and 3 index pages (${generated.length} total).`);
+console.log(`Generated ${categories.length} categories, ${categories.length} task pages, and 4 index pages (${generated.length} total).`);

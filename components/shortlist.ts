@@ -1,0 +1,321 @@
+import type { Entry, Guide, Topic } from '../content/guide.ts'
+import { restore } from './guide-model.ts'
+
+type Child = Node | string
+export function el<K extends keyof HTMLElementTagNameMap>(tag: K, style = '', ...children: Child[]) {
+  const node = document.createElement(tag)
+  if (style) node.className = style
+  node.append(...children)
+  return node
+}
+
+export function button(label: string, click: () => void, style = 'control') {
+  const node = el('button', style, label)
+  node.type = 'button'
+  node.onclick = click
+  return node
+}
+
+export function link(label: string, url: string, external = false) {
+  const node = el('a', 'guide-link', label)
+  node.href = url
+  if (external) {
+    node.target = '_blank'
+    node.rel = 'noopener noreferrer'
+    node.append(' ↗')
+  }
+  return node
+}
+
+export function choice(values: string[], label: string, current = '') {
+  const select = el('select', 'control', new Option(label, ''), ...values.map((v) => new Option(v, v)))
+  select.setAttribute('aria-label', label)
+  select.value = current
+  return select
+}
+
+export function sync(params: Record<string, string>) {
+  const url = new URL(location.href)
+  for (const [key, value] of Object.entries(params)) {
+    if (value) url.searchParams.set(key, value)
+    else url.searchParams.delete(key)
+  }
+  history.replaceState(history.state, '', url)
+}
+
+export const compact = new Intl.NumberFormat('en-US', { notation: 'compact', maximumSignificantDigits: 3 })
+export function usage(entry: Entry) {
+  const count = entry.downloads
+  const value = el('span', 'usage', count === null ? 'Unknown' : compact.format(count))
+  value.title =
+    count === null
+      ? 'No weekly npm count'
+      : count.toLocaleString('en-US') + ' weekly downloads of ' + entry.packageName
+  return value
+}
+
+export function fact(label: string, value: Child) {
+  return el('div', 'fact', el('dt', '', label), el('dd', '', value))
+}
+
+export class Shortlist {
+  data: Guide
+  selected: Entry[]
+  private key: string
+  private root: HTMLElement
+  private drawer: HTMLDialogElement
+  private modal: HTMLDialogElement
+  private tray: HTMLElement | null
+  onChange = () => {}
+
+  constructor(root: HTMLElement, key = 'compare') {
+    this.root = root
+    this.key = key
+    this.data = JSON.parse(root.querySelector('[data-guide]')!.textContent!)
+    this.selected = restore(this.data.entries, new URLSearchParams(location.search).get(key))
+    this.drawer = root.querySelector('.details')!
+    this.modal = root.querySelector('.compare-dialog')!
+    this.tray = root.querySelector('[data-tray]')
+    for (const dialog of [this.drawer, this.modal]) {
+      dialog.addEventListener('click', (event) => {
+        if (event.target !== dialog) return
+        const r = dialog.getBoundingClientRect()
+        if (
+          event.clientX < r.left ||
+          event.clientX > r.right ||
+          event.clientY < r.top ||
+          event.clientY > r.bottom
+        )
+          dialog.close()
+      })
+    }
+  }
+
+  topic(entry: Entry): Topic {
+    return this.data.topics.find((t) => t.id === entry.category)!
+  }
+
+  toggle(entry: Entry) {
+    if (this.selected.includes(entry)) this.set(this.selected.filter((item) => item !== entry))
+    else if (
+      this.selected.length < 3 &&
+      (!this.selected.length || this.selected[0].category === entry.category)
+    ) {
+      this.set([...this.selected, entry])
+    }
+  }
+
+  set(entries: Entry[]) {
+    this.selected = restore(this.data.entries, entries.map((e) => e.id).join(','))
+    sync({ [this.key]: this.selected.map((e) => e.id).join(',') })
+    this.refresh()
+    this.onChange()
+  }
+
+  pick(entry: Entry) {
+    const node = button('Compare', () => this.toggle(entry), 'control pick')
+    node.dataset.pick = entry.id
+    node.setAttribute('aria-label', 'Compare ' + entry.name)
+    this.updateButton(node, entry)
+    return node
+  }
+
+  private updateButton(node: HTMLButtonElement, entry: Entry) {
+    const active = this.selected.includes(entry)
+    const wrongGroup = this.selected.length && this.selected[0].category !== entry.category
+    node.disabled = !active && (!!wrongGroup || this.selected.length === 3)
+    node.title = node.disabled
+      ? wrongGroup
+        ? 'Clear your comparison to switch categories'
+        : 'Remove a tool to select another'
+      : ''
+    // Touch and screen reader users cannot reach the title, so point to the visible hint too.
+    if (node.disabled) node.setAttribute('aria-describedby', 'compare-hint')
+    else node.removeAttribute('aria-describedby')
+    node.setAttribute('aria-pressed', String(active))
+    node.textContent = active ? '✓ Selected' : '+ Compare'
+  }
+
+  refresh() {
+    this.root.querySelectorAll<HTMLButtonElement>('[data-pick]').forEach((node) => {
+      const entry = this.data.entries.find((e) => e.id === node.dataset.pick)
+      if (entry) this.updateButton(node, entry)
+    })
+    if (!this.tray) return
+    const compare = button(
+      'Compare (' + this.selected.length + '/3)',
+      () => {
+        this.modal.replaceChildren(
+          button('Close', () => this.modal.close(), 'control close'),
+          this.matrix(),
+        )
+        this.modal.showModal()
+      },
+      'control solid',
+    )
+    compare.disabled = this.selected.length < 2
+    this.tray.hidden = this.selected.length === 0
+    // Rebuilding the tray drops keyboard focus, so note which control had it.
+    const focused = [...this.tray.querySelectorAll('button')].findIndex((node) => node === document.activeElement)
+    const hint = el('p', 'fine', this.nextStep())
+    hint.id = 'compare-hint'
+    this.tray.replaceChildren(
+      el('div', 'tray-picks', ...this.selected.map((entry) => this.remove(entry)), hint),
+      button('Clear', () => this.set([]), 'text-action'),
+      compare,
+    )
+    if (focused >= 0) this.restoreFocus(focused)
+  }
+
+  /**
+   * Moves focus to a nearby control after a tray button removes itself.
+   *
+   * `refresh` calls this only when a tray button had focus before the rebuild.
+   *
+   * @param index - Position of the button that had focus among the old tray buttons.
+   */
+  private restoreFocus(index: number) {
+    const tokens = [...this.tray!.querySelectorAll<HTMLButtonElement>('.token')]
+    // With an empty tray, stay on screen: use the first Compare button in view.
+    const inView = [...this.root.querySelectorAll<HTMLButtonElement>('[data-pick]')].find((node) => {
+      const { left, top, width, height } = node.getBoundingClientRect()
+      return node.contains(document.elementFromPoint(left + width / 2, top + height / 2))
+    })
+    const next = tokens[Math.min(index, tokens.length - 1)] ?? inView ?? this.root.querySelector('input')
+    next?.focus({ preventScroll: true })
+  }
+
+  /**
+   * Says what the visitor can add next, and why other Compare buttons are off.
+   *
+   * `refresh` calls this each time the selection changes and shows the text in the tray.
+   *
+   * @returns An empty string when nothing is selected, because the tray is hidden.
+   */
+  private nextStep() {
+    if (!this.selected.length) return ''
+    const category = this.topic(this.selected[0]).title
+    if (this.selected.length === 3) return category + ' only · Remove a tool to add another'
+    return category + ' only · Add 1 more' + (this.selected.length === 1 ? ' to compare' : ' or compare now')
+  }
+
+  remove(entry: Entry) {
+    const node = button(entry.name + ' ×', () => this.toggle(entry), 'control token')
+    node.setAttribute('aria-label', 'Remove ' + entry.name)
+    return node
+  }
+
+  quick(entry: Entry, label = 'Quick view') {
+    const node = button(label, () => this.inspect(entry), 'text-action')
+    node.setAttribute(
+      'aria-label',
+      label === entry.name ? 'Details for ' + entry.name : label + ' ' + entry.name,
+    )
+    return node
+  }
+
+  private inspect(entry: Entry) {
+    const {
+      name,
+      description,
+      focus,
+      goodFor,
+      avoidWhen,
+      pricing,
+      license,
+      runtime,
+      packageName,
+      version,
+      official,
+    } = entry
+    const title = el('h2', '', name)
+    title.id = 'inspect-title'
+    const topic = this.topic(entry)
+    const facts = el(
+      'dl',
+      'guide-facts',
+      fact('Best for', goodFor),
+      fact('Avoid if', avoidWhen),
+      fact(topic.criterion, focus),
+      ...Object.entries(entry.criteria).map(([k, v]) => fact(k, v)),
+      fact('Pricing', pricing),
+      fact('Runtime', runtime),
+      fact('Package', packageName ? packageName + (version ? '@' + version : '') : 'Unknown'),
+      fact('Package license', license),
+      fact('Weekly npm', usage(entry)),
+    )
+    if (entry.caveat) facts.append(fact('Note', entry.caveat))
+    const pick = this.modal.open ? null : this.pick(entry)
+    this.drawer.replaceChildren(
+      button('Close', () => this.drawer.close(), 'control close'),
+      el('span', 'eyebrow', topic.title),
+      title,
+      el('p', 'muted', description),
+      facts,
+      el('p', 'fine', this.data.period + ' · A package license does not cover hosted service fees.'),
+      el(
+        'div',
+        'guide-actions',
+        link('Official source', official, true),
+        ...(entry.pricingUrl ? [link('Pricing and plans', entry.pricingUrl, true)] : []),
+        ...(pick ? [pick] : []),
+      ),
+      // The drawer covers the tray, so repeat the reason here.
+      ...(pick?.disabled ? [el('p', 'fine', pick.title)] : []),
+    )
+    this.drawer.showModal()
+    this.drawer.scrollTop = 0
+  }
+
+  matrix() {
+    const entries = this.selected
+    const topic = this.topic(entries[0])
+    const copy = button('Copy link', async () => {
+      try {
+        await navigator.clipboard.writeText(location.href)
+        copy.textContent = 'Copied'
+      } catch {
+        const input = el('input', 'control')
+        input.value = location.href
+        input.readOnly = true
+        input.setAttribute('aria-label', 'Comparison link')
+        copy.replaceWith(input)
+        input.select()
+      }
+    })
+    const table = el('table', 'guide-table')
+    const header = el('tr', '', el('th', '', 'Criteria'))
+    for (const e of entries) header.append(el('th', '', this.quick(e, e.name)))
+    table.append(el('thead', '', header))
+    const body = el('tbody')
+    const row = (label: string, read: (e: Entry) => Child) => {
+      const heading = el('th', '', label)
+      heading.scope = 'row'
+      body.append(el('tr', '', heading, ...entries.map((e) => el('td', '', read(e)))))
+    }
+    row(topic.criterion, (e) => e.focus)
+    row('Best for', (e) => e.goodFor)
+    row('Avoid if', (e) => e.avoidWhen)
+    for (const key of new Set(entries.flatMap((e) => Object.keys(e.criteria))))
+      row(key, (e) => e.criteria[key] ?? 'Unknown')
+    row('Pricing', (e) => (e.pricingUrl ? link(e.pricing, e.pricingUrl, true) : e.pricing))
+    row('Package license', (e) => e.license)
+    row('Runtime', (e) => e.runtime)
+    row('Weekly npm', usage)
+    row('Source', (e) => link('Official docs', e.official, true))
+    table.append(body)
+    const scroll = el('div', 'matrix-scroll', table)
+    scroll.tabIndex = 0
+    return el(
+      'section',
+      'matrix',
+      el('div', 'guide-line', el('h2', '', topic.title), copy),
+      scroll,
+      el(
+        'p',
+        'fine',
+        'Weekly downloads · ' + this.data.period + ' · Unknown means the catalog has no verified value.',
+      ),
+    )
+  }
+}

@@ -13,7 +13,7 @@ for (const { packageName, name, href } of [
 
     // Act
     await search.fill(packageName);
-    const selected = page.getByRole("option", { selected: true });
+    const selected = page.locator("[data-blume-search-results]").getByRole("option", { selected: true });
     await expect(selected).toHaveAttribute("href", href);
     await expect(selected).toContainText(name);
     await search.press("Enter");
@@ -59,7 +59,7 @@ test("the exact npm name opens Auth.js when Pagefind returns no matching pages",
   await search.fill("large dataset");
   await expect(page.getByText("No results found.", { exact: true })).toBeVisible();
   await search.fill("next-auth");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
   await search.press("Enter");
 
   // Assert
@@ -86,7 +86,7 @@ test("a rejected Pagefind query shows an error and exact npm names remain availa
   // Assert
   await expect(page.getByText("Something went wrong. Please try again.", { exact: true })).toBeVisible();
   await search.fill("next-auth");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
 });
 
 test("a failed Pagefind fragment leaves results from the other fragments usable", async ({ page }) => {
@@ -108,7 +108,7 @@ test("a failed Pagefind fragment leaves results from the other fragments usable"
   await search.fill("large dataset");
 
   // Assert
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/data-tables");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/data-tables");
   expect(blockedFragment).toBe(true);
   await expect(page.getByText("Something went wrong. Please try again.", { exact: true })).not.toBeVisible();
   await search.press("Enter");
@@ -137,12 +137,12 @@ test("failed Pagefind fragments allow exact npm matches and recover on the next 
   // Assert
   await expect(page.getByText("Something went wrong. Please try again.", { exact: true })).toBeVisible();
   expect(blockedFragments).toBeGreaterThan(0);
-  await expect(page.getByRole("option")).toHaveCount(0);
+  await expect(page.locator("[data-blume-search-results]").getByRole("option")).toHaveCount(0);
   await search.fill("next-auth");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
   connectionRestored = true;
   await search.fill("large dataset");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
 });
 
 test("exact npm names remain available when the Pagefind module fails to load", async ({ page }) => {
@@ -156,11 +156,11 @@ test("exact npm names remain available when the Pagefind module fails to load", 
   await search.fill("next-auth");
 
   // Assert
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
   await search.fill("large dataset");
   await expect(page.getByText("Something went wrong. Please try again.", { exact: true })).toBeVisible();
   await search.fill("next-auth");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
 });
 
 test("ordinary search recovers after the first Pagefind module request fails", async ({ page }) => {
@@ -188,7 +188,7 @@ test("ordinary search recovers after the first Pagefind module request fails", a
   await search.fill("large dataset");
 
   // Assert
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
   expect(moduleRequests).toBe(2);
 });
 
@@ -217,9 +217,9 @@ test("ordinary search creates a fresh index after the entry metadata responds wi
   await search.fill("large dataset");
 
   // Assert
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/tasks/explore-a-large-dataset");
   await search.fill("runtime validation");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/validation");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/validation");
   expect(entryRequests).toBe(2);
 });
 
@@ -241,7 +241,7 @@ test("an exact npm name opens its row while the Pagefind entry request is still 
 
     // Act
     await search.fill("next-auth");
-    await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
+    await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/auth#library-auth-js");
     await search.press("Enter");
 
     // Assert
@@ -296,7 +296,7 @@ test("an older query cannot replace the cached fragment already read by the acti
   await page.evaluate(() => document.dispatchEvent(new Event("test:finish-last-fragment")));
 
   // Assert
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/validation#library-zod");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/validation#library-zod");
 });
 
 test("expired exact npm queries do not start Pagefind work once the shared index becomes ready", async ({ page }) => {
@@ -329,7 +329,7 @@ test("expired exact npm queries do not start Pagefind work once the shared index
   await page.goto("/");
   await page.keyboard.press("ControlOrMeta+k");
   const search = page.getByRole("combobox", { name: "Search libraries" });
-  const selected = page.getByRole("option", { selected: true });
+  const selected = page.locator("[data-blume-search-results]").getByRole("option", { selected: true });
   const html = page.locator("html");
   await expect(html).toHaveAttribute("data-instances", "1");
 
@@ -350,7 +350,7 @@ test("expired exact npm queries do not start Pagefind work once the shared index
   await expect(html).toHaveAttribute("data-instances", "1");
   await search.fill("next-auth");
   await expect(selected).toHaveAttribute("href", "/auth#library-auth-js");
-  await expect(page.getByRole("option").filter({ hasText: "Data tables" })).toBeVisible();
+  await expect(page.locator("[data-blume-search-results]").getByRole("option").filter({ hasText: "Data tables" })).toBeVisible();
 });
 
 test("an active query waits for an earlier read of the same fragment ID", async ({ page }) => {
@@ -393,5 +393,5 @@ test("an active query waits for an earlier read of the same fragment ID", async 
 
   // Assert
   await expect(html).toHaveAttribute("data-second-read-at", "settled");
-  await expect(page.getByRole("option", { selected: true })).toHaveAttribute("href", "/validation#library-zod");
+  await expect(page.locator("[data-blume-search-results]").getByRole("option", { selected: true })).toHaveAttribute("href", "/validation#library-zod");
 });

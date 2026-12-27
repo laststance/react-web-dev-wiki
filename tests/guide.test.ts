@@ -1,0 +1,348 @@
+import { test, expect } from '@playwright/test'
+
+test('the guide fits desktop and mobile layouts in both themes', async ({ page }) => {
+  // Arrange
+  const errors: string[] = []
+  page.on('pageerror', (error) => errors.push(error.message))
+  await page.goto('/')
+  const guide = page.locator('.guide')
+  await expect(guide.getByRole('searchbox')).toBeVisible()
+
+  // Act
+  for (const theme of ['light', 'dark']) {
+    if (theme === 'dark') await page.getByRole('button', { name: 'Toggle theme' }).click()
+    for (const width of [1440, 390]) {
+      await page.setViewportSize({ width, height: width === 390 ? 844 : 960 })
+      await page.mouse.move(5, 100)
+      await page.evaluate(async () => {
+        await document.fonts.ready
+        await new Promise(requestAnimationFrame)
+        await Promise.all(document.getAnimations().map((animation) => animation.finished))
+      })
+      await page.screenshot({ path: 'qa/decision-cards-' + theme + '-' + width + '.png' })
+
+      // Assert
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
+      await expect(guide.locator('[data-pick], [data-suggest] button').first()).toBeVisible()
+      expect(errors).toEqual([])
+    }
+  }
+})
+
+test('the home page aligns its section label, title and card facts on wide screens', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 1440, height: 1024 })
+  await page.goto('/')
+  await page.locator('.cards .fact').first().waitFor()
+
+  // Act
+  const edges = await page.locator('#blume-content').evaluate((main) => {
+    const box = (selector: string) => main.querySelector(selector)!.getBoundingClientRect()
+    return {
+      title: box('h1').left,
+      section: box('nav[aria-label]').left,
+      term: box('.cards dt').top,
+      value: box('.cards dd').top,
+    }
+  })
+
+  // Assert
+  expect(Math.abs(edges.title - edges.section)).toBeLessThanOrEqual(1)
+  expect(Math.abs(edges.term - edges.value)).toBeLessThanOrEqual(1)
+})
+
+test('small screens show the whole search hint on the home page', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const input = page.locator('decision-cards').getByRole('searchbox')
+  await input.waitFor()
+  await page.evaluate(() => document.fonts.ready)
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390]) {
+    // Act
+    await page.setViewportSize({ width, height: 812 })
+    const hintFits = await input.evaluate((field: HTMLInputElement) => {
+      const context = document.createElement('canvas').getContext('2d')!
+      context.font = getComputedStyle(field, '::placeholder').font
+      return context.measureText(field.placeholder).width <= field.clientWidth
+    })
+
+    // Assert
+    expect.soft(hintFits, 'Search hint at ' + width).toBe(true)
+  }
+})
+
+test('small screens keep each quick view term on one line beside its value', async ({ page }) => {
+  // Arrange
+  await page.goto('/auth')
+  const quick = page.getByRole('button', { name: 'Quick view Clerk' })
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390]) {
+    // Act
+    await page.setViewportSize({ width, height: 812 })
+    await quick.click()
+    const drawer = page.getByRole('dialog')
+    const geometry = await drawer.getByText('Organizations', { exact: true }).evaluate((term) => {
+      const range = document.createRange()
+      range.selectNodeContents(term)
+      const top = term.getBoundingClientRect().top
+      return {
+        lines: range.getClientRects().length,
+        offset: Math.abs(term.nextElementSibling!.getBoundingClientRect().top - top),
+      }
+    })
+
+    // Assert
+    expect.soft(geometry.lines, 'Organizations at ' + width).toBe(1)
+    expect.soft(geometry.offset, 'Term alignment at ' + width).toBeLessThanOrEqual(1)
+    expect(await drawer.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true)
+    await page.keyboard.press('Escape')
+  }
+})
+
+test('a category filter narrows the cards and quick view preserves the shortlist', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching')
+  const guide = page.locator('decision-cards')
+  const pick = (name: string) => guide.getByRole('button', { name: 'Compare ' + name, exact: true })
+  const quick = guide.getByRole('button', { name: 'Quick view SWR' })
+
+  // Act
+  await guide.getByRole('button', { name: 'Server state', exact: true }).click()
+  await expect(guide.locator('.cards .library-row')).toHaveCount(3)
+  await pick('TanStack Query').click()
+  await quick.click()
+  const details = page.getByRole('dialog')
+  await expect(details.getByRole('heading', { name: 'SWR' })).toBeVisible()
+  await details.getByRole('button', { name: 'Compare SWR' }).click()
+  await page.keyboard.press('Escape')
+
+  // Assert
+  await expect(quick).toBeFocused()
+  await expect(pick('SWR')).toHaveAttribute('aria-pressed', 'true')
+  await guide.getByRole('button', { name: 'Compare (2/3)' }).click()
+  await expect(page.getByRole('table')).toContainText('Revalidate', { ignoreCase: true })
+  await page.screenshot({ path: 'qa/card-comparison.png' })
+  await page.keyboard.press('Escape')
+  await page.reload()
+  await expect(guide.getByRole('button', { name: 'Compare (2/3)' })).toBeEnabled()
+})
+
+test('the catalog matches packages and recovers from incompatible filters', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const guide = page.locator('decision-cards')
+  const search = guide.getByRole('searchbox')
+
+  // Act
+  await search.fill('@tanstack/react-query')
+  await expect(guide.getByRole('status')).toHaveText('1 result')
+  await guide.getByLabel('All pricing').selectOption('Free + paid')
+  await guide.getByRole('button', { name: 'Clear filters' }).click()
+  await guide.getByLabel('All categories').selectOption('auth')
+  await guide.getByRole('button', { name: 'Managed', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByRole('status')).toHaveText('2 results')
+  await expect(guide.getByRole('link', { name: /Clerk/ })).toBeVisible()
+  await expect(guide.getByRole('link', { name: /Auth0/ })).toBeVisible()
+})
+
+test('choosing a tool tells visitors why tools from other categories cannot be compared', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto('/')
+  const guide = page.locator('decision-cards')
+  const clerk = guide.getByRole('button', { name: 'Compare Clerk', exact: true })
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare TanStack Query', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Data fetching only · Add 1 more to compare')).toBeVisible()
+  await expect(clerk).toBeDisabled()
+  await expect(clerk).toHaveAccessibleDescription('Data fetching only · Add 1 more to compare')
+
+  // Act
+  await guide.getByRole('button', { name: 'Quick view Clerk' }).click()
+
+  // Assert
+  await expect(page.getByRole('dialog').getByText('Clear your comparison to switch categories')).toBeVisible()
+  await page.keyboard.press('Escape')
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare SWR', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Data fetching only · Add 1 more or compare now')).toBeVisible()
+
+  // Act
+  await guide.getByRole('button', { name: 'Compare Axios', exact: true }).click()
+
+  // Assert
+  await expect(guide.getByText('Data fetching only · Remove a tool to add another')).toBeVisible()
+})
+
+test('phones show both tools of a two-tool comparison without scrolling', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 390, height: 780 })
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+
+  // Act
+  await page.getByRole('button', { name: 'Compare (2/3)' }).click()
+
+  // Assert
+  await expect(page.getByRole('button', { name: 'Details for TanStack Query' })).toBeInViewport({ ratio: 1 })
+  await expect(page.getByRole('button', { name: 'Details for SWR' })).toBeInViewport({ ratio: 1 })
+  expect(await page.locator('.matrix-scroll').evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true)
+})
+
+test('phones show part of the second tool so a three-tool comparison looks scrollable', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching?compare=axios,tanstack-query,rtk-query')
+  await page.getByRole('button', { name: 'Compare (3/3)' }).click()
+
+  // Check common phone widths, narrowest first
+  for (const width of [320, 360, 390, 430]) {
+    // Act
+    await page.setViewportSize({ width, height: 780 })
+    const columns = await page.locator('.matrix-scroll').evaluate((node) => {
+      const view = node.getBoundingClientRect()
+      const [, first, second] = [...node.querySelectorAll('thead th')].map((cell) => cell.getBoundingClientRect())
+      return { firstFits: first.right <= view.right, secondShown: view.right - second.left, secondWidth: second.width }
+    })
+
+    // Assert
+    expect.soft(columns.firstFits, 'First tool fits at ' + width).toBe(true)
+    expect.soft(columns.secondShown, 'Second tool starts on screen at ' + width).toBeGreaterThanOrEqual(24)
+    expect.soft(columns.secondWidth - columns.secondShown, 'Second tool is cut off at ' + width).toBeGreaterThanOrEqual(16)
+  }
+})
+
+test('cards sit the same distance apart across and down', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const cards = page.locator('.cards .library-row')
+  await cards.nth(2).waitFor()
+
+  // Act
+  const [first, beside, below] = await cards.evaluateAll((nodes) =>
+    nodes.slice(0, 3).map((node) => {
+      const { left, right, top, bottom } = node.getBoundingClientRect()
+      return { left, right, top, bottom }
+    }),
+  )
+
+  // Assert
+  expect(Math.round(beside.left - first.right)).toBe(14)
+  expect(Math.round(below.top - first.bottom)).toBe(14)
+})
+
+test('a tool has the same name link and download count on the home page and its category page', async ({ page }) => {
+  // Arrange
+  const read = async (path: string) => {
+    await page.goto(path)
+    const card = page.locator('.cards .library-row').filter({ has: page.getByRole('button', { name: 'Quick view SWR' }) })
+    const name = card.getByRole('link', { name: 'SWR' })
+    await expect(name).toHaveAccessibleDescription('Opens in a new tab')
+    return card.evaluate((node) => {
+      const style = (selector: string) => {
+        const { color, fontSize, fontWeight } = getComputedStyle(node.querySelector(selector)!)
+        return { color, fontSize, fontWeight }
+      }
+      return {
+        count: node.querySelector('.library-downloads')!.textContent,
+        countStyle: style('.library-downloads'),
+        nameStyle: style('.library-name a'),
+        arrowStyle: style('.library-external-arrow'),
+      }
+    })
+  }
+
+  // Act
+  const home = await read('/')
+  const category = await read('/data-fetching')
+
+  // Assert
+  expect(home.count).toContain('28M')
+  expect(home).toEqual(category)
+})
+
+test('keyboard focus stays on the page controls when tools leave the comparison', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching?compare=axios,tanstack-query,swr')
+  const guide = page.locator('decision-cards')
+  await guide.getByRole('button', { name: 'Remove TanStack Query' }).focus()
+
+  // Act
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(guide.getByRole('button', { name: 'Remove SWR' })).toBeFocused()
+
+  // Act
+  await guide.getByRole('button', { name: 'Clear', exact: true }).focus()
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(guide.locator('.tray')).toBeHidden()
+  const focused = guide.locator('[data-pick]:focus')
+  await expect(focused).toHaveText('+ Compare')
+  await expect(focused).toBeInViewport()
+})
+
+test('showing more tools with the keyboard moves focus to the first new tool', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const cards = page.locator('.cards .library-row')
+  await expect(cards).toHaveCount(12)
+  await page.getByRole('button', { name: 'Show more tools' }).focus()
+
+  // Act
+  await page.keyboard.press('Enter')
+
+  // Assert
+  await expect(cards).toHaveCount(36)
+  await expect(cards.nth(12).getByRole('link')).toBeFocused()
+})
+
+for (const action of ['Enter', 'click'] as const) {
+  test(`choosing a filtered-out tool in search by ${action} shows its card again`, async ({ page }) => {
+    // Arrange
+    await page.goto('/auth#library-auth-js')
+    const heading = page.locator('#library-auth-js')
+    const filter = page.locator('decision-cards').getByRole('searchbox')
+    await filter.fill('Clerk')
+    await expect(heading).toHaveCount(0)
+    await page.keyboard.press('ControlOrMeta+k')
+    await page.getByRole('combobox', { name: 'Search libraries' }).fill('next-auth')
+    const option = page.locator('[data-blume-search-results]').getByRole('option', { selected: true })
+    await expect(option).toHaveAttribute('href', '/auth#library-auth-js')
+
+    // Act
+    if (action === 'Enter') await page.keyboard.press('Enter')
+    else await option.click()
+
+    // Assert
+    await expect(heading).toBeInViewport()
+    await expect(filter).toHaveValue('')
+  })
+}
+
+test('closing search without a choice keeps the category filter', async ({ page }) => {
+  // Arrange
+  await page.goto('/auth#library-auth-js')
+  const filter = page.locator('decision-cards').getByRole('searchbox')
+  await filter.fill('Clerk')
+  await page.keyboard.press('ControlOrMeta+k')
+  await expect(page.getByRole('combobox', { name: 'Search libraries' })).toBeFocused()
+
+  // Act
+  await page.keyboard.press('Escape')
+
+  // Assert
+  await expect(page.getByRole('combobox', { name: 'Search libraries' })).toBeHidden()
+  await expect(filter).toHaveValue('Clerk')
+})
