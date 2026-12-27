@@ -28,8 +28,24 @@ test("all 612 original bookmarks remain traceable to a published catalog entry",
   assert.equal(seen.size, 612);
   assert.equal(report.mapping.length, 577);
   assert.equal(libraries.filter((entry) => entry.sourceIds.length).length, 561);
-  assert.equal(libraries.length, 8383);
+  assert.equal(libraries.length, 8382);
   assert.deepEqual(report.omittedOccurrences, []);
+});
+
+test("no two entries open the same official page, so one tool is never listed twice", () => {
+  // Arrange
+  const namesByPage = new Map<string, string[]>();
+  for (const { name, official } of libraries) {
+    // The protocol, "www.", and a last slash do not make another page.
+    const page = official.toLowerCase().replace(/^https?:\/\/(www\.)?/u, "").replace(/\/$/u, "");
+    namesByPage.set(page, [...(namesByPage.get(page) ?? []), name]);
+  }
+
+  // Act
+  const duplicates = [...namesByPage].filter(([, names]) => names.length > 1);
+
+  // Assert
+  assert.deepEqual(duplicates, []);
 });
 
 test("the generated catalog contains category, task, and index pages", async () => {
@@ -53,7 +69,7 @@ test("the generated catalog contains category, task, and index pages", async () 
   assert.deepEqual(pagePaths.sort(), expectedRoutes);
 });
 
-test("all 8,383 libraries have one category row with a linked name and a short bio", async () => {
+test("all 8,382 libraries have one category row with a linked name and a short bio", async () => {
   // Arrange
   const categoryIds = new Set<string>(categories.map((category) => category.id));
   const entryById = new Map(libraries.map((entry) => [entry.id, entry]));
@@ -66,7 +82,7 @@ test("all 8,383 libraries have one category row with a linked name and a short b
 
   // Assert
   assert.equal(categoryIds.size, 84);
-  assert.equal(entryById.size, 8383);
+  assert.equal(entryById.size, 8382);
   for (const entry of libraries) {
     assert.ok(categoryIds.has(entry.category), entry.name);
     assert.ok(entry.description.length >= 25 && entry.goodFor.length >= 25, entry.name);
@@ -95,7 +111,7 @@ test("all 8,383 libraries have one category row with a linked name and a short b
       assert.match(row, /<p class="library-bio">[^<]+<\/p>/u, entry.name);
     }
   }
-  assert.equal(seen.size, 8383);
+  assert.equal(seen.size, 8382);
 });
 
 test("legacy library URLs permanently redirect to the corresponding category row", () => {

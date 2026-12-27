@@ -33,7 +33,7 @@ Widely used projects that went quiet stay in, with a note in Quick view.
 
 A second review on December 28 used sources that the first one had not opened: newsletters and launch weeks from July to December 2026, MCP and agent skill directories, marketplaces of hosting and data services, the shadcn/ui registry index, about 30 more curated lists, and the dependencies of 287 open-source apps. It found about 520 more tools. It also showed that the first review had left out about 1,100 tools in one step, all with the same reason. Each of them was read again. About 790 are listed now, and the others have their own reason.
 
-A third review, also on December 28, opened 88 more curated lists and searched again through four providers, theme by theme. It found 427 more tools, most of them coding agents and agent skills. In `candidates.tsv` its rows carry the source `Third review` or `Web search`.
+A third review, also on December 28, opened 88 more curated lists and searched again through four providers, theme by theme. It found 426 more tools, most of them coding agents and agent skills. In `candidates.tsv` its rows carry the source `Third review` or `Web search`.
 
 npm packages and GitHub search results are not listed one by one in `candidates.tsv`, because most are dependencies of other packages or unrelated apps.
 
