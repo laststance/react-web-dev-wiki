@@ -14,7 +14,13 @@ Use English for code, documentation, and editorial content. Preserve the approve
 - Use `test`, not `it`; name observable behavior and use Arrange / Act / Assert.
 - Run `pnpm run check`, `pnpm run doctor`, `pnpm run validate`, `pnpm run build`, and `pnpm test`.
 - Playwright checks include recordings; inspect motion using extracted video frames.
-- Keep screenshots and test results out of the Git repository; attach relevant evidence to PRs.
+- Keep QA screenshots and test results out of the Git repository; attach relevant evidence to PRs.
+
+## Records
+
+- Commit everything the project needs: decisions, design originals, notes, and commands. Never leave a needed file only on one computer or point a document at a path outside this repository.
+- This repository is public. Link to other companies' screens instead of copying them, and leave out credentials and personal data.
+- `DESIGN.md` holds design decisions, `design/` holds the originals, and `.serena/memories/` holds working notes.
 
 ## Delivery
 
