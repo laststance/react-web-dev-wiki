@@ -5428,7 +5428,8 @@ export const libraries: Library[] = [
     "references": [
       "https://noodle.run/"
     ],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "npm-check-updates",
@@ -5626,7 +5627,8 @@ export const libraries: Library[] = [
       409
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "ora",
@@ -6432,7 +6434,8 @@ export const libraries: Library[] = [
       194
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "rc-notification",
@@ -6930,7 +6933,8 @@ export const libraries: Library[] = [
       445
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "react-leaflet",
@@ -6971,7 +6975,8 @@ export const libraries: Library[] = [
       402
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "react-md-editor",
@@ -8386,7 +8391,8 @@ export const libraries: Library[] = [
       489
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "shortest",
@@ -10133,7 +10139,8 @@ export const libraries: Library[] = [
       195
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "available",
+    "caveat": "The repository is archived."
   },
   {
     "id": "vercel-og",
