@@ -7,6 +7,7 @@ export default defineConfig({
   title: "React Libraries",
   description: "Browse React libraries by category or task, compare weekly npm downloads, and open the official documentation.",
   content: { root: "docs" },
+  logo: { image: "/logo.svg", text: "React Libraries" },
   integrations: [directorySearch],
   redirects: [...overviewRedirects, ...markdownRedirects],
   theme: {
@@ -18,7 +19,7 @@ export default defineConfig({
   navigation: {
     actions: [{ label: "Decision Cards", href: "/" }, { label: "Categories", href: "/categories" }, { label: "Tasks", href: "/tasks" }],
     sidebar: [
-      { label: "Explore", items: [{ label: "Decision Cards", href: "/", icon: "search" }, { label: "All categories", href: "/categories", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "search" }] },
+      { label: "Explore", items: [{ label: "Decision Cards", href: "/", icon: "layout-list" }, { label: "All categories", href: "/categories", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "list-checks" }] },
       ...groups.map((group) => ({ label: group, display: "group" as const, items: categories.filter((category) => category.group === group).map((category) => ({
         label: category.title,
         href: `/${category.id}`,
@@ -33,5 +34,5 @@ export default defineConfig({
   },
   feedback: false,
   ai: { openInChat: false },
-  footer: { copyright: "Curated by Laststance", links: [{ label: "Laststance ↗", href: "https://laststance.io" }] },
+  footer: { copyright: "Curated by Laststance", links: [{ label: "Laststance", href: "https://laststance.io" }] },
 });

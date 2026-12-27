@@ -88,6 +88,9 @@ function libraryRow({ library, npmPackage, downloads }: RankedLibrary, showDownl
 </li>`;
 }
 
+// Marks a link that leads to another page. theme.css draws the arrow over the text glyph.
+const nextArrow = `<span class="library-icon library-icon-next" aria-hidden="true"> →</span>`;
+
 /**
  * Builds the library list shared by category and task pages.
  *
@@ -106,7 +109,7 @@ function libraryList(entries: readonly RankedLibrary[], taskPage: boolean): stri
   const sections = ranked.length && unranked.length
     ? [list(ranked), '<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>', list(unranked)]
     : [list(entries)];
-  const columnLabel = `<span class="library-list-metric">Weekly npm downloads${ranked.length ? ' <span aria-hidden="true">↓</span>' : ""}<span class="library-list-period">${periodLabel}</span></span>`;
+  const columnLabel = `<span class="library-list-metric">Weekly npm downloads${ranked.length ? ' <span class="library-icon library-icon-down" aria-hidden="true">↓</span>' : ""}<span class="library-list-period">${periodLabel}</span></span>`;
   return `<div class="library-list not-prose${showDownloads ? "" : " library-text-list"}"${taskPage ? ' data-pagefind-ignore="all"' : ""}>
   <div class="library-list-header" data-pagefind-ignore>
     <span>Libraries &amp; tools</span>${showDownloads ? `\n    ${columnLabel}` : ""}
@@ -134,7 +137,7 @@ ${libraryList(entries, false)}
 ${libraryList(entries, true)}
 
 <div class="directory-links not-prose" data-pagefind-ignore>
-  <a href="/${category.id}">${escapeMdx(category.title)} →</a>
+  <a href="/${category.id}">${escapeMdx(category.title)}${nextArrow}</a>
   <a href="/${taskRoute}.md" download>Download Markdown</a>
 </div>`);
 }
@@ -173,9 +176,9 @@ Review accessibility, framework and browser compatibility, maintenance, bundle i
 
 Weekly npm downloads provide one signal for packages on npm. Automated installs and dependencies also count. Entries without a count appear after packages with a count.
 
-[Find a task →](/tasks)
+[Find a task${nextArrow}](/tasks)
 
-[Browse all categories →](/categories)`);
+[Browse all categories${nextArrow}](/categories)`);
 
 // Remove only obsolete files recorded by an earlier generation.
 for (const path of previous) {

@@ -9,6 +9,20 @@ export function el<K extends keyof HTMLElementTagNameMap>(tag: K, style = '', ..
   return node
 }
 
+/**
+ * Builds one of the drawn icons from theme.css.
+ *
+ * Buttons and links in the cards, drawer, tray, and table call this instead of typing an arrow or a cross.
+ *
+ * @param name - The `library-icon-*` class that picks the outline.
+ * @param glyph - Text the mask hides. It shows only when the stylesheet is missing.
+ */
+export function icon(name: 'external' | 'add' | 'check' | 'remove', glyph: string) {
+  const node = el('span', 'library-icon library-icon-' + name, glyph)
+  node.setAttribute('aria-hidden', 'true')
+  return node
+}
+
 export function button(label: string, click: () => void, style = 'control') {
   const node = el('button', style, label)
   node.type = 'button'
@@ -22,7 +36,7 @@ export function link(label: string, url: string, external = false) {
   if (external) {
     node.target = '_blank'
     node.rel = 'noopener noreferrer'
-    node.append(' ↗')
+    node.append(' ', icon('external', '↗'))
   }
   return node
 }
@@ -174,7 +188,7 @@ export class Shortlist {
     if (node.disabled) node.setAttribute('aria-describedby', 'compare-hint')
     else node.removeAttribute('aria-describedby')
     node.setAttribute('aria-pressed', String(active))
-    node.textContent = active ? '✓ Selected' : '+ Compare'
+    node.replaceChildren(...(active ? [icon('check', '✓'), ' Selected'] : [icon('add', '+'), ' Compare']))
   }
 
   refresh() {
@@ -235,7 +249,8 @@ export class Shortlist {
   }
 
   remove(entry: Entry) {
-    const node = button(entry.name + ' ×', () => this.toggle(entry), 'control token')
+    const node = button(entry.name + ' ', () => this.toggle(entry), 'control token')
+    node.append(icon('remove', '×'))
     node.setAttribute('aria-label', 'Remove ' + entry.name)
     return node
   }
@@ -281,8 +296,12 @@ export class Shortlist {
     if (entry.caveat) facts.append(fact('Note', entry.caveat))
     const pick = this.modal.open ? null : this.pick(entry)
     this.drawer.replaceChildren(
-      button('Close', () => this.drawer.close(), 'control close'),
-      el('span', 'eyebrow', topic.title),
+      el(
+        'div',
+        'guide-line',
+        el('span', 'eyebrow', topic.title),
+        button('Close', () => this.drawer.close(), 'control close'),
+      ),
       title,
       el('p', 'muted', description),
       facts,

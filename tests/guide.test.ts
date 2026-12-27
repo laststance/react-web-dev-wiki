@@ -424,3 +424,99 @@ test('closing search without a choice keeps the category filter', async ({ page 
   await expect(page.getByRole('combobox', { name: 'Search libraries' })).toBeHidden()
   await expect(filter).toHaveValue('Clerk')
 })
+
+test('cards in the same row line up their rules, facts and buttons when text lengths differ', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 1440, height: 1024 })
+  await page.goto('/')
+  const cards = page.locator('.cards .library-row')
+  await cards.nth(3).waitFor()
+
+  // Act: Axios has a two-line bio and Clerk has a one-line bio
+  const [axios, clerk] = await cards.evaluateAll((nodes) =>
+    nodes.slice(2, 4).map((node) => {
+      const top = (selector: string) => Math.round(node.querySelector(selector)!.getBoundingClientRect().top)
+      return {
+        name: node.querySelector('h2 a')!.firstChild!.textContent,
+        bioHeight: node.querySelector('.library-bio')!.getBoundingClientRect().height,
+        tops: [top('dl'), top('.fact:nth-child(1)'), top('.fact:nth-child(2)'), top('[data-pick]')],
+      }
+    }),
+  )
+
+  // Assert
+  expect(axios.name).toBe('Axios')
+  expect(clerk.name).toBe('Clerk')
+  expect(axios.bioHeight).toBeGreaterThan(clerk.bioHeight)
+  expect(clerk.tops).toEqual(axios.tops)
+})
+
+test('the page background reaches the right edge on a wide monitor', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 2200, height: 1000 })
+
+  // Act
+  await page.goto('/')
+  const edges = await page.evaluate(() => ({
+    canvas: document.querySelector('#blume-content')!.getBoundingClientRect().right,
+    sidebar: document.querySelector('[data-blume-nav-drawer]')!.getBoundingClientRect().left,
+    window: document.documentElement.clientWidth,
+  }))
+
+  // Assert
+  expect(edges.sidebar).toBe(0)
+  expect(edges.canvas).toBe(edges.window)
+})
+
+test('page titles keep their left edge when visitors move between cards, categories and tasks', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 1440, height: 1000 })
+  const lefts: number[] = []
+
+  // Act
+  for (const path of ['/', '/categories', '/tasks', '/tasks/explore-a-large-dataset', '/data-fetching']) {
+    await page.goto(path)
+    lefts.push(await page.locator('h1').evaluate((title) => title.getBoundingClientRect().left))
+  }
+
+  // Assert
+  expect(lefts).toEqual([lefts[0], lefts[0], lefts[0], lefts[0], lefts[0]])
+})
+
+test('the not-found page keeps search beside the theme button at the right edge', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 1440, height: 1000 })
+
+  // Act
+  await page.goto('/404.html')
+  const search = (await page.locator('header [data-blume-search-open]').boundingBox())!
+  const theme = (await page.getByRole('button', { name: 'Toggle theme' }).boundingBox())!
+
+  // Assert
+  expect(theme.x + theme.width).toBeGreaterThan(1380)
+  expect(theme.x - (search.x + search.width)).toBeLessThanOrEqual(16)
+})
+
+test('a 320px phone shows the whole name of every sort order', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 320, height: 700 })
+  await page.goto('/')
+  const sort = page.getByLabel('Sort by')
+  await sort.waitFor()
+  await page.evaluate(() => document.fonts.ready)
+
+  for (const name of ['Recommended', 'Most downloads', 'A–Z']) {
+    // Act
+    await sort.selectOption(name)
+    const room = await sort.evaluate((select: HTMLSelectElement) => {
+      const style = getComputedStyle(select)
+      const context = document.createElement('canvas').getContext('2d')!
+      context.font = style.font
+      const text = context.measureText(select.selectedOptions[0].text).width
+      return select.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - text
+    })
+
+    // Assert
+    expect.soft(room, name + ' fits').toBeGreaterThanOrEqual(0)
+  }
+})
