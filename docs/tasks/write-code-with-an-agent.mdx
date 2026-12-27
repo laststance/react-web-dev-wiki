@@ -1,0 +1,1211 @@
+---
+title: "Write code with an agent"
+description: "Work with coding agents in the terminal, editor, or cloud, and generate apps from prompts."
+search: {"boost":3,"keywords":["AI coding agents & app builders.","Write code with an agent.","Work with coding agents in the terminal, editor, or cloud, and generate apps from prompts.","Also: coding agent, claude code, vibe coding, ai editor, ai ide, app builder, code review."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Terminal agents work in your repository. App builders host the result for you. Check permissions, data retention, and how you export the code.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-codex-cli" data-pagefind-title="Codex CLI"><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Codex CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">OpenAI's coding agent that runs locally in the terminal.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28435544" title="28,435,544 weekly npm downloads for @openai/codex"><data value="28435544" aria-hidden="true">28.4M</data><span class="sr-only">28,435,544 weekly npm downloads for @openai/codex</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code" data-pagefind-title="Claude Code"><a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Anthropic's coding agent for the terminal, IDE, and web, built on Claude models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13548961" title="13,548,961 weekly npm downloads for @anthropic-ai/claude-code"><data value="13548961" aria-hidden="true">13.5M</data><span class="sr-only">13,548,961 weekly npm downloads for @anthropic-ai/claude-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-client-protocol" data-pagefind-title="Agent Client Protocol"><a href="https://agentclientprotocol.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Client Protocol<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A protocol that standardizes communication between code editors and coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10021806" title="10,021,806 weekly npm downloads for @agentclientprotocol/sdk"><data value="10021806" aria-hidden="true">10M</data><span class="sr-only">10,021,806 weekly npm downloads for @agentclientprotocol/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pi-coding-agent" data-pagefind-title="Pi Coding Agent"><a href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pi Coding Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A minimal terminal coding agent adapted through extensions, skills, and packages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8839150" title="8,839,150 weekly npm downloads for @earendil-works/pi-coding-agent"><data value="8839150" aria-hidden="true">8.84M</data><span class="sr-only">8,839,150 weekly npm downloads for @earendil-works/pi-coding-agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opencode" data-pagefind-title="OpenCode"><a href="https://opencode.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenCode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A model-agnostic, open-source coding agent with a focus on the terminal.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3557861" title="3,557,861 weekly npm downloads for opencode-ai"><data value="3557861" aria-hidden="true">3.56M</data><span class="sr-only">3,557,861 weekly npm downloads for opencode-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-copilot" data-pagefind-title="GitHub Copilot"><a href="https://github.com/features/copilot" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub Copilot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">GitHub's assistant for editors and terminals, plus a cloud agent that opens pull requests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2156559" title="2,156,559 weekly npm downloads for @github/copilot"><data value="2156559" aria-hidden="true">2.16M</data><span class="sr-only">2,156,559 weekly npm downloads for @github/copilot</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-agent-acp" data-pagefind-title="claude-agent-acp"><a href="https://github.com/agentclientprotocol/claude-agent-acp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">claude-agent-acp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An adapter that runs the Claude Agent SDK in Agent Client Protocol editors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2068325" title="2,068,325 weekly npm downloads for @agentclientprotocol/claude-agent-acp"><data value="2068325" aria-hidden="true">2.07M</data><span class="sr-only">2,068,325 weekly npm downloads for @agentclientprotocol/claude-agent-acp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codex-sdk" data-pagefind-title="Codex SDK"><a href="https://learn.chatgpt.com/docs/codex-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Codex SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript SDK that controls local Codex agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1944573" title="1,944,573 weekly npm downloads for @openai/codex-sdk"><data value="1944573" aria-hidden="true">1.94M</data><span class="sr-only">1,944,573 weekly npm downloads for @openai/codex-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-grok-build-typescript-sdk" data-pagefind-title="Grok Build TypeScript SDK"><a href="https://docs.grok.com/build/agents-window/sdk/typescript" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Grok Build TypeScript SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript SDK for creating and streaming local and cloud coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1898685" title="1,898,685 weekly npm downloads for @cursor/sdk"><data value="1898685" aria-hidden="true">1.9M</data><span class="sr-only">1,898,685 weekly npm downloads for @cursor/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openspec" data-pagefind-title="OpenSpec"><a href="https://openspec.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenSpec<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework for spec-driven development that keeps living specifications for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1865699" title="1,865,699 weekly npm downloads for @fission-ai/openspec"><data value="1865699" aria-hidden="true">1.87M</data><span class="sr-only">1,865,699 weekly npm downloads for @fission-ai/openspec</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codex-acp" data-pagefind-title="codex-acp"><a href="https://github.com/agentclientprotocol/codex-acp" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">codex-acp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An adapter that runs Codex CLI in Agent Client Protocol editors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1364544" title="1,364,544 weekly npm downloads for @agentclientprotocol/codex-acp"><data value="1364544" aria-hidden="true">1.36M</data><span class="sr-only">1,364,544 weekly npm downloads for @agentclientprotocol/codex-acp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openclaw" data-pagefind-title="OpenClaw"><a href="https://openclaw.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenClaw<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An assistant agent, open source, that uses a computer and takes requests from apps or chats.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1202405" title="1,202,405 weekly npm downloads for openclaw"><data value="1202405" aria-hidden="true">1.2M</data><span class="sr-only">1,202,405 weekly npm downloads for openclaw</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sandbox-runtime" data-pagefind-title="Sandbox Runtime"><a href="https://github.com/anthropics/sandbox-runtime" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sandbox Runtime<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Anthropic tool that limits file and network access of any process.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="858558" title="858,558 weekly npm downloads for @anthropic-ai/sandbox-runtime"><data value="858558" aria-hidden="true">859K</data><span class="sr-only">858,558 weekly npm downloads for @anthropic-ai/sandbox-runtime</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-deepseek-harness" data-pagefind-title="DeepSeek Harness"><a href="https://deepseek.com/harness" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DeepSeek Harness<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">DeepSeek's plugin-based agent harness with a CLI, web UI, and desktop app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="766528" title="766,528 weekly npm downloads for @deepseek-ai/dsh"><data value="766528" aria-hidden="true">767K</data><span class="sr-only">766,528 weekly npm downloads for @deepseek-ai/dsh</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-board" data-pagefind-title="Vercel Board"><a href="https://vercel.com/docs/board" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Board<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A message board where a team and its coding agents share threads and tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="707668" title="707,668 weekly npm downloads for @vercel/board"><data value="707668" aria-hidden="true">708K</data><span class="sr-only">707,668 weekly npm downloads for @vercel/board</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-acpx" data-pagefind-title="acpx"><a href="https://github.com/openclaw/acpx" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">acpx<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command line client for Agent Client Protocol sessions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="629648" title="629,648 weekly npm downloads for acpx"><data value="629648" aria-hidden="true">630K</data><span class="sr-only">629,648 weekly npm downloads for acpx</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gemini-cli" data-pagefind-title="Gemini CLI"><a href="https://geminicli.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gemini CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source terminal agent for Gemini models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="574495" title="574,495 weekly npm downloads for @google/gemini-cli"><data value="574495" aria-hidden="true">574K</data><span class="sr-only">574,495 weekly npm downloads for @google/gemini-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oh-my-pi" data-pagefind-title="oh-my-pi"><a href="https://omp.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">oh-my-pi<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal coding agent based on Pi with language server and debugger tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="533108" title="533,108 weekly npm downloads for @oh-my-pi/pi-coding-agent"><data value="533108" aria-hidden="true">533K</data><span class="sr-only">533,108 weekly npm downloads for @oh-my-pi/pi-coding-agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qwen-code" data-pagefind-title="Qwen Code"><a href="https://qwenlm.github.io/qwen-code-docs/en/users/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qwen Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Qwen team's open-source agent for terminal, IDE, and desktop with multi-model support.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="427088" title="427,088 weekly npm downloads for @qwen-code/qwen-code"><data value="427088" aria-hidden="true">427K</data><span class="sr-only">427,088 weekly npm downloads for @qwen-code/qwen-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-repomix" data-pagefind-title="Repomix"><a href="https://repomix.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Repomix<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that packs a repository into one file as XML, Markdown, JSON, or plain text.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="337343" title="337,343 weekly npm downloads for repomix"><data value="337343" aria-hidden="true">337K</data><span class="sr-only">337,343 weekly npm downloads for repomix</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kimi-code" data-pagefind-title="Kimi Code"><a href="https://www.kimi.com/code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kimi Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent from Moonshot AI for the terminal, VS Code, and desktop.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="295973" title="295,973 weekly npm downloads for @moonshot-ai/kimi-code"><data value="295973" aria-hidden="true">296K</data><span class="sr-only">295,973 weekly npm downloads for @moonshot-ai/kimi-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sandcastle" data-pagefind-title="Sandcastle"><a href="https://github.com/mattpocock/sandcastle" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sandcastle<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript library that runs coding agents inside isolated sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="230497" title="230,497 weekly npm downloads for @ai-hero/sandcastle"><data value="230497" aria-hidden="true">230K</data><span class="sr-only">230,497 weekly npm downloads for @ai-hero/sandcastle</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codegraph" data-pagefind-title="CodeGraph"><a href="https://colbymchenry.github.io/codegraph/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeGraph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local knowledge graph of a codebase that coding agents query over MCP.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="191582" title="191,582 weekly npm downloads for @colbymchenry/codegraph"><data value="191582" aria-hidden="true">192K</data><span class="sr-only">191,582 weekly npm downloads for @colbymchenry/codegraph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codebuddy" data-pagefind-title="CodeBuddy"><a href="https://www.codebuddy.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeBuddy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding assistant from Tencent with an editor and a terminal agent.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="182816" title="182,816 weekly npm downloads for @tencent-ai/codebuddy-code"><data value="182816" aria-hidden="true">183K</data><span class="sr-only">182,816 weekly npm downloads for @tencent-ai/codebuddy-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pullfrog" data-pagefind-title="Pullfrog"><a href="https://pullfrog.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pullfrog<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source GitHub bot that runs coding agents in GitHub Actions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="157776" title="157,776 weekly npm downloads for pullfrog"><data value="157776" aria-hidden="true">158K</data><span class="sr-only">157,776 weekly npm downloads for pullfrog</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ccusage" data-pagefind-title="ccusage"><a href="https://ccusage.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ccusage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that reports token use and cost from local coding agent logs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="155755" title="155,755 weekly npm downloads for ccusage"><data value="155755" aria-hidden="true">156K</data><span class="sr-only">155,755 weekly npm downloads for ccusage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-paperclip" data-pagefind-title="Paperclip"><a href="https://paperclip.ing" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Paperclip<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A management app for teams of agents, with org charts, budgets, and goals.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="116971" title="116,971 weekly npm downloads for paperclipai"><data value="116971" aria-hidden="true">117K</data><span class="sr-only">116,971 weekly npm downloads for paperclipai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oh-my-openagent" data-pagefind-title="Oh My OpenAgent"><a href="https://omo.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Oh My OpenAgent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A standalone terminal agent, grown from an OpenCode plugin, that splits work across parallel agents and models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="94638" title="94,638 weekly npm downloads for oh-my-opencode"><data value="94638" aria-hidden="true">94.6K</data><span class="sr-only">94,638 weekly npm downloads for oh-my-opencode</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kilo-code" data-pagefind-title="Kilo Code"><a href="https://kilo.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kilo Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent for VS Code, JetBrains, the command line, and the cloud, released as open source.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="83681" title="83,681 weekly npm downloads for @kilocode/cli"><data value="83681" aria-hidden="true">83.7K</data><span class="sr-only">83,681 weekly npm downloads for @kilocode/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cline" data-pagefind-title="Cline"><a href="https://cline.bot" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cline<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An IDE, terminal, and desktop agent that edits files and runs commands, open source.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="77131" title="77,131 weekly npm downloads for cline"><data value="77131" aria-hidden="true">77.1K</data><span class="sr-only">77,131 weekly npm downloads for cline</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-paseo" data-pagefind-title="Paseo"><a href="https://paseo.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Paseo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app for running coding agents from desktop and mobile.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="75478" title="75,478 weekly npm downloads for @getpaseo/cli"><data value="75478" aria-hidden="true">75.5K</data><span class="sr-only">75,478 weekly npm downloads for @getpaseo/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-backlog-md" data-pagefind-title="Backlog.md"><a href="https://github.com/MrLesk/Backlog.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Backlog.md<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A task board stored as Markdown files inside a Git repository.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="73416" title="73,416 weekly npm downloads for backlog.md"><data value="73416" aria-hidden="true">73.4K</data><span class="sr-only">73,416 weekly npm downloads for backlog.md</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-letta-code" data-pagefind-title="Letta Code"><a href="https://github.com/letta-ai/letta-code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Letta Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent from Letta that keeps memory between sessions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="71484" title="71,484 weekly npm downloads for @letta-ai/letta-code"><data value="71484" aria-hidden="true">71.5K</data><span class="sr-only">71,484 weekly npm downloads for @letta-ai/letta-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-power-apps-code-apps" data-pagefind-title="Power Apps code apps"><a href="https://learn.microsoft.com/en-us/power-apps/developer/code-apps/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Power Apps code apps<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft option for hosting custom React apps in Power Platform.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="69892" title="69,892 weekly npm downloads for @microsoft/power-apps"><data value="69892" aria-hidden="true">69.9K</data><span class="sr-only">69,892 weekly npm downloads for @microsoft/power-apps</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-v0" data-pagefind-title="v0"><a href="https://github.com/vercel/v0-sdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">v0<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vercel's generator of React, Tailwind, and shadcn/ui code from prompts, with a platform SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="65340" title="65,340 weekly npm downloads for v0-sdk"><data value="65340" aria-hidden="true">65.3K</data><span class="sr-only">65,340 weekly npm downloads for v0-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ruflo" data-pagefind-title="Ruflo"><a href="https://github.com/ruvnet/ruflo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ruflo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An orchestration tool for groups of agents, formerly Claude Flow.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="53390" title="53,390 weekly npm downloads for ruflo"><data value="53390" aria-hidden="true">53.4K</data><span class="sr-only">53,390 weekly npm downloads for ruflo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-t3-code" data-pagefind-title="T3 Code"><a href="https://t3.codes" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">T3 Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A graphical app for controlling Claude Code, Codex, and other local coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="52231" title="52,231 weekly npm downloads for t3"><data value="52231" aria-hidden="true">52.2K</data><span class="sr-only">52,231 weekly npm downloads for t3</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-9router" data-pagefind-title="9Router"><a href="https://9router.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">9Router<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local router that connects coding agents to many model providers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48887" title="48,887 weekly npm downloads for 9router"><data value="48887" aria-hidden="true">48.9K</data><span class="sr-only">48,887 weekly npm downloads for 9router</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-augment-code" data-pagefind-title="Augment Code"><a href="https://www.augmentcode.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Augment Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform of coding agents with a codebase context engine, a CLI, and cloud agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48650" title="48,650 weekly npm downloads for @augmentcode/auggie"><data value="48650" aria-hidden="true">48.7K</data><span class="sr-only">48,650 weekly npm downloads for @augmentcode/auggie</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-subframe" data-pagefind-title="Subframe"><a href="https://www.subframe.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Subframe<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A design agent that works on a visual canvas and in the codebase.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44628" title="44,628 weekly npm downloads for @subframe/core"><data value="44628" aria-hidden="true">44.6K</data><span class="sr-only">44,628 weekly npm downloads for @subframe/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-command-code" data-pagefind-title="Command Code"><a href="https://commandcode.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Command Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal coding agent for open models that learns coding preferences.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="40750" title="40,750 weekly npm downloads for command-code"><data value="40750" aria-hidden="true">40.8K</data><span class="sr-only">40,750 weekly npm downloads for command-code</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tokscale" data-pagefind-title="tokscale"><a href="https://tokscale.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tokscale<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line dashboard for token use across coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="35042" title="35,042 weekly npm downloads for tokscale"><data value="35042" aria-hidden="true">35K</data><span class="sr-only">35,042 weekly npm downloads for tokscale</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bb" data-pagefind-title="bb"><a href="https://getbb.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">bb<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source, local-first workspace that drives Claude Code and other agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34192" title="34,192 weekly npm downloads for bb-app"><data value="34192" aria-hidden="true">34.2K</data><span class="sr-only">34,192 weekly npm downloads for bb-app</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ccstatusline" data-pagefind-title="ccstatusline"><a href="https://github.com/sirmalloc/ccstatusline" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ccstatusline<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A configurable status line for Claude Code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34112" title="34,112 weekly npm downloads for ccstatusline"><data value="34112" aria-hidden="true">34.1K</data><span class="sr-only">34,112 weekly npm downloads for ccstatusline</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bmad-method" data-pagefind-title="BMad-Method"><a href="https://github.com/bmad-code-org/BMAD-METHOD" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">BMad-Method<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agile development method for AI coding agents, installed as modules of skills.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29319" title="29,319 weekly npm downloads for bmad-method"><data value="29319" aria-hidden="true">29.3K</data><span class="sr-only">29,319 weekly npm downloads for bmad-method</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qoder" data-pagefind-title="Qoder"><a href="https://qoder.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qoder<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent coding platform from Alibaba with an editor, CLI, and IDE plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29030" title="29,030 weekly npm downloads for @qoder-ai/qodercli"><data value="29030" aria-hidden="true">29K</data><span class="sr-only">29,030 weekly npm downloads for @qoder-ai/qodercli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tidewave" data-pagefind-title="Tidewave"><a href="https://tidewave.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tidewave<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding toolkit that connects agents to a running web app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28133" title="28,133 weekly npm downloads for tidewave"><data value="28133" aria-hidden="true">28.1K</data><span class="sr-only">28,133 weekly npm downloads for tidewave</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-plannotator" data-pagefind-title="Plannotator"><a href="https://plannotator.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Plannotator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source browser tool for annotating agent plans and code diffs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25525" title="25,525 weekly npm downloads for @plannotator/opencode"><data value="25525" aria-hidden="true">25.5K</data><span class="sr-only">25,525 weekly npm downloads for @plannotator/opencode</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agnix" data-pagefind-title="agnix"><a href="https://github.com/agent-sh/agnix" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agnix<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter for agent instruction files, skills, hooks, and MCP settings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25487" title="25,487 weekly npm downloads for agnix"><data value="25487" aria-hidden="true">25.5K</data><span class="sr-only">25,487 weekly npm downloads for agnix</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-freebuff" data-pagefind-title="Freebuff"><a href="https://freebuff.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Freebuff<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free coding agent for terminal, desktop, and web that replaced Codebuff.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25239" title="25,239 weekly npm downloads for freebuff"><data value="25239" aria-hidden="true">25.2K</data><span class="sr-only">25,239 weekly npm downloads for freebuff</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-beads" data-pagefind-title="Beads"><a href="https://github.com/gastownhall/beads" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Beads<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An issue tracker for coding agents that records task dependencies.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25016" title="25,016 weekly npm downloads for @beads/bd"><data value="25016" aria-hidden="true">25K</data><span class="sr-only">25,016 weekly npm downloads for @beads/bd</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openchamber" data-pagefind-title="OpenChamber"><a href="https://openchamber.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenChamber<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source web, desktop, and VS Code workspace for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24874" title="24,874 weekly npm downloads for @openchamber/web"><data value="24874" aria-hidden="true">24.9K</data><span class="sr-only">24,874 weekly npm downloads for @openchamber/web</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-amp" data-pagefind-title="Amp"><a href="https://ampcode.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent that runs on a local machine or in remote orbs, with shared team Spaces.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23857" title="23,857 weekly npm downloads for @sourcegraph/amp"><data value="23857" aria-hidden="true">23.9K</data><span class="sr-only">23,857 weekly npm downloads for @sourcegraph/amp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oh-my-codex" data-pagefind-title="oh-my-codex"><a href="https://oh-my-codex.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">oh-my-codex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An orchestration layer that adds hooks, agent teams, and status to Codex CLI.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21780" title="21,780 weekly npm downloads for oh-my-codex"><data value="21780" aria-hidden="true">21.8K</data><span class="sr-only">21,780 weekly npm downloads for oh-my-codex</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-router" data-pagefind-title="Claude Code Router"><a href="https://ccrdesk.top/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Router<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local gateway that sends Claude Code requests to other models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20035" title="20,035 weekly npm downloads for @musistudio/claude-code-router"><data value="20035" aria-hidden="true">20K</data><span class="sr-only">20,035 weekly npm downloads for @musistudio/claude-code-router</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oh-my-claudecode" data-pagefind-title="oh-my-claudecode"><a href="https://oh-my-claudecode.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">oh-my-claudecode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Claude Code plugin with specialized agents, skills, and team workflows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17911" title="17,911 weekly npm downloads for oh-my-claude-sisyphus"><data value="17911" aria-hidden="true">17.9K</data><span class="sr-only">17,911 weekly npm downloads for oh-my-claude-sisyphus</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-task-master" data-pagefind-title="Task Master"><a href="https://github.com/eyaltoledano/claude-task-master" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Task Master<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A task management system that plugs into AI coding tools such as Cursor and Windsurf.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17355" title="17,355 weekly npm downloads for task-master-ai"><data value="17355" aria-hidden="true">17.4K</data><span class="sr-only">17,355 weekly npm downloads for task-master-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentrc" data-pagefind-title="AgentRC"><a href="https://github.com/microsoft/agentrc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AgentRC<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft command-line tool that prepares a repository for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="16523" title="16,523 weekly npm downloads for @microsoft/agentrc"><data value="16523" aria-hidden="true">16.5K</data><span class="sr-only">16,523 weekly npm downloads for @microsoft/agentrc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pen" data-pagefind-title="Pen"><a href="https://www.pen.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pen<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A design canvas for coding agents, formerly Pencil.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12310" title="12,310 weekly npm downloads for @pen.dev/cli"><data value="12310" aria-hidden="true">12.3K</data><span class="sr-only">12,310 weekly npm downloads for @pen.dev/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-morph" data-pagefind-title="Morph"><a href="https://www.morphllm.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Morph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API of small models for applying edits, code search, and context compaction.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9893" title="9,893 weekly npm downloads for @morphllm/morphsdk"><data value="9893" aria-hidden="true">9.89K</data><span class="sr-only">9,893 weekly npm downloads for @morphllm/morphsdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-draftbit" data-pagefind-title="Draftbit"><a href="https://draftbit.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Draftbit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI app builder with visual editing that writes React Native, React, and Astro projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8822" title="8,822 weekly npm downloads for @draftbit/ui"><data value="8822" aria-hidden="true">8.82K</data><span class="sr-only">8,822 weekly npm downloads for @draftbit/ui</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudcli" data-pagefind-title="CloudCLI"><a href="https://cloudcli.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CloudCLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source web interface for Claude Code, Codex, and other terminal agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8697" title="8,697 weekly npm downloads for @cloudcli-ai/cloudcli"><data value="8697" aria-hidden="true">8.7K</data><span class="sr-only">8,697 weekly npm downloads for @cloudcli-ai/cloudcli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vibes-diy" data-pagefind-title="Vibes DIY"><a href="https://vibes.diy/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vibes DIY<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A builder for small shareable web apps made from prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7776" title="7,776 weekly npm downloads for vibes-diy"><data value="7776" aria-hidden="true">7.78K</data><span class="sr-only">7,776 weekly npm downloads for vibes-diy</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codeburn" data-pagefind-title="CodeBurn"><a href="https://codeburn.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeBurn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local tool that breaks down coding agent cost by task, model, and project.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7414" title="7,414 weekly npm downloads for codeburn"><data value="7414" aria-hidden="true">7.41K</data><span class="sr-only">7,414 weekly npm downloads for codeburn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-crush" data-pagefind-title="Crush"><a href="https://github.com/charmbracelet/crush" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Crush<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Charm's AI coding assistant that works directly inside the terminal.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7017" title="7,017 weekly npm downloads for @charmland/crush"><data value="7017" aria-hidden="true">7.02K</data><span class="sr-only">7,017 weekly npm downloads for @charmland/crush</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opencomputer" data-pagefind-title="OpenComputer"><a href="https://opencomputer.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenComputer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted cloud computer for coding agents with a web app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6883" title="6,883 weekly npm downloads for @opencomputer/sdk"><data value="6883" aria-hidden="true">6.88K</data><span class="sr-only">6,883 weekly npm downloads for @opencomputer/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openqodex" data-pagefind-title="OpenQodex"><a href="https://openqodex.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenQodex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source AI code review that runs before a push, using a chosen review model.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6707" title="6,707 weekly npm downloads for openqodex"><data value="6707" aria-hidden="true">6.71K</data><span class="sr-only">6,707 weekly npm downloads for openqodex</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cc-sdd" data-pagefind-title="cc-sdd"><a href="https://github.com/gotalab/cc-sdd" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cc-sdd<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line installer for spec-driven development across coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6374" title="6,374 weekly npm downloads for cc-sdd"><data value="6374" aria-hidden="true">6.37K</data><span class="sr-only">6,374 weekly npm downloads for cc-sdd</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sentry-warden" data-pagefind-title="Sentry Warden"><a href="https://github.com/getsentry/warden" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sentry Warden<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Sentry tool that runs agent skills as code review.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5077" title="5,077 weekly npm downloads for @sentry/warden"><data value="5077" aria-hidden="true">5.08K</data><span class="sr-only">5,077 weekly npm downloads for @sentry/warden</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-squad" data-pagefind-title="Squad"><a href="https://github.github.io/squad/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Squad<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub tool that keeps a team of specialist agents in a repository.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4845" title="4,845 weekly npm downloads for @bradygaster/squad-cli"><data value="4845" aria-hidden="true">4.85K</data><span class="sr-only">4,845 weekly npm downloads for @bradygaster/squad-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-blink" data-pagefind-title="Blink"><a href="https://blink.new/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Blink<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder for sites and apps with hosting and backend included.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4637" title="4,637 weekly npm downloads for @blinkdotnew/sdk"><data value="4637" aria-hidden="true">4.64K</data><span class="sr-only">4,637 weekly npm downloads for @blinkdotnew/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-difit" data-pagefind-title="difit"><a href="https://github.com/yoshiko-pg/difit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">difit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that opens local Git diffs in a GitHub-style review page.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3769" title="3,769 weekly npm downloads for difit"><data value="3769" aria-hidden="true">3.77K</data><span class="sr-only">3,769 weekly npm downloads for difit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-happy" data-pagefind-title="Happy"><a href="https://happy.engineering/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Happy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source mobile and web client for Claude Code, Codex, and other agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3620" title="3,620 weekly npm downloads for happy"><data value="3620" aria-hidden="true">3.62K</data><span class="sr-only">3,620 weekly npm downloads for happy</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nanocoder" data-pagefind-title="Nanocoder"><a href="https://docs.nanocollective.org/nanocoder" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nanocoder<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community terminal coding agent for local and hosted models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3502" title="3,502 weekly npm downloads for @nanocollective/nanocoder"><data value="3502" aria-hidden="true">3.5K</data><span class="sr-only">3,502 weekly npm downloads for @nanocollective/nanocoder</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vibe-kanban" data-pagefind-title="Vibe Kanban"><a href="https://www.vibekanban.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vibe Kanban<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source kanban board that runs coding agents in worktrees.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3042" title="3,042 weekly npm downloads for vibe-kanban"><data value="3042" aria-hidden="true">3.04K</data><span class="sr-only">3,042 weekly npm downloads for vibe-kanban</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jules" data-pagefind-title="Jules"><a href="https://jules.google" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Jules<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google's asynchronous coding agent that works on tasks in the cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2846" title="2,846 weekly npm downloads for @google/jules"><data value="2846" aria-hidden="true">2.85K</data><span class="sr-only">2,846 weekly npm downloads for @google/jules</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codewhale" data-pagefind-title="CodeWhale"><a href="https://codewhale.net/en" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeWhale<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source coding agent in Rust for terminal, desktop, and web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2096" title="2,096 weekly npm downloads for codewhale"><data value="2096" aria-hidden="true">2.1K</data><span class="sr-only">2,096 weekly npm downloads for codewhale</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-socraticode" data-pagefind-title="SocratiCode"><a href="https://socraticode.cloud" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SocratiCode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local codebase index and dependency graph for coding agents over MCP.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2057" title="2,057 weekly npm downloads for socraticode"><data value="2057" aria-hidden="true">2.06K</data><span class="sr-only">2,057 weekly npm downloads for socraticode</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mimo-code" data-pagefind-title="MiMo Code"><a href="https://mimo.xiaomi.com/mimocode" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MiMo Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source terminal coding agent from Xiaomi.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1965" title="1,965 weekly npm downloads for @mimo-ai/cli"><data value="1965" aria-hidden="true">1.97K</data><span class="sr-only">1,965 weekly npm downloads for @mimo-ai/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ralph-tui" data-pagefind-title="ralph-tui"><a href="https://ralph-tui.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ralph-tui<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An orchestrator with a terminal UI that loops coding agents through a task list.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1859" title="1,859 weekly npm downloads for ralph-tui"><data value="1859" aria-hidden="true">1.86K</data><span class="sr-only">1,859 weekly npm downloads for ralph-tui</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trellis" data-pagefind-title="Trellis"><a href="https://docs.trytrellis.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Trellis<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that stores specs, tasks, and memory for coding agents in a repository.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1313" title="1,313 weekly npm downloads for @mindfoldhq/trellis"><data value="1313" aria-hidden="true">1.31K</data><span class="sr-only">1,313 weekly npm downloads for @mindfoldhq/trellis</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tembo" data-pagefind-title="Tembo"><a href="https://www.tembo.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tembo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted control plane for coding agents and automations.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="839" title="839 weekly npm downloads for @tembo-io/sdk"><data value="839" aria-hidden="true">839</data><span class="sr-only">839 weekly npm downloads for @tembo-io/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agor" data-pagefind-title="Agor"><a href="https://agor.live/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A shared canvas where a team runs coding agents on Git branches.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="503" title="503 weekly npm downloads for agor-live"><data value="503" aria-hidden="true">503</data><span class="sr-only">503 weekly npm downloads for agor-live</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kode-cli" data-pagefind-title="Kode CLI"><a href="https://github.com/shareAI-lab/Kode-CLI" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kode CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source terminal coding agent written in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="238" title="238 weekly npm downloads for @shareai-lab/kode"><data value="238" aria-hidden="true">238</data><span class="sr-only">238 weekly npm downloads for @shareai-lab/kode</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shippie" data-pagefind-title="Shippie"><a href="https://shippie.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shippie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source code review agent for CI and local use.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="232" title="232 weekly npm downloads for shippie"><data value="232" aria-hidden="true">232</data><span class="sr-only">232 weekly npm downloads for shippie</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-orchestrator" data-pagefind-title="Agent Orchestrator"><a href="https://orchestrator.inc/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Orchestrator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app that supervises many coding agents up to merged pull requests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="161" title="161 weekly npm downloads for @aoagents/ao"><data value="161" aria-hidden="true">161</data><span class="sr-only">161 weekly npm downloads for @aoagents/ao</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nono" data-pagefind-title="nono"><a href="https://nono.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">nono<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A sandbox that limits what coding agents can read, write, and reach.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="26" title="26 weekly npm downloads for nono-ts"><data value="26" aria-hidden="true">26</data><span class="sr-only">26 weekly npm downloads for nono-ts</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-baz" data-pagefind-title="Baz"><a href="https://baz.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Baz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A review service with agents for plans, pull requests, and merge readiness.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18" title="18 weekly npm downloads for @baz-scm/cli"><data value="18" aria-hidden="true">18</data><span class="sr-only">18 weekly npm downloads for @baz-scm/cli</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-a0-dev" data-pagefind-title="a0.dev"><a href="https://a0.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">a0.dev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder that creates and publishes iOS and Android apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-adalo" data-pagefind-title="Adalo"><a href="https://www.adalo.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Adalo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A no-code builder for native mobile and web apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-of-empires" data-pagefind-title="Agent of Empires"><a href="https://www.agent-of-empires.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent of Empires<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal and web session manager for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentsview" data-pagefind-title="AgentsView"><a href="https://www.agentsview.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AgentsView<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local app that searches coding agent sessions and shows their cost.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ai-dlc-workflows" data-pagefind-title="AI-DLC Workflows"><a href="https://awslabs.github.io/aidlc-workflows/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AI-DLC Workflows<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AWS Labs rules that guide coding agents through a full development cycle.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aider" data-pagefind-title="Aider"><a href="https://aider.chat" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Aider<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal pair programmer that maps the codebase and commits its changes with Git.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aionui" data-pagefind-title="AionUi"><a href="https://www.aionui.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AionUi<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cowork app that puts many command-line agents in one interface, released as open source.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anima" data-pagefind-title="Anima"><a href="https://www.animaapp.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Anima<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A design-to-code tool that turns prompts, Figma designs, or websites into React or HTML.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antigravity" data-pagefind-title="Antigravity"><a href="https://antigravity.google" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Antigravity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google's Gemini-powered agent platform with a desktop app, IDE, CLI, and Python SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aperant" data-pagefind-title="Aperant"><a href="https://github.com/AndyMik90/Aperant" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Aperant<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source desktop app for autonomous multi-session coding, formerly Auto-Claude.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aura" data-pagefind-title="Aura"><a href="https://www.aura.build/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Aura<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A landing page builder with export to HTML and Figma.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-banani" data-pagefind-title="Banani"><a href="https://www.banani.co/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Banani<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI tool that generates interface designs from text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-base44" data-pagefind-title="Base44"><a href="https://base44.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Base44<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A no-code builder that turns plain descriptions into working apps and websites.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bolt-diy" data-pagefind-title="bolt.diy"><a href="https://github.com/stackblitz-labs/bolt.diy" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">bolt.diy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The self-hosted, open-source Bolt for building full-stack web apps with any LLM.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bolt-new" data-pagefind-title="Bolt.new"><a href="https://bolt.new" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Bolt.new<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser-based builder that creates and runs websites and apps from prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bubble" data-pagefind-title="Bubble"><a href="https://bubble.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Bubble<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A no-code builder for web and mobile apps with AI generation.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-capy" data-pagefind-title="Capy"><a href="https://capy.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Capy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud workspace for running many coding agents at once.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cc-switch" data-pagefind-title="CC Switch"><a href="https://ccswitch.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CC Switch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop app that manages settings for Claude Code, Codex, and other agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chatdev" data-pagefind-title="ChatDev"><a href="https://github.com/OpenBMB/ChatDev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ChatDev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A project in which several agents play the roles of a software team.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-action" data-pagefind-title="Claude Code Action"><a href="https://github.com/anthropics/claude-code-action" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Action<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub Action that runs Claude Code on issues and pull requests.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-review" data-pagefind-title="Claude Code Review"><a href="https://code.claude.com/docs/en/code-review" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Review<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed Claude service that reviews GitHub pull requests inline.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-code-security-review" data-pagefind-title="Claude Code Security Review"><a href="https://github.com/anthropics/claude-code-security-review" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Code Security Review<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub Action from Anthropic that reviews diffs for vulnerabilities.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-design" data-pagefind-title="Claude Design"><a href="https://claude.com/product/design" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Design<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Anthropic product that creates designs and prototypes from prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-hud" data-pagefind-title="Claude HUD"><a href="https://github.com/jarrodwatts/claude-hud" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude HUD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Claude Code plugin that shows context use, tools, agents, and todos.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-claude-squad" data-pagefind-title="Claude Squad"><a href="https://smtg-ai.github.io/claude-squad/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Claude Squad<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal app that manages several coding agents in separate worktrees.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cliproxyapi" data-pagefind-title="CLIProxyAPI"><a href="https://help.router-for.me/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CLIProxyAPI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A proxy that exposes coding agent logins as model APIs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cmux" data-pagefind-title="cmux"><a href="https://cmux.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cmux<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A macOS terminal based on Ghostty with tabs and alerts for coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codeant-ai" data-pagefind-title="CodeAnt AI"><a href="https://codeant.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeAnt AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AI agents for code review, security scanning, and penetration testing.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codegpt" data-pagefind-title="CodeGPT"><a href="https://www.codegpt.co/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeGPT<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent extension that works with personal provider keys.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codepilot" data-pagefind-title="CodePilot"><a href="https://www.codepilot.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodePilot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop client for coding agents built with Electron and Next.js.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-coderabbit" data-pagefind-title="CodeRabbit"><a href="https://www.coderabbit.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodeRabbit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Independent AI review of pull requests with change explanations and security monitoring.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codex-github-action" data-pagefind-title="Codex GitHub Action"><a href="https://github.com/openai/codex-action" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Codex GitHub Action<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official GitHub Action that runs Codex in a workflow.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codex-plugin-for-claude-code" data-pagefind-title="Codex plugin for Claude Code"><a href="https://github.com/openai/codex-plugin-cc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Codex plugin for Claude Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An OpenAI plugin that calls Codex from Claude Code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codexbar" data-pagefind-title="CodexBar"><a href="https://codexbar.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CodexBar<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A macOS menu bar app that shows usage limits of coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-conductor" data-pagefind-title="Conductor"><a href="https://conductor.build" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Conductor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An app for running a team of coding agents in isolated cloud microVMs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cosine" data-pagefind-title="Cosine"><a href="https://cosine.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cosine<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A company with coding agents and models for regulated organizations.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-crit" data-pagefind-title="Crit"><a href="https://crit.md/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Crit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local review page for agent plans, diffs, and running apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cubic" data-pagefind-title="Cubic"><a href="https://www.cubic.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cubic<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI code reviewer for GitHub aimed at finding bugs in complex codebases.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cursor" data-pagefind-title="Cursor"><a href="https://cursor.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cursor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An editor and coding agent that works locally, in the cloud, in the terminal, and in Slack.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cursor-bugbot" data-pagefind-title="Cursor Bugbot"><a href="https://cursor.com/bugbot" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cursor Bugbot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Cursor's pull request reviewer, focused on hard logic bugs with few false positives.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-devika" data-pagefind-title="Devika"><a href="https://github.com/stitionai/devika" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Devika<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source software engineering agent with a web interface.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-devin" data-pagefind-title="Devin"><a href="https://devin.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Devin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Windsurf, Devin Desktop"></span>
+  <p class="library-bio">An autonomous software engineer that runs as parallel agents in the cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-docker-sandboxes" data-pagefind-title="Docker Sandboxes"><a href="https://docs.docker.com/ai/sandboxes/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Docker Sandboxes<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Isolated microVMs from Docker for running coding agents locally or in the cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dyad" data-pagefind-title="Dyad"><a href="https://dyad.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dyad<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local, open-source AI app builder that runs on the desktop with any model.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-emdash-coding-agents" data-pagefind-title="Emdash (coding agents)"><a href="https://emdash.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Emdash (coding agents)<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An app that runs coding agents in parallel for a team, locally or in the cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-emergent" data-pagefind-title="Emergent"><a href="https://emergent.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Emergent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A conversational builder whose AI agents produce web and mobile apps without code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-entelligence-ai" data-pagefind-title="Entelligence AI"><a href="https://www.entelligence.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Entelligence AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for AI code review, model routing, and agent insights.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-entire" data-pagefind-title="Entire"><a href="https://entire.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Entire<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Git platform and CLI that store agent sessions next to commits.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-factory" data-pagefind-title="Factory"><a href="https://factory.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Factory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Coding agents, called Droids, that automate coding, testing, and deployment.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-figma-make" data-pagefind-title="Figma Make"><a href="https://www.figma.com/make/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Figma Make<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Figma's AI tool for generating and iterating on apps and sites from designs and prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flock" data-pagefind-title="Flock"><a href="https://github.com/Onelevenvy/flock" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Flock<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop app that runs several agents, built with Tauri and React.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-floot" data-pagefind-title="Floot"><a href="https://floot.com/en" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Floot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An app builder that works inside Claude, ChatGPT, and Cursor.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gas-town" data-pagefind-title="Gas Town"><a href="https://github.com/gastownhall/gastown" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gas Town<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A workspace manager that coordinates many coding agents around Beads tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-git-ai" data-pagefind-title="Git AI"><a href="https://usegitai.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Git AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source Git extension that tracks which lines an AI wrote.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-agentic-workflows" data-pagefind-title="GitHub Agentic Workflows"><a href="https://github.github.com/gh-aw/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub Agentic Workflows<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub tool that compiles Markdown instructions into agent workflows.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-copilot-app" data-pagefind-title="GitHub Copilot app"><a href="https://github.com/github/app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub Copilot app<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub desktop app for running and steering coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitlab-duo-agent-platform" data-pagefind-title="GitLab Duo Agent Platform"><a href="https://about.gitlab.com/gitlab-duo-agent-platform/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitLab Duo Agent Platform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">GitLab agents for planning, coding, security, and deployment.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-ai-studio" data-pagefind-title="Google AI Studio"><a href="https://aistudio.google.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google AI Studio<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Google's browser tool for building apps from plain-language prompts with Gemini.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-stitch" data-pagefind-title="Google Stitch"><a href="https://stitch.google.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Stitch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google design tool that generates mobile and web UI mockups from text and sketches.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-goose" data-pagefind-title="goose"><a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">goose<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A general-purpose, open-source agent that installs, executes, edits, and tests with any LLM.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gpt-pilot" data-pagefind-title="GPT Pilot"><a href="https://github.com/Pythagora-io/gpt-pilot" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GPT Pilot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source agent that builds an app step by step with a developer.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-greptile" data-pagefind-title="Greptile"><a href="https://www.greptile.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Greptile<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A pull request reviewer that tests and checks changes with context from the whole codebase.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-grok-build" data-pagefind-title="Grok Build"><a href="https://github.com/xai-org/grok-build" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Grok Build<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SpaceXAI's terminal coding agent that edits files, runs shell commands, and searches the web.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-herdr" data-pagefind-title="Herdr"><a href="https://github.com/herdrdev/herdr" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Herdr<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A runtime that hosts and connects coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hostinger-ai-builder" data-pagefind-title="Hostinger AI Builder"><a href="https://www.hostinger.com/ai-builder" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hostinger AI Builder<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A builder from Hostinger that creates sites, web apps, and games.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jetbrains-air" data-pagefind-title="JetBrains Air"><a href="https://www.jetbrains.com/air/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JetBrains Air<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JetBrains' system for running coding agents, including any that speak the Agent Client Protocol.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jetbrains-junie" data-pagefind-title="JetBrains Junie"><a href="https://www.jetbrains.com/junie/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JetBrains Junie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JetBrains' coding agent for its IDEs and the command line.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kandev" data-pagefind-title="Kandev"><a href="https://kandev.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kandev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted board and workspace for running coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kiro" data-pagefind-title="Kiro"><a href="https://kiro.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kiro<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A spec-driven agentic IDE and CLI whose agents plan, build, review, and verify work.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kodus" data-pagefind-title="Kodus"><a href="https://kodus.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kodus<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hostable or cloud AI code review tool, open source, that uses the team's model keys.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kombai" data-pagefind-title="Kombai"><a href="https://kombai.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kombai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A design and front-end agent for sites and product interfaces.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-leap" data-pagefind-title="Leap"><a href="https://leap.new/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Leap<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder from the Encore team that deploys apps to a private cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-locofy-ai" data-pagefind-title="Locofy.ai"><a href="https://www.locofy.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Locofy.ai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A converter from Figma and Penpot designs to React, Flutter, Vue, and other code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lovable" data-pagefind-title="Lovable"><a href="https://lovable.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lovable<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A prompt-to-app builder that outputs React and TypeScript projects.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-macaly" data-pagefind-title="Macaly"><a href="https://www.macaly.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Macaly<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder for websites and web apps aimed at small businesses.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-macroscope" data-pagefind-title="Macroscope"><a href="https://macroscope.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Macroscope<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AI code review that also writes pull request descriptions and reports project status.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-magic-patterns" data-pagefind-title="Magic Patterns"><a href="https://www.magicpatterns.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Magic Patterns<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI design tool that prototypes interfaces from a design system.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-magicpath" data-pagefind-title="MagicPath"><a href="https://www.magicpath.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MagicPath<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A shared canvas where people and agents create interfaces.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-matterai" data-pagefind-title="MatterAI"><a href="https://www.matterai.so/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MatterAI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A vendor of code review and coding agents with its own inference.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mistral-vibe" data-pagefind-title="Mistral Vibe"><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mistral Vibe<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent and chat product from Mistral, formerly Le Chat.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-multica" data-pagefind-title="Multica"><a href="https://multica.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Multica<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source board where people and coding agents share tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-muse-code" data-pagefind-title="Muse Code"><a href="https://dev.meta.ai/docs/muse-code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Muse Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent from Meta for the terminal and CI, built for Muse Spark.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-newly" data-pagefind-title="Newly"><a href="https://newly.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Newly<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder that generates React Native apps for iOS and Android.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nimbalyst" data-pagefind-title="Nimbalyst"><a href="https://nimbalyst.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nimbalyst<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source visual workspace for Claude Code, Codex, and OpenCode.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opcode" data-pagefind-title="opcode"><a href="https://opcode.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">opcode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop interface for Claude Code sessions and agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-code-review" data-pagefind-title="Open Code Review"><a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open Code Review<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Alibaba review tool that joins fixed checks with an LLM agent.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-codesign" data-pagefind-title="Open CoDesign"><a href="https://opencoworkai.github.io/open-codesign/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open CoDesign<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source desktop design tool that turns prompts into prototypes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-design" data-pagefind-title="Open Design"><a href="https://github.com/nexu-io/open-design" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open Design<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local-first workspace where agents and people design together.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-interpreter" data-pagefind-title="Open Interpreter"><a href="https://www.openinterpreter.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open Interpreter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source desktop and terminal agent for open models.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-lovable" data-pagefind-title="Open Lovable"><a href="https://github.com/firecrawl/open-lovable" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open Lovable<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open source tool that clones a website from its URL and rebuilds it as a React app.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-open-swe" data-pagefind-title="Open SWE"><a href="https://github.com/langchain-ai/open-swe" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Open SWE<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source cloud coding agent framework from LangChain.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openclaude" data-pagefind-title="OpenClaude"><a href="https://openclaude.twigpine.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenClaude<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source terminal coding agent that works with many model providers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opencodex" data-pagefind-title="OpenCodex"><a href="https://opencodex.me/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenCodex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local gateway for using other models in Codex and Claude Code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openhands" data-pagefind-title="OpenHands"><a href="https://github.com/OpenHands/OpenHands" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenHands<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted control center for running OpenHands and other coding agents and automations.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openidea" data-pagefind-title="OpenIDEA"><a href="https://github.com/l0ng-ai/openidea" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenIDEA<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source IDE with a workspace for parallel coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openreview" data-pagefind-title="OpenReview"><a href="https://github.com/vercel-labs/openreview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenReview<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted code review bot from Vercel Labs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orca" data-pagefind-title="Orca"><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Orca<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An app for running a fleet of coding agents such as Claude Code and Codex on existing plans.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-paradev" data-pagefind-title="Paradev"><a href="https://paradev.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Paradev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Superset"></span>
+  <p class="library-bio">A desktop workspace that runs several coding agents on separate branches.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-plandex" data-pagefind-title="Plandex"><a href="https://github.com/plandex-ai/plandex" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Plandex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source terminal coding agent for large tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-poolside" data-pagefind-title="Poolside"><a href="https://poolside.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Poolside<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A company that offers coding models and agents for large organizations.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-potpie" data-pagefind-title="Potpie"><a href="https://potpie.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Potpie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform that maps a codebase and runs engineering agents on it.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pr-agent" data-pagefind-title="PR-Agent"><a href="https://github.com/The-PR-Agent/pr-agent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PR-Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted, open-source AI pull request reviewer under the MIT license.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qodo" data-pagefind-title="Qodo"><a href="https://www.qodo.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qodo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A code review platform with codebase context, enforceable rules, and local review in agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-quests" data-pagefind-title="Quests"><a href="https://quests.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Quests<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app builder that creates and runs apps on a local computer with any LLM.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ralph" data-pagefind-title="Ralph"><a href="https://github.com/snarktank/ralph" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ralph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A script that runs a coding agent in a loop until all requirements pass.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rapidnative" data-pagefind-title="RapidNative"><a href="https://www.rapidnative.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">RapidNative<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI app builder that outputs React Native and Expo code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-refact-ai" data-pagefind-title="Refact.ai"><a href="https://refact.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Refact.ai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source coding assistant that can run on private servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-replit" data-pagefind-title="Replit"><a href="https://replit.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Replit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud platform where agents build and run apps from descriptions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-roborev" data-pagefind-title="roborev"><a href="https://www.roborev.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">roborev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A background tool that reviews each local commit with coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rocket" data-pagefind-title="Rocket"><a href="https://www.rocket.new/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rocket<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI app builder that also researches markets and competitors.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rork" data-pagefind-title="Rork"><a href="https://rork.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rork<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A builder that turns text prompts into native iPhone, Android, or web apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rovo-dev" data-pagefind-title="Rovo Dev"><a href="https://www.atlassian.com/software/rovo-dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rovo Dev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent from Atlassian that works with Jira and Bitbucket.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-run-gemini-cli" data-pagefind-title="run-gemini-cli"><a href="https://github.com/google-github-actions/run-gemini-cli" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">run-gemini-cli<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official GitHub Action that runs Gemini CLI in a workflow.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-same" data-pagefind-title="Same"><a href="https://same.new/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Same<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder that creates websites through chat.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-screenshot-to-code" data-pagefind-title="Screenshot to Code"><a href="https://github.com/abi/screenshot-to-code" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Screenshot to Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app that converts screenshots into HTML or React code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sculptor" data-pagefind-title="Sculptor"><a href="https://github.com/imbue-ai/sculptor" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sculptor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop interface from Imbue for coding agents in containers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sentry-seer" data-pagefind-title="Sentry Seer"><a href="https://sentry.io/product/seer/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sentry Seer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Sentry agent that finds root causes and reviews code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-softgen" data-pagefind-title="Softgen"><a href="https://softgen.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Softgen<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder for full-stack web apps made from chat prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-softr" data-pagefind-title="Softr"><a href="https://www.softr.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Softr<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A no-code builder for business apps and portals.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sourcery" data-pagefind-title="Sourcery"><a href="https://sourcery.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sourcery<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Automated code reviewer that uses AI to find problems in changes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spec-kit" data-pagefind-title="Spec Kit"><a href="https://github.com/github/spec-kit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Spec Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">GitHub's toolkit of processes and templates that give coding agents structured steps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-specstory" data-pagefind-title="SpecStory"><a href="https://specstory.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SpecStory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that saves conversations from AI editors and terminal agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stagewise" data-pagefind-title="stagewise"><a href="https://www.stagewise.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stagewise<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source agent editor with a live app preview.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-superdesign" data-pagefind-title="Superdesign"><a href="https://superdesign.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Superdesign<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source design agent that works inside code editors.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-swe-agent" data-pagefind-title="SWE-agent"><a href="https://swe-agent.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SWE-agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source agent that tries to fix GitHub issues with a chosen model.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-symphony" data-pagefind-title="Symphony"><a href="https://github.com/openai/symphony" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Symphony<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An OpenAI specification and service that turns tracker issues into Codex runs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-teleporthq" data-pagefind-title="TeleportHQ"><a href="https://teleporthq.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TeleportHQ<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A low-code website builder with a visual editor, headless content modeling, and code export.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tempo-visual-editor" data-pagefind-title="Tempo (visual editor)"><a href="https://www.tempo.new/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tempo (visual editor)<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A visual canvas that edits production component code directly.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-thinkrail" data-pagefind-title="ThinkRail"><a href="https://thinkrail.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ThinkRail<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source agent editor from JetBrains with worktrees and a spec graph.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trae" data-pagefind-title="TRAE"><a href="https://www.trae.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TRAE<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI code editor and agent workspace from ByteDance.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-traycer" data-pagefind-title="Traycer"><a href="https://traycer.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Traycer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source desktop app that coordinates coding agents around shared specs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tuicr" data-pagefind-title="tuicr"><a href="https://tuicr.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tuicr<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A terminal interface for code review with vim keys.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-uizard" data-pagefind-title="Uizard"><a href="https://uizard.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Uizard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser design tool that generates app and site mockups.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-unblocked" data-pagefind-title="Unblocked"><a href="https://getunblocked.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Unblocked<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service that gives coding agents context from code, chats, and issues.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ux-pilot" data-pagefind-title="UX Pilot"><a href="https://uxpilot.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">UX Pilot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI tool that makes wireframes and interface designs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-agent" data-pagefind-title="Vercel Agent"><a href="https://vercel.com/agent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Agent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A built-in Vercel agent that investigates production issues and reviews code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-fx" data-pagefind-title="Vercel fx"><a href="https://github.com/vercel-labs/fx" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel fx<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small native coding agent CLI from Vercel Labs, written in Zig and made to be embedded.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vibecode" data-pagefind-title="Vibecode"><a href="https://www.vibecodeapp.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vibecode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI builder for phone and web apps with live previews.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vibesdk" data-pagefind-title="VibeSDK"><a href="https://github.com/cloudflare/vibesdk" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">VibeSDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app builder platform from Cloudflare.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-whiteboard" data-pagefind-title="Whiteboard"><a href="https://whiteboard.build" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Whiteboard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source tool that turns a large pull request into a visual review.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-workmux" data-pagefind-title="workmux"><a href="https://workmux.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">workmux<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that runs agents in parallel with Git worktrees and tmux windows.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-worktrunk" data-pagefind-title="Worktrunk"><a href="https://worktrunk.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Worktrunk<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line tool for managing Git worktrees.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xum" data-pagefind-title="Xum"><a href="https://github.com/coder/xum" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Xum<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop app from Coder for running coding agents in parallel workspaces.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zcode" data-pagefind-title="ZCode"><a href="https://zcode.z.ai/en" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ZCode<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official coding workspace of Z.ai for GLM models and other agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zed" data-pagefind-title="Zed"><a href="https://zed.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zed<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A native multiplayer code editor, from the creators of Atom, that runs parallel agent threads.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zencoder" data-pagefind-title="Zencoder"><a href="https://zencoder.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zencoder<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A coding agent for VS Code and JetBrains editors.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zerolang" data-pagefind-title="zerolang"><a href="https://zerolang.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">zerolang<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel Labs toolchain for machine code written by agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zoo-code" data-pagefind-title="Zoo Code"><a href="https://www.zoocode.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zoo Code<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source coding agent for VS Code and JetBrains.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/ai-coding">AI coding agents &amp; app builders<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/write-code-with-an-agent.md" download>Download Markdown</a>
+</div>

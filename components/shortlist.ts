@@ -72,6 +72,14 @@ export function fact(label: string, value: Child) {
   return el('div', 'fact', el('dt', '', label), el('dd', '', value))
 }
 
+/** What the page knew when the visit began. The data can arrive after the address has changed. */
+export interface Visit {
+  /** The address query at that moment. During an in-site navigation it still holds the last page's picks. */
+  search: string
+  /** Settles after Astro finishes the visit. */
+  pageLoad: Promise<unknown>
+}
+
 export class Shortlist {
   data: Guide
   selected: Entry[]
@@ -82,11 +90,17 @@ export class Shortlist {
   private tray: HTMLElement | null
   onChange = () => {}
 
-  constructor(root: HTMLElement, key = 'compare') {
+  /**
+   * @param root - The cards element.
+   * @param data - The entries this page can pick from.
+   * @param visit - The address and page load recorded when the visit began.
+   * @param key - The address parameter that holds the picks.
+   */
+  constructor(root: HTMLElement, data: Guide, visit: Visit, key = 'compare') {
     this.root = root
     this.key = key
-    this.data = JSON.parse(root.querySelector('[data-guide]')!.textContent!)
-    this.selected = restore(this.data.entries, new URLSearchParams(location.search).get(key))
+    this.data = data
+    this.selected = restore(this.data.entries, new URLSearchParams(visit.search).get(key))
     this.drawer = root.querySelector('.details')!
     this.modal = root.querySelector('.compare-dialog')!
     this.tray = root.querySelector('[data-tray]')
@@ -106,7 +120,7 @@ export class Shortlist {
     // The address names the open table, so a copied link opens the same one.
     this.modal.addEventListener('close', () => sync({ view: '' }))
     // Astro swaps the page before it updates the address, so wait until the address belongs to this page.
-    document.addEventListener('astro:page-load', () => root.isConnected && this.arrive(), { once: true })
+    void visit.pageLoad.then(() => root.isConnected && this.arrive())
   }
 
   /**

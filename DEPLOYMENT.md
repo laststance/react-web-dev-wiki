@@ -23,6 +23,6 @@ Use `--scope laststance` on every Vercel CLI command. Keep `.vercel/` and enviro
 
 ## Recovery
 
-1. In the Laststance Vercel project, use Instant Rollback to restore the last verified production deployment. Open a category on the production domain to confirm recovery.
+1. In the Laststance Vercel project, use Instant Rollback to restore the last verified production deployment. Open a category and the homepage on the production domain to confirm recovery. The homepage loads its cards from `/guide.json`, so a working category does not prove that the homepage works. A homepage that was already open needs a reload.
 2. Revert or fix the Git change on `main`. Wait for the corrected deployment to be Ready, verify its `githubCommitSha`, and open a category at its deployment URL.
 3. An Instant Rollback pauses automatic assignment of production domains. Run `vercel promote <corrected-deployment-url> --scope laststance` to publish the verified build and resume automatic assignment. Confirm that the production domain serves that deployment and the project's rollback has ended. [Vercel's rollback recovery guide](https://vercel.com/docs/instant-rollback#undo-a-rollback)

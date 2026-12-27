@@ -1,0 +1,804 @@
+---
+title: "Keep code consistent"
+description: "Find mistakes, apply one code style, and run checks before each commit."
+search: {"boost":3,"keywords":["Linting & formatting.","Keep code consistent.","Find mistakes, apply one code style, and run checks before each commit.","Also: eslint, prettier, formatter, lint rules, git hooks, code style."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Rust-based tools are much faster. ESLint still has the widest plugin choice. Check type-aware rules and editor support before you switch.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint" data-pagefind-title="ESLint"><a href="https://eslint.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ESLint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A pluggable linter that finds and fixes problems in JavaScript code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="212663585" title="212,663,585 weekly npm downloads for eslint"><data value="212663585" aria-hidden="true">213M</data><span class="sr-only">212,663,585 weekly npm downloads for eslint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettier" data-pagefind-title="Prettier"><a href="https://prettier.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Prettier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An opinionated code formatter that rewrites files into one consistent style.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="186703087" title="186,703,087 weekly npm downloads for prettier"><data value="186703087" aria-hidden="true">187M</data><span class="sr-only">186,703,087 weekly npm downloads for prettier</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-typescript-eslint" data-pagefind-title="typescript-eslint"><a href="https://typescript-eslint.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">typescript-eslint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The tooling that lets ESLint parse and lint TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="124891105" title="124,891,105 weekly npm downloads for typescript-eslint"><data value="124891105" aria-hidden="true">125M</data><span class="sr-only">124,891,105 weekly npm downloads for typescript-eslint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-react-hooks" data-pagefind-title="eslint-plugin-react-hooks"><a href="https://react.dev/reference/eslint-plugin-react-hooks" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-react-hooks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The React team's lint rules for Hooks and React Compiler diagnostics.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="120292791" title="120,292,791 weekly npm downloads for eslint-plugin-react-hooks"><data value="120292791" aria-hidden="true">120M</data><span class="sr-only">120,292,791 weekly npm downloads for eslint-plugin-react-hooks</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-react" data-pagefind-title="eslint-plugin-react"><a href="https://github.com/jsx-eslint/eslint-plugin-react" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-react<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React-specific lint rules from the jsx-eslint organization.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="78773840" title="78,773,840 weekly npm downloads for eslint-plugin-react"><data value="78773840" aria-hidden="true">78.8M</data><span class="sr-only">78,773,840 weekly npm downloads for eslint-plugin-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-import" data-pagefind-title="eslint-plugin-import"><a href="https://github.com/import-js/eslint-plugin-import" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-import<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Rules that validate ES module imports and exports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="76524805" title="76,524,805 weekly npm downloads for eslint-plugin-import"><data value="76524805" aria-hidden="true">76.5M</data><span class="sr-only">76,524,805 weekly npm downloads for eslint-plugin-import</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-import-resolver-typescript" data-pagefind-title="eslint-import-resolver-typescript"><a href="https://github.com/import-js/eslint-import-resolver-typescript" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-import-resolver-typescript<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A resolver that lets ESLint import rules read TypeScript paths.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="64159277" title="64,159,277 weekly npm downloads for eslint-import-resolver-typescript"><data value="64159277" aria-hidden="true">64.2M</data><span class="sr-only">64,159,277 weekly npm downloads for eslint-import-resolver-typescript</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-prettier" data-pagefind-title="eslint-config-prettier"><a href="https://github.com/prettier/eslint-config-prettier" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-config-prettier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A shared config that turns off ESLint rules which clash with Prettier.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="61510990" title="61,510,990 weekly npm downloads for eslint-config-prettier"><data value="61510990" aria-hidden="true">61.5M</data><span class="sr-only">61,510,990 weekly npm downloads for eslint-config-prettier</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oxlint" data-pagefind-title="Oxlint"><a href="https://oxc.rs/docs/guide/usage/linter.html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Oxlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Rust linter from the Oxc project that is compatible with ESLint rules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="58111499" title="58,111,499 weekly npm downloads for oxlint"><data value="58111499" aria-hidden="true">58.1M</data><span class="sr-only">58,111,499 weekly npm downloads for oxlint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-next" data-pagefind-title="eslint-config-next"><a href="https://nextjs.org/docs/app/api-reference/config/eslint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-config-next<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The ESLint configuration that Next.js uses.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48237949" title="48,237,949 weekly npm downloads for eslint-config-next"><data value="48237949" aria-hidden="true">48.2M</data><span class="sr-only">48,237,949 weekly npm downloads for eslint-config-next</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-husky" data-pagefind-title="Husky"><a href="https://typicode.github.io/husky" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Husky<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small tool for managing native Git hooks in JavaScript projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48176583" title="48,176,583 weekly npm downloads for husky"><data value="48176583" aria-hidden="true">48.2M</data><span class="sr-only">48,176,583 weekly npm downloads for husky</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lint-staged" data-pagefind-title="lint-staged"><a href="https://github.com/lint-staged/lint-staged" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">lint-staged<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A runner that applies linters and formatters only to files staged in Git.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39256959" title="39,256,959 weekly npm downloads for lint-staged"><data value="39256959" aria-hidden="true">39.3M</data><span class="sr-only">39,256,959 weekly npm downloads for lint-staged</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oxfmt" data-pagefind-title="Oxfmt"><a href="https://oxc.rs/docs/guide/usage/formatter.html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Oxfmt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Oxc project's Rust formatter, compatible with Prettier.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="33898828" title="33,898,828 weekly npm downloads for oxfmt"><data value="33898828" aria-hidden="true">33.9M</data><span class="sr-only">33,898,828 weekly npm downloads for oxfmt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-prettier" data-pagefind-title="eslint-plugin-prettier"><a href="https://github.com/prettier/eslint-plugin-prettier" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-prettier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that reports Prettier differences as lint errors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="30807159" title="30,807,159 weekly npm downloads for eslint-plugin-prettier"><data value="30807159" aria-hidden="true">30.8M</data><span class="sr-only">30,807,159 weekly npm downloads for eslint-plugin-prettier</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-react-refresh" data-pagefind-title="eslint-plugin-react-refresh"><a href="https://github.com/ArnaudBarre/eslint-plugin-react-refresh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-react-refresh<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A check that component modules can be updated safely with Fast Refresh.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29855579" title="29,855,579 weekly npm downloads for eslint-plugin-react-refresh"><data value="29855579" aria-hidden="true">29.9M</data><span class="sr-only">29,855,579 weekly npm downloads for eslint-plugin-react-refresh</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tsgolint" data-pagefind-title="tsgolint"><a href="https://oxc.rs/docs/guide/usage/linter/type-aware" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tsgolint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A typed lint backend for Oxlint built on the Go TypeScript compiler.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23506044" title="23,506,044 weekly npm downloads for oxlint-tsgolint"><data value="23506044" aria-hidden="true">23.5M</data><span class="sr-only">23,506,044 weekly npm downloads for oxlint-tsgolint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-js-beautifier" data-pagefind-title="JS Beautifier"><a href="https://beautifier.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JS Beautifier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A formatter for JavaScript, CSS and HTML with an online version.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15949711" title="15,949,711 weekly npm downloads for js-beautify"><data value="15949711" aria-hidden="true">15.9M</data><span class="sr-only">15,949,711 weekly npm downloads for js-beautify</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-commitlint" data-pagefind-title="commitlint"><a href="https://commitlint.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">commitlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter that checks commit messages against a rule set such as Conventional Commits.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15597987" title="15,597,987 weekly npm downloads for @commitlint/cli"><data value="15597987" aria-hidden="true">15.6M</data><span class="sr-only">15,597,987 weekly npm downloads for @commitlint/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-jest" data-pagefind-title="eslint-plugin-jest"><a href="https://github.com/jest-community/eslint-plugin-jest" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-jest<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for Jest test files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13480251" title="13,480,251 weekly npm downloads for eslint-plugin-jest"><data value="13480251" aria-hidden="true">13.5M</data><span class="sr-only">13,480,251 weekly npm downloads for eslint-plugin-jest</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lefthook" data-pagefind-title="Lefthook"><a href="https://lefthook.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lefthook<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A fast Git hooks manager for projects of any kind, set up through one config.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10888011" title="10,888,011 weekly npm downloads for lefthook"><data value="10888011" aria-hidden="true">10.9M</data><span class="sr-only">10,888,011 weekly npm downloads for lefthook</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-unused-imports" data-pagefind-title="eslint-plugin-unused-imports"><a href="https://github.com/sweepline/eslint-plugin-unused-imports" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-unused-imports<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that finds and removes unused imports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10554805" title="10,554,805 weekly npm downloads for eslint-plugin-unused-imports"><data value="10554805" aria-hidden="true">10.6M</data><span class="sr-only">10,554,805 weekly npm downloads for eslint-plugin-unused-imports</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-storybook" data-pagefind-title="eslint-plugin-storybook"><a href="https://storybook.js.org/docs/configure/integration/eslint-plugin" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-storybook<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for Storybook story files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10386453" title="10,386,453 weekly npm downloads for eslint-plugin-storybook"><data value="10386453" aria-hidden="true">10.4M</data><span class="sr-only">10,386,453 weekly npm downloads for eslint-plugin-storybook</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-import-x" data-pagefind-title="eslint-plugin-import-x"><a href="https://github.com/un-ts/eslint-plugin-import-x" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-import-x<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A lighter, faster fork of eslint-plugin-import.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9624139" title="9,624,139 weekly npm downloads for eslint-plugin-import-x"><data value="9624139" aria-hidden="true">9.62M</data><span class="sr-only">9,624,139 weekly npm downloads for eslint-plugin-import-x</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-testing-library" data-pagefind-title="eslint-plugin-testing-library"><a href="https://github.com/testing-library/eslint-plugin-testing-library" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-testing-library<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">ESLint checks for common mistakes in tests written with Testing Library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9093415" title="9,093,415 weekly npm downloads for eslint-plugin-testing-library"><data value="9093415" aria-hidden="true">9.09M</data><span class="sr-only">9,093,415 weekly npm downloads for eslint-plugin-testing-library</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-unicorn" data-pagefind-title="eslint-plugin-unicorn"><a href="https://github.com/sindresorhus/eslint-plugin-unicorn" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-unicorn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A large set of extra, opinionated ESLint rules by Sindre Sorhus and contributors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8580336" title="8,580,336 weekly npm downloads for eslint-plugin-unicorn"><data value="8580336" aria-hidden="true">8.58M</data><span class="sr-only">8,580,336 weekly npm downloads for eslint-plugin-unicorn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-stylistic" data-pagefind-title="ESLint Stylistic"><a href="https://eslint.style" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ESLint Stylistic<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Formatting and style rules for ESLint, kept in their own plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8466783" title="8,466,783 weekly npm downloads for @stylistic/eslint-plugin"><data value="8466783" aria-hidden="true">8.47M</data><span class="sr-only">8,466,783 weekly npm downloads for @stylistic/eslint-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-playwright" data-pagefind-title="eslint-plugin-playwright"><a href="https://github.com/mskelton/eslint-plugin-playwright" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-playwright<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for Playwright tests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8038198" title="8,038,198 weekly npm downloads for eslint-plugin-playwright"><data value="8038198" aria-hidden="true">8.04M</data><span class="sr-only">8,038,198 weekly npm downloads for eslint-plugin-playwright</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-simple-import-sort" data-pagefind-title="eslint-plugin-simple-import-sort"><a href="https://github.com/lydell/eslint-plugin-simple-import-sort" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-simple-import-sort<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that sorts imports and exports with autofix.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7834404" title="7,834,404 weekly npm downloads for eslint-plugin-simple-import-sort"><data value="7834404" aria-hidden="true">7.83M</data><span class="sr-only">7,834,404 weekly npm downloads for eslint-plugin-simple-import-sort</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-n" data-pagefind-title="eslint-plugin-n"><a href="https://github.com/eslint-community/eslint-plugin-n" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-n<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for code that runs on Node.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7824438" title="7,824,438 weekly npm downloads for eslint-plugin-n"><data value="7824438" aria-hidden="true">7.82M</data><span class="sr-only">7,824,438 weekly npm downloads for eslint-plugin-n</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-jsdoc" data-pagefind-title="eslint-plugin-jsdoc"><a href="https://github.com/gajus/eslint-plugin-jsdoc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-jsdoc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that check JSDoc comments.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7556579" title="7,556,579 weekly npm downloads for eslint-plugin-jsdoc"><data value="7556579" aria-hidden="true">7.56M</data><span class="sr-only">7,556,579 weekly npm downloads for eslint-plugin-jsdoc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stylelint-config-standard" data-pagefind-title="stylelint-config-standard"><a href="https://github.com/stylelint/stylelint-config-standard" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stylelint-config-standard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official standard ruleset for Stylelint.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7551941" title="7,551,941 weekly npm downloads for stylelint-config-standard"><data value="7551941" aria-hidden="true">7.55M</data><span class="sr-only">7,551,941 weekly npm downloads for stylelint-config-standard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-sonarjs" data-pagefind-title="eslint-plugin-sonarjs"><a href="https://github.com/SonarSource/SonarJS" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-sonarjs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SonarSource's JavaScript and TypeScript analysis rules packaged for ESLint.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6494752" title="6,494,752 weekly npm downloads for eslint-plugin-sonarjs"><data value="6494752" aria-hidden="true">6.49M</data><span class="sr-only">6,494,752 weekly npm downloads for eslint-plugin-sonarjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-promise" data-pagefind-title="eslint-plugin-promise"><a href="https://github.com/eslint-community/eslint-plugin-promise" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-promise<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for correct promise use.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6388739" title="6,388,739 weekly npm downloads for eslint-plugin-promise"><data value="6388739" aria-hidden="true">6.39M</data><span class="sr-only">6,388,739 weekly npm downloads for eslint-plugin-promise</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vitest-eslint-plugin" data-pagefind-title="@vitest/eslint-plugin"><a href="https://github.com/vitest-dev/eslint-plugin-vitest" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@vitest/eslint-plugin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for Vitest test files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5771239" title="5,771,239 weekly npm downloads for @vitest/eslint-plugin"><data value="5771239" aria-hidden="true">5.77M</data><span class="sr-only">5,771,239 weekly npm downloads for @vitest/eslint-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stylelint-scss" data-pagefind-title="stylelint-scss"><a href="https://github.com/stylelint-scss/stylelint-scss" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stylelint-scss<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of Stylelint rules for SCSS syntax.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5254333" title="5,254,333 weekly npm downloads for stylelint-scss"><data value="5254333" aria-hidden="true">5.25M</data><span class="sr-only">5,254,333 weekly npm downloads for stylelint-scss</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tanstack-eslint-plugin-query" data-pagefind-title="@tanstack/eslint-plugin-query"><a href="https://tanstack.com/query/latest/docs/eslint/eslint-plugin-query" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@tanstack/eslint-plugin-query<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for TanStack Query.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5067913" title="5,067,913 weekly npm downloads for @tanstack/eslint-plugin-query"><data value="5067913" aria-hidden="true">5.07M</data><span class="sr-only">5,067,913 weekly npm downloads for @tanstack/eslint-plugin-query</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-security" data-pagefind-title="eslint-plugin-security"><a href="https://github.com/eslint-community/eslint-plugin-security" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-security<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">ESLint rules that flag risky patterns in Node.js code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4936755" title="4,936,755 weekly npm downloads for eslint-plugin-security"><data value="4936755" aria-hidden="true">4.94M</data><span class="sr-only">4,936,755 weekly npm downloads for eslint-plugin-security</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-regexp" data-pagefind-title="eslint-plugin-regexp"><a href="https://ota-meshi.github.io/eslint-plugin-regexp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-regexp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that find mistakes in regular expressions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4650970" title="4,650,970 weekly npm downloads for eslint-plugin-regexp"><data value="4650970" aria-hidden="true">4.65M</data><span class="sr-only">4,650,970 weekly npm downloads for eslint-plugin-regexp</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-eslint-comments" data-pagefind-title="eslint-plugin-eslint-comments"><a href="https://eslint-community.github.io/eslint-plugin-eslint-comments/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-eslint-comments<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for ESLint directive comments.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4343215" title="4,343,215 weekly npm downloads for @eslint-community/eslint-plugin-eslint-comments"><data value="4343215" aria-hidden="true">4.34M</data><span class="sr-only">4,343,215 weekly npm downloads for @eslint-community/eslint-plugin-eslint-comments</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-expo" data-pagefind-title="eslint-config-expo"><a href="https://docs.expo.dev/guides/using-eslint/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-config-expo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint config for Expo and React Native projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4310308" title="4,310,308 weekly npm downloads for eslint-config-expo"><data value="4310308" aria-hidden="true">4.31M</data><span class="sr-only">4,310,308 weekly npm downloads for eslint-config-expo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-perfectionist" data-pagefind-title="Perfectionist"><a href="https://perfectionist.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Perfectionist<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Sorting rules for imports, objects, types, enums, JSX props, and more.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4254550" title="4,254,550 weekly npm downloads for eslint-plugin-perfectionist"><data value="4254550" aria-hidden="true">4.25M</data><span class="sr-only">4,254,550 weekly npm downloads for eslint-plugin-perfectionist</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-turbo" data-pagefind-title="eslint-plugin-turbo"><a href="https://turborepo.dev/docs/reference/eslint-plugin-turbo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-turbo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for Turborepo workspaces.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3647514" title="3,647,514 weekly npm downloads for eslint-plugin-turbo"><data value="3647514" aria-hidden="true">3.65M</data><span class="sr-only">3,647,514 weekly npm downloads for eslint-plugin-turbo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-boundaries" data-pagefind-title="eslint-plugin-boundaries"><a href="https://github.com/javierbrea/eslint-plugin-boundaries" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-boundaries<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Lint rules that enforce which parts of a codebase may import from which.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3591044" title="3,591,044 weekly npm downloads for eslint-plugin-boundaries"><data value="3591044" aria-hidden="true">3.59M</data><span class="sr-only">3,591,044 weekly npm downloads for eslint-plugin-boundaries</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-no-only-tests" data-pagefind-title="eslint-plugin-no-only-tests"><a href="https://github.com/levibuzolic/eslint-plugin-no-only-tests" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-no-only-tests<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that reports tests marked with only.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3338377" title="3,338,377 weekly npm downloads for eslint-plugin-no-only-tests"><data value="3338377" aria-hidden="true">3.34M</data><span class="sr-only">3,338,377 weekly npm downloads for eslint-plugin-no-only-tests</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-markdownlint" data-pagefind-title="markdownlint"><a href="https://github.com/DavidAnson/markdownlint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">markdownlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A style checker for Markdown and CommonMark files that runs on Node.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3135484" title="3,135,484 weekly npm downloads for markdownlint-cli2"><data value="3135484" aria-hidden="true">3.14M</data><span class="sr-only">3,135,484 weekly npm downloads for markdownlint-cli2</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trivago-prettier-plugin-sort-imports" data-pagefind-title="@trivago/prettier-plugin-sort-imports"><a href="https://github.com/trivago/prettier-plugin-sort-imports" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@trivago/prettier-plugin-sort-imports<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prettier plugin that sorts imports by a configured order.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2989150" title="2,989,150 weekly npm downloads for @trivago/prettier-plugin-sort-imports"><data value="2989150" aria-hidden="true">2.99M</data><span class="sr-only">2,989,150 weekly npm downloads for @trivago/prettier-plugin-sort-imports</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-better-tailwindcss" data-pagefind-title="eslint-plugin-better-tailwindcss"><a href="https://github.com/schoero/eslint-plugin-better-tailwindcss" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-better-tailwindcss<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that formats and checks long Tailwind class strings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2815269" title="2,815,269 weekly npm downloads for eslint-plugin-better-tailwindcss"><data value="2815269" aria-hidden="true">2.82M</data><span class="sr-only">2,815,269 weekly npm downloads for eslint-plugin-better-tailwindcss</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-airbnb" data-pagefind-title="eslint-config-airbnb"><a href="https://github.com/airbnb/javascript" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-config-airbnb<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Airbnb JavaScript style guide and its ESLint configs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2726465" title="2,726,465 weekly npm downloads for eslint-config-airbnb"><data value="2726465" aria-hidden="true">2.73M</data><span class="sr-only">2,726,465 weekly npm downloads for eslint-config-airbnb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-react" data-pagefind-title="ESLint React"><a href="https://eslint-react.xyz" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ESLint React<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Composable React lint rules, combined into a single unified ESLint plugin.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2695859" title="2,695,859 weekly npm downloads for @eslint-react/eslint-plugin"><data value="2695859" aria-hidden="true">2.7M</data><span class="sr-only">2,695,859 weekly npm downloads for @eslint-react/eslint-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ultracite" data-pagefind-title="Ultracite"><a href="https://www.ultracite.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ultracite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Zero-config presets for Oxlint, Biome, and ESLint shared by developers and coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2674998" title="2,674,998 weekly npm downloads for ultracite"><data value="2674998" aria-hidden="true">2.67M</data><span class="sr-only">2,674,998 weekly npm downloads for ultracite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-i18next" data-pagefind-title="eslint-plugin-i18next"><a href="https://github.com/edvardchen/eslint-plugin-i18next" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-i18next<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that finds text that is not translated.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2635848" title="2,635,848 weekly npm downloads for eslint-plugin-i18next"><data value="2635848" aria-hidden="true">2.64M</data><span class="sr-only">2,635,848 weekly npm downloads for eslint-plugin-i18next</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stylelint-order" data-pagefind-title="stylelint-order"><a href="https://github.com/hudochenkov/stylelint-order" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stylelint-order<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Stylelint plugin that checks the order of CSS properties.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2626392" title="2,626,392 weekly npm downloads for stylelint-order"><data value="2626392" aria-hidden="true">2.63M</data><span class="sr-only">2,626,392 weekly npm downloads for stylelint-order</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-cypress" data-pagefind-title="eslint-plugin-cypress"><a href="https://github.com/cypress-io/eslint-plugin-cypress" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-cypress<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for Cypress tests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2486185" title="2,486,185 weekly npm downloads for eslint-plugin-cypress"><data value="2486185" aria-hidden="true">2.49M</data><span class="sr-only">2,486,185 weekly npm downloads for eslint-plugin-cypress</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettier-plugin-organize-imports" data-pagefind-title="prettier-plugin-organize-imports"><a href="https://github.com/simonhaenisch/prettier-plugin-organize-imports" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prettier-plugin-organize-imports<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prettier plugin that uses TypeScript to organize imports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2459902" title="2,459,902 weekly npm downloads for prettier-plugin-organize-imports"><data value="2459902" aria-hidden="true">2.46M</data><span class="sr-only">2,459,902 weekly npm downloads for prettier-plugin-organize-imports</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-jest-dom" data-pagefind-title="eslint-plugin-jest-dom"><a href="https://github.com/testing-library/eslint-plugin-jest-dom" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-jest-dom<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that suggest clearer jest-dom matchers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2226945" title="2,226,945 weekly npm downloads for eslint-plugin-jest-dom"><data value="2226945" aria-hidden="true">2.23M</data><span class="sr-only">2,226,945 weekly npm downloads for eslint-plugin-jest-dom</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cspell" data-pagefind-title="CSpell"><a href="https://cspell.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CSpell<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A spell checker made for checking source code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2141044" title="2,141,044 weekly npm downloads for cspell"><data value="2141044" aria-hidden="true">2.14M</data><span class="sr-only">2,141,044 weekly npm downloads for cspell</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-oxlint" data-pagefind-title="eslint-plugin-oxlint"><a href="https://github.com/oxc-project/eslint-plugin-oxlint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-oxlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A config that turns off ESLint rules already covered by Oxlint.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1924855" title="1,924,855 weekly npm downloads for eslint-plugin-oxlint"><data value="1924855" aria-hidden="true">1.92M</data><span class="sr-only">1,924,855 weekly npm downloads for eslint-plugin-oxlint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-tailwindcss" data-pagefind-title="eslint-plugin-tailwindcss"><a href="https://github.com/francoismassart/eslint-plugin-tailwindcss" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-tailwindcss<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for Tailwind CSS class names.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1900019" title="1,900,019 weekly npm downloads for eslint-plugin-tailwindcss"><data value="1900019" aria-hidden="true">1.9M</data><span class="sr-only">1,900,019 weekly npm downloads for eslint-plugin-tailwindcss</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-commitizen" data-pagefind-title="Commitizen"><a href="https://commitizen.github.io/cz-cli/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Commitizen<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line prompt that collects the fields of a conventional commit message.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1896690" title="1,896,690 weekly npm downloads for commitizen"><data value="1896690" aria-hidden="true">1.9M</data><span class="sr-only">1,896,690 weekly npm downloads for commitizen</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ianvs-prettier-plugin-sort-imports" data-pagefind-title="@ianvs/prettier-plugin-sort-imports"><a href="https://github.com/IanVS/prettier-plugin-sort-imports" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@ianvs/prettier-plugin-sort-imports<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prettier import sorter that never moves side-effect imports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1813057" title="1,813,057 weekly npm downloads for @ianvs/prettier-plugin-sort-imports"><data value="1813057" aria-hidden="true">1.81M</data><span class="sr-only">1,813,057 weekly npm downloads for @ianvs/prettier-plugin-sort-imports</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-compat" data-pagefind-title="eslint-plugin-compat"><a href="https://github.com/amilajack/eslint-plugin-compat" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-compat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that reports APIs missing from target browsers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1759620" title="1,759,620 weekly npm downloads for eslint-plugin-compat"><data value="1759620" aria-hidden="true">1.76M</data><span class="sr-only">1,759,620 weekly npm downloads for eslint-plugin-compat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-jsonc" data-pagefind-title="eslint-plugin-jsonc"><a href="https://ota-meshi.github.io/eslint-plugin-jsonc/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-jsonc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin for JSON, JSON with comments and JSON5 files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1750327" title="1,750,327 weekly npm downloads for eslint-plugin-jsonc"><data value="1750327" aria-hidden="true">1.75M</data><span class="sr-only">1,750,327 weekly npm downloads for eslint-plugin-jsonc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-no-unsanitized" data-pagefind-title="eslint-plugin-no-unsanitized"><a href="https://github.com/mozilla/eslint-plugin-no-unsanitized" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-no-unsanitized<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Mozilla ESLint plugin that forbids unsafe HTML insertion.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1686532" title="1,686,532 weekly npm downloads for eslint-plugin-no-unsanitized"><data value="1686532" aria-hidden="true">1.69M</data><span class="sr-only">1,686,532 weekly npm downloads for eslint-plugin-no-unsanitized</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-yml" data-pagefind-title="eslint-plugin-yml"><a href="https://ota-meshi.github.io/eslint-plugin-yml/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-yml<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that lints and formats YAML files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1683785" title="1,683,785 weekly npm downloads for eslint-plugin-yml"><data value="1683785" aria-hidden="true">1.68M</data><span class="sr-only">1,683,785 weekly npm downloads for eslint-plugin-yml</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-react-you-might-not-need-an-effect" data-pagefind-title="eslint-plugin-react-you-might-not-need-an-effect"><a href="https://github.com/nickjvandyke/eslint-plugin-react-you-might-not-need-an-effect" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-react-you-might-not-need-an-effect<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">ESLint rules that flag React effects with a simpler replacement.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1616394" title="1,616,394 weekly npm downloads for eslint-plugin-react-you-might-not-need-an-effect"><data value="1616394" aria-hidden="true">1.62M</data><span class="sr-only">1,616,394 weekly npm downloads for eslint-plugin-react-you-might-not-need-an-effect</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-check-file" data-pagefind-title="eslint-plugin-check-file"><a href="https://github.com/dukeluo/eslint-plugin-check-file" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-check-file<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that enforces file and folder naming rules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1464174" title="1,464,174 weekly npm downloads for eslint-plugin-check-file"><data value="1464174" aria-hidden="true">1.46M</data><span class="sr-only">1,464,174 weekly npm downloads for eslint-plugin-check-file</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-markdown" data-pagefind-title="@eslint/markdown"><a href="https://github.com/eslint/markdown" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@eslint/markdown<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint language plugin for Markdown files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1416733" title="1,416,733 weekly npm downloads for @eslint/markdown"><data value="1416733" aria-hidden="true">1.42M</data><span class="sr-only">1,416,733 weekly npm downloads for @eslint/markdown</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pretty-quick" data-pagefind-title="pretty-quick"><a href="https://github.com/prettier/pretty-quick" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">pretty-quick<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official command that runs Prettier only on changed files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1348413" title="1,348,413 weekly npm downloads for pretty-quick"><data value="1348413" aria-hidden="true">1.35M</data><span class="sr-only">1,348,413 weekly npm downloads for pretty-quick</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-inspector" data-pagefind-title="ESLint Config Inspector"><a href="https://github.com/eslint/config-inspector" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ESLint Config Inspector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An official web viewer for the resolved flat ESLint config.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1318907" title="1,318,907 weekly npm downloads for @eslint/config-inspector"><data value="1318907" aria-hidden="true">1.32M</data><span class="sr-only">1,318,907 weekly npm downloads for @eslint/config-inspector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettier-plugin-packagejson" data-pagefind-title="prettier-plugin-packagejson"><a href="https://github.com/matzkoh/prettier-plugin-packagejson" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prettier-plugin-packagejson<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prettier plugin that sorts the keys of package.json files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1227090" title="1,227,090 weekly npm downloads for prettier-plugin-packagejson"><data value="1227090" aria-hidden="true">1.23M</data><span class="sr-only">1,227,090 weekly npm downloads for prettier-plugin-packagejson</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-simple-git-hooks" data-pagefind-title="simple-git-hooks"><a href="https://github.com/toplenboren/simple-git-hooks" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">simple-git-hooks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A dependency-free Git hooks manager aimed at small projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1223122" title="1,223,122 weekly npm downloads for simple-git-hooks"><data value="1223122" aria-hidden="true">1.22M</data><span class="sr-only">1,223,122 weekly npm downloads for simple-git-hooks</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-json" data-pagefind-title="@eslint/json"><a href="https://github.com/eslint/json" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@eslint/json<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint language plugin for JSON files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1162208" title="1,162,208 weekly npm downloads for @eslint/json"><data value="1162208" aria-hidden="true">1.16M</data><span class="sr-only">1,162,208 weekly npm downloads for @eslint/json</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphql-eslint" data-pagefind-title="GraphQL ESLint"><a href="https://the-guild.dev/graphql/eslint/docs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GraphQL ESLint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that lints GraphQL schemas and operations.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1137872" title="1,137,872 weekly npm downloads for @graphql-eslint/eslint-plugin"><data value="1137872" aria-hidden="true">1.14M</data><span class="sr-only">1,137,872 weekly npm downloads for @graphql-eslint/eslint-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-danger" data-pagefind-title="Danger"><a href="https://danger.systems/js/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Danger<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CI step that runs custom code review rules against each pull request.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1115751" title="1,115,751 weekly npm downloads for danger"><data value="1115751" aria-hidden="true">1.12M</data><span class="sr-only">1,115,751 weekly npm downloads for danger</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-css" data-pagefind-title="@eslint/css"><a href="https://github.com/eslint/css" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@eslint/css<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint language plugin for CSS files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1064422" title="1,064,422 weekly npm downloads for @eslint/css"><data value="1064422" aria-hidden="true">1.06M</data><span class="sr-only">1,064,422 weekly npm downloads for @eslint/css</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-html-validate" data-pagefind-title="HTML-validate"><a href="https://html-validate.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">HTML-validate<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An offline HTML validator with rules for structure and content.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1059460" title="1,059,460 weekly npm downloads for html-validate"><data value="1059460" aria-hidden="true">1.06M</data><span class="sr-only">1,059,460 weekly npm downloads for html-validate</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-no-relative-import-paths" data-pagefind-title="eslint-plugin-no-relative-import-paths"><a href="https://github.com/MelvinVermeer/eslint-plugin-no-relative-import-paths" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-no-relative-import-paths<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that asks for absolute import paths.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="909101" title="909,101 weekly npm downloads for eslint-plugin-no-relative-import-paths"><data value="909101" aria-hidden="true">909K</data><span class="sr-only">909,101 weekly npm downloads for eslint-plugin-no-relative-import-paths</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-formatjs" data-pagefind-title="eslint-plugin-formatjs"><a href="https://formatjs.github.io/docs/tooling/linter" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-formatjs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official ESLint rules for FormatJS and React Intl messages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="884430" title="884,430 weekly npm downloads for eslint-plugin-formatjs"><data value="884430" aria-hidden="true">884K</data><span class="sr-only">884,430 weekly npm downloads for eslint-plugin-formatjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stylelint-stylistic" data-pagefind-title="Stylelint Stylistic"><a href="https://github.com/stylelint-stylistic/stylelint-stylistic" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stylelint Stylistic<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A plugin that keeps the formatting rules removed from Stylelint.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="759099" title="759,099 weekly npm downloads for @stylistic/stylelint-plugin"><data value="759099" aria-hidden="true">759K</data><span class="sr-only">759,099 weekly npm downloads for @stylistic/stylelint-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-html" data-pagefind-title="eslint-plugin-html"><a href="https://github.com/BenoitZugmeyer/eslint-plugin-html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-html<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that lints script tags inside HTML files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="728930" title="728,930 weekly npm downloads for eslint-plugin-html"><data value="728930" aria-hidden="true">729K</data><span class="sr-only">728,930 weekly npm downloads for eslint-plugin-html</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antfu-eslint-config" data-pagefind-title="@antfu/eslint-config"><a href="https://github.com/antfu/eslint-config" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@antfu/eslint-config<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Anthony Fu's opinionated flat config that both lints and formats with ESLint.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="716113" title="716,113 weekly npm downloads for @antfu/eslint-config"><data value="716113" aria-hidden="true">716K</data><span class="sr-only">716,113 weekly npm downloads for @antfu/eslint-config</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-command" data-pagefind-title="eslint-plugin-command"><a href="https://eslint-plugin-command.antfu.me/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-command<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that runs small code changes from comments.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="705412" title="705,412 weekly npm downloads for eslint-plugin-command"><data value="705412" aria-hidden="true">705K</data><span class="sr-only">705,412 weekly npm downloads for eslint-plugin-command</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-oxlint-config" data-pagefind-title="@cloudflare/oxlint-config"><a href="https://github.com/cloudflare/oxlint-config" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@cloudflare/oxlint-config<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Oxlint rules that Cloudflare shares between its projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="679574" title="679,574 weekly npm downloads for @cloudflare/oxlint-config"><data value="679574" aria-hidden="true">680K</data><span class="sr-only">679,574 weekly npm downloads for @cloudflare/oxlint-config</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-functional" data-pagefind-title="eslint-plugin-functional"><a href="https://github.com/eslint-functional/eslint-plugin-functional" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-functional<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that forbid mutation and other side effects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="599164" title="599,164 weekly npm downloads for eslint-plugin-functional"><data value="599164" aria-hidden="true">599K</data><span class="sr-only">599,164 weekly npm downloads for eslint-plugin-functional</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-oxlint-tailwindcss" data-pagefind-title="oxlint-tailwindcss"><a href="https://oxlint-tailwindcss.pages.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">oxlint-tailwindcss<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An oxlint plugin that checks Tailwind CSS classes against the project's design system.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="584260" title="584,260 weekly npm downloads for oxlint-tailwindcss"><data value="584260" aria-hidden="true">584K</data><span class="sr-only">584,260 weekly npm downloads for oxlint-tailwindcss</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-type-coverage" data-pagefind-title="type-coverage"><a href="https://github.com/plantain-00/type-coverage" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">type-coverage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that reports the share of code without the any type.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="542762" title="542,762 weekly npm downloads for type-coverage"><data value="542762" aria-hidden="true">543K</data><span class="sr-only">542,762 weekly npm downloads for type-coverage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-javascript-standard-style" data-pagefind-title="JavaScript Standard Style"><a href="https://standardjs.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JavaScript Standard Style<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript style guide, linter and formatter without configuration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="492483" title="492,483 weekly npm downloads for standard"><data value="492483" aria-hidden="true">492K</data><span class="sr-only">492,483 weekly npm downloads for standard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ls-lint" data-pagefind-title="ls-lint"><a href="https://ls-lint.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ls-lint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter that checks file and directory names.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="486798" title="486,798 weekly npm downloads for @ls-lint/ls-lint"><data value="486798" aria-hidden="true">487K</data><span class="sr-only">486,798 weekly npm downloads for @ls-lint/ls-lint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-textlint" data-pagefind-title="Textlint"><a href="https://textlint.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Textlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Natural language linter written in JavaScript, with rules added as plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="483093" title="483,093 weekly npm downloads for textlint"><data value="483093" aria-hidden="true">483K</data><span class="sr-only">483,093 weekly npm downloads for textlint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fast-typescript-analyzer" data-pagefind-title="Fast TypeScript Analyzer"><a href="https://ftaproject.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Fast TypeScript Analyzer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Rust command that scores the complexity of TypeScript files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="466558" title="466,558 weekly npm downloads for fta-cli"><data value="466558" aria-hidden="true">467K</data><span class="sr-only">466,558 weekly npm downloads for fta-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-react-perf" data-pagefind-title="eslint-plugin-react-perf"><a href="https://github.com/cvazac/eslint-plugin-react-perf" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-react-perf<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that find new objects in JSX props.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="435876" title="435,876 weekly npm downloads for eslint-plugin-react-perf"><data value="435876" aria-hidden="true">436K</data><span class="sr-only">435,876 weekly npm downloads for eslint-plugin-react-perf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-mdx" data-pagefind-title="eslint-plugin-mdx"><a href="https://github.com/mdx-js/eslint-mdx" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-mdx<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint parser and plugin for MDX files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="432617" title="432,617 weekly npm downloads for eslint-plugin-mdx"><data value="432617" aria-hidden="true">433K</data><span class="sr-only">432,617 weekly npm downloads for eslint-plugin-mdx</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gts" data-pagefind-title="gts"><a href="https://github.com/google/gts" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gts<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Google TypeScript style guide with its linter and formatter setup.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="430475" title="430,475 weekly npm downloads for gts"><data value="430475" aria-hidden="true">430K</data><span class="sr-only">430,475 weekly npm downloads for gts</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dprint" data-pagefind-title="dprint"><a href="https://dprint.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">dprint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A code formatting platform written in Rust that runs formatters as plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="408796" title="408,796 weekly npm downloads for dprint"><data value="408796" aria-hidden="true">409K</data><span class="sr-only">408,796 weekly npm downloads for dprint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-remark-lint" data-pagefind-title="remark-lint"><a href="https://github.com/remarkjs/remark-lint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">remark-lint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of remark plugins that check Markdown style.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="402199" title="402,199 weekly npm downloads for remark-lint"><data value="402199" aria-hidden="true">402K</data><span class="sr-only">402,199 weekly npm downloads for remark-lint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettier-plugin-oxc" data-pagefind-title="@prettier/plugin-oxc"><a href="https://github.com/prettier/prettier/tree/main/packages/plugin-oxc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@prettier/plugin-oxc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official Prettier plugin that parses files with Oxc.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="378108" title="378,108 weekly npm downloads for @prettier/plugin-oxc"><data value="378108" aria-hidden="true">378K</data><span class="sr-only">378,108 weekly npm downloads for @prettier/plugin-oxc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-package-json" data-pagefind-title="eslint-plugin-package-json"><a href="https://github.com/michaelfaith/eslint-plugin-package-json" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-package-json<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for package.json files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="353546" title="353,546 weekly npm downloads for eslint-plugin-package-json"><data value="353546" aria-hidden="true">354K</data><span class="sr-only">353,546 weekly npm downloads for eslint-plugin-package-json</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-neostandard" data-pagefind-title="neostandard"><a href="https://github.com/neostandard/neostandard" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">neostandard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A flat ESLint config that continues the JavaScript Standard Style.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="325131" title="325,131 weekly npm downloads for neostandard"><data value="325131" aria-hidden="true">325K</data><span class="sr-only">325,131 weekly npm downloads for neostandard</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-depend" data-pagefind-title="eslint-plugin-depend"><a href="https://github.com/es-tooling/eslint-plugin-depend" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-depend<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that suggests lighter replacements for packages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="325053" title="325,053 weekly npm downloads for eslint-plugin-depend"><data value="325053" aria-hidden="true">325K</data><span class="sr-only">325,053 weekly npm downloads for eslint-plugin-depend</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prek" data-pagefind-title="prek"><a href="https://prek.j178.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prek<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Rust version of pre-commit that reads the same config.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="285291" title="285,291 weekly npm downloads for @j178/prek"><data value="285291" aria-hidden="true">285K</data><span class="sr-only">285,291 weekly npm downloads for @j178/prek</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-project-structure" data-pagefind-title="eslint-plugin-project-structure"><a href="https://github.com/Igorkowalski94/eslint-plugin-project-structure" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-project-structure<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An ESLint plugin that enforces folder structure and import limits.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="281432" title="281,432 weekly npm downloads for eslint-plugin-project-structure"><data value="281432" aria-hidden="true">281K</data><span class="sr-only">281,432 weekly npm downloads for eslint-plugin-project-structure</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-htmlhint" data-pagefind-title="HTMLHint"><a href="https://htmlhint.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">HTMLHint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A static checker with configurable rules for HTML files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="281230" title="281,230 weekly npm downloads for htmlhint"><data value="281230" aria-hidden="true">281K</data><span class="sr-only">281,230 weekly npm downloads for htmlhint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-next-validate-link" data-pagefind-title="next-validate-link"><a href="https://github.com/fuma-nama/next-validate-link" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">next-validate-link<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A validator for Markdown links in Next.js, Astro, and Nuxt sites.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="277129" title="277,129 weekly npm downloads for next-validate-link"><data value="277129" aria-hidden="true">277K</data><span class="sr-only">277,129 weekly npm downloads for next-validate-link</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-erasable-syntax-only" data-pagefind-title="eslint-plugin-erasable-syntax-only"><a href="https://github.com/JoshuaKGoldberg/eslint-plugin-erasable-syntax-only" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-erasable-syntax-only<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that forbid TypeScript syntax needing a compiler.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="235954" title="235,954 weekly npm downloads for eslint-plugin-erasable-syntax-only"><data value="235954" aria-hidden="true">236K</data><span class="sr-only">235,954 weekly npm downloads for eslint-plugin-erasable-syntax-only</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettier-plugin-jsdoc" data-pagefind-title="prettier-plugin-jsdoc"><a href="https://github.com/fardad-dev/prettier-plugin-jsdoc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prettier-plugin-jsdoc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prettier plugin that formats JSDoc comments.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="216938" title="216,938 weekly npm downloads for prettier-plugin-jsdoc"><data value="216938" aria-hidden="true">217K</data><span class="sr-only">216,938 weekly npm downloads for prettier-plugin-jsdoc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nu-html-checker" data-pagefind-title="Nu Html Checker"><a href="https://github.com/validator/validator" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nu Html Checker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The W3C checker for HTML documents and their structure.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="214350" title="214,350 weekly npm downloads for vnu-jar"><data value="214350" aria-hidden="true">214K</data><span class="sr-only">214,350 weekly npm downloads for vnu-jar</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-config-airbnb-extended" data-pagefind-title="eslint-config-airbnb-extended"><a href="https://eslint-airbnb-extended.nishargshah.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-config-airbnb-extended<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A flat ESLint config based on the Airbnb rules with TypeScript support.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="194810" title="194,810 weekly npm downloads for eslint-config-airbnb-extended"><data value="194810" aria-hidden="true">195K</data><span class="sr-only">194,810 weekly npm downloads for eslint-config-airbnb-extended</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xo" data-pagefind-title="XO"><a href="https://github.com/xojs/xo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">XO<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript and TypeScript linter that wraps ESLint with preset defaults.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="162225" title="162,225 weekly npm downloads for xo"><data value="162225" aria-hidden="true">162K</data><span class="sr-only">162,225 weekly npm downloads for xo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-konsistent" data-pagefind-title="konsistent"><a href="https://github.com/vercel-labs/konsistent" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">konsistent<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel Labs tool that enforces file and code structure rules in TypeScript projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="161999" title="161,999 weekly npm downloads for konsistent"><data value="161999" aria-hidden="true">162K</data><span class="sr-only">161,999 weekly npm downloads for konsistent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nano-staged" data-pagefind-title="nano-staged"><a href="https://github.com/usmanyunusov/nano-staged" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">nano-staged<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small tool that runs commands on staged Git files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="160478" title="160,478 weekly npm downloads for nano-staged"><data value="160478" aria-hidden="true">160K</data><span class="sr-only">160,478 weekly npm downloads for nano-staged</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cz-git" data-pagefind-title="cz-git"><a href="https://cz-git.qbb.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cz-git<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Commitizen adapter and command that follows commitlint rules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="157343" title="157,343 weekly npm downloads for cz-git"><data value="157343" aria-hidden="true">157K</data><span class="sr-only">157,343 weekly npm downloads for cz-git</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitmoji" data-pagefind-title="gitmoji"><a href="https://gitmoji.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gitmoji<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A guide that gives each kind of commit an emoji.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="147338" title="147,338 weekly npm downloads for gitmojis"><data value="147338" aria-hidden="true">147K</data><span class="sr-only">147,338 weekly npm downloads for gitmojis</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-write-good" data-pagefind-title="write-good"><a href="https://github.com/btford/write-good" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">write-good<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small checker for weak English prose in text files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="111625" title="111,625 weekly npm downloads for write-good"><data value="111625" aria-hidden="true">112K</data><span class="sr-only">111,625 weekly npm downloads for write-good</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rslint" data-pagefind-title="Rslint"><a href="https://rslint.rs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rslint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A high-performance, ESLint-compatible linter with type-aware rules, from the Rspack team.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="107130" title="107,130 weekly npm downloads for @rslint/core"><data value="107130" aria-hidden="true">107K</data><span class="sr-only">107,130 weekly npm downloads for @rslint/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rumdl" data-pagefind-title="rumdl"><a href="https://rumdl.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">rumdl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Markdown linter and formatter written in Rust.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="106340" title="106,340 weekly npm downloads for rumdl"><data value="106340" aria-hidden="true">106K</data><span class="sr-only">106,340 weekly npm downloads for rumdl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-archunitts" data-pagefind-title="ArchUnitTS"><a href="https://github.com/LukasNiessen/ArchUnitTS" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ArchUnitTS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A test library that checks architecture rules in TypeScript code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="96823" title="96,823 weekly npm downloads for archunit"><data value="96823" aria-hidden="true">96.8K</data><span class="sr-only">96,823 weekly npm downloads for archunit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-markuplint" data-pagefind-title="Markuplint"><a href="https://markuplint.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Markuplint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter that checks HTML and JSX markup.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="95892" title="95,892 weekly npm downloads for markuplint"><data value="95892" aria-hidden="true">95.9K</data><span class="sr-only">95,892 weekly npm downloads for markuplint</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-d" data-pagefind-title="eslint_d"><a href="https://github.com/mantoni/eslint_d.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint_d<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A background server that keeps ESLint loaded between runs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="92655" title="92,655 weekly npm downloads for eslint_d"><data value="92655" aria-hidden="true">92.7K</data><span class="sr-only">92,655 weekly npm downloads for eslint_d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-node-test" data-pagefind-title="eslint-node-test"><a href="https://github.com/sindresorhus/eslint-node-test" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-node-test<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for the test runner built into Node.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="88637" title="88,637 weekly npm downloads for eslint-node-test"><data value="88637" aria-hidden="true">88.6K</data><span class="sr-only">88,637 weekly npm downloads for eslint-node-test</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-betterer" data-pagefind-title="Betterer"><a href="https://phenomnomnominal.github.io/betterer/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Betterer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that records current problems and only allows fewer of them.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="70977" title="70,977 weekly npm downloads for @betterer/cli"><data value="70977" aria-hidden="true">71K</data><span class="sr-only">70,977 weekly npm downloads for @betterer/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-freerange" data-pagefind-title="Freerange"><a href="https://github.com/chenglou/freerange" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Freerange<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A checker that follows number ranges in TypeScript at build time.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="55981" title="55,981 weekly npm downloads for @chenglou/freerange"><data value="55981" aria-hidden="true">56K</data><span class="sr-only">55,981 weekly npm downloads for @chenglou/freerange</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shadscan" data-pagefind-title="Shadscan"><a href="https://www.shadscan.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shadscan<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A checker for interface problems in shadcn/ui apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="52184" title="52,184 weekly npm downloads for @shadscan/cli"><data value="52184" aria-hidden="true">52.2K</data><span class="sr-only">52,184 weekly npm downloads for @shadscan/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-package-json" data-pagefind-title="eslint-package-json"><a href="https://github.com/sindresorhus/eslint-package-json" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-package-json<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules that catch mistakes in package.json.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="43270" title="43,270 weekly npm downloads for eslint-package-json"><data value="43270" aria-hidden="true">43.3K</data><span class="sr-only">43,270 weekly npm downloads for eslint-package-json</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-plugin-slop" data-pagefind-title="eslint-plugin-slop"><a href="https://github.com/antfu/eslint-plugin-slop" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-plugin-slop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules against common flaws of AI-written code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="41814" title="41,814 weekly npm downloads for eslint-plugin-slop"><data value="41814" aria-hidden="true">41.8K</data><span class="sr-only">41,814 weekly npm downloads for eslint-plugin-slop</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sheriff" data-pagefind-title="Sheriff"><a href="https://github.com/sheriff-arch/sheriff" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sheriff<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that enforces module boundaries in TypeScript projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="37689" title="37,689 weekly npm downloads for @sheriff-arch/sheriff-core"><data value="37689" aria-hidden="true">37.7K</data><span class="sr-only">37,689 weekly npm downloads for @sheriff-arch/sheriff-core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tsslint" data-pagefind-title="TSSLint"><a href="https://github.com/johnsoncodehk/tsslint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TSSLint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small lint core that runs rules inside the TypeScript language server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21790" title="21,790 weekly npm downloads for @tsslint/cli"><data value="21790" aria-hidden="true">21.8K</data><span class="sr-only">21,790 weekly npm downloads for @tsslint/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitmoji-cli" data-pagefind-title="gitmoji-cli"><a href="https://github.com/carloscuesta/gitmoji-cli" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gitmoji-cli<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that picks a gitmoji and writes the commit.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18175" title="18,175 weekly npm downloads for gitmoji-cli"><data value="18175" aria-hidden="true">18.2K</data><span class="sr-only">18,175 weekly npm downloads for gitmoji-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-putout" data-pagefind-title="Putout"><a href="https://github.com/coderaiser/putout" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Putout<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript linter and code changer with fixable plugin rules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15871" title="15,871 weekly npm downloads for putout"><data value="15871" aria-hidden="true">15.9K</data><span class="sr-only">15,871 weekly npm downloads for putout</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-megalinter" data-pagefind-title="MegaLinter"><a href="https://megalinter.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MegaLinter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A continuous integration tool that runs linters for many languages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15531" title="15,531 weekly npm downloads for mega-linter-runner"><data value="15531" aria-hidden="true">15.5K</data><span class="sr-only">15,531 weekly npm downloads for mega-linter-runner</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-better-commits" data-pagefind-title="better-commits"><a href="https://github.com/Everduin94/better-commits" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">better-commits<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that guides conventional commits and branch names.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9781" title="9,781 weekly npm downloads for better-commits"><data value="9781" aria-hidden="true">9.78K</data><span class="sr-only">9,781 weekly npm downloads for better-commits</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eslint-cssicorn" data-pagefind-title="eslint-cssicorn"><a href="https://github.com/sindresorhus/eslint-cssicorn" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">eslint-cssicorn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ESLint rules for CSS from the author of eslint-plugin-unicorn.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9724" title="9,724 weekly npm downloads for eslint-cssicorn"><data value="9724" aria-hidden="true">9.72K</data><span class="sr-only">9,724 weekly npm downloads for eslint-cssicorn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aicommits" data-pagefind-title="aicommits"><a href="https://github.com/Nutlope/aicommits" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">aicommits<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that writes Git commit messages with AI.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7218" title="7,218 weekly npm downloads for aicommits"><data value="7218" aria-hidden="true">7.22K</data><span class="sr-only">7,218 weekly npm downloads for aicommits</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prettierd" data-pagefind-title="prettierd"><a href="https://github.com/fsouza/prettierd" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prettierd<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A background server that keeps Prettier loaded between runs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3984" title="3,984 weekly npm downloads for @fsouza/prettierd"><data value="3984" aria-hidden="true">3.98K</data><span class="sr-only">3,984 weekly npm downloads for @fsouza/prettierd</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opencommit" data-pagefind-title="OpenCommit"><a href="https://github.com/di-sukharev/opencommit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenCommit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command and Git hook that writes commit messages with AI.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3594" title="3,594 weekly npm downloads for opencommit"><data value="3594" aria-hidden="true">3.59K</data><span class="sr-only">3,594 weekly npm downloads for opencommit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flint-linter" data-pagefind-title="Flint (linter)"><a href="https://www.flint.fyi/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Flint (linter)<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter that always uses type information, built on the TypeScript APIs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="60" title="60 weekly npm downloads for @flint.fyi/cli"><data value="60" aria-hidden="true">60</data><span class="sr-only">60 weekly npm downloads for @flint.fyi/cli</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-action-semantic-pull-request" data-pagefind-title="Action Semantic Pull Request"><a href="https://github.com/amannn/action-semantic-pull-request" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Action Semantic Pull Request<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub Action that checks pull request titles.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-actionlint" data-pagefind-title="actionlint"><a href="https://github.com/rhysd/actionlint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">actionlint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A static checker for GitHub Actions workflow files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anti-slop" data-pagefind-title="anti-slop"><a href="https://github.com/dmmulroy/anti-slop" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">anti-slop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Oxlint rules that reject weak TypeScript patterns common in generated code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-codacy" data-pagefind-title="Codacy"><a href="https://www.codacy.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Codacy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service that checks quality, security and coverage on pull requests.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-conventional-commits" data-pagefind-title="Conventional Commits"><a href="https://www.conventionalcommits.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Conventional Commits<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A specification for commit messages that tools can read.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-deno-lint" data-pagefind-title="Deno Lint"><a href="https://docs.deno.com/lint/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Deno Lint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Rust linter that powers the lint command of Deno.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-editorconfig" data-pagefind-title="EditorConfig"><a href="https://editorconfig.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">EditorConfig<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A file format and editor plugins for sharing basic coding style settings.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hadolint" data-pagefind-title="hadolint"><a href="https://github.com/hadolint/hadolint" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">hadolint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A linter for Dockerfiles and their shell commands.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hk" data-pagefind-title="hk"><a href="https://hk.jdx.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">hk<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Git hook and lint runner from jdx that runs independent steps in parallel.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jslint" data-pagefind-title="JSLint"><a href="https://www.jslint.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JSLint<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A strict JavaScript code checker by Douglas Crockford.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-landmines" data-pagefind-title="Landmines"><a href="https://github.com/interfere-inc/landmines" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Landmines<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of Oxlint rules that catch shortcuts in AI-written code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pre-commit" data-pagefind-title="pre-commit"><a href="https://pre-commit.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">pre-commit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that installs and runs Git hooks from many languages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qlty" data-pagefind-title="Qlty"><a href="https://qlty.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qlty<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A code quality command and service from the makers of Code Climate.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reviewdog" data-pagefind-title="reviewdog"><a href="https://github.com/reviewdog/reviewdog" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">reviewdog<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that posts linter results as review comments.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sonarqube" data-pagefind-title="SonarQube"><a href="https://www.sonarsource.com/products/sonarqube/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SonarQube<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Sonar's platform for static analysis of code quality and security.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-super-linter" data-pagefind-title="Super-Linter"><a href="https://github.com/super-linter/super-linter" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Super-Linter<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub Action that bundles linters for many languages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tidy" data-pagefind-title="tidy"><a href="https://tidy.lukeed.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tidy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A single-binary Rust formatter that aims to print the same output as Prettier.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trunk-code-quality" data-pagefind-title="Trunk Code Quality"><a href="https://docs.trunk.io/code-quality" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Trunk Code Quality<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that manages linters and formatters and reports new issues only.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-typos" data-pagefind-title="typos"><a href="https://github.com/crate-ci/typos" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">typos<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A source code spell checker with few false reports.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vale" data-pagefind-title="Vale"><a href="https://vale.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vale<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line linter for prose with custom style rules.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/linting">Linting &amp; formatting<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/keep-code-consistent.md" download>Download Markdown</a>
+</div>

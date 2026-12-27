@@ -1,0 +1,583 @@
+---
+title: "LLM gateways, evals & retrieval"
+description: "Route requests between models, trace and score results, and search your own data."
+search: {"boost":2,"keywords":["LLM gateways, evals & retrieval.","Measure and route model calls.","Route requests between models, trace and score results, and search your own data.","Also: evals, llm observability, gateway, rag, vector database, embeddings, prompt management."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<DecisionCards category="ai-operations">
+
+<div class="library-list not-prose">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-ai-gateway" data-pagefind-title="Vercel AI Gateway"><a href="https://vercel.com/ai-gateway" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel AI Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vercel's single endpoint for many model providers, with budgets, fallbacks, and observability.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="46227812" title="46,227,812 weekly npm downloads for @ai-sdk/gateway"><data value="46227812" aria-hidden="true">46.2M</data><span class="sr-only">46,227,812 weekly npm downloads for @ai-sdk/gateway</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langsmith" data-pagefind-title="LangSmith"><a href="https://www.langchain.com/langsmith" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LangSmith<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">LangChain's hosted platform for tracing, monitoring, and evaluating agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9066360" title="9,066,360 weekly npm downloads for langsmith"><data value="9066360" aria-hidden="true">9.07M</data><span class="sr-only">9,066,360 weekly npm downloads for langsmith</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sqlite-vec" data-pagefind-title="sqlite-vec"><a href="https://github.com/asg017/sqlite-vec" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">sqlite-vec<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A SQLite extension that adds vector search wherever SQLite runs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2026927" title="2,026,927 weekly npm downloads for sqlite-vec"><data value="2026927" aria-hidden="true">2.03M</data><span class="sr-only">2,026,927 weekly npm downloads for sqlite-vec</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-braintrust" data-pagefind-title="Braintrust"><a href="https://www.braintrust.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Braintrust<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted platform that finds issues in traces and logs and turns them into evals.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1867073" title="1,867,073 weekly npm downloads for braintrust"><data value="1867073" aria-hidden="true">1.87M</data><span class="sr-only">1,867,073 weekly npm downloads for braintrust</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langfuse" data-pagefind-title="Langfuse"><a href="https://langfuse.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Langfuse<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open platform for LLM tracing, evaluations, and prompt management.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1763993" title="1,763,993 weekly npm downloads for langfuse"><data value="1763993" aria-hidden="true">1.76M</data><span class="sr-only">1,763,993 weekly npm downloads for langfuse</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-firecrawl" data-pagefind-title="Firecrawl"><a href="https://www.firecrawl.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Firecrawl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web search, scraping, and page interaction API built to feed agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1389182" title="1,389,182 weekly npm downloads for @mendable/firecrawl-js"><data value="1389182" aria-hidden="true">1.39M</data><span class="sr-only">1,389,182 weekly npm downloads for @mendable/firecrawl-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pgvector" data-pagefind-title="pgvector"><a href="https://github.com/pgvector/pgvector-node" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">pgvector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vector search as a Postgres extension, with client support for Node.js, Deno, and Bun.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1179561" title="1,179,561 weekly npm downloads for pgvector"><data value="1179561" aria-hidden="true">1.18M</data><span class="sr-only">1,179,561 weekly npm downloads for pgvector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-promptfoo" data-pagefind-title="Promptfoo"><a href="https://www.promptfoo.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Promptfoo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A CLI and library for testing prompts, agents, and RAG, including red teaming.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1120056" title="1,120,056 weekly npm downloads for promptfoo"><data value="1120056" aria-hidden="true">1.12M</data><span class="sr-only">1,120,056 weekly npm downloads for promptfoo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-turbopuffer" data-pagefind-title="Turbopuffer"><a href="https://turbopuffer.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Turbopuffer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A search engine for vector and full-text queries, built on object storage.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1071208" title="1,071,208 weekly npm downloads for @turbopuffer/turbopuffer"><data value="1071208" aria-hidden="true">1.07M</data><span class="sr-only">1,071,208 weekly npm downloads for @turbopuffer/turbopuffer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pinecone" data-pagefind-title="Pinecone"><a href="https://www.pinecone.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pinecone<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed vector database with an official TypeScript and Node.js client.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="908662" title="908,662 weekly npm downloads for @pinecone-database/pinecone"><data value="908662" aria-hidden="true">909K</data><span class="sr-only">908,662 weekly npm downloads for @pinecone-database/pinecone</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qdrant" data-pagefind-title="Qdrant"><a href="https://qdrant.tech" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Qdrant<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Rust-based vector search engine, open source, with a JavaScript client.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="848894" title="848,894 weekly npm downloads for @qdrant/js-client-rest"><data value="848894" aria-hidden="true">849K</data><span class="sr-only">848,894 weekly npm downloads for @qdrant/js-client-rest</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ai-sdk-devtools" data-pagefind-title="AI SDK DevTools"><a href="https://ai-sdk.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AI SDK DevTools<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local web viewer for AI SDK requests, responses, tool calls, and multi-step runs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="648823" title="648,823 weekly npm downloads for @ai-sdk/devtools"><data value="648823" aria-hidden="true">649K</data><span class="sr-only">648,823 weekly npm downloads for @ai-sdk/devtools</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-amazon-s3-vectors" data-pagefind-title="Amazon S3 Vectors"><a href="https://aws.amazon.com/s3/features/vectors/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Amazon S3 Vectors<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AWS object storage feature that stores and queries vector embeddings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="631996" title="631,996 weekly npm downloads for @aws-sdk/client-s3vectors"><data value="631996" aria-hidden="true">632K</data><span class="sr-only">631,996 weekly npm downloads for @aws-sdk/client-s3vectors</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openinference" data-pagefind-title="OpenInference"><a href="https://github.com/Arize-ai/openinference" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenInference<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">OpenTelemetry conventions and instrumentation for model calls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="525307" title="525,307 weekly npm downloads for @arizeai/openinference-core"><data value="525307" aria-hidden="true">525K</data><span class="sr-only">525,307 weekly npm downloads for @arizeai/openinference-core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lancedb" data-pagefind-title="LanceDB"><a href="https://lancedb.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LanceDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An embedded vector database that runs inside the application with no server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="511333" title="511,333 weekly npm downloads for @lancedb/lancedb"><data value="511333" aria-hidden="true">511K</data><span class="sr-only">511,333 weekly npm downloads for @lancedb/lancedb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-autoevals" data-pagefind-title="Autoevals"><a href="https://github.com/braintrustdata/autoevals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Autoevals<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library of model-graded and heuristic scorers for evaluating AI output.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="493554" title="493,554 weekly npm downloads for autoevals"><data value="493554" aria-hidden="true">494K</data><span class="sr-only">493,554 weekly npm downloads for autoevals</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-weaviate" data-pagefind-title="Weaviate"><a href="https://weaviate.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Weaviate<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A database for vector, keyword, and hybrid search, released as open source.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="443676" title="443,676 weekly npm downloads for weaviate-client"><data value="443676" aria-hidden="true">444K</data><span class="sr-only">443,676 weekly npm downloads for weaviate-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-genai-prices" data-pagefind-title="genai-prices"><a href="https://github.com/pydantic/genai-prices" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">genai-prices<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Pydantic package that calculates the price of LLM API calls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="422804" title="422,804 weekly npm downloads for @pydantic/genai-prices"><data value="422804" aria-hidden="true">423K</data><span class="sr-only">422,804 weekly npm downloads for @pydantic/genai-prices</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-portkey-gateway" data-pagefind-title="Portkey Gateway"><a href="https://github.com/Portkey-AI/gateway" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Portkey Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Prisma AIRS"></span>
+  <p class="library-bio">A routing gateway that reaches many LLMs through one API, with guardrails.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="264088" title="264,088 weekly npm downloads for portkey-ai"><data value="264088" aria-hidden="true">264K</data><span class="sr-only">264,088 weekly npm downloads for portkey-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vitest-evals" data-pagefind-title="vitest-evals"><a href="https://vitest-evals.sentry.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">vitest-evals<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vitest extension from Sentry for scoring model and agent output.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="258234" title="258,234 weekly npm downloads for vitest-evals"><data value="258234" aria-hidden="true">258K</data><span class="sr-only">258,234 weekly npm downloads for vitest-evals</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dotprompt" data-pagefind-title="Dotprompt"><a href="https://google.github.io/dotprompt/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dotprompt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google file format that keeps a prompt and its model settings together.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="255731" title="255,731 weekly npm downloads for dotprompt"><data value="255731" aria-hidden="true">256K</data><span class="sr-only">255,731 weekly npm downloads for dotprompt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chroma" data-pagefind-title="Chroma"><a href="https://www.trychroma.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chroma<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source search infrastructure for AI, usable through a JavaScript client.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="249969" title="249,969 weekly npm downloads for chromadb"><data value="249969" aria-hidden="true">250K</data><span class="sr-only">249,969 weekly npm downloads for chromadb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-milvus" data-pagefind-title="Milvus"><a href="https://milvus.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Milvus<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A distributed, open-source vector database for large semantic search workloads.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="245174" title="245,174 weekly npm downloads for @zilliz/milvus2-sdk-node"><data value="245174" aria-hidden="true">245K</data><span class="sr-only">245,174 weekly npm downloads for @zilliz/milvus2-sdk-node</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openevals" data-pagefind-title="OpenEvals"><a href="https://github.com/langchain-ai/openevals" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenEvals<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of ready-made evaluators for applications built on language models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="173946" title="173,946 weekly npm downloads for openevals"><data value="173946" aria-hidden="true">174K</data><span class="sr-only">173,946 weekly npm downloads for openevals</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-laminar" data-pagefind-title="Laminar"><a href="https://laminar.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Laminar<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source observability that traces, evaluates, and debugs AI agents and shows failures.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="169419" title="169,419 weekly npm downloads for @lmnr-ai/lmnr"><data value="169419" aria-hidden="true">169K</data><span class="sr-only">169,419 weekly npm downloads for @lmnr-ai/lmnr</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-apify" data-pagefind-title="Apify"><a href="https://apify.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Apify<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A cloud platform and store for web scraping programs called Actors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="155288" title="155,288 weekly npm downloads for apify"><data value="155288" aria-hidden="true">155K</data><span class="sr-only">155,288 weekly npm downloads for apify</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-upstash-vector" data-pagefind-title="Upstash Vector"><a href="https://upstash.com/docs/vector" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Upstash Vector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A serverless vector database reached over an HTTP REST API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="151770" title="151,770 weekly npm downloads for @upstash/vector"><data value="151770" aria-hidden="true">152K</data><span class="sr-only">151,770 weekly npm downloads for @upstash/vector</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hnswlib-node" data-pagefind-title="hnswlib-node"><a href="https://github.com/yoshoku/hnswlib-node" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">hnswlib-node<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Node.js bindings for the Hnswlib nearest neighbor index.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="127878" title="127,878 weekly npm downloads for hnswlib-node"><data value="127878" aria-hidden="true">128K</data><span class="sr-only">127,878 weekly npm downloads for hnswlib-node</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openllmetry-js" data-pagefind-title="OpenLLMetry JS"><a href="https://github.com/traceloop/openllmetry-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenLLMetry JS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Traceloop's OpenTelemetry instrumentation for LLM apps in JavaScript and TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="108210" title="108,210 weekly npm downloads for @traceloop/node-server-sdk"><data value="108210" aria-hidden="true">108K</data><span class="sr-only">108,210 weekly npm downloads for @traceloop/node-server-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-arize-phoenix" data-pagefind-title="Arize Phoenix"><a href="https://phoenix.arize.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Arize Phoenix<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Self-hostable tracing and evaluation for LLM apps and agents, based on OpenTelemetry.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="107788" title="107,788 weekly npm downloads for @arizeai/phoenix-client"><data value="107788" aria-hidden="true">108K</data><span class="sr-only">107,788 weekly npm downloads for @arizeai/phoenix-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-usearch" data-pagefind-title="USearch"><a href="https://github.com/unum-cloud/USearch" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">USearch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A single-file vector search engine with JavaScript bindings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="105493" title="105,493 weekly npm downloads for usearch"><data value="105493" aria-hidden="true">105K</data><span class="sr-only">105,493 weekly npm downloads for usearch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-raindrop" data-pagefind-title="Raindrop"><a href="https://www.raindrop.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Raindrop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A monitoring service that detects issues in production agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="100832" title="100,832 weekly npm downloads for raindrop-ai"><data value="100832" aria-hidden="true">101K</data><span class="sr-only">100,832 weekly npm downloads for raindrop-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-scrapingbee" data-pagefind-title="ScrapingBee"><a href="https://www.scrapingbee.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ScrapingBee<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A scraping API that runs headless browsers and proxies.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="97916" title="97,916 weekly npm downloads for scrapingbee"><data value="97916" aria-hidden="true">97.9K</data><span class="sr-only">97,916 weekly npm downloads for scrapingbee</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-judgment-labs" data-pagefind-title="Judgment Labs"><a href="https://www.judgmentlabs.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Judgment Labs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform that finds recurring failures in agent behavior.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="80253" title="80,253 weekly npm downloads for judgeval"><data value="80253" aria-hidden="true">80.3K</data><span class="sr-only">80,253 weekly npm downloads for judgeval</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-helicone" data-pagefind-title="Helicone"><a href="https://www.helicone.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Helicone<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source LLM observability that logs requests through a gateway proxy.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="77236" title="77,236 weekly npm downloads for @helicone/helpers"><data value="77236" aria-hidden="true">77.2K</data><span class="sr-only">77,236 weekly npm downloads for @helicone/helpers</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-langwatch" data-pagefind-title="LangWatch"><a href="https://langwatch.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LangWatch<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Agent observability and evals that also route and govern LLM calls for platform teams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="76458" title="76,458 weekly npm downloads for langwatch"><data value="76458" aria-hidden="true">76.5K</data><span class="sr-only">76,458 weekly npm downloads for langwatch</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-w-b-weave" data-pagefind-title="W&amp;B Weave"><a href="https://github.com/wandb/weave" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">W&amp;B Weave<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Weights &amp; Biases' toolkit for tracing and evaluating AI applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="74051" title="74,051 weekly npm downloads for weave"><data value="74051" aria-hidden="true">74.1K</data><span class="sr-only">74,051 weekly npm downloads for weave</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-context-dev" data-pagefind-title="Context.dev"><a href="https://www.context.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Context.dev<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API that returns pages, sites, and search results as Markdown or JSON.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="72906" title="72,906 weekly npm downloads for context.dev"><data value="72906" aria-hidden="true">72.9K</data><span class="sr-only">72,906 weekly npm downloads for context.dev</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-omniroute" data-pagefind-title="OmniRoute"><a href="https://omniroute.online" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OmniRoute<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A router with one OpenAI-compatible endpoint and quota-aware fallback, run by its user.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="69075" title="69,075 weekly npm downloads for omniroute"><data value="69075" aria-hidden="true">69.1K</data><span class="sr-only">69,075 weekly npm downloads for omniroute</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-qmd" data-pagefind-title="QMD"><a href="https://github.com/tobi/qmd" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">QMD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local search tool for Markdown files with keyword and vector search.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="63409" title="63,409 weekly npm downloads for @tobilu/qmd"><data value="63409" aria-hidden="true">63.4K</data><span class="sr-only">63,409 weekly npm downloads for @tobilu/qmd</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agnost-ai" data-pagefind-title="Agnost AI"><a href="https://agnost.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agnost AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A monitoring service for agents and MCP servers with a TypeScript SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="63248" title="63,248 weekly npm downloads for agnost"><data value="63248" aria-hidden="true">63.2K</data><span class="sr-only">63,248 weekly npm downloads for agnost</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opik" data-pagefind-title="Opik"><a href="https://github.com/comet-ml/opik" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Opik<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Comet's tracing and evaluation tool for LLM, RAG, and agent applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="54523" title="54,523 weekly npm downloads for opik"><data value="54523" aria-hidden="true">54.5K</data><span class="sr-only">54,523 weekly npm downloads for opik</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-agent-eval" data-pagefind-title="@vercel/agent-eval"><a href="https://github.com/vercel-labs/agent-eval" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@vercel/agent-eval<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework for testing coding agents in isolated sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="51925" title="51,925 weekly npm downloads for @vercel/agent-eval"><data value="51925" aria-hidden="true">51.9K</data><span class="sr-only">51,925 weekly npm downloads for @vercel/agent-eval</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vectra" data-pagefind-title="Vectra"><a href="https://github.com/Stevenic/vectra" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vectra<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A file-backed vector database for Node.js and browsers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="45055" title="45,055 weekly npm downloads for vectra"><data value="45055" aria-hidden="true">45.1K</data><span class="sr-only">45,055 weekly npm downloads for vectra</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supadata" data-pagefind-title="Supadata"><a href="https://supadata.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Supadata<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API that returns transcripts and data from video platforms.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="35195" title="35,195 weekly npm downloads for @supadata/js"><data value="35195" aria-hidden="true">35.2K</data><span class="sr-only">35,195 weekly npm downloads for @supadata/js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-scrapfly" data-pagefind-title="Scrapfly"><a href="https://scrapfly.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Scrapfly<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web scraping API and cloud browser with a TypeScript SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34032" title="34,032 weekly npm downloads for scrapfly-sdk"><data value="34032" aria-hidden="true">34K</data><span class="sr-only">34,032 weekly npm downloads for scrapfly-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ragie" data-pagefind-title="Ragie"><a href="https://www.ragie.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ragie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed retrieval service with connectors, indexing, and citations.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="27383" title="27,383 weekly npm downloads for ragie"><data value="27383" aria-hidden="true">27.4K</data><span class="sr-only">27,383 weekly npm downloads for ragie</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chonkie" data-pagefind-title="Chonkie"><a href="https://github.com/feyninc/chonkiejs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chonkie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript library that splits text into chunks for retrieval.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25021" title="25,021 weekly npm downloads for @chonkiejs/core"><data value="25021" aria-hidden="true">25K</data><span class="sr-only">25,021 weekly npm downloads for @chonkiejs/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openai-guardrails" data-pagefind-title="OpenAI Guardrails"><a href="https://github.com/openai/openai-guardrails-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenAI Guardrails<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript wrapper that runs configurable input and output checks on OpenAI calls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24312" title="24,312 weekly npm downloads for @openai/guardrails"><data value="24312" aria-hidden="true">24.3K</data><span class="sr-only">24,312 weekly npm downloads for @openai/guardrails</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-olostep" data-pagefind-title="Olostep"><a href="https://www.olostep.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Olostep<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web data API for scraping, crawling, search, and monitoring.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20889" title="20,889 weekly npm downloads for olostep"><data value="20889" aria-hidden="true">20.9K</data><span class="sr-only">20,889 weekly npm downloads for olostep</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zenrows" data-pagefind-title="ZenRows"><a href="https://www.zenrows.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ZenRows<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web data API for fetching, extracting, and crawling pages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15296" title="15,296 weekly npm downloads for zenrows"><data value="15296" aria-hidden="true">15.3K</data><span class="sr-only">15,296 weekly npm downloads for zenrows</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mixedbread" data-pagefind-title="Mixedbread"><a href="https://www.mixedbread.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mixedbread<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A retrieval service with embedding models, parsing, and managed stores.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13955" title="13,955 weekly npm downloads for @mixedbread/sdk"><data value="13955" aria-hidden="true">14K</data><span class="sr-only">13,955 weekly npm downloads for @mixedbread/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orq-ai" data-pagefind-title="Orq.ai"><a href="https://orq.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Orq.ai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for model routing, prompts, and agent control with a TypeScript SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13781" title="13,781 weekly npm downloads for @orq-ai/node"><data value="13781" aria-hidden="true">13.8K</data><span class="sr-only">13,781 weekly npm downloads for @orq-ai/node</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-llm-gateway" data-pagefind-title="LLM Gateway"><a href="https://llmgateway.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LLM Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source gateway that routes model requests and records cost.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11340" title="11,340 weekly npm downloads for @llmgateway/ai-sdk-provider"><data value="11340" aria-hidden="true">11.3K</data><span class="sr-only">11,340 weekly npm downloads for @llmgateway/ai-sdk-provider</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-roark" data-pagefind-title="Roark"><a href="https://roark.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Roark<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A testing and scoring service for voice agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10228" title="10,228 weekly npm downloads for @roarkanalytics/sdk"><data value="10228" aria-hidden="true">10.2K</data><span class="sr-only">10,228 weekly npm downloads for @roarkanalytics/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zvec" data-pagefind-title="Zvec"><a href="https://zvec.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zvec<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An in-process vector database from Alibaba with Node.js bindings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9547" title="9,547 weekly npm downloads for @zvec/zvec"><data value="9547" aria-hidden="true">9.55K</data><span class="sr-only">9,547 weekly npm downloads for @zvec/zvec</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-contextual-ai" data-pagefind-title="Contextual AI"><a href="https://contextual.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Contextual AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted retrieval platform with a Node.js client.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9379" title="9,379 weekly npm downloads for contextual-client"><data value="9379" aria-hidden="true">9.38K</data><span class="sr-only">9,379 weekly npm downloads for contextual-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-scorecard" data-pagefind-title="Scorecard"><a href="https://www.scorecard.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Scorecard<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An evaluation platform for LLM apps with a TypeScript SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8898" title="8,898 weekly npm downloads for scorecard-ai"><data value="8898" aria-hidden="true">8.9K</data><span class="sr-only">8,898 weekly npm downloads for scorecard-ai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-traceroot" data-pagefind-title="TraceRoot"><a href="https://traceroot.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TraceRoot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source tool that links agent traces to code and proposes fixes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8718" title="8,718 weekly npm downloads for @traceroot-ai/traceroot"><data value="8718" aria-hidden="true">8.72K</data><span class="sr-only">8,718 weekly npm downloads for @traceroot-ai/traceroot</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lemma" data-pagefind-title="Lemma"><a href="https://www.uselemma.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lemma<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A production monitoring service for agents with a TypeScript tracing SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7536" title="7,536 weekly npm downloads for @uselemma/tracing"><data value="7536" aria-hidden="true">7.54K</data><span class="sr-only">7,536 weekly npm downloads for @uselemma/tracing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-requesty" data-pagefind-title="Requesty"><a href="https://www.requesty.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Requesty<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A model gateway with routing, caching, failover, and spending controls.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7482" title="7,482 weekly npm downloads for @requesty/ai-sdk"><data value="7482" aria-hidden="true">7.48K</data><span class="sr-only">7,482 weekly npm downloads for @requesty/ai-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-superagent-ai-safety" data-pagefind-title="Superagent (AI safety)"><a href="https://www.superagent.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Superagent (AI safety)<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source SDK that guards agents against prompt injection and data leaks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4165" title="4,165 weekly npm downloads for safety-agent"><data value="4165" aria-hidden="true">4.17K</data><span class="sr-only">4,165 weekly npm downloads for safety-agent</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-respan" data-pagefind-title="Respan"><a href="https://www.respan.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Respan<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An LLM gateway and tracing service with a TypeScript SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3907" title="3,907 weekly npm downloads for @respan/tracing"><data value="3907" aria-hidden="true">3.91K</data><span class="sr-only">3,907 weekly npm downloads for @respan/tracing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mlflow" data-pagefind-title="MLflow"><a href="https://mlflow.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">MLflow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AI engineering platform for agents and ML models, with a TypeScript tracing SDK.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3755" title="3,755 weekly npm downloads for mlflow-tracing"><data value="3755" aria-hidden="true">3.76K</data><span class="sr-only">3,755 weekly npm downloads for mlflow-tracing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spider" data-pagefind-title="Spider"><a href="https://spider.cloud/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Spider<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web crawler in Rust with a hosted API for agents and retrieval.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3609" title="3,609 weekly npm downloads for @spider-cloud/spider-client"><data value="3609" aria-hidden="true">3.61K</data><span class="sr-only">3,609 weekly npm downloads for @spider-cloud/spider-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-the-context-company" data-pagefind-title="The Context Company"><a href="https://www.thecontextcompany.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">The Context Company<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent observability service with an OpenTelemetry package for TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3031" title="3,031 weekly npm downloads for @contextcompany/otel"><data value="3031" aria-hidden="true">3.03K</data><span class="sr-only">3,031 weekly npm downloads for @contextcompany/otel</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-scrapegraphai" data-pagefind-title="ScrapeGraphAI"><a href="https://scrapegraphai.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ScrapeGraphAI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A scraping API that extracts fields from pages with language models.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2988" title="2,988 weekly npm downloads for scrapegraph-js"><data value="2988" aria-hidden="true">2.99K</data><span class="sr-only">2,988 weekly npm downloads for scrapegraph-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-future-agi" data-pagefind-title="Future AGI"><a href="https://futureagi.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Future AGI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source platform for agent tracing, evals, simulation, and guardrails.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2030" title="2,030 weekly npm downloads for @traceai/fi-core"><data value="2030" aria-hidden="true">2.03K</data><span class="sr-only">2,030 weekly npm downloads for @traceai/fi-core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-galileo" data-pagefind-title="Galileo"><a href="https://docs.galileo.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Galileo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An agent observability and evaluation platform that is now part of Splunk.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1945" title="1,945 weekly npm downloads for galileo"><data value="1945" aria-hidden="true">1.95K</data><span class="sr-only">1,945 weekly npm downloads for galileo</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openlit" data-pagefind-title="OpenLIT"><a href="https://openlit.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenLIT<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">OpenTelemetry-native observability with auto-instrumentation, evals, and GPU monitoring.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1811" title="1,811 weekly npm downloads for openlit"><data value="1811" aria-hidden="true">1.81K</data><span class="sr-only">1,811 weekly npm downloads for openlit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-moss" data-pagefind-title="Moss"><a href="https://www.moss.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Moss<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A low-latency retrieval service with JavaScript and in-browser packages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1734" title="1,734 weekly npm downloads for @moss-dev/moss"><data value="1734" aria-hidden="true">1.73K</data><span class="sr-only">1,734 weekly npm downloads for @moss-dev/moss</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-failproof-ai" data-pagefind-title="Failproof AI"><a href="https://befailproof.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Failproof AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript tool that records agent runs and enforces policies through hooks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1627" title="1,627 weekly npm downloads for failproofai"><data value="1627" aria-hidden="true">1.63K</data><span class="sr-only">1,627 weekly npm downloads for failproofai</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-not-diamond" data-pagefind-title="Not Diamond"><a href="https://www.notdiamond.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Not Diamond<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A router that picks a model for each request in coding agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1500" title="1,500 weekly npm downloads for notdiamond"><data value="1500" aria-hidden="true">1.5K</data><span class="sr-only">1,500 weekly npm downloads for notdiamond</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentops" data-pagefind-title="AgentOps"><a href="https://www.agentops.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AgentOps<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A monitoring service for agent sessions, costs, and errors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1496" title="1,496 weekly npm downloads for agentops"><data value="1496" aria-hidden="true">1.5K</data><span class="sr-only">1,496 weekly npm downloads for agentops</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prompty" data-pagefind-title="Prompty"><a href="https://prompty.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Prompty<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft file format and runtime for LLM prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1337" title="1,337 weekly npm downloads for @prompty/core"><data value="1337" aria-hidden="true">1.34K</data><span class="sr-only">1,337 weekly npm downloads for @prompty/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentset" data-pagefind-title="Agentset"><a href="https://agentset.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agentset<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source retrieval platform with citations and an MCP server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="986" title="986 weekly npm downloads for agentset"><data value="986" aria-hidden="true">986</data><span class="sr-only">986 weekly npm downloads for agentset</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-llm-scraper" data-pagefind-title="LLM Scraper"><a href="https://github.com/mishushakov/llm-scraper" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LLM Scraper<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript library that extracts typed data from pages with a model.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="727" title="727 weekly npm downloads for llm-scraper"><data value="727" aria-hidden="true">727</data><span class="sr-only">727 weekly npm downloads for llm-scraper</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphlit" data-pagefind-title="Graphlit"><a href="https://www.graphlit.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Graphlit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API that collects and searches content for agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="387" title="387 weekly npm downloads for graphlit-client"><data value="387" aria-hidden="true">387</data><span class="sr-only">387 weekly npm downloads for graphlit-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zenmux" data-pagefind-title="ZenMux"><a href="https://zenmux.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ZenMux<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A unified model API with routing and compensation for poor output.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="89" title="89 weekly npm downloads for @zenmux/ai-sdk-provider"><data value="89" aria-hidden="true">89</data><span class="sr-only">89 weekly npm downloads for @zenmux/ai-sdk-provider</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vectara" data-pagefind-title="Vectara"><a href="https://www.vectara.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vectara<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An enterprise platform for retrieval and agents with grounded answers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="35" title="35 weekly npm downloads for vectara"><data value="35" aria-hidden="true">35</data><span class="sr-only">35 weekly npm downloads for vectara</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-agent-router" data-pagefind-title="Agent Router"><a href="https://theagentrouter.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Agent Router<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="Envoy AI Gateway"></span>
+  <p class="library-bio">An open-source gateway for LLM and MCP traffic, formerly Envoy AI Gateway.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-agentgateway" data-pagefind-title="agentgateway"><a href="https://agentgateway.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">agentgateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source proxy for model, MCP, and agent-to-agent traffic.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-anycrawl" data-pagefind-title="AnyCrawl"><a href="https://anycrawl.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AnyCrawl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source Node.js crawler and API that returns clean page data.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-arize-ax" data-pagefind-title="Arize AX"><a href="https://arize.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Arize AX<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial platform for agent tracing, evaluation, and experiments.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bifrost" data-pagefind-title="Bifrost"><a href="https://github.com/maximhq/bifrost" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Bifrost<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A gateway for LLM, MCP, and agent traffic behind one OpenAI-compatible API.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chainforge" data-pagefind-title="ChainForge"><a href="https://chainforge.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ChainForge<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source visual tool for comparing prompts and models.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-ai-gateway" data-pagefind-title="Cloudflare AI Gateway"><a href="https://developers.cloudflare.com/ai-gateway/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare AI Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A proxy for model calls that adds analytics, caching, rate limits, and fallback.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-ai-search" data-pagefind-title="Cloudflare AI Search"><a href="https://developers.cloudflare.com/ai-search/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare AI Search<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Cloudflare's managed search, queried from a Workers binding, REST API, or MCP server.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-vectorize" data-pagefind-title="Cloudflare Vectorize"><a href="https://developers.cloudflare.com/vectorize/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Vectorize<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A vector database from Cloudflare, used by applications built on Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-confident-ai" data-pagefind-title="Confident AI"><a href="https://www.confident-ai.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Confident AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted platform for evals and tracing from the makers of DeepEval.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-crawl4ai" data-pagefind-title="Crawl4AI"><a href="https://crawl4ai.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Crawl4AI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source crawler that writes model-ready Markdown, with a cloud API.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-deepeval" data-pagefind-title="DeepEval"><a href="https://deepeval.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DeepEval<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An LLM evaluation framework with ready-made metrics for agents, chatbots, and RAG.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-freellmapi" data-pagefind-title="FreeLLMAPI"><a href="https://freellmapi.co" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">FreeLLMAPI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted TypeScript gateway that places several LLM providers behind one key.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-honeyhive" data-pagefind-title="HoneyHive"><a href="https://www.honeyhive.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">HoneyHive<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted platform for agent tracing, evaluation, and monitoring.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jina-reader" data-pagefind-title="Jina Reader"><a href="https://jina.ai/reader/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Jina Reader<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API that converts any URL into Markdown for grounding LLMs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kong-ai-gateway" data-pagefind-title="Kong AI Gateway"><a href="https://konghq.com/products/kong-ai-gateway" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kong AI Gateway<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A gateway for model, MCP, and agent traffic built on Kong.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-latitude" data-pagefind-title="Latitude"><a href="https://latitude.so" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Latitude<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open source monitoring and observability platform for AI agents.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-litellm" data-pagefind-title="LiteLLM"><a href="https://www.litellm.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LiteLLM<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted gateway that puts many model providers behind one OpenAI-compatible key.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-longmemory" data-pagefind-title="LongMemory"><a href="https://cavira.app/projects/longmemory" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LongMemory<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <span hidden data-pagefind-index-attrs="data-terms" data-terms="OpenMemory"></span>
+  <p class="library-bio">A self-hosted memory engine for agents, formerly OpenMemory.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-manifest" data-pagefind-title="Manifest"><a href="https://manifest.build/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Manifest<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source gateway that connects agents to model subscriptions and keys.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-maxun" data-pagefind-title="Maxun"><a href="https://maxun.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Maxun<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source tool that turns websites into APIs without code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-new-api" data-pagefind-title="New API"><a href="https://www.newapi.ai/en" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">New API<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted model gateway with keys, quotas, and usage accounting.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-one-api" data-pagefind-title="One API"><a href="https://github.com/songquanpeng/one-api" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">One API<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted server that exposes many model vendors in the OpenAI format.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orcareplay" data-pagefind-title="OrcaReplay"><a href="https://github.com/Continuum-AI-Corp/OrcaReplay" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OrcaReplay<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source tool that records and replays agent runs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pgvectorscale" data-pagefind-title="pgvectorscale"><a href="https://github.com/timescale/pgvectorscale" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">pgvectorscale<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Postgres extension that adds a disk-based index to pgvector.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-plano" data-pagefind-title="Plano"><a href="https://planoai.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Plano<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source proxy for agent routing, guardrails, and tracing.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prompt-optimizer" data-pagefind-title="Prompt Optimizer"><a href="https://github.com/linshenkx/prompt-optimizer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Prompt Optimizer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source app that rewrites and compares prompts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-raindrop-workshop" data-pagefind-title="Raindrop Workshop"><a href="https://www.raindrop.ai/workshop/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Raindrop Workshop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free local tool for tracing agents and writing evals with a coding agent.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-waza" data-pagefind-title="Waza"><a href="https://microsoft.github.io/waza/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Waza<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft command-line tool that tests agent skills and prompts against real tasks.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zilliz-cloud" data-pagefind-title="Zilliz Cloud"><a href="https://zilliz.com/cloud" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zilliz Cloud<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed vector database service from the creators of Milvus.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+</DecisionCards>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/ai-operations.md" download>Download Markdown</a>
+</div>

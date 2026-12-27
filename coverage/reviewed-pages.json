@@ -1,0 +1,947 @@
+{
+  "https://adzejs.com/": [
+    "7753e94c825a"
+  ],
+  "https://aitable.ai": [
+    "ac384593b4a4"
+  ],
+  "https://allcontributors.org": [
+    "ae51d3eb6682"
+  ],
+  "https://arango.ai": [
+    "8ee0803b4cc0"
+  ],
+  "https://authjs.dev/getting-started": [
+    "33dab4ed326c"
+  ],
+  "https://azure.microsoft.com/en-us/products/functions": [
+    "1b9b51b13c19"
+  ],
+  "https://basecn.dev": [
+    "cd6c3aa765de"
+  ],
+  "https://basehub.com": [
+    "2180d02233df"
+  ],
+  "https://beeceptor.com/": [
+    "788d5e96a285"
+  ],
+  "https://bentocache.dev": [
+    "b605350bc002"
+  ],
+  "https://bigcalendar.github.io/react-big-calendar/index.html": [
+    "85a57ecf6d6d"
+  ],
+  "https://blaxel.ai": [
+    "8b6753a65582"
+  ],
+  "https://blaxel.ai/docs": [
+    "5daed4ed5769",
+    "35454007fd79"
+  ],
+  "https://blockly.com": [
+    "3a78695388b3"
+  ],
+  "https://bokuweb.github.io/re-resizable/": [
+    "a47b34251b35"
+  ],
+  "https://bomb.sh/docs/clack/basics/getting-started/": [
+    "db88a5a90d06"
+  ],
+  "https://brave.com/search/api/": [
+    "2e457d4c0141"
+  ],
+  "https://bryntum.com/products/scheduler/": [
+    "8d01d1c62742"
+  ],
+  "https://build.awesome.me/": [
+    "e1cfc77b296c"
+  ],
+  "https://bun.sh": [
+    "e3e325508b77"
+  ],
+  "https://capawesome.io": [
+    "73f43eded941"
+  ],
+  "https://capgo.app": [
+    "b0c3ca4e18d7"
+  ],
+  "https://changelog.com/news": [
+    "06e3f913199b"
+  ],
+  "https://changelog.com/podcast": [
+    "7c34d129627e"
+  ],
+  "https://charcoal-web.pixiv.design/": [
+    "85a57ecf6d6d"
+  ],
+  "https://chat.carbondesignsystem.com/": [
+    "0d83b98bebfb"
+  ],
+  "https://ckeditor.com": [
+    "cb98765fe57b"
+  ],
+  "https://cline.bot": [
+    "22f2910f1ec7",
+    "f6b6a9e62a72"
+  ],
+  "https://cline.bot/docs": [
+    "0a4c2761ab6e",
+    "5f3beee4279a",
+    "0639aae0ed5e"
+  ],
+  "https://cn.aidenybai.com": [
+    "841952914aa7"
+  ],
+  "https://codesandbox.io": [
+    "04cb7707ef2a"
+  ],
+  "https://coreui.io/react/": [
+    "2328c9a47edc"
+  ],
+  "https://crystallize.com/": [
+    "7681c7a757f8"
+  ],
+  "https://curlconverter.com": [
+    "c2cc0da28117"
+  ],
+  "https://cva.style/getting-started/installation/": [
+    "4a698757ccd2"
+  ],
+  "https://daniel-hauser.github.io/react-organizational-chart": [
+    "b257c71891ea"
+  ],
+  "https://declarative-dragging.github.io": [
+    "23166450a099"
+  ],
+  "https://deepsource.com": [
+    "2f02ccb2eea3"
+  ],
+  "https://deno.com": [
+    "e264de1918d4"
+  ],
+  "https://deno.com/docs": [
+    "ae57da64ad46"
+  ],
+  "https://design.digital.go.jp/dads/react/": [
+    "85a57ecf6d6d"
+  ],
+  "https://developer.wordpress.org/block-editor/": [
+    "a89f335bf547"
+  ],
+  "https://developers.figma.com/docs/figma-mcp-server/": [
+    "f103a791f9ca"
+  ],
+  "https://developers.figma.com/docs/plugins/": [
+    "f103a791f9ca"
+  ],
+  "https://developers.google.com/edge/mediapipe/solutions": [
+    "a0e9d37f451b"
+  ],
+  "https://devfra.me/": [
+    "ac347217653a"
+  ],
+  "https://dexidp.io/docs": [
+    "80345912da4a"
+  ],
+  "https://docs.astro.build/en/getting-started/": [
+    "12ce1f72eaac"
+  ],
+  "https://docs.grok.com/build/agents-window/sdk/typescript": [
+    "f9e2afd1f4fe"
+  ],
+  "https://docs.grok.com/overview": [
+    "be7eb8a396e9"
+  ],
+  "https://docs.logrocket.com/docs/introduction": [
+    "b605350bc002"
+  ],
+  "https://docs.nanocollective.org/nanocoder": [
+    "c963acdaacdb"
+  ],
+  "https://docs.obsidian.md": [
+    "00d7e81811bf"
+  ],
+  "https://docs.orama.com/docs/orama-js": [
+    "b605350bc002"
+  ],
+  "https://docs.partykit.io/": [
+    "f50ac9a32723"
+  ],
+  "https://docs.swmansion.com/react-native-reanimated/docs/fundamentals/getting-started/": [
+    "43719e8204bf"
+  ],
+  "https://docs.tomtom.com/": [
+    "7ea9baf734cc"
+  ],
+  "https://docs.tosspayments.com/": [
+    "50fa842db7ce"
+  ],
+  "https://docs.vlt.io/registry": [
+    "355c3ba8d0ef"
+  ],
+  "https://docusign.github.io/docusign-esign-node-client": [
+    "facf1dd28023"
+  ],
+  "https://easings.net/": [
+    "da63299536fa"
+  ],
+  "https://egghead.io": [
+    "d3409cc304e2",
+    "98ecaa62ff6c"
+  ],
+  "https://electric.ax": [
+    "d65429f2a38a",
+    "d874459c1483"
+  ],
+  "https://elevenlabs.io": [
+    "cf3a2448a13e"
+  ],
+  "https://elysiajs.com/eden/overview.html": [
+    "1a1031e64b1e"
+  ],
+  "https://emblor.jaleelbennett.com": [
+    "b605350bc002"
+  ],
+  "https://enonic.com/": [
+    "fc38be1bc4a5"
+  ],
+  "https://enriched.swmansion.com/streamdown": [
+    "077321e4ed05"
+  ],
+  "https://ens.domains/": [
+    "09ddf36201cd"
+  ],
+  "https://etherscan.io/": [
+    "cb8d0d380141"
+  ],
+  "https://facebook.github.io/watchman/": [
+    "47bec43b18e2"
+  ],
+  "https://family.co/docs/connectkit": [
+    "7bde35690d6a"
+  ],
+  "https://fancyapps.com/": [
+    "96eb89272f11"
+  ],
+  "https://fingerprint.com/": [
+    "82ccdd6ec01d"
+  ],
+  "https://firebase.google.com/docs/ai-assistance/mcp-server": [
+    "fc7018e85c83"
+  ],
+  "https://flatpickr.js.org": [
+    "b605350bc002"
+  ],
+  "https://flydrive.dev/": [
+    "b605350bc002"
+  ],
+  "https://fx.wtf": [
+    "4d2b1d6ec7ba"
+  ],
+  "https://g6.antv.antgroup.com/": [
+    "23a44ce8687f"
+  ],
+  "https://ghostinspector.com/docs": [
+    "0caf3108b43a",
+    "fd2b7a67db4d"
+  ],
+  "https://glama.ai/mcp": [
+    "11955260c493"
+  ],
+  "https://gocardless.com/": [
+    "9528f5d8612a",
+    "6d460fed388d",
+    "af13972fd840"
+  ],
+  "https://gohugo.io": [
+    "d531621a3b4f"
+  ],
+  "https://grahammendick.github.io/navigation/documentation/setup.html": [
+    "7013af4c42fe"
+  ],
+  "https://grapesjs.com": [
+    "60d2886cd778"
+  ],
+  "https://h5player.bytedance.com": [
+    "46b1f0bad32d"
+  ],
+  "https://happy.engineering/docs": [
+    "895c9bf37cc8"
+  ],
+  "https://hyperparam.app/": [
+    "eaa6f35ee306"
+  ],
+  "https://ialab.it.monash.edu/webcola/": [
+    "29bf249d4808"
+  ],
+  "https://img.ly/": [
+    "46746012b714"
+  ],
+  "https://incubator.callstack.com/simlock/": [
+    "dcb6148066b1"
+  ],
+  "https://insforge.dev": [
+    "3eb239f60702"
+  ],
+  "https://interop.io": [
+    "95f6ccda431b"
+  ],
+  "https://iterable.com/": [
+    "86feae567292"
+  ],
+  "https://iwsdk.dev/": [
+    "6636037ffd88"
+  ],
+  "https://javascript.info": [
+    "06b74c4e6823"
+  ],
+  "https://jobscheduler.net": [
+    "b5e00dc139bd"
+  ],
+  "https://johnfactotum.github.io/foliate-js/reader.html": [
+    "7db104420afa"
+  ],
+  "https://jser.info": [
+    "c0a7f2082417"
+  ],
+  "https://jsmastery.com": [
+    "5d2fee96e2af"
+  ],
+  "https://jsplumbtoolkit.com": [
+    "93c257031098"
+  ],
+  "https://jsplumbtoolkit.com/docs": [
+    "93c257031098"
+  ],
+  "https://juejin.cn": [
+    "a75c8c4c9345"
+  ],
+  "https://jupyter.org": [
+    "2b48a441912a"
+  ],
+  "https://jwx.com": [
+    "46e79a49b53e"
+  ],
+  "https://kilo.ai/": [
+    "215a099a658b"
+  ],
+  "https://kilo.ai/docs": [
+    "eb55c2ddc052"
+  ],
+  "https://learn.microsoft.com/en-us/aspnet/core/signalr/javascript-client": [
+    "f2f1caee0d12"
+  ],
+  "https://lib.vizzuhq.com/": [
+    "e55fb1a1d731"
+  ],
+  "https://lingui.dev": [
+    "acb41200e9c2"
+  ],
+  "https://magicui.design/docs": [
+    "dc7ddab46384"
+  ],
+  "https://maslianok.github.io/react-resize-detector/": [
+    "c17868705377"
+  ],
+  "https://measure.sh/": [
+    "478d5661e2cb"
+  ],
+  "https://media-chrome.org": [
+    "7dba8479d6d3"
+  ],
+  "https://megalinter.io/": [
+    "e55fb1a1d731"
+  ],
+  "https://mesurer.ibelick.com": [
+    "0d83b98bebfb"
+  ],
+  "https://metronome.com": [
+    "26ba2539be31"
+  ],
+  "https://microblink.com": [
+    "7ed7491b6bc6"
+  ],
+  "https://micromodal.vercel.app/": [
+    "7de9778b6601"
+  ],
+  "https://midday.ai": [
+    "89b191cc0e2e",
+    "5a4a9aadae2b"
+  ],
+  "https://midday.ai/docs": [
+    "2c7a5e72656c"
+  ],
+  "https://midrender.com/revideo": [
+    "b7adbe5b2f4f",
+    "a22675aef365"
+  ],
+  "https://modern-web.dev": [
+    "ef0167064209"
+  ],
+  "https://momentjs.com/docs": [
+    "4d846d4deb99",
+    "5bad5253ccb6"
+  ],
+  "https://mui.com/material-ui/getting-started/": [
+    "eaa4c69375a1"
+  ],
+  "https://neobrutalism.com/docs": [
+    "c29a8d7bb710"
+  ],
+  "https://neon.com": [
+    "85b1d99bd01c"
+  ],
+  "https://neon.com/docs/ai/neon-mcp-server": [
+    "e01e82da9296"
+  ],
+  "https://newrelic.com": [
+    "12f6c517cb05"
+  ],
+  "https://nitro.build": [
+    "0685df878177"
+  ],
+  "https://node-postgres.com": [
+    "f911e414cf6b"
+  ],
+  "https://nodeshift.dev/opossum/": [
+    "de155e4850c5"
+  ],
+  "https://novita.ai/": [
+    "72a8e92ae546"
+  ],
+  "https://nx.dev/docs/features/enhance-AI": [
+    "a089c3d3d8e1"
+  ],
+  "https://oh-my-codex.dev/": [
+    "d594c350fddf"
+  ],
+  "https://oh-my-codex.dev/docs": [
+    "65d91d9a24ab",
+    "6b2122466f44"
+  ],
+  "https://ohif.org": [
+    "0a22b78eb89e"
+  ],
+  "https://omo.dev/": [
+    "7fe7f4d2f757"
+  ],
+  "https://omp.sh/": [
+    "4c7b6abc827e"
+  ],
+  "https://openai.github.io/apps-sdk-ui/": [
+    "7caa15da499c"
+  ],
+  "https://openapi-ts.dev": [
+    "bf7a31ae09b4"
+  ],
+  "https://openapi-ts.dev/openapi-fetch/": [
+    "9b95f2441436"
+  ],
+  "https://openapi-ts.dev/openapi-react-query/": [
+    "07f6894bc311"
+  ],
+  "https://opensearch.org/docs/latest/clients/javascript/": [
+    "9ca1c668d744"
+  ],
+  "https://oxc.rs": [
+    "36b51591c0be"
+  ],
+  "https://oxc.rs/docs/guide/usage/formatter.html": [
+    "e494098b260d"
+  ],
+  "https://oxc.rs/docs/guide/usage/linter/type-aware": [
+    "ac457d6d8576"
+  ],
+  "https://partytown.qwik.dev/getting-started/": [
+    "d00eca1bae67"
+  ],
+  "https://permify.co/": [
+    "bb8e6163e746"
+  ],
+  "https://pgmq.github.io/pgmq/": [
+    "e55fb1a1d731"
+  ],
+  "https://phoenix.hexdocs.pm/js/": [
+    "56490cac46d4"
+  ],
+  "https://pinata.cloud": [
+    "e3fce8ee6659"
+  ],
+  "https://plantuml.com": [
+    "8670c30f95e2"
+  ],
+  "https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart": [
+    "a072591c10cb"
+  ],
+  "https://platformatic.dev/": [
+    "059e6b8ce966"
+  ],
+  "https://playfulprogramming.com/": [
+    "327c305ff6cd"
+  ],
+  "https://plotly.com/javascript/getting-started/": [
+    "1107a4e610d8"
+  ],
+  "https://pmndrs.github.io/uikit/docs/": [
+    "bed0e5ec479d"
+  ],
+  "https://pmndrs.github.io/viverse/": [
+    "bed0e5ec479d"
+  ],
+  "https://pmndrs.github.io/xr/docs/": [
+    "bed0e5ec479d"
+  ],
+  "https://pontoon.mozilla.org": [
+    "c14ba0e36d3b"
+  ],
+  "https://portone.io": [
+    "d4b99eb3f149"
+  ],
+  "https://psychoscript.com": [
+    "b6636e22f64d"
+  ],
+  "https://pushy.reactnative.cn": [
+    "7e1f8b63dc8e"
+  ],
+  "https://qa.tech/": [
+    "a87bc5bf82bd"
+  ],
+  "https://r3f.docs.pmnd.rs": [
+    "bed0e5ec479d"
+  ],
+  "https://radash-docs.vercel.app/docs/getting-started": [
+    "d00eca1bae67"
+  ],
+  "https://rapidapi.com/": [
+    "c12f5daca000"
+  ],
+  "https://react-hook-form-material-ui.vercel.app": [
+    "85a57ecf6d6d"
+  ],
+  "https://react-hookz.github.io/web/": [
+    "b257c71891ea"
+  ],
+  "https://react-pro-sidebar.netlify.app/": [
+    "f911e414cf6b"
+  ],
+  "https://react-range.pages.dev": [
+    "988481fd914e"
+  ],
+  "https://react-spectrum.adobe.com/v3/getting-started.html": [
+    "e8304e8bdb89"
+  ],
+  "https://react-table-library.com": [
+    "b257c71891ea"
+  ],
+  "https://react-tweet.vercel.app/#installation": [
+    "b605350bc002"
+  ],
+  "https://react.dev/learn/react-developer-tools": [
+    "1576947611eb"
+  ],
+  "https://reactadvanced.com": [
+    "6c8ac50a63b8"
+  ],
+  "https://reactnorway.com": [
+    "1cf6092172a6"
+  ],
+  "https://reactstrap.github.io": [
+    "a47b34251b35"
+  ],
+  "https://reactuse.com": [
+    "0a26e9d46d71"
+  ],
+  "https://refact.ai": [
+    "c6e3839e38b8"
+  ],
+  "https://richardscarrott.github.io/react-snap-carousel/": [
+    "b257c71891ea"
+  ],
+  "https://robotframework.org/": [
+    "9a76f9d7e63c"
+  ],
+  "https://rsuitejs.com": [
+    "d3ed58ce44a2"
+  ],
+  "https://s2.dev": [
+    "85ad92cd6658"
+  ],
+  "https://schedule-x.dev/docs/calendar": [
+    "37a7e049b3fd"
+  ],
+  "https://searchadvisor.naver.com": [
+    "caf7fc94446f"
+  ],
+  "https://shipyard.build/": [
+    "80afcf0ce39e"
+  ],
+  "https://shopify.dev/docs/api/app-bridge": [
+    "5af376f24209"
+  ],
+  "https://sitechecker.pro": [
+    "d23bf2d1e498"
+  ],
+  "https://siwe.xyz/docs/": [
+    "4124b4cb255f"
+  ],
+  "https://skywalking.apache.org/docs": [
+    "f74b5b25acd7"
+  ],
+  "https://smithery.ai": [
+    "0d1880b5cea7"
+  ],
+  "https://smolmachines.com/": [
+    "24718ac33500"
+  ],
+  "https://source.mswjs.io/": [
+    "fc1abd50566f"
+  ],
+  "https://sparkui.vercel.app/?path=/docs/introduction--docs": [
+    "85a57ecf6d6d"
+  ],
+  "https://stackblitz.com/edit/easymde": [
+    "3557ece5a8b6"
+  ],
+  "https://stateofai.dev": [
+    "61fdcfaea3cc"
+  ],
+  "https://stateofjs.com": [
+    "61fdcfaea3cc"
+  ],
+  "https://stateofreact.com": [
+    "61fdcfaea3cc"
+  ],
+  "https://styled-components.com/docs/tooling": [
+    "7ac09bd16422",
+    "d301a11d3149"
+  ],
+  "https://stytch.com": [
+    "acc476ff73dc"
+  ],
+  "https://supabase.com/library/docs/getting-started/quickstart": [
+    "d3b2aefa7524"
+  ],
+  "https://supermemory.ai/docs": [
+    "c4c7222f235a",
+    "ec5428afe84d"
+  ],
+  "https://surveyjs.io/form-library": [
+    "d34b72d27a7a"
+  ],
+  "https://swe-agent.com/": [
+    "e55fb1a1d731"
+  ],
+  "https://swr.vercel.app/docs/getting-started": [
+    "d00eca1bae67"
+  ],
+  "https://telekom.github.io/scale/": [
+    "7caa15da499c"
+  ],
+  "https://telemetrydeck.com": [
+    "add3d495e4e1"
+  ],
+  "https://teleporthq.io": [
+    "5dd1b2329512"
+  ],
+  "https://testcafe.io/": [
+    "13a8996d1f33"
+  ],
+  "https://thenounproject.com/": [
+    "9fed9b1800ce"
+  ],
+  "https://thoughtbot.github.io/superglue": [
+    "e55fb1a1d731"
+  ],
+  "https://tinypng.com/developers": [
+    "76e9521f5fb2"
+  ],
+  "https://tonaljs.github.io/tonal/docs/": [
+    "831d0f72d242"
+  ],
+  "https://topenddevs.com/podcasts/javascript-jabber": [
+    "a73a86369110",
+    "b757e1128467"
+  ],
+  "https://underscorejs.org/": [
+    "59e087233eee"
+  ],
+  "https://unlayer.com/": [
+    "b8ffb13597e9"
+  ],
+  "https://unocss.dev/guide/": [
+    "8dd65d0952ed"
+  ],
+  "https://uptimerobot.com": [
+    "dcffa6d61abf"
+  ],
+  "https://use-fireproof.com/": [
+    "6d95805b7a0f"
+  ],
+  "https://usefathom.com": [
+    "6764f44ff50a"
+  ],
+  "https://usegitai.com/": [
+    "d0ed0729e189"
+  ],
+  "https://usegitai.com/docs": [
+    "d0ed0729e189"
+  ],
+  "https://usegpu.live": [
+    "24601bcaae6e"
+  ],
+  "https://vaadin.com/hilla": [
+    "fb3b2f71f74f",
+    "2563ab3ad5c9"
+  ],
+  "https://ValentinH.github.io/react-easy-sort": [
+    "85a57ecf6d6d"
+  ],
+  "https://validator.schema.org": [
+    "755e19272b31"
+  ],
+  "https://vercel.com/docs/runtime-cache": [
+    "78acc3e6c1b6"
+  ],
+  "https://wawasensei.dev": [
+    "971ace7a461c"
+  ],
+  "https://webreel.dev": [
+    "b605350bc002"
+  ],
+  "https://whiskey.fm": [
+    "a302f6cf11c3"
+  ],
+  "https://workday.github.io/canvas-kit": [
+    "7caa15da499c"
+  ],
+  "https://writewithharper.com": [
+    "3a80b563bf14",
+    "009c0c606c93"
+  ],
+  "https://wujie-micro.github.io/doc/": [
+    "905f861755ef"
+  ],
+  "https://www.100ms.live/docs/javascript/v2/quickstart/mental-model": [
+    "816ca024331d"
+  ],
+  "https://www.agentql.com": [
+    "7a2295e5a5b4"
+  ],
+  "https://www.algolia.com": [
+    "b22515ff52bb"
+  ],
+  "https://www.anchor-lang.com/": [
+    "b605350bc002"
+  ],
+  "https://www.apideck.com": [
+    "d2dbcb31c8bc"
+  ],
+  "https://www.athenahq.ai": [
+    "d79f2c706e34"
+  ],
+  "https://www.better-t-stack.dev/docs": [
+    "328908a83269"
+  ],
+  "https://www.catchpoint.com/": [
+    "92b9e8ff0aa0"
+  ],
+  "https://www.chatjs.dev/": [
+    "fce7980d4edd"
+  ],
+  "https://www.cornerstonejs.org": [
+    "adda43502861"
+  ],
+  "https://www.daily.co": [
+    "3a67c6a6beaa"
+  ],
+  "https://www.datensen.com": [
+    "c600df4ca271"
+  ],
+  "https://www.datocms.com": [
+    "3fb8a2a6f95a"
+  ],
+  "https://www.devcycle.com": [
+    "841e14c16c5c"
+  ],
+  "https://www.diffusion.studio/core-rendering-engine": [
+    "6bc1be1b3daf"
+  ],
+  "https://www.dittofeed.com/": [
+    "929621e6d8d9"
+  ],
+  "https://www.embla-carousel.com/docs": [
+    "7af023c43013"
+  ],
+  "https://www.flaticon.com/": [
+    "610c35ce19ab"
+  ],
+  "https://www.frontendmentor.io": [
+    "ca8d67880f39"
+  ],
+  "https://www.graphile.org": [
+    "64e0af33416e"
+  ],
+  "https://www.groundcover.com/": [
+    "1c4f2849668b"
+  ],
+  "https://www.heap.io": [
+    "84de12c29295"
+  ],
+  "https://www.helicone.ai": [
+    "c83a34c633d1"
+  ],
+  "https://www.hetzner.com/cloud": [
+    "a47621431f39"
+  ],
+  "https://www.honeyhive.ai/": [
+    "255bc1fd4821"
+  ],
+  "https://www.inceptionlabs.ai/": [
+    "c790e632b0b9"
+  ],
+  "https://www.instantdb.com": [
+    "101b8ea96433"
+  ],
+  "https://www.instantdb.com/docs": [
+    "d789ddaeb7fa"
+  ],
+  "https://www.jan.ai/": [
+    "228b385c0c40"
+  ],
+  "https://www.jetbrains.com/idea/": [
+    "71b27118fe03"
+  ],
+  "https://www.jj-vcs.dev/": [
+    "e55fb1a1d731"
+  ],
+  "https://www.kevinpowell.co": [
+    "1de59804e66f"
+  ],
+  "https://www.koyeb.com": [
+    "92257c920974",
+    "d40ed885149f"
+  ],
+  "https://www.koyeb.com/docs": [
+    "c9a5ac1b87cf"
+  ],
+  "https://www.librechat.ai": [
+    "a9fb919ea2a0"
+  ],
+  "https://www.librechat.ai/docs": [
+    "0a0e85984d2f"
+  ],
+  "https://www.litmus.com/": [
+    "8488bcd227d3",
+    "e2432e6d74c8",
+    "e262d22c9336"
+  ],
+  "https://www.localstack.cloud": [
+    "7b4a041d06fd"
+  ],
+  "https://www.mock-server.com/": [
+    "bed00a025979"
+  ],
+  "https://www.moesif.com/": [
+    "7cfd4ebdff97"
+  ],
+  "https://www.nvaccess.org/": [
+    "79b0b8dc23f2"
+  ],
+  "https://www.openstatus.dev": [
+    "1f87a0670edf"
+  ],
+  "https://www.osohq.com": [
+    "cf7ad806d32b"
+  ],
+  "https://www.quickdatabasediagrams.com/": [
+    "967980644c24"
+  ],
+  "https://www.reacticx.com": [
+    "3365249618a3"
+  ],
+  "https://www.reactiive.io": [
+    "3a78695388b3"
+  ],
+  "https://www.rokt.com/rokt-mparticle/platform": [
+    "c78ffe195710"
+  ],
+  "https://www.scandit.com/": [
+    "349c44298e57"
+  ],
+  "https://www.searchkit.co/docs": [
+    "f911e414cf6b"
+  ],
+  "https://www.sensorsdata.cn": [
+    "c91bcfc1b9be"
+  ],
+  "https://www.sitespeed.io/": [
+    "b8419da738c2"
+  ],
+  "https://www.socure.com": [
+    "5183a3fb0099"
+  ],
+  "https://www.tavily.com": [
+    "998306138883"
+  ],
+  "https://www.thenile.dev": [
+    "6d27eacca0ce"
+  ],
+  "https://www.tigrisdata.com": [
+    "53f79eb3177a"
+  ],
+  "https://www.tinte.dev": [
+    "acdb15df8e36"
+  ],
+  "https://www.totaljs.com/": [
+    "39aca1363550"
+  ],
+  "https://www.tremor.so/docs/getting-started/installation": [
+    "7785da960adf"
+  ],
+  "https://www.trychroma.com": [
+    "de03b39cbd1e"
+  ],
+  "https://www.ultravox.ai/": [
+    "9613a013752e",
+    "f18c373ffd41"
+  ],
+  "https://www.usetiful.com/": [
+    "a2ae00fdeef3",
+    "54945a7d00e3",
+    "c17064e54c16"
+  ],
+  "https://www.vad.ricky0123.com/": [
+    "22fb3f84ee28"
+  ],
+  "https://www.veracode.com": [
+    "43cae7b10e49"
+  ],
+  "https://www.vibekanban.com/": [
+    "30f3765a009d"
+  ],
+  "https://www.w3.org/TR/webauthn-3/": [
+    "43e73fc388cc"
+  ],
+  "https://www.withorb.com": [
+    "480b393a0f95"
+  ],
+  "https://www.zesty.io": [
+    "c0a3218789b8"
+  ],
+  "https://www.zoho.com/zeptomail/": [
+    "8cf06d9e3c52"
+  ],
+  "https://x6.antv.antgroup.com": [
+    "a7462127c01e"
+  ],
+  "https://xata.io": [
+    "3b88707712cb"
+  ],
+  "https://zap.works/": [
+    "8d45c21f3104"
+  ],
+  "https://zendeskgarden.github.io/react-components/": [
+    "85a57ecf6d6d"
+  ]
+}

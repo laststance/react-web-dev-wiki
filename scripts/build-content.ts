@@ -47,17 +47,18 @@ function escapeMdx(value: string): string {
  * Writes and tracks a generated page before Blume scans the content root.
  *
  * @param route - A path without a leading slash. An empty path is the homepage.
+ * @param search - Extra terms and a relevance multiplier for site search. Pagefind does not read the page description.
  *
  * @example
  * ```ts
  * await page("dates", "Dates & time", "Date utilities.", "## Options");
  * ```
  */
-async function page(route: string, title: string, description: string, body: string) {
+async function page(route: string, title: string, description: string, body: string, search?: { boost?: number; keywords: string[] }) {
   const relative = `${route || "index"}.mdx`;
   const file = new URL(`../docs/${relative}`, import.meta.url);
   await mkdir(new URL(".", file), { recursive: true });
-  await writeFile(file, `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\nmode: wide\npagination: false\n---\n\n{/* Generated from content/. Edit the catalog, not this page. */}\n\n${body}\n`);
+  await writeFile(file, `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\n${search ? `search: ${JSON.stringify(search)}\n` : ""}mode: wide\npagination: false\n---\n\n{/* Generated from content/. Edit the catalog, not this page. */}\n\n${body}\n`);
   generated.push(relative);
 }
 
@@ -82,8 +83,13 @@ function libraryRow({ library, npmPackage, downloads }: RankedLibrary, showDownl
   const metric = downloads === null
     ? `<span aria-hidden="true">—</span>`
     : `<data value="${downloads}" aria-hidden="true">${compactDownloads.format(downloads)}</data>`;
+  // Related terms and former names are searchable without adding text to the page.
+  const searchTerms = [...library.keywords, ...(library.aliases ?? [])];
+  const terms = searchTerms.length
+    ? `\n  <span hidden data-pagefind-index-attrs="data-terms" data-terms="${escapeMdx(searchTerms.join(", "))}"></span>`
+    : "";
   return `<li class="library-row">
-  <h2 class="library-name" id="library-${library.id}" data-pagefind-title="${name}">${source}</h2>
+  <h2 class="library-name" id="library-${library.id}" data-pagefind-title="${name}">${source}</h2>${terms}
   <p class="library-bio">${escapeMdx(library.description)}</p>${showDownloads ? `\n  <span class="library-downloads" data-pagefind-ignore${downloadAttribute} title="${escapeMdx(downloadLabel)}">${metric}<span class="sr-only">${escapeMdx(downloadLabel)}</span></span>` : ""}
 </li>`;
 }
@@ -119,8 +125,14 @@ ${sections.join("\n")}
 </div>`;
 }
 
+// Long category lists dilute the words of a question, so a page about the task needs a higher weight.
+const taskSearchBoost = 3;
+const categorySearchBoost = 2;
+
 // Category and task routes share the same ranked entries.
 for (const category of categories) {
+  // Search results quote these terms, so they read as sentences.
+  const keywords = [`${category.title}.`, `${category.task}.`, category.taskDescription, `Also: ${category.aliases.join(", ")}.`];
   const entries = getRankedLibraries(category.id);
   const taskRoute = `tasks/${category.taskId}`;
   await page(category.id, category.title, category.description, `<DecisionCards category="${category.id}">
@@ -131,7 +143,7 @@ ${libraryList(entries, false)}
 
 <div class="directory-links not-prose" data-pagefind-ignore>
   <a href="/${category.id}.md" download>Download Markdown</a>
-</div>`);
+</div>`, { boost: categorySearchBoost, keywords });
   await page(taskRoute, category.task, category.taskDescription, `<p class="task-context">${escapeMdx(category.note)}</p>
 
 ${libraryList(entries, true)}
@@ -139,14 +151,14 @@ ${libraryList(entries, true)}
 <div class="directory-links not-prose" data-pagefind-ignore>
   <a href="/${category.id}">${escapeMdx(category.title)}${nextArrow}</a>
   <a href="/${taskRoute}.md" download>Download Markdown</a>
-</div>`);
+</div>`, { boost: taskSearchBoost, keywords });
 }
 
 // Lead with the application data categories so data fetching is visible from the top of the directory.
 const dataGroup = categories.find((category) => category.id === "data-fetching")?.group;
 const homeGroups = dataGroup ? [dataGroup, ...groups.filter((group) => group !== dataGroup)] : groups;
 await page("", "Decision Cards", "See where each library fits, what to watch for, and when to choose another tool.", `<DecisionCards />`);
-await page("categories", "Browse libraries", `A curated directory of ${libraries.length} libraries and tools for building React apps.`, `<div class="directory-index">
+await page("categories", "Browse libraries", `A curated directory of ${exactDownloads.format(libraries.length)} libraries and tools for building React apps.`, `<div class="directory-index">
   ${homeGroups.map((group) => `<section class="directory-group">
     <h2>${escapeMdx(group)}</h2>
     <CategoryGrid group=${JSON.stringify(group)} />

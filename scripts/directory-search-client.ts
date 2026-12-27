@@ -38,6 +38,8 @@ type PagefindIndex = ReturnType<PagefindModule["createInstance"]>;
 // Pagefind links to built directories; Blume serves those routes without the slash.
 const trailingSlash = /(?<=.)\/(?=[#?]|$)/u;
 const exactPackageWaitMs = 200;
+// One word usually names a tool. Longer queries often describe a job.
+const questionWordCount = 2;
 
 /** Folds case and spaces for the query and result titles compared by {@link titleMatch}.
  * @example normalize(" TanStack   Query "); // "tanstack query"
@@ -156,7 +158,10 @@ export async function createSearch(): Promise<SearchFn> {
       // The local package map can still answer an exact query during a Pagefind outage.
       if (!exactRows) throw error;
     }
-    const hits = pages.flatMap((page) => {
+    const wordCount = normalizedQuery.split(" ").length;
+    const hits = pages.flatMap((page, pageIndex) => {
+      // Names that share a word with a question must not push down the page that answers it.
+      const answersQuestion = wordCount >= questionWordCount && pageIndex === 0;
       const rows = page.sub_results.flatMap(({ anchor, locations, ...row }) => {
         if (!anchor?.id.startsWith("library-")) return [];
 
@@ -164,10 +169,12 @@ export async function createSearch(): Promise<SearchFn> {
         const name = normalize(row.title);
         const titleLength = name.split(" ").length;
         const titleHits = locations.filter((word) => word < anchor.location + titleLength).length;
-        return [{ ...row, rank: titleMatch(name, normalizedQuery) || titleHits / titleLength }];
+        // In "schema zod", the tool named in full comes before the page it is on.
+        const isNamed = answersQuestion && wordCount === 2 && normalizedQuery.split(" ").includes(name);
+        return [{ ...row, rank: titleMatch(name, normalizedQuery) || (isNamed ? 1.5 : titleHits / titleLength) }];
       });
       const title = page.meta.title ?? page.url;
-      const rank = titleMatch(normalize(title), normalizedQuery);
+      const rank = titleMatch(normalize(title), normalizedQuery) || Number(answersQuestion);
       // Include the whole page when its title or content outside the rows also matched.
       const pageMatch = page.sub_results.find(({ anchor }) => !anchor?.id.startsWith("library-"));
       return rows.length && !rank && !pageMatch
@@ -187,14 +194,13 @@ export async function createSearch(): Promise<SearchFn> {
       return { hits: pagefindHits, sections: [] };
     }
 
-    // Package handles may tokenize differently from the displayed library name.
-    const packageHits = exactRows.map(([url, title]) =>
-      pagefindHits.find((hit) => hit.url === url) ?? {
-        title: highlight(title, query),
-        url,
-        excerpt: `npm package ${highlight(normalizedQuery, query)}`,
-      },
-    );
+    // Package handles and former names may not appear in the displayed library name.
+    const packageHits = exactRows.map(([url, title, match]) => {
+      const reason = `${match === "alias" ? "Also known as" : "npm package"} ${highlight(query.trim(), query)}`;
+      const hit = pagefindHits.find((pagefindHit) => pagefindHit.url === url);
+      // A former name does not appear on the page, so say why this row matches.
+      return hit && match === "package" ? hit : { title: hit?.title ?? highlight(title, query), url, excerpt: reason };
+    });
     const packageUrls = new Set(packageHits.map((hit) => hit.url));
     const otherHits = pagefindHits.filter((hit) => !packageUrls.has(hit.url));
     return { hits: [...packageHits, ...otherHits].slice(0, SEARCH_LIMIT), sections: [] };

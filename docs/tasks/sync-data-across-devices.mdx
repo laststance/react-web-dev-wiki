@@ -1,0 +1,329 @@
+---
+title: "Sync data across devices"
+description: "Keep a local copy of data, sync it across clients, and merge concurrent edits."
+search: {"boost":3,"keywords":["Local-first & realtime sync.","Sync data across devices.","Keep a local copy of data, sync it across clients, and merge concurrent edits.","Also: local first, offline, sync engine, crdt, multiplayer, collaboration, indexeddb."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Sync engines mirror a server database. CRDT libraries merge edits without a central authority. Check permissions, partial sync, and conflict rules before you commit.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-idb" data-pagefind-title="idb"><a href="https://github.com/jakearchibald/idb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">idb<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Tiny wrapper that gives IndexedDB a promise-based API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="38532376" title="38,532,376 weekly npm downloads for idb"><data value="38532376" aria-hidden="true">38.5M</data><span class="sr-only">38,532,376 weekly npm downloads for idb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-idb-keyval" data-pagefind-title="idb-keyval"><a href="https://github.com/jakearchibald/idb-keyval" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">idb-keyval<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Promise-based key-value store built on IndexedDB.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18851962" title="18,851,962 weekly npm downloads for idb-keyval"><data value="18851962" aria-hidden="true">18.9M</data><span class="sr-only">18,851,962 weekly npm downloads for idb-keyval</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-yjs" data-pagefind-title="Yjs"><a href="https://docs.yjs.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Yjs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">CRDT shared data types for building collaborative software.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18596402" title="18,596,402 weekly npm downloads for yjs"><data value="18596402" aria-hidden="true">18.6M</data><span class="sr-only">18,596,402 weekly npm downloads for yjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-localforage" data-pagefind-title="localForage"><a href="https://localforage.github.io/localForage/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">localForage<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Async storage with a localStorage-like API over IndexedDB, WebSQL, or localStorage.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8263219" title="8,263,219 weekly npm downloads for localforage"><data value="8263219" aria-hidden="true">8.26M</data><span class="sr-only">8,263,219 weekly npm downloads for localforage</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dexie-js" data-pagefind-title="Dexie.js"><a href="https://dexie.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dexie.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Small wrapper over IndexedDB with optional cloud sync.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3508112" title="3,508,112 weekly npm downloads for dexie"><data value="3508112" aria-hidden="true">3.51M</data><span class="sr-only">3,508,112 weekly npm downloads for dexie</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hocuspocus" data-pagefind-title="Hocuspocus"><a href="https://tiptap.dev/docs/hocuspocus/introduction" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hocuspocus<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Self-hosted WebSocket backend for Yjs documents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2949014" title="2,949,014 weekly npm downloads for @hocuspocus/server"><data value="2949014" aria-hidden="true">2.95M</data><span class="sr-only">2,949,014 weekly npm downloads for @hocuspocus/server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-electric" data-pagefind-title="Electric"><a href="https://electric.ax" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Electric<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Read-path sync engine that delivers partial copies of Postgres data to clients.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2197494" title="2,197,494 weekly npm downloads for @electric-sql/client"><data value="2197494" aria-hidden="true">2.2M</data><span class="sr-only">2,197,494 weekly npm downloads for @electric-sql/client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-y-indexeddb" data-pagefind-title="y-indexeddb"><a href="https://github.com/yjs/y-indexeddb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">y-indexeddb<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Yjs provider that stores documents in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1838792" title="1,838,792 weekly npm downloads for y-indexeddb"><data value="1838792" aria-hidden="true">1.84M</data><span class="sr-only">1,838,792 weekly npm downloads for y-indexeddb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tanstack-db" data-pagefind-title="TanStack DB"><a href="https://tanstack.com/db/latest" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TanStack DB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Reactive client store with collections, live queries, and optimistic mutations.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1755173" title="1,755,173 weekly npm downloads for @tanstack/react-db"><data value="1755173" aria-hidden="true">1.76M</data><span class="sr-only">1,755,173 weekly npm downloads for @tanstack/react-db</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sqlite-wasm" data-pagefind-title="SQLite Wasm"><a href="https://sqlite.org/wasm/doc/trunk/index.md" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SQLite Wasm<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official WebAssembly build of SQLite for browsers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1743221" title="1,743,221 weekly npm downloads for @sqlite.org/sqlite-wasm"><data value="1743221" aria-hidden="true">1.74M</data><span class="sr-only">1,743,221 weekly npm downloads for @sqlite.org/sqlite-wasm</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-y-websocket" data-pagefind-title="y-websocket"><a href="https://github.com/yjs/y-websocket" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">y-websocket<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebSocket provider that connects Yjs documents between clients.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1696155" title="1,696,155 weekly npm downloads for y-websocket"><data value="1696155" aria-hidden="true">1.7M</data><span class="sr-only">1,696,155 weekly npm downloads for y-websocket</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-partyserver" data-pagefind-title="PartyServer"><a href="https://github.com/cloudflare/partykit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PartyServer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Stateful WebSocket rooms as a library for Cloudflare Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1402357" title="1,402,357 weekly npm downloads for partyserver"><data value="1402357" aria-hidden="true">1.4M</data><span class="sr-only">1,402,357 weekly npm downloads for partyserver</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-neon-realtime" data-pagefind-title="Neon Realtime"><a href="https://neon.com/docs/realtime/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Neon Realtime<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Neon feature that turns a Postgres query into a live query for React.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="444782" title="444,782 weekly npm downloads for @neon/realtime"><data value="444782" aria-hidden="true">445K</data><span class="sr-only">444,782 weekly npm downloads for @neon/realtime</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-liveblocks" data-pagefind-title="Liveblocks"><a href="https://liveblocks.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Liveblocks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted infrastructure and React hooks for multiplayer collaboration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="378385" title="378,385 weekly npm downloads for @liveblocks/react"><data value="378385" aria-hidden="true">378K</data><span class="sr-only">378,385 weekly npm downloads for @liveblocks/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-loro" data-pagefind-title="Loro"><a href="https://github.com/loro-dev/loro" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Loro<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Version-controlled CRDTs that make JSON data collaborative.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="354045" title="354,045 weekly npm downloads for loro-crdt"><data value="354045" aria-hidden="true">354K</data><span class="sr-only">354,045 weekly npm downloads for loro-crdt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-durable-streams" data-pagefind-title="Durable Streams"><a href="https://durablestreams.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Durable Streams<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A protocol and TypeScript client for persistent, addressable real-time streams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="339939" title="339,939 weekly npm downloads for @durable-streams/client"><data value="339939" aria-hidden="true">340K</data><span class="sr-only">339,939 weekly npm downloads for @durable-streams/client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-powersync" data-pagefind-title="PowerSync"><a href="https://www.powersync.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PowerSync<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Sync engine that mirrors Postgres, MongoDB, MySQL, and others into client-side SQLite.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="293445" title="293,445 weekly npm downloads for @powersync/web"><data value="293445" aria-hidden="true">293K</data><span class="sr-only">293,445 weekly npm downloads for @powersync/web</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rivet" data-pagefind-title="Rivet"><a href="https://rivet.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rivet<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for long-lived actors with state, sockets, and schedules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="275375" title="275,375 weekly npm downloads for rivetkit"><data value="275375" aria-hidden="true">275K</data><span class="sr-only">275,375 weekly npm downloads for rivetkit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zero" data-pagefind-title="Zero"><a href="https://zero.rocicorp.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zero<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Query-driven sync engine that keeps requested data on the client and syncs in background.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="267410" title="267,410 weekly npm downloads for @rocicorp/zero"><data value="267410" aria-hidden="true">267K</data><span class="sr-only">267,410 weekly npm downloads for @rocicorp/zero</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tldraw-sync" data-pagefind-title="tldraw sync"><a href="https://tldraw.dev/docs/sync" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">tldraw sync<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted sync library for tldraw canvases.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="252923" title="252,923 weekly npm downloads for @tldraw/sync"><data value="252923" aria-hidden="true">253K</data><span class="sr-only">252,923 weekly npm downloads for @tldraw/sync</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-instantdb" data-pagefind-title="InstantDB"><a href="https://www.instantdb.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">InstantDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted real-time database for frontends, with auth, permissions, presence, and storage.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="228062" title="228,062 weekly npm downloads for @instantdb/react"><data value="228062" aria-hidden="true">228K</data><span class="sr-only">228,062 weekly npm downloads for @instantdb/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nedb" data-pagefind-title="NeDB"><a href="https://github.com/seald/nedb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">NeDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A maintained fork of an embedded database with a MongoDB-like API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="154584" title="154,584 weekly npm downloads for @seald-io/nedb"><data value="154584" aria-hidden="true">155K</data><span class="sr-only">154,584 weekly npm downloads for @seald-io/nedb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rxdb" data-pagefind-title="RxDB"><a href="https://rxdb.info/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">RxDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Local-first NoSQL database for JavaScript runtimes that replicates with existing backends.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="139252" title="139,252 weekly npm downloads for rxdb"><data value="139252" aria-hidden="true">139K</data><span class="sr-only">139,252 weekly npm downloads for rxdb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-automerge" data-pagefind-title="Automerge"><a href="https://automerge.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Automerge<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">CRDT library for JSON-like data that merges concurrent edits automatically.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="139154" title="139,154 weekly npm downloads for @automerge/automerge"><data value="139154" aria-hidden="true">139K</data><span class="sr-only">139,154 weekly npm downloads for @automerge/automerge</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-watermelondb" data-pagefind-title="WatermelonDB"><a href="https://watermelondb.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WatermelonDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Reactive, asynchronous database for React and React Native apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="113953" title="113,953 weekly npm downloads for @nozbe/watermelondb"><data value="113953" aria-hidden="true">114K</data><span class="sr-only">113,953 weekly npm downloads for @nozbe/watermelondb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-json-joy" data-pagefind-title="json-joy"><a href="https://jsonjoy.com/libs/json-joy-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">json-joy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript libraries for collaborative editing built around a JSON CRDT.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="85808" title="85,808 weekly npm downloads for json-joy"><data value="85808" aria-hidden="true">85.8K</data><span class="sr-only">85,808 weekly npm downloads for json-joy</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trystero" data-pagefind-title="Trystero"><a href="https://trystero.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Trystero<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Serverless peer-to-peer multiplayer over WebRTC with named rooms.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="84180" title="84,180 weekly npm downloads for trystero"><data value="84180" aria-hidden="true">84.2K</data><span class="sr-only">84,180 weekly npm downloads for trystero</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gun" data-pagefind-title="Gun"><a href="https://gun.eco/docs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gun<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Decentralized, offline-first graph database that syncs between peers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="82370" title="82,370 weekly npm downloads for gun"><data value="82370" aria-hidden="true">82.4K</data><span class="sr-only">82,370 weekly npm downloads for gun</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pouchdb" data-pagefind-title="PouchDB"><a href="https://pouchdb.apache.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PouchDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">In-browser JavaScript database inspired by Apache CouchDB, with sync.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="74514" title="74,514 weekly npm downloads for pouchdb"><data value="74514" aria-hidden="true">74.5K</data><span class="sr-only">74,514 weekly npm downloads for pouchdb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spacetimedb" data-pagefind-title="SpacetimeDB"><a href="https://spacetimedb.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SpacetimeDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A database that runs app logic and streams changes to clients.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="44444" title="44,444 weekly npm downloads for spacetimedb"><data value="44444" aria-hidden="true">44.4K</data><span class="sr-only">44,444 weekly npm downloads for spacetimedb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-replicache" data-pagefind-title="Replicache"><a href="https://replicache.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Replicache<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Client-side sync framework with optimistic reads and writes for most backend stacks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="40041" title="40,041 weekly npm downloads for replicache"><data value="40041" aria-hidden="true">40K</data><span class="sr-only">40,041 weekly npm downloads for replicache</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wa-sqlite" data-pagefind-title="wa-sqlite"><a href="https://github.com/rhashimoto/wa-sqlite" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">wa-sqlite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebAssembly build of SQLite with extensions for browser storage.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="35064" title="35,064 weekly npm downloads for wa-sqlite"><data value="35064" aria-hidden="true">35.1K</data><span class="sr-only">35,064 weekly npm downloads for wa-sqlite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sharedb" data-pagefind-title="ShareDB"><a href="https://github.com/share/sharedb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ShareDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Realtime JSON database backend based on Operational Transformation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="31915" title="31,915 weekly npm downloads for sharedb"><data value="31915" aria-hidden="true">31.9K</data><span class="sr-only">31,915 weekly npm downloads for sharedb</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-velt" data-pagefind-title="Velt"><a href="https://velt.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Velt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SDK that embeds comments, approval flows, presence, and CRDT editing in an app.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24732" title="24,732 weekly npm downloads for @veltdev/react"><data value="24732" aria-hidden="true">24.7K</data><span class="sr-only">24,732 weekly npm downloads for @veltdev/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-livestore" data-pagefind-title="LiveStore"><a href="https://livestore.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LiveStore<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">State management on reactive SQLite and event sourcing with a built-in sync engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23023" title="23,023 weekly npm downloads for @livestore/livestore"><data value="23023" aria-hidden="true">23K</data><span class="sr-only">23,023 weekly npm downloads for @livestore/livestore</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-partykit" data-pagefind-title="PartyKit"><a href="https://docs.partykit.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PartyKit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Platform for multiplayer apps built around realtime server rooms.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="22322" title="22,322 weekly npm downloads for partykit"><data value="22322" aria-hidden="true">22.3K</data><span class="sr-only">22,322 weekly npm downloads for partykit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-solid-project" data-pagefind-title="Solid Project"><a href="https://solidproject.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Solid Project<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A specification and libraries for keeping user data in personal pods.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21972" title="21,972 weekly npm downloads for @inrupt/solid-client"><data value="21972" aria-hidden="true">22K</data><span class="sr-only">21,972 weekly npm downloads for @inrupt/solid-client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-evolu" data-pagefind-title="Evolu"><a href="https://www.evolu.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Evolu<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Local-first TypeScript library on SQLite with end-to-end encrypted sync.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17288" title="17,288 weekly npm downloads for @evolu/common"><data value="17288" aria-hidden="true">17.3K</data><span class="sr-only">17,288 weekly npm downloads for @evolu/common</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jsstore" data-pagefind-title="JsStore"><a href="https://jsstore.net/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JsStore<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An IndexedDB wrapper with SQL-like queries that runs in a worker.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14528" title="14,528 weekly npm downloads for jsstore"><data value="14528" aria-hidden="true">14.5K</data><span class="sr-only">14,528 weekly npm downloads for jsstore</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-signaldb" data-pagefind-title="SignalDB"><a href="https://signaldb.js.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SignalDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Client-side reactive database with a MongoDB-like API and signal-based updates.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11726" title="11,726 weekly npm downloads for @signaldb/core"><data value="11726" aria-hidden="true">11.7K</data><span class="sr-only">11,726 weekly npm downloads for @signaldb/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sqlocal" data-pagefind-title="SQLocal"><a href="https://sqlocal.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SQLocal<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Runs SQLite3 in the browser, stored in the origin private file system.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11136" title="11,136 weekly npm downloads for sqlocal"><data value="11136" aria-hidden="true">11.1K</data><span class="sr-only">11,136 weekly npm downloads for sqlocal</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fluid-framework" data-pagefind-title="Fluid Framework"><a href="https://fluidframework.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Fluid Framework<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Library for building distributed, real-time collaborative web applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7019" title="7,019 weekly npm downloads for fluid-framework"><data value="7019" aria-hidden="true">7.02K</data><span class="sr-only">7,019 weekly npm downloads for fluid-framework</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jazz" data-pagefind-title="Jazz"><a href="https://jazz.tools" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Jazz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Local-first database with tables, blobs, streams, rich text, and permissions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5969" title="5,969 weekly npm downloads for jazz-tools"><data value="5969" aria-hidden="true">5.97K</data><span class="sr-only">5,969 weekly npm downloads for jazz-tools</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sqlite-sync" data-pagefind-title="SQLite Sync"><a href="https://github.com/sqliteai/sqlite-sync" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SQLite Sync<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A SQLite extension that merges changes from several devices.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3094" title="3,094 weekly npm downloads for @sqliteai/sqlite-wasm"><data value="3094" aria-hidden="true">3.09K</data><span class="sr-only">3,094 weekly npm downloads for @sqliteai/sqlite-wasm</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-logux" data-pagefind-title="Logux"><a href="https://logux.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Logux<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that syncs client and server state through a shared log.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3079" title="3,079 weekly npm downloads for @logux/client"><data value="3079" aria-hidden="true">3.08K</data><span class="sr-only">3,079 weekly npm downloads for @logux/client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-y-sweet" data-pagefind-title="Y-Sweet"><a href="https://github.com/jamsocket/y-sweet" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Y-Sweet<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Yjs sync server written in Rust that persists documents to S3-compatible storage.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3011" title="3,011 weekly npm downloads for @y-sweet/react"><data value="3011" aria-hidden="true">3.01K</data><span class="sr-only">3,011 weekly npm downloads for @y-sweet/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orbitdb" data-pagefind-title="OrbitDB"><a href="https://github.com/orbitdb/orbitdb" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OrbitDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Peer-to-peer database for decentralized apps, built on IPFS.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2248" title="2,248 weekly npm downloads for @orbitdb/core"><data value="2248" aria-hidden="true">2.25K</data><span class="sr-only">2,248 weekly npm downloads for @orbitdb/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dexie-cloud" data-pagefind-title="Dexie Cloud"><a href="https://dexie.org/cloud/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dexie Cloud<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A sync, authentication, and sharing service for Dexie.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2040" title="2,040 weekly npm downloads for dexie-cloud-addon"><data value="2040" aria-hidden="true">2.04K</data><span class="sr-only">2,040 weekly npm downloads for dexie-cloud-addon</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-yorkie" data-pagefind-title="Yorkie"><a href="https://yorkie.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Yorkie<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A document store with CRDT-based sync, presence, and React hooks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2040" title="2,040 weekly npm downloads for @yorkie-js/sdk"><data value="2040" aria-hidden="true">2.04K</data><span class="sr-only">2,040 weekly npm downloads for @yorkie-js/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-syncular" data-pagefind-title="Syncular"><a href="https://syncular.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Syncular<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An offline-first SQL sync framework with TypeScript and Rust parts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1502" title="1,502 weekly npm downloads for @syncular/client"><data value="1502" aria-hidden="true">1.5K</data><span class="sr-only">1,502 weekly npm downloads for @syncular/client</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playroom-kit" data-pagefind-title="Playroom Kit"><a href="https://joinplayroom.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Playroom Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A multiplayer kit for browser games with shared player state.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1187" title="1,187 weekly npm downloads for playroomkit"><data value="1187" aria-hidden="true">1.19K</data><span class="sr-only">1,187 weekly npm downloads for playroomkit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-remotestorage-js" data-pagefind-title="remoteStorage.js"><a href="https://remotestorage.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">remoteStorage.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A client for apps that store data in an account the user chooses.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="818" title="818 weekly npm downloads for remotestoragejs"><data value="818" aria-hidden="true">818</data><span class="sr-only">818 weekly npm downloads for remotestoragejs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-fireproof" data-pagefind-title="Fireproof"><a href="https://use-fireproof.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Fireproof<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser database with encrypted sync and React hooks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="584" title="584 weekly npm downloads for @fireproof/core"><data value="584" aria-hidden="true">584</data><span class="sr-only">584 weekly npm downloads for @fireproof/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-braid" data-pagefind-title="Braid"><a href="https://braid.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Braid<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An HTTP extension for synchronizing state between clients and servers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="567" title="567 weekly npm downloads for braid-http"><data value="567" aria-hidden="true">567</data><span class="sr-only">567 weekly npm downloads for braid-http</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-verdant" data-pagefind-title="Verdant"><a href="https://verdant.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Verdant<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local-first database with optional sync, presence, and undo.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="258" title="258 weekly npm downloads for @verdant-web/store"><data value="258" aria-hidden="true">258</data><span class="sr-only">258 weekly npm downloads for @verdant-web/store</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-diamond-types" data-pagefind-title="Diamond Types"><a href="https://github.com/josephg/diamond-types" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Diamond Types<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">High-performance CRDT for collaborative plain text, still a work in progress.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="137" title="137 weekly npm downloads for diamond-types-web"><data value="137" aria-hidden="true">137</data><span class="sr-only">137 weekly npm downloads for diamond-types-web</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-synckit" data-pagefind-title="SyncKit"><a href="https://github.com/Dancode-188/synckit" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SyncKit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local-first collaboration SDK with conflict handling and React hooks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="32" title="32 weekly npm downloads for @synckit-js/sdk"><data value="32" aria-hidden="true">32</data><span class="sr-only">32 weekly npm downloads for @synckit-js/sdk</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-couchbase-lite" data-pagefind-title="Couchbase Lite"><a href="https://www.couchbase.com/products/lite/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Couchbase Lite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An embedded database with sync for mobile and web apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-local-first-software" data-pagefind-title="Local-First Software"><a href="https://lofi.so/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Local-First Software<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community site that collects local-first tools and events.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-upup" data-pagefind-title="UpUp"><a href="https://www.talater.com/upup/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">UpUp<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small script that shows chosen content when a site is offline.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/sync">Local-first &amp; realtime sync<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/sync-data-across-devices.md" download>Download Markdown</a>
+</div>

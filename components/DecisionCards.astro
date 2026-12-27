@@ -6,7 +6,7 @@ import DirectoryLinks from "./DirectoryLinks.astro";
 interface Props { category?: CategoryId }
 const { category } = Astro.props;
 ---
-<decision-cards class="guide" data-category={category}>
+<decision-cards class="guide" data-category={category} data-source={category ? undefined : "/guide.json"}>
   <GuideData category={category} />
   <div class="filters" data-pagefind-ignore>
     {!category && <DirectoryLinks />}
@@ -29,9 +29,9 @@ const { category } = Astro.props;
 </decision-cards>
 
 <script>
-  import { setupCards } from "./decision-cards.ts";
+  import { startCards } from "./decision-cards.ts";
   customElements.define("decision-cards", class extends HTMLElement {
-    connectedCallback() { setupCards(this); }
+    connectedCallback() { void startCards(this); }
   });
 </script>
 

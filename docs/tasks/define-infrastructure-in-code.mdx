@@ -1,0 +1,504 @@
+---
+title: "Define infrastructure in code"
+description: "Describe cloud resources in TypeScript, deploy from the command line, or run your own platform."
+search: {"boost":3,"keywords":["Infrastructure & deployment tools.","Define infrastructure in code.","Describe cloud resources in TypeScript, deploy from the command line, or run your own platform.","Also: iac, infrastructure as code, terraform, self host, paas, deploy cli, docker."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Infrastructure as code tracks resources in a state store. Self-hosted platforms run on your servers and give you a dashboard instead.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-miniflare" data-pagefind-title="Miniflare"><a href="https://developers.cloudflare.com/workers/testing/miniflare/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Miniflare<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A fully local simulator that runs and tests Cloudflare Workers code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="71488182" title="71,488,182 weekly npm downloads for miniflare"><data value="71488182" aria-hidden="true">71.5M</data><span class="sr-only">71,488,182 weekly npm downloads for miniflare</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wrangler" data-pagefind-title="Wrangler"><a href="https://developers.cloudflare.com/workers/wrangler/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Wrangler<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The command-line tool for building, testing, and deploying Cloudflare Workers projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="60313689" title="60,313,689 weekly npm downloads for wrangler"><data value="60313689" aria-hidden="true">60.3M</data><span class="sr-only">60,313,689 weekly npm downloads for wrangler</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-typescript-sdk" data-pagefind-title="Cloudflare TypeScript SDK"><a href="https://github.com/cloudflare/cloudflare-typescript" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare TypeScript SDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A typed client for the Cloudflare REST API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21189743" title="21,189,743 weekly npm downloads for cloudflare"><data value="21189743" aria-hidden="true">21.2M</data><span class="sr-only">21,189,743 weekly npm downloads for cloudflare</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-vite-plugin" data-pagefind-title="Cloudflare Vite plugin"><a href="https://developers.cloudflare.com/workers/vite-plugin/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Vite plugin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Vite plugin that integrates the dev server and build with the Workers runtime.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="15043001" title="15,043,001 weekly npm downloads for @cloudflare/vite-plugin"><data value="15043001" aria-hidden="true">15M</data><span class="sr-only">15,043,001 weekly npm downloads for @cloudflare/vite-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-testcontainers" data-pagefind-title="Testcontainers"><a href="https://node.testcontainers.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Testcontainers<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Library that starts throwaway Docker containers from Node.js tests.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11215092" title="11,215,092 weekly npm downloads for testcontainers"><data value="11215092" aria-hidden="true">11.2M</data><span class="sr-only">11,215,092 weekly npm downloads for testcontainers</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-cdk" data-pagefind-title="AWS CDK"><a href="https://aws.amazon.com/cdk/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS CDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AWS framework that defines cloud resources in programming languages via CloudFormation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7414318" title="7,414,318 weekly npm downloads for aws-cdk-lib"><data value="7414318" aria-hidden="true">7.41M</data><span class="sr-only">7,414,318 weekly npm downloads for aws-cdk-lib</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pulumi" data-pagefind-title="Pulumi"><a href="https://www.pulumi.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pulumi<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source infrastructure as code using general programming languages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4960671" title="4,960,671 weekly npm downloads for @pulumi/pulumi"><data value="4960671" aria-hidden="true">4.96M</data><span class="sr-only">4,960,671 weekly npm downloads for @pulumi/pulumi</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kubernetes" data-pagefind-title="Kubernetes"><a href="https://kubernetes.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kubernetes<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A system for running and scaling containers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4689620" title="4,689,620 weekly npm downloads for @kubernetes/client-node"><data value="4689620" aria-hidden="true">4.69M</data><span class="sr-only">4,689,620 weekly npm downloads for @kubernetes/client-node</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-cloudformation" data-pagefind-title="AWS CloudFormation"><a href="https://aws.amazon.com/cloudformation/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS CloudFormation<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The AWS service that creates resources from templates.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4468196" title="4,468,196 weekly npm downloads for @aws-sdk/client-cloudformation"><data value="4468196" aria-hidden="true">4.47M</data><span class="sr-only">4,468,196 weekly npm downloads for @aws-sdk/client-cloudformation</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-vitest-integration" data-pagefind-title="Cloudflare Vitest Integration"><a href="https://developers.cloudflare.com/workers/testing/vitest-integration/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare Vitest Integration<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vitest pool that runs tests inside the Workers runtime.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4351076" title="4,351,076 weekly npm downloads for @cloudflare/vitest-plugin"><data value="4351076" aria-hidden="true">4.35M</data><span class="sr-only">4,351,076 weekly npm downloads for @cloudflare/vitest-plugin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-cli" data-pagefind-title="Cloudflare CLI"><a href="https://developers.cloudflare.com/cf/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Single command line for the public Cloudflare API and Workers projects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2582739" title="2,582,739 weekly npm downloads for cf"><data value="2582739" aria-hidden="true">2.58M</data><span class="sr-only">2,582,739 weekly npm downloads for cf</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-alchemy" data-pagefind-title="Alchemy"><a href="https://alchemy.run" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Alchemy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Infrastructure as code written in TypeScript with Effect.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2558590" title="2,558,590 weekly npm downloads for alchemy"><data value="2558590" aria-hidden="true">2.56M</data><span class="sr-only">2,558,590 weekly npm downloads for alchemy</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-portless" data-pagefind-title="portless"><a href="https://portless.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">portless<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Tool that swaps port numbers for stable, named .localhost URLs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2309805" title="2,309,805 weekly npm downloads for portless"><data value="2309805" aria-hidden="true">2.31M</data><span class="sr-only">2,309,805 weekly npm downloads for portless</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sst" data-pagefind-title="SST"><a href="https://sst.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SST<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Framework for defining full-stack apps and their infrastructure in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1712140" title="1,712,140 weekly npm downloads for sst"><data value="1712140" aria-hidden="true">1.71M</data><span class="sr-only">1,712,140 weekly npm downloads for sst</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-serverless-framework" data-pagefind-title="Serverless Framework"><a href="https://www.serverless.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Serverless Framework<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Command-line framework that deploys AWS Lambda apps from YAML configuration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1280788" title="1,280,788 weekly npm downloads for serverless"><data value="1280788" aria-hidden="true">1.28M</data><span class="sr-only">1,280,788 weekly npm downloads for serverless</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-serverless-offline" data-pagefind-title="serverless-offline"><a href="https://github.com/dherault/serverless-offline" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">serverless-offline<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Serverless Framework plugin that emulates Lambda and API Gateway.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="807044" title="807,044 weekly npm downloads for serverless-offline"><data value="807044" aria-hidden="true">807K</data><span class="sr-only">807,044 weekly npm downloads for serverless-offline</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ngrok" data-pagefind-title="ngrok"><a href="https://ngrok.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ngrok<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Tunnel service that gives local servers a public URL, with an embeddable Node.js agent.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="683688" title="683,688 weekly npm downloads for @ngrok/ngrok"><data value="683688" aria-hidden="true">684K</data><span class="sr-only">683,688 weekly npm downloads for @ngrok/ngrok</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prisma-composer" data-pagefind-title="Prisma Composer"><a href="https://www.prisma.io/docs/composer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Prisma Composer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prisma tool that declares services and databases in TypeScript and deploys them.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="637086" title="637,086 weekly npm downloads for @prisma/composer"><data value="637086" aria-hidden="true">637K</data><span class="sr-only">637,086 weekly npm downloads for @prisma/composer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-localtunnel" data-pagefind-title="localtunnel"><a href="https://github.com/localtunnel/localtunnel" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">localtunnel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that gives a local server a public address.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="598431" title="598,431 weekly npm downloads for localtunnel"><data value="598431" aria-hidden="true">598K</data><span class="sr-only">598,431 weekly npm downloads for localtunnel</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cdk8s" data-pagefind-title="cdk8s"><a href="https://cdk8s.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cdk8s<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that defines Kubernetes files in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="330519" title="330,519 weekly npm downloads for cdk8s"><data value="330519" aria-hidden="true">331K</data><span class="sr-only">330,519 weekly npm downloads for cdk8s</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-namespace" data-pagefind-title="Namespace"><a href="https://namespace.so/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Namespace<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service with runners, builders, and remote caches.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="113144" title="113,144 weekly npm downloads for @namespacelabs/sdk"><data value="113144" aria-hidden="true">113K</data><span class="sr-only">113,144 weekly npm downloads for @namespacelabs/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-google-cloud-build" data-pagefind-title="Google Cloud Build"><a href="https://cloud.google.com/build" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Google Cloud Build<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A managed build service that runs on Google Cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="87679" title="87,679 weekly npm downloads for @google-cloud/cloudbuild"><data value="87679" aria-hidden="true">87.7K</data><span class="sr-only">87,679 weekly npm downloads for @google-cloud/cloudbuild</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cdk-terrain" data-pagefind-title="CDK Terrain"><a href="https://cdktn.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CDK Terrain<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A community fork of CDK for Terraform that defines resources in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="78422" title="78,422 weekly npm downloads for cdktn"><data value="78422" aria-hidden="true">78.4K</data><span class="sr-only">78,422 weekly npm downloads for cdktn</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitlab-ci-local" data-pagefind-title="gitlab-ci-local"><a href="https://github.com/firecow/gitlab-ci-local" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gitlab-ci-local<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command that runs GitLab pipelines on a local machine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="49761" title="49,761 weekly npm downloads for gitlab-ci-local"><data value="49761" aria-hidden="true">49.8K</data><span class="sr-only">49,761 weekly npm downloads for gitlab-ci-local</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloudflare-ci" data-pagefind-title="Cloudflare CI"><a href="https://github.com/cloudflare/ci" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloudflare CI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A continuous integration system built on Cloudflare Workflows and Sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="32977" title="32,977 weekly npm downloads for @cloudflare/ci"><data value="32977" aria-hidden="true">33K</data><span class="sr-only">32,977 weekly npm downloads for @cloudflare/ci</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-create-cloudflare" data-pagefind-title="create-cloudflare"><a href="https://developers.cloudflare.com/pages/get-started/c3/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">create-cloudflare<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The project generator for Cloudflare Workers apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14609" title="14,609 weekly npm downloads for create-cloudflare"><data value="14609" aria-hidden="true">14.6K</data><span class="sr-only">14,609 weekly npm downloads for create-cloudflare</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-actions-up" data-pagefind-title="Actions Up"><a href="https://github.com/azat-io/actions-up" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Actions Up<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Interactive CLI that updates GitHub Actions references and can pin them to commit SHAs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10104" title="10,104 weekly npm downloads for actions-up"><data value="10104" aria-hidden="true">10.1K</data><span class="sr-only">10,104 weekly npm downloads for actions-up</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pinggy" data-pagefind-title="Pinggy"><a href="https://pinggy.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pinggy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tunnel service that works over a normal SSH command.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7440" title="7,440 weekly npm downloads for @pinggy/pinggy"><data value="7440" aria-hidden="true">7.44K</data><span class="sr-only">7,440 weekly npm downloads for @pinggy/pinggy</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-architect" data-pagefind-title="Architect"><a href="https://arc.codes" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Architect<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Framework for serverless web apps on AWS with a fully local, offline workflow.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6563" title="6,563 weekly npm downloads for @architect/architect"><data value="6563" aria-hidden="true">6.56K</data><span class="sr-only">6,563 weekly npm downloads for @architect/architect</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hostc" data-pagefind-title="hostc"><a href="https://github.com/akazwz/hostc" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">hostc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tunnel tool that runs on Cloudflare Workers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4295" title="4,295 weekly npm downloads for hostc"><data value="4295" aria-hidden="true">4.3K</data><span class="sr-only">4,295 weekly npm downloads for hostc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stacktape" data-pagefind-title="Stacktape"><a href="https://stacktape.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Stacktape<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that deploys apps to an AWS account from a short configuration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1245" title="1,245 weekly npm downloads for stacktape"><data value="1245" aria-hidden="true">1.25K</data><span class="sr-only">1,245 weekly npm downloads for stacktape</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nitric" data-pagefind-title="Nitric"><a href="https://nitric.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nitric<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that creates cloud resources from application code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1182" title="1,182 weekly npm downloads for @nitric/sdk"><data value="1182" aria-hidden="true">1.18K</data><span class="sr-only">1,182 weekly npm downloads for @nitric/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zrok" data-pagefind-title="zrok"><a href="https://zrok.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">zrok<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source tool for sharing local servers and files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="73" title="73 weekly npm downloads for @openziti/zrok"><data value="73" aria-hidden="true">73</data><span class="sr-only">73 weekly npm downloads for @openziti/zrok</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-act" data-pagefind-title="act"><a href="https://github.com/nektos/act" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">act<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Command-line tool that runs GitHub Actions workflows on a local machine.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ansible" data-pagefind-title="Ansible"><a href="https://docs.ansible.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ansible<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that sets up servers over SSH from YAML files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aspire" data-pagefind-title="Aspire"><a href="https://aspire.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Aspire<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A toolkit from Microsoft for running multi-service apps locally.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-codepipeline" data-pagefind-title="AWS CodePipeline"><a href="https://aws.amazon.com/codepipeline/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS CodePipeline<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An AWS service that runs release pipelines in stages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-emulator" data-pagefind-title="AWS Emulator"><a href="https://github.com/aws/aws-emulator" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS Emulator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A local emulator of AWS APIs that AWS maintains.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-aws-sam" data-pagefind-title="AWS SAM"><a href="https://aws.amazon.com/serverless/sam/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AWS SAM<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A template format and tool for serverless apps on AWS.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azure-pipelines" data-pagefind-title="Azure Pipelines"><a href="https://azure.microsoft.com/en-us/products/devops/pipelines" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azure Pipelines<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft service for builds, tests, and releases.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-blacksmith" data-pagefind-title="Blacksmith"><a href="https://www.blacksmith.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Blacksmith<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted runners that speed up GitHub Actions jobs, caches, and Docker builds.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-buildkite" data-pagefind-title="Buildkite"><a href="https://buildkite.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Buildkite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A pipeline service that runs builds on customer machines.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-caprover" data-pagefind-title="CapRover"><a href="https://caprover.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CapRover<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Self-hosted PaaS for Docker apps with editable NGINX config and Docker Swarm scaling.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-circleci" data-pagefind-title="CircleCI"><a href="https://circleci.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">CircleCI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted CI/CD service that validates, tests, and ships code changes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cloud-native-buildpacks" data-pagefind-title="Cloud Native Buildpacks"><a href="https://buildpacks.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cloud Native Buildpacks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A standard for turning source code into container images.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-colima" data-pagefind-title="Colima"><a href="https://colima.run/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Colima<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A command-line container runtime for macOS and Linux.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-coolify" data-pagefind-title="Coolify"><a href="https://coolify.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Coolify<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Self-hostable open-source PaaS for deploying sites, databases, and services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-depot" data-pagefind-title="Depot"><a href="https://depot.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Depot<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Hosted builds, CI runners, caches, registries, and sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-docker" data-pagefind-title="Docker"><a href="https://www.docker.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Docker<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Tooling that packages an application and its dependencies into isolated containers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-docker-compose" data-pagefind-title="Docker Compose"><a href="https://docs.docker.com/compose/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Docker Compose<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that runs several containers from one file.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-docker-hub" data-pagefind-title="Docker Hub"><a href="https://hub.docker.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Docker Hub<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A public registry for sharing container images.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dockge" data-pagefind-title="Dockge"><a href="https://dockge.kuma.pet/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dockge<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted web manager for Docker Compose files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dokku" data-pagefind-title="Dokku"><a href="https://dokku.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dokku<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small self-hosted platform that deploys apps from Git.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dokploy" data-pagefind-title="Dokploy"><a href="https://dokploy.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dokploy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source self-hostable platform that simplifies app and database deployment.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-easypanel" data-pagefind-title="Easypanel"><a href="https://easypanel.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Easypanel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A server control panel for container apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-floci" data-pagefind-title="Floci"><a href="https://floci.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Floci<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source local emulator for AWS services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-github-actions" data-pagefind-title="GitHub Actions"><a href="https://github.com/features/actions" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitHub Actions<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">CI/CD and automation workflows built into GitHub.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gitlab-ci-cd" data-pagefind-title="GitLab CI/CD"><a href="https://docs.gitlab.com/ci/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GitLab CI/CD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The build and release pipelines in GitLab.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hcp-terraform" data-pagefind-title="HCP Terraform"><a href="https://developer.hashicorp.com/terraform/cloud-docs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">HCP Terraform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted service for Terraform state and runs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-helm" data-pagefind-title="Helm"><a href="https://helm.sh/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Helm<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A package manager for apps that run on Kubernetes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-infracost" data-pagefind-title="Infracost"><a href="https://www.infracost.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Infracost<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that estimates cloud costs from Terraform code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jenkins" data-pagefind-title="Jenkins"><a href="https://www.jenkins.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Jenkins<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted automation server with many plugins.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kamal" data-pagefind-title="Kamal"><a href="https://kamal-deploy.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kamal<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Deployment tool that ships Docker containers to servers with zero downtime.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kiri" data-pagefind-title="Kiri"><a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kiri<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Docker-compatible container runtime for desktops.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kubero" data-pagefind-title="Kubero"><a href="https://www.kubero.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kubero<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted deployment platform on Kubernetes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-local-ci" data-pagefind-title="Local CI"><a href="https://github.com/redwoodjs/local-ci" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Local CI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A RedwoodJS tool that runs GitHub Actions locally and pauses on failure.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-localhost-run" data-pagefind-title="localhost.run"><a href="https://localhost.run/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">localhost.run<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tunnel service that uses the SSH client.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-localstack" data-pagefind-title="LocalStack"><a href="https://www.localstack.cloud" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LocalStack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Local cloud sandbox for testing applications before they touch the real cloud.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-moto" data-pagefind-title="Moto"><a href="https://docs.getmoto.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Moto<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A mock server that imitates many AWS services.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nginxconfig" data-pagefind-title="NGINXConfig"><a href="https://www.digitalocean.com/community/tools/nginx" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">NGINXConfig<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web tool that generates nginx configuration files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nixpacks" data-pagefind-title="Nixpacks"><a href="https://nixpacks.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nixpacks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that builds images from source with Nix packages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-openship" data-pagefind-title="OpenShip"><a href="https://github.com/oblien/openship" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenShip<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted platform for deploying apps.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-opentofu" data-pagefind-title="OpenTofu"><a href="https://opentofu.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OpenTofu<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source infrastructure as code engine compatible with Terraform.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orbstack" data-pagefind-title="OrbStack"><a href="https://orbstack.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OrbStack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A macOS app for containers and Linux machines.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-podman" data-pagefind-title="Podman"><a href="https://podman.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Podman<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A container engine that needs no background service.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-port" data-pagefind-title="Port"><a href="https://www.port.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Port<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted portal for services and developer actions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-quickstack" data-pagefind-title="QuickStack"><a href="https://quickstack.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">QuickStack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A self-hosted platform for apps on private servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-railpack" data-pagefind-title="Railpack"><a href="https://railpack.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Railpack<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A builder that makes container images from source code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rancher-desktop" data-pagefind-title="Rancher Desktop"><a href="https://rancherdesktop.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rancher Desktop<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A desktop app for containers and local Kubernetes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-runson" data-pagefind-title="RunsOn"><a href="https://runs-on.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">RunsOn<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A runner service for GitHub Actions in a private AWS account.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-semaphore" data-pagefind-title="Semaphore"><a href="https://semaphore.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Semaphore<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A build and delivery service with an open-source edition.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tailscale" data-pagefind-title="Tailscale"><a href="https://tailscale.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tailscale<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A private network service with public tunnels.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-teamcity" data-pagefind-title="TeamCity"><a href="https://www.jetbrains.com/teamcity/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TeamCity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A build and release server made by JetBrains.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-terraform" data-pagefind-title="Terraform"><a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Terraform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">HashiCorp's infrastructure as code engine, configured in HCL.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-travis-ci" data-pagefind-title="Travis CI"><a href="https://www.travis-ci.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Travis CI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted build service for Git repositories.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-trunk" data-pagefind-title="Trunk"><a href="https://trunk.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Trunk<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service for merge queues, flaky tests, and selective CI runs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ubicloud" data-pagefind-title="Ubicloud"><a href="https://www.ubicloud.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ubicloud<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source cloud with GitHub runners and Postgres.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-uncloud" data-pagefind-title="Uncloud"><a href="https://uncloud.run/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Uncloud<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that runs containers across a few servers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-unregistry" data-pagefind-title="Unregistry"><a href="https://github.com/psviderski/unregistry" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Unregistry<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that sends container images straight to a server.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-ci" data-pagefind-title="Vercel CI"><a href="https://vercel.com/ci" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel CI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted CI service that runs only the Turborepo tasks a change affects.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vercel-container-registry" data-pagefind-title="Vercel Container Registry"><a href="https://vercel.com/docs/container-registry" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vercel Container Registry<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Vercel service that stores container images for Functions and Sandboxes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vs-code-dev-tunnels" data-pagefind-title="VS Code Dev Tunnels"><a href="https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/overview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">VS Code Dev Tunnels<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Microsoft service that exposes local ports with access rules.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-warpbuild" data-pagefind-title="WarpBuild"><a href="https://www.warpbuild.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WarpBuild<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted runner service for GitHub Actions.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-woodpecker-ci" data-pagefind-title="Woodpecker CI"><a href="https://woodpecker-ci.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Woodpecker CI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small self-hosted build server based on containers.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wrangler-action" data-pagefind-title="Wrangler Action"><a href="https://github.com/cloudflare/wrangler-action" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Wrangler Action<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GitHub Action that runs Wrangler commands.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/infrastructure">Infrastructure &amp; deployment tools<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/define-infrastructure-in-code.md" download>Download Markdown</a>
+</div>

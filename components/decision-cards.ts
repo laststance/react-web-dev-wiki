@@ -1,6 +1,7 @@
-import { button, choice, compact, el, fact, Shortlist } from './shortlist.ts'
+import { button, choice, compact, el, fact, Shortlist, type Visit } from './shortlist.ts'
 import { matches, order } from './guide-model.ts'
-import type { Entry } from '../content/guide.ts'
+import type { Entry, Guide } from '../content/guide.ts'
+import { loadGuide } from './guide-data.ts'
 
 /**
  * Builds the linked tool name that category pages render on the server.
@@ -36,8 +37,52 @@ function weeklyCount(entry: Entry) {
   return node
 }
 
-export function setupCards(root: HTMLElement) {
-  const list = new Shortlist(root)
+/**
+ * Loads the entries and then builds the cards, filters, and comparison.
+ *
+ * `<decision-cards>` calls this each time a page with cards opens.
+ *
+ * @param root - The `<decision-cards>` element.
+ * @param visit - The address and page load of this visit. A second try passes on the first one, so picks survive.
+ *
+ * @example
+ * ```ts
+ * void startCards(document.querySelector('decision-cards')!)
+ * ```
+ */
+export async function startCards(root: HTMLElement, visit: Visit = { search: location.search, pageLoad: nextPageLoad() }) {
+  try {
+    const data = await loadGuide(root)
+    if (root.isConnected) setupCards(root, data, visit)
+  } catch {
+    if (root.isConnected) showLoadError(root, () => startCards(root, visit))
+  }
+}
+
+/** Settles on Astro's next `astro:page-load`. The download can finish before or after it. */
+function nextPageLoad() {
+  return new Promise((resolve) => document.addEventListener('astro:page-load', resolve, { once: true }))
+}
+
+/** Offers a second try when the list of tools does not arrive. {@link startCards} calls this. */
+function showLoadError(root: HTMLElement, retry: () => Promise<void>) {
+  const output = root.querySelector<HTMLElement>('[data-cards]')!
+  output.replaceChildren(
+    el(
+      'div',
+      'empty',
+      el('h3', '', 'The list did not load'),
+      el('p', 'muted', 'Check your connection, then try again.'),
+      button('Try again', () => {
+        output.replaceChildren()
+        void retry()
+      }),
+    ),
+  )
+}
+
+function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
+  const list = new Shortlist(root, data, visit)
   const { entries, period, topics } = list.data
   const fixed = root.dataset.category
   const toolbar = root.querySelector<HTMLElement>('[data-toolbar]')!
@@ -152,7 +197,7 @@ export function setupCards(root: HTMLElement) {
       filtered,
       sort.value === 'A–Z' ? 'name' : sort.value === 'Recommended' ? 'recommended' : 'popular',
     )
-    status.textContent = ranked.length + (ranked.length === 1 ? ' result' : ' results')
+    status.textContent = ranked.length.toLocaleString('en-US') + (ranked.length === 1 ? ' result' : ' results')
     if (!ranked.length) {
       output.replaceChildren(
         el(

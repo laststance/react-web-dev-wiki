@@ -1,0 +1,699 @@
+---
+title: "Build a 3D scene"
+description: "Render 3D scenes, write shaders, and run GPU work in the browser."
+search: {"boost":3,"keywords":["3D, WebGL & WebGPU.","Build a 3D scene.","Render 3D scenes, write shaders, and run GPU work in the browser.","Also: three, webgl, webgpu, shader, game engine, physics."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">React Three Fiber describes a Three.js scene with components. Engines such as Babylon.js bring their own scene, physics, and editor.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-three-js" data-pagefind-title="Three.js"><a href="https://threejs.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Three.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">General-purpose JavaScript 3D library with WebGL and WebGPU renderers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="49633995" title="49,633,995 weekly npm downloads for three"><data value="49633995" aria-hidden="true">49.6M</data><span class="sr-only">49,633,995 weekly npm downloads for three</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-meshoptimizer" data-pagefind-title="meshoptimizer"><a href="https://meshoptimizer.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">meshoptimizer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that simplifies and compresses mesh data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="33107117" title="33,107,117 weekly npm downloads for meshoptimizer"><data value="33107117" aria-hidden="true">33.1M</data><span class="sr-only">33,107,117 weekly npm downloads for meshoptimizer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gl-matrix" data-pagefind-title="gl-matrix"><a href="https://github.com/toji/gl-matrix" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gl-matrix<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A fast matrix and vector library for graphics.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17269944" title="17,269,944 weekly npm downloads for gl-matrix"><data value="17269944" aria-hidden="true">17.3M</data><span class="sr-only">17,269,944 weekly npm downloads for gl-matrix</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-fiber" data-pagefind-title="React Three Fiber"><a href="https://r3f.docs.pmnd.rs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Three Fiber<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React renderer for three.js that expresses scenes as JSX components.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9685210" title="9,685,210 weekly npm downloads for @react-three/fiber"><data value="9685210" aria-hidden="true">9.69M</data><span class="sr-only">9,685,210 weekly npm downloads for @react-three/fiber</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-mesh-bvh" data-pagefind-title="three-mesh-bvh"><a href="https://github.com/gkjohnson/three-mesh-bvh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-mesh-bvh<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Bounding volume hierarchy add-on that speeds up raycasting and spatial queries in three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8186608" title="8,186,608 weekly npm downloads for three-mesh-bvh"><data value="8186608" aria-hidden="true">8.19M</data><span class="sr-only">8,186,608 weekly npm downloads for three-mesh-bvh</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-draco" data-pagefind-title="Draco"><a href="https://google.github.io/draco/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Draco<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google library that compresses 3D meshes and point clouds.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7857459" title="7,857,459 weekly npm downloads for draco3d"><data value="7857459" aria-hidden="true">7.86M</data><span class="sr-only">7,857,459 weekly npm downloads for draco3d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-maath" data-pagefind-title="maath"><a href="https://github.com/pmndrs/maath" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">maath<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A math helper collection from the Poimandres team.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6937376" title="6,937,376 weekly npm downloads for maath"><data value="6937376" aria-hidden="true">6.94M</data><span class="sr-only">6,937,376 weekly npm downloads for maath</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-camera-controls" data-pagefind-title="camera-controls"><a href="https://github.com/yomotsu/camera-controls" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">camera-controls<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Camera controller for three.js, similar to OrbitControls but with smooth transitions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6861205" title="6,861,205 weekly npm downloads for camera-controls"><data value="6861205" aria-hidden="true">6.86M</data><span class="sr-only">6,861,205 weekly npm downloads for camera-controls</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-stdlib" data-pagefind-title="three-stdlib"><a href="https://github.com/pmndrs/three-stdlib" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-stdlib<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A standalone, typed package of the Three.js example modules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6507226" title="6,507,226 weekly npm downloads for three-stdlib"><data value="6507226" aria-hidden="true">6.51M</data><span class="sr-only">6,507,226 weekly npm downloads for three-stdlib</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-troika-three-text" data-pagefind-title="troika-three-text"><a href="https://github.com/protectwise/troika" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">troika-three-text<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that renders sharp text in Three.js scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6498997" title="6,498,997 weekly npm downloads for troika-three-text"><data value="6498997" aria-hidden="true">6.5M</data><span class="sr-only">6,498,997 weekly npm downloads for troika-three-text</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stats-js" data-pagefind-title="stats.js"><a href="https://github.com/mrdoob/stats.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stats.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small on-screen monitor for frame rate and memory.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6436080" title="6,436,080 weekly npm downloads for stats.js"><data value="6436080" aria-hidden="true">6.44M</data><span class="sr-only">6,436,080 weekly npm downloads for stats.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-drei" data-pagefind-title="Drei"><a href="https://github.com/pmndrs/drei" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Drei<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Ready-made helpers and add-ons for React Three Fiber scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6291684" title="6,291,684 weekly npm downloads for @react-three/drei"><data value="6291684" aria-hidden="true">6.29M</data><span class="sr-only">6,291,684 weekly npm downloads for @react-three/drei</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-stats-gl" data-pagefind-title="stats-gl"><a href="https://github.com/RenaudRohlinger/stats-gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">stats-gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A performance monitor with GPU timing for WebGL and WebGPU.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6244000" title="6,244,000 weekly npm downloads for stats-gl"><data value="6244000" aria-hidden="true">6.24M</data><span class="sr-only">6,244,000 weekly npm downloads for stats-gl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-detect-gpu" data-pagefind-title="detect-gpu"><a href="https://github.com/pmndrs/detect-gpu" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">detect-gpu<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that ranks a graphics card by benchmark data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="6243773" title="6,243,773 weekly npm downloads for detect-gpu"><data value="6243773" aria-hidden="true">6.24M</data><span class="sr-only">6,243,773 weekly npm downloads for detect-gpu</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gltf-transform" data-pagefind-title="glTF Transform"><a href="https://gltf-transform.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">glTF Transform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A toolkit for reading, editing, and optimizing glTF files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2470924" title="2,470,924 weekly npm downloads for @gltf-transform/core"><data value="2470924" aria-hidden="true">2.47M</data><span class="sr-only">2,470,924 weekly npm downloads for @gltf-transform/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-postprocessing" data-pagefind-title="postprocessing"><a href="https://github.com/pmndrs/postprocessing" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">postprocessing<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A post-processing library for Three.js with merged effects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2077268" title="2,077,268 weekly npm downloads for postprocessing"><data value="2077268" aria-hidden="true">2.08M</data><span class="sr-only">2,077,268 weekly npm downloads for postprocessing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-luma-gl" data-pagefind-title="luma.gl"><a href="https://luma.gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">luma.gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript GPU rendering and compute toolkit with WebGPU and WebGL backends.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1743202" title="1,743,202 weekly npm downloads for @luma.gl/core"><data value="1743202" aria-hidden="true">1.74M</data><span class="sr-only">1,743,202 weekly npm downloads for @luma.gl/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-n8ao" data-pagefind-title="N8AO"><a href="https://github.com/N8python/n8ao" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">N8AO<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A screen-space ambient occlusion effect for three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1680311" title="1,680,311 weekly npm downloads for n8ao"><data value="1680311" aria-hidden="true">1.68M</data><span class="sr-only">1,680,311 weekly npm downloads for n8ao</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-postprocessing" data-pagefind-title="react-postprocessing"><a href="https://github.com/pmndrs/react-postprocessing" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-postprocessing<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Screen effects for React Three Fiber scenes, wrapping the postprocessing library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1410036" title="1,410,036 weekly npm downloads for @react-three/postprocessing"><data value="1410036" aria-hidden="true">1.41M</data><span class="sr-only">1,410,036 weekly npm downloads for @react-three/postprocessing</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-paper-shaders" data-pagefind-title="Paper Shaders"><a href="https://shaders.paper.design" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Paper Shaders<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Dependency-free canvas shaders available as React components or GLSL.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1303484" title="1,303,484 weekly npm downloads for @paper-design/shaders-react"><data value="1303484" aria-hidden="true">1.3M</data><span class="sr-only">1,303,484 weekly npm downloads for @paper-design/shaders-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-regl" data-pagefind-title="regl"><a href="https://github.com/regl-project/regl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">regl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A functional programming layer over WebGL for JavaScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1248008" title="1,248,008 weekly npm downloads for regl"><data value="1248008" aria-hidden="true">1.25M</data><span class="sr-only">1,248,008 weekly npm downloads for regl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cobe" data-pagefind-title="COBE"><a href="https://cobe.vercel.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">COBE<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tiny WebGL library that renders an interactive globe.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1106588" title="1,106,588 weekly npm downloads for cobe"><data value="1106588" aria-hidden="true">1.11M</data><span class="sr-only">1,106,588 weekly npm downloads for cobe</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-model-viewer" data-pagefind-title="model-viewer"><a href="https://modelviewer.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">model-viewer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Web component that displays interactive 3D models in pages and in augmented reality.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1067990" title="1,067,990 weekly npm downloads for @google/model-viewer"><data value="1067990" aria-hidden="true">1.07M</data><span class="sr-only">1,067,990 weekly npm downloads for @google/model-viewer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-phaser" data-pagefind-title="Phaser"><a href="https://github.com/phaserjs/phaser" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Phaser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">HTML game framework for desktop and mobile web browsers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="984834" title="984,834 weekly npm downloads for phaser"><data value="984834" aria-hidden="true">985K</data><span class="sr-only">984,834 weekly npm downloads for phaser</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ogl" data-pagefind-title="OGL"><a href="https://github.com/oframe/ogl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OGL<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Minimal WebGL library with a thin layer of abstraction for writing custom shaders.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="954946" title="954,946 weekly npm downloads for ogl"><data value="954946" aria-hidden="true">955K</data><span class="sr-only">954,946 weekly npm downloads for ogl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-3d-force-graph" data-pagefind-title="3d-force-graph"><a href="https://vasturiano.github.io/3d-force-graph/example/medium-graph/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">3d-force-graph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebGL component for force-directed graphs in 3D.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="678697" title="678,697 weekly npm downloads for 3d-force-graph"><data value="678697" aria-hidden="true">679K</data><span class="sr-only">678,697 weekly npm downloads for 3d-force-graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-web-ifc" data-pagefind-title="web-ifc"><a href="https://thatopen.github.io/engine_web-ifc/demo" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">web-ifc<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebAssembly library that reads and writes IFC building files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="676383" title="676,383 weekly npm downloads for web-ifc"><data value="676383" aria-hidden="true">676K</data><span class="sr-only">676,383 weekly npm downloads for web-ifc</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-matter-js" data-pagefind-title="Matter.js"><a href="https://github.com/liabru/matter-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Matter.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Two-dimensional rigid body physics engine for the web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="638009" title="638,009 weekly npm downloads for matter-js"><data value="638009" aria-hidden="true">638K</data><span class="sr-only">638,009 weekly npm downloads for matter-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spark" data-pagefind-title="Spark"><a href="https://sparkjs.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Spark<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Gaussian splatting renderer that works inside three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="549419" title="549,419 weekly npm downloads for @sparkjsdev/spark"><data value="549419" aria-hidden="true">549K</data><span class="sr-only">549,419 weekly npm downloads for @sparkjsdev/spark</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-manifold" data-pagefind-title="Manifold"><a href="https://github.com/elalish/manifold" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Manifold<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A geometry library for solid mesh operations with a WebAssembly build.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="529155" title="529,155 weekly npm downloads for manifold-3d"><data value="529155" aria-hidden="true">529K</data><span class="sr-only">529,155 weekly npm downloads for manifold-3d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-babylon-js" data-pagefind-title="Babylon.js"><a href="https://www.babylonjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Babylon.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open source game and rendering engine for the web that draws with WebGL and WebGPU.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="512727" title="512,727 weekly npm downloads for @babylonjs/core"><data value="512727" aria-hidden="true">513K</data><span class="sr-only">512,727 weekly npm downloads for @babylonjs/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wgpu-matrix" data-pagefind-title="wgpu-matrix"><a href="https://wgpu-matrix.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">wgpu-matrix<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A matrix library that matches WebGPU conventions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="466676" title="466,676 weekly npm downloads for wgpu-matrix"><data value="466676" aria-hidden="true">467K</data><span class="sr-only">466,676 weekly npm downloads for wgpu-matrix</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cannon-es" data-pagefind-title="Cannon-es"><a href="https://pmndrs.github.io/cannon-es/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cannon-es<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A maintained fork of the cannon.js physics engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="434536" title="434,536 weekly npm downloads for cannon-es"><data value="434536" aria-hidden="true">435K</data><span class="sr-only">434,536 weekly npm downloads for cannon-es</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-3d-tiles-renderer" data-pagefind-title="3D Tiles Renderer"><a href="https://github.com/NASA-AMMOS/3DTilesRendererJS" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">3D Tiles Renderer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A NASA library that streams 3D Tiles into three.js and React Three Fiber.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="420813" title="420,813 weekly npm downloads for 3d-tiles-renderer"><data value="420813" aria-hidden="true">421K</data><span class="sr-only">420,813 weekly npm downloads for 3d-tiles-renderer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-vrm" data-pagefind-title="three-vrm"><a href="https://github.com/pixiv/three-vrm" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-vrm<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A three.js loader for VRM avatar files from pixiv.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="411726" title="411,726 weekly npm downloads for @pixiv/three-vrm"><data value="411726" aria-hidden="true">412K</data><span class="sr-only">411,726 weekly npm downloads for @pixiv/three-vrm</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-globe-gl" data-pagefind-title="Globe.gl"><a href="https://globe.gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Globe.gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A component that draws data layers on a three.js globe.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="342688" title="342,688 weekly npm downloads for globe.gl"><data value="342688" aria-hidden="true">343K</data><span class="sr-only">342,688 weekly npm downloads for globe.gl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-bvh-csg" data-pagefind-title="three-bvh-csg"><a href="https://github.com/gkjohnson/three-bvh-csg" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-bvh-csg<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A constructive solid geometry library for three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="320903" title="320,903 weekly npm downloads for three-bvh-csg"><data value="320903" aria-hidden="true">321K</data><span class="sr-only">320,903 weekly npm downloads for three-bvh-csg</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-gpu-pathtracer" data-pagefind-title="three-gpu-pathtracer"><a href="https://github.com/gkjohnson/three-gpu-pathtracer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-gpu-pathtracer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A path tracing renderer for three.js that runs on the GPU.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="318613" title="318,613 weekly npm downloads for three-gpu-pathtracer"><data value="318613" aria-hidden="true">319K</data><span class="sr-only">318,613 weekly npm downloads for three-gpu-pathtracer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-typegpu" data-pagefind-title="TypeGPU"><a href="https://docs.swmansion.com/TypeGPU/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TypeGPU<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript toolkit for WebGPU with type inference and shaders written in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="297098" title="297,098 weekly npm downloads for typegpu"><data value="297098" aria-hidden="true">297K</data><span class="sr-only">297,098 weekly npm downloads for typegpu</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-planck-js" data-pagefind-title="Planck.js"><a href="https://piqnt.com/planck.js/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Planck.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript rewrite of the Box2D physics engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="288539" title="288,539 weekly npm downloads for planck"><data value="288539" aria-hidden="true">289K</data><span class="sr-only">288,539 weekly npm downloads for planck</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vtk-js" data-pagefind-title="vtk.js"><a href="https://kitware.github.io/vtk-js/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">vtk.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web version of the Visualization Toolkit from Kitware.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="278227" title="278,227 weekly npm downloads for @kitware/vtk.js"><data value="278227" aria-hidden="true">278K</data><span class="sr-only">278,227 weekly npm downloads for @kitware/vtk.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cornerstone3d" data-pagefind-title="Cornerstone3D"><a href="https://www.cornerstonejs.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cornerstone3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of libraries for medical image rendering and annotation.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="232637" title="232,637 weekly npm downloads for @cornerstonejs/core"><data value="232637" aria-hidden="true">233K</data><span class="sr-only">232,637 weekly npm downloads for @cornerstonejs/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-globe-gl" data-pagefind-title="react-globe.gl"><a href="https://github.com/vasturiano/react-globe.gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-globe.gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React component for plotting data on a three.js globe with WebGL.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="215109" title="215,109 weekly npm downloads for react-globe.gl"><data value="215109" aria-hidden="true">215K</data><span class="sr-only">215,109 weekly npm downloads for react-globe.gl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-iwer" data-pagefind-title="IWER"><a href="https://github.com/meta-quest/immersive-web-emulation-runtime" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">IWER<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Meta runtime that emulates WebXR devices in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="214276" title="214,276 weekly npm downloads for iwer"><data value="214276" aria-hidden="true">214K</data><span class="sr-only">214,276 weekly npm downloads for iwer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-rapier" data-pagefind-title="react-three-rapier"><a href="https://github.com/pmndrs/react-three-rapier" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-three-rapier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Bindings that bring Rapier physics into React Three Fiber.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="207285" title="207,285 weekly npm downloads for @react-three/rapier"><data value="207285" aria-hidden="true">207K</data><span class="sr-only">207,285 weekly npm downloads for @react-three/rapier</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shaders" data-pagefind-title="Shaders"><a href="https://shaders.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shaders<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Desktop canvas for designing web shaders with a coding agent and exporting WebGPU components.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="184126" title="184,126 weekly npm downloads for shaders"><data value="184126" aria-hidden="true">184K</data><span class="sr-only">184,126 weekly npm downloads for shaders</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-custom-shader-material" data-pagefind-title="three-custom-shader-material"><a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-custom-shader-material<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that extends standard three.js materials with custom shaders.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="157728" title="157,728 weekly npm downloads for three-custom-shader-material"><data value="157728" aria-hidden="true">158K</data><span class="sr-only">157,728 weekly npm downloads for three-custom-shader-material</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spline" data-pagefind-title="Spline"><a href="https://spline.design" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Spline<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Browser-based 3D design tool with animation and real-time collaboration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="146816" title="146,816 weekly npm downloads for @splinetool/react-spline"><data value="146816" aria-hidden="true">147K</data><span class="sr-only">146,816 weekly npm downloads for @splinetool/react-spline</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-replicad" data-pagefind-title="Replicad"><a href="https://replicad.xyz" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Replicad<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript library for CAD models built on OpenCascade.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="141449" title="141,449 weekly npm downloads for replicad"><data value="141449" aria-hidden="true">141K</data><span class="sr-only">141,449 weekly npm downloads for replicad</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-quarks" data-pagefind-title="three.quarks"><a href="https://github.com/Alchemist0823/three.quarks" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three.quarks<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A particle system and visual effects engine for three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="140715" title="140,715 weekly npm downloads for three.quarks"><data value="140715" aria-hidden="true">141K</data><span class="sr-only">140,715 weekly npm downloads for three.quarks</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shadergradient" data-pagefind-title="ShaderGradient"><a href="https://shadergradient.co" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ShaderGradient<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component and editor for moving 3D gradients.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="138879" title="138,879 weekly npm downloads for @shadergradient/react"><data value="138879" aria-hidden="true">139K</data><span class="sr-only">138,879 weekly npm downloads for @shadergradient/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-3dmol-js" data-pagefind-title="3Dmol.js"><a href="https://github.com/3dmol/3Dmol.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">3Dmol.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebGL library for viewing molecules in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="135144" title="135,144 weekly npm downloads for 3dmol"><data value="135144" aria-hidden="true">135K</data><span class="sr-only">135,144 weekly npm downloads for 3dmol</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-online-3d-viewer" data-pagefind-title="Online 3D Viewer"><a href="https://3dviewer.net" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Online 3D Viewer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser viewer and library for many 3D file formats.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="118745" title="118,745 weekly npm downloads for online-3d-viewer"><data value="118745" aria-hidden="true">119K</data><span class="sr-only">118,745 weekly npm downloads for online-3d-viewer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-that-open-engine" data-pagefind-title="That Open Engine"><a href="https://github.com/ThatOpen/engine_components" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">That Open Engine<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open-source components for building BIM apps on Three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="117919" title="117,919 weekly npm downloads for @thatopen/components"><data value="117919" aria-hidden="true">118K</data><span class="sr-only">117,919 weekly npm downloads for @thatopen/components</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mol" data-pagefind-title="Mol*"><a href="https://molstar.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mol*<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A viewer toolkit for large molecular structures.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="105863" title="105,863 weekly npm downloads for molstar"><data value="105863" aria-hidden="true">106K</data><span class="sr-only">105,863 weekly npm downloads for molstar</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-xr" data-pagefind-title="react-xr"><a href="https://pmndrs.github.io/xr/docs/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-xr<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">VR and AR support for React Three Fiber applications.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="99468" title="99,468 weekly npm downloads for @react-three/xr"><data value="99468" aria-hidden="true">99.5K</data><span class="sr-only">99,468 weekly npm downloads for @react-three/xr</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-geospatial" data-pagefind-title="three-geospatial"><a href="https://github.com/takram-design-engineering/three-geospatial" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">three-geospatial<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Atmosphere, cloud, and terrain rendering for three.js and React.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="90795" title="90,795 weekly npm downloads for @takram/three-geospatial"><data value="90795" aria-hidden="true">90.8K</data><span class="sr-only">90,795 weekly npm downloads for @takram/three-geospatial</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-twgl" data-pagefind-title="TWGL"><a href="https://twgljs.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TWGL<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small helper library for the WebGL API.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="77957" title="77,957 weekly npm downloads for twgl.js"><data value="77957" aria-hidden="true">78K</data><span class="sr-only">77,957 weekly npm downloads for twgl.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-recast-navigation-js" data-pagefind-title="recast-navigation-js"><a href="https://github.com/isaac-mason/recast-navigation-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">recast-navigation-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebAssembly port of the Recast navigation library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="74401" title="74,401 weekly npm downloads for recast-navigation"><data value="74401" aria-hidden="true">74.4K</data><span class="sr-only">74,401 weekly npm downloads for recast-navigation</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gaussiansplats3d" data-pagefind-title="GaussianSplats3D"><a href="https://github.com/mkkellogg/GaussianSplats3D" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GaussianSplats3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Three.js renderer for Gaussian splat scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="57659" title="57,659 weekly npm downloads for @mkkellogg/gaussian-splats-3d"><data value="57659" aria-hidden="true">57.7K</data><span class="sr-only">57,659 weekly npm downloads for @mkkellogg/gaussian-splats-3d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rapier" data-pagefind-title="Rapier"><a href="https://rapier.rs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rapier<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">2D and 3D physics engine written in Rust, with official JavaScript bindings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="55119" title="55,119 weekly npm downloads for @dimforge/rapier3d"><data value="55119" aria-hidden="true">55.1K</data><span class="sr-only">55,119 weekly npm downloads for @dimforge/rapier3d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jolt-physics" data-pagefind-title="Jolt Physics"><a href="https://github.com/jrouwe/JoltPhysics.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Jolt Physics<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebAssembly build of the Jolt physics engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="51124" title="51,124 weekly npm downloads for jolt-physics"><data value="51124" aria-hidden="true">51.1K</data><span class="sr-only">51,124 weekly npm downloads for jolt-physics</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-splat-transform" data-pagefind-title="splat-transform"><a href="https://github.com/playcanvas/splat-transform" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">splat-transform<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A PlayCanvas command line and library for converting splat files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48912" title="48,912 weekly npm downloads for @playcanvas/splat-transform"><data value="48912" aria-hidden="true">48.9K</data><span class="sr-only">48,912 weekly npm downloads for @playcanvas/splat-transform</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-uikit" data-pagefind-title="@react-three/uikit"><a href="https://pmndrs.github.io/uikit/docs/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@react-three/uikit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library for flexbox interfaces inside 3D scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="42377" title="42,377 weekly npm downloads for @react-three/uikit"><data value="42377" aria-hidden="true">42.4K</data><span class="sr-only">42,377 weekly npm downloads for @react-three/uikit</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-a-frame" data-pagefind-title="A-Frame"><a href="https://aframe.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">A-Frame<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">HTML-based web framework for virtual reality scenes, built on an entity-component model.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="42244" title="42,244 weekly npm downloads for aframe"><data value="42244" aria-hidden="true">42.2K</data><span class="sr-only">42,244 weekly npm downloads for aframe</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bitecs" data-pagefind-title="bitECS"><a href="https://github.com/NateTheGreatt/bitECS" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">bitECS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A data-oriented entity component system for JavaScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="34585" title="34,585 weekly npm downloads for bitecs"><data value="34585" aria-hidden="true">34.6K</data><span class="sr-only">34,585 weekly npm downloads for bitecs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-unity-webgl" data-pagefind-title="React Unity WebGL"><a href="https://github.com/jeffreylanters/react-unity-webgl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Unity WebGL<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React component that embeds Unity WebGL builds and passes messages in both directions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="33011" title="33,011 weekly npm downloads for react-unity-webgl"><data value="33011" aria-hidden="true">33K</data><span class="sr-only">33,011 weekly npm downloads for react-unity-webgl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-native-filament" data-pagefind-title="React Native Filament"><a href="https://github.com/margelo/react-native-filament" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Native Filament<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Native renderer based on the Google Filament engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="31346" title="31,346 weekly npm downloads for react-native-filament"><data value="31346" aria-hidden="true">31.3K</data><span class="sr-only">31,346 weekly npm downloads for react-native-filament</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-spector-js" data-pagefind-title="Spector.js"><a href="https://spector.babylonjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Spector.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that captures and inspects WebGL frames.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="28456" title="28,456 weekly npm downloads for spectorjs"><data value="28456" aria-hidden="true">28.5K</data><span class="sr-only">28,456 weekly npm downloads for spectorjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-navcat" data-pagefind-title="navcat"><a href="https://github.com/isaac-mason/navcat" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">navcat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript library that builds and queries navigation meshes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="19614" title="19,614 weekly npm downloads for navcat"><data value="19614" aria-hidden="true">19.6K</data><span class="sr-only">19,614 weekly npm downloads for navcat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-ogl" data-pagefind-title="react-ogl"><a href="https://github.com/pmndrs/react-ogl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-ogl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React renderer for the small OGL WebGL library.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18589" title="18,589 weekly npm downloads for react-ogl"><data value="18589" aria-hidden="true">18.6K</data><span class="sr-only">18,589 weekly npm downloads for react-ogl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pascal-editor" data-pagefind-title="Pascal Editor"><a href="https://editor.pascal.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pascal Editor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source 3D building editor for the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18494" title="18,494 weekly npm downloads for @pascal-app/core"><data value="18494" aria-hidden="true">18.5K</data><span class="sr-only">18,494 weekly npm downloads for @pascal-app/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-giro3d" data-pagefind-title="Giro3D"><a href="https://giro3d.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Giro3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A geographic visualization library based on three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18443" title="18,443 weekly npm downloads for @giro3d/giro3d"><data value="18443" aria-hidden="true">18.4K</data><span class="sr-only">18,443 weekly npm downloads for @giro3d/giro3d</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-csg" data-pagefind-title="@react-three/csg"><a href="https://github.com/pmndrs/react-three-csg" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@react-three/csg<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React components for joining and subtracting meshes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18380" title="18,380 weekly npm downloads for @react-three/csg"><data value="18380" aria-hidden="true">18.4K</data><span class="sr-only">18,380 weekly npm downloads for @react-three/csg</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xeokit" data-pagefind-title="xeokit"><a href="https://xeokit.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">xeokit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A 3D engine for large building models on the web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17272" title="17,272 weekly npm downloads for @xeokit/xeokit-sdk"><data value="17272" aria-hidden="true">17.3K</data><span class="sr-only">17,272 weekly npm downloads for @xeokit/xeokit-sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kaplay" data-pagefind-title="Kaplay"><a href="https://kaplayjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kaplay<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript library for making small 2D games.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14784" title="14,784 weekly npm downloads for kaplay"><data value="14784" aria-hidden="true">14.8K</data><span class="sr-only">14,784 weekly npm downloads for kaplay</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-miniplex" data-pagefind-title="Miniplex"><a href="https://github.com/hmans/miniplex" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Miniplex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An entity management library for games, with React bindings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="14735" title="14,735 weekly npm downloads for miniplex"><data value="14735" aria-hidden="true">14.7K</data><span class="sr-only">14,735 weekly npm downloads for miniplex</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-handle" data-pagefind-title="@react-three/handle"><a href="https://pmndrs.github.io/xr/docs/handles/introduction" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@react-three/handle<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Drag, rotate, and scale handles for 3D objects in React Three Fiber.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13869" title="13,869 weekly npm downloads for @react-three/handle"><data value="13869" aria-hidden="true">13.9K</data><span class="sr-only">13,869 weekly npm downloads for @react-three/handle</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-iwsdk" data-pagefind-title="IWSDK"><a href="https://iwsdk.dev/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">IWSDK<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Immersive Web SDK from Meta for WebXR apps on Three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13199" title="13,199 weekly npm downloads for @iwsdk/core"><data value="13199" aria-hidden="true">13.2K</data><span class="sr-only">13,199 weekly npm downloads for @iwsdk/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-excalibur" data-pagefind-title="Excalibur"><a href="https://excaliburjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Excalibur<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A 2D game engine written in TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="13108" title="13,108 weekly npm downloads for excalibur"><data value="13108" aria-hidden="true">13.1K</data><span class="sr-only">13,108 weekly npm downloads for excalibur</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hydra" data-pagefind-title="Hydra"><a href="https://github.com/hydra-synth/hydra-synth" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hydra<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser synth for live-coded video effects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11229" title="11,229 weekly npm downloads for hydra-synth"><data value="11229" aria-hidden="true">11.2K</data><span class="sr-only">11,229 weekly npm downloads for hydra-synth</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-playcanvas" data-pagefind-title="PlayCanvas"><a href="https://github.com/playcanvas/react" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PlayCanvas<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Declarative React renderer for the PlayCanvas 3D engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10499" title="10,499 weekly npm downloads for @playcanvas/react"><data value="10499" aria-hidden="true">10.5K</data><span class="sr-only">10,499 weekly npm downloads for @playcanvas/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-glyph" data-pagefind-title="Glyph"><a href="https://github.com/pmndrs/glyph" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Glyph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A text engine for Three.js and other web graphics.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="10188" title="10,188 weekly npm downloads for @pmndrs/glyph"><data value="10188" aria-hidden="true">10.2K</data><span class="sr-only">10,188 weekly npm downloads for @pmndrs/glyph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-babylon-lite" data-pagefind-title="Babylon Lite"><a href="https://doc.babylonjs.com/lite/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Babylon Lite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small WebGPU-only 3D engine from the Babylon.js team.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9596" title="9,596 weekly npm downloads for @babylonjs/lite"><data value="9596" aria-hidden="true">9.6K</data><span class="sr-only">9,596 weekly npm downloads for @babylonjs/lite</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-boardgame-io" data-pagefind-title="Boardgame.io"><a href="https://boardgame.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Boardgame.io<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework for turn-based games with React bindings.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8907" title="8,907 weekly npm downloads for boardgame.io"><data value="8907" aria-hidden="true">8.91K</data><span class="sr-only">8,907 weekly npm downloads for boardgame.io</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gsplat-js" data-pagefind-title="gsplat.js"><a href="https://github.com/huggingface/gsplat.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gsplat.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript library from Hugging Face for Gaussian splats.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8742" title="8,742 weekly npm downloads for gsplat"><data value="8742" aria-hidden="true">8.74K</data><span class="sr-only">8,742 weekly npm downloads for gsplat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-curtains-js" data-pagefind-title="curtains.js"><a href="https://www.curtainsjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">curtains.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebGL library that turns page elements into textured planes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5923" title="5,923 weekly npm downloads for curtainsjs"><data value="5923" aria-hidden="true">5.92K</data><span class="sr-only">5,923 weekly npm downloads for curtainsjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-needle-engine" data-pagefind-title="Needle Engine"><a href="https://docs.needle.tools/getting-started" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Needle Engine<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web engine that connects Unity and Blender scenes to Three.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5915" title="5,915 weekly npm downloads for @needle-tools/engine"><data value="5915" aria-hidden="true">5.92K</data><span class="sr-only">5,915 weekly npm downloads for @needle-tools/engine</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ecctrl" data-pagefind-title="ecctrl"><a href="https://github.com/pmndrs/ecctrl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ecctrl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A physics-based character controller for React Three Fiber.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5768" title="5,768 weekly npm downloads for ecctrl"><data value="5768" aria-hidden="true">5.77K</data><span class="sr-only">5,768 weekly npm downloads for ecctrl</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-shader-lab" data-pagefind-title="Shader Lab"><a href="https://eng.basement.studio/tools/shader-lab" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Shader Lab<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An editor and React runtime for stacking and animating shader effects.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4660" title="4,660 weekly npm downloads for @basementstudio/shader-lab"><data value="4660" aria-hidden="true">4.66K</data><span class="sr-only">4,660 weekly npm downloads for @basementstudio/shader-lab</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-crashcat" data-pagefind-title="crashcat"><a href="https://github.com/isaac-mason/crashcat" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">crashcat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A rigid body physics engine written in JavaScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4528" title="4,528 weekly npm downloads for crashcat"><data value="4528" aria-hidden="true">4.53K</data><span class="sr-only">4,528 weekly npm downloads for crashcat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-speckle-viewer" data-pagefind-title="Speckle Viewer"><a href="https://speckle.systems" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Speckle Viewer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A 3D viewer for building and engineering models from Speckle.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4385" title="4,385 weekly npm downloads for @speckle/viewer"><data value="4385" aria-hidden="true">4.39K</data><span class="sr-only">4,385 weekly npm downloads for @speckle/viewer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-map" data-pagefind-title="react-three-map"><a href="https://github.com/RodrigoHamuy/react-three-map" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-three-map<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A bridge that renders React Three Fiber inside map libraries.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4266" title="4,266 weekly npm downloads for react-three-map"><data value="4266" aria-hidden="true">4.27K</data><span class="sr-only">4,266 weekly npm downloads for react-three-map</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lygia" data-pagefind-title="LYGIA"><a href="https://lygia.xyz" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LYGIA<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A shader library for GLSL, WGSL, HLSL, and other languages.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4080" title="4,080 weekly npm downloads for lygia"><data value="4080" aria-hidden="true">4.08K</data><span class="sr-only">4,080 weekly npm downloads for lygia</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-itowns" data-pagefind-title="iTowns"><a href="https://www.itowns-project.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">iTowns<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A three.js framework for geographic data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3027" title="3,027 weekly npm downloads for itowns"><data value="3027" aria-hidden="true">3.03K</data><span class="sr-only">3,027 weekly npm downloads for itowns</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ammo-js" data-pagefind-title="ammo.js"><a href="https://github.com/kripken/ammo.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ammo.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript port of the Bullet physics engine.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2842" title="2,842 weekly npm downloads for ammo.js"><data value="2842" aria-hidden="true">2.84K</data><span class="sr-only">2,842 weekly npm downloads for ammo.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gl-react" data-pagefind-title="gl-react"><a href="https://gre.github.io/gl-react/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">gl-react<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React library for writing and combining WebGL shaders.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2531" title="2,531 weekly npm downloads for gl-react"><data value="2531" aria-hidden="true">2.53K</data><span class="sr-only">2,531 weekly npm downloads for gl-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-galacean-engine" data-pagefind-title="Galacean Engine"><a href="https://www.galacean.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Galacean Engine<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript engine for interactive 2D and 3D web content from Ant Group.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1933" title="1,933 weekly npm downloads for @galacean/engine"><data value="1933" aria-hidden="true">1.93K</data><span class="sr-only">1,933 weekly npm downloads for @galacean/engine</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-babylonjs" data-pagefind-title="react-babylonjs"><a href="https://github.com/brianzinn/react-babylonjs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-babylonjs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Custom React renderer that declares Babylon.js scenes in JSX.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1888" title="1,888 weekly npm downloads for react-babylonjs"><data value="1888" aria-hidden="true">1.89K</data><span class="sr-only">1,888 weekly npm downloads for react-babylonjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-three-live" data-pagefind-title="Three-Live"><a href="https://github.com/google/three-live" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Three-Live<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Google project that runs untrusted Three.js code safely.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1838" title="1,838 weekly npm downloads for three-live"><data value="1838" aria-hidden="true">1.84K</data><span class="sr-only">1,838 weekly npm downloads for three-live</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-r3f-scroll-rig" data-pagefind-title="r3f-scroll-rig"><a href="https://github.com/14islands/r3f-scroll-rig" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">r3f-scroll-rig<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React Three Fiber tool that ties meshes to scrolling page elements.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1714" title="1,714 weekly npm downloads for @14islands/r3f-scroll-rig"><data value="1714" aria-hidden="true">1.71K</data><span class="sr-only">1,714 weekly npm downloads for @14islands/r3f-scroll-rig</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-use-gpu" data-pagefind-title="Use.GPU"><a href="https://usegpu.live" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Use.GPU<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A declarative WebGPU library with React-like components.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1410" title="1,410 weekly npm downloads for @use-gpu/webgpu"><data value="1410" aria-hidden="true">1.41K</data><span class="sr-only">1,410 weekly npm downloads for @use-gpu/webgpu</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ar-js" data-pagefind-title="AR.js"><a href="https://github.com/AR-js-org/AR.js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AR.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library for marker, image, and location-based AR.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1019" title="1,019 weekly npm downloads for @ar-js-org/ar.js"><data value="1019" aria-hidden="true">1.02K</data><span class="sr-only">1,019 weekly npm downloads for @ar-js-org/ar.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jscad" data-pagefind-title="JSCAD"><a href="https://openjscad.xyz/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JSCAD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Code-driven CAD tools for parametric 2D and 3D designs in the browser or command line.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1004" title="1,004 weekly npm downloads for @jscad/cli"><data value="1004" aria-hidden="true">1K</data><span class="sr-only">1,004 weekly npm downloads for @jscad/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-three-a11y" data-pagefind-title="@react-three/a11y"><a href="https://github.com/pmndrs/react-three-a11y" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">@react-three/a11y<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Focus, keyboard, and screen reader support for React Three Fiber scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="491" title="491 weekly npm downloads for @react-three/a11y"><data value="491" aria-hidden="true">491</data><span class="sr-only">491 weekly npm downloads for @react-three/a11y</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zappar" data-pagefind-title="Zappar"><a href="https://zap.works/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Zappar<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial AR toolkit with React Three Fiber components.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="324" title="324 weekly npm downloads for @zappar/zappar-react-three-fiber"><data value="324" aria-hidden="true">324</data><span class="sr-only">324 weekly npm downloads for @zappar/zappar-react-three-fiber</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orillusion" data-pagefind-title="Orillusion"><a href="https://www.orillusion.com/en/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Orillusion<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebGPU engine with physics, particles, and shadows.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="212" title="212 weekly npm downloads for @orillusion/core"><data value="212" aria-hidden="true">212</data><span class="sr-only">212 weekly npm downloads for @orillusion/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-vtk-js" data-pagefind-title="react-vtk-js"><a href="https://github.com/Kitware/react-vtk-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-vtk-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React components for vtk.js rendering pipelines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="171" title="171 weekly npm downloads for react-vtk-js"><data value="171" aria-hidden="true">171</data><span class="sr-only">171 weekly npm downloads for react-vtk-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reactylon" data-pagefind-title="Reactylon"><a href="https://www.reactylon.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Reactylon<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React framework for immersive apps, based on Babylon.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="154" title="154 weekly npm downloads for reactylon"><data value="154" aria-hidden="true">154</data><span class="sr-only">154 weekly npm downloads for reactylon</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reactunity" data-pagefind-title="ReactUnity"><a href="https://reactunity.github.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ReactUnity<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React renderer for Unity user interfaces.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="124" title="124 weekly npm downloads for @reactunity/renderer"><data value="124" aria-hidden="true">124</data><span class="sr-only">124 weekly npm downloads for @reactunity/renderer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-viverse-toolkit" data-pagefind-title="VIVERSE Toolkit"><a href="https://pmndrs.github.io/viverse/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">VIVERSE Toolkit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Poimandres toolkit for publishing three.js worlds on VIVERSE.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="89" title="89 weekly npm downloads for @react-three/viverse"><data value="89" aria-hidden="true">89</data><span class="sr-only">89 weekly npm downloads for @react-three/viverse</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-8th-wall" data-pagefind-title="8th Wall"><a href="https://8thwall.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">8th Wall<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An augmented reality engine for the web with an open-source core and closed-source world tracking.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-babylon-js-editor" data-pagefind-title="Babylon.js Editor"><a href="https://editor.babylonjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Babylon.js Editor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A visual desktop editor for Babylon.js scenes.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cables-gl" data-pagefind-title="cables.gl"><a href="https://cables.gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cables.gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A node-based editor for interactive WebGL graphics.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-chili3d" data-pagefind-title="Chili3D"><a href="https://chili3d.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Chili3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open source CAD application that runs in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gltf-viewer" data-pagefind-title="glTF Viewer"><a href="https://gltf-viewer.donmccurdy.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">glTF Viewer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A drag-and-drop web viewer for glTF models.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-hubs" data-pagefind-title="Hubs"><a href="https://hubsfoundation.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Hubs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open source platform for shared 3D rooms in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-meshy" data-pagefind-title="Meshy"><a href="https://www.meshy.ai/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Meshy<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted service that generates 3D models from text and images.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mixamo" data-pagefind-title="Mixamo"><a href="https://www.mixamo.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mixamo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An Adobe service for rigging and animating characters.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pixijs-3d" data-pagefind-title="PixiJS 3D"><a href="https://pixijs.com/blog/pixi-3d-open-beta" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PixiJS 3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">3D engine from the PixiJS team that draws 3D scenes on the same stage as 2D content.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-poly-haven" data-pagefind-title="Poly Haven"><a href="https://polyhaven.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Poly Haven<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free library of public domain 3D models, textures, and HDRIs.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-polycss" data-pagefind-title="PolyCSS"><a href="https://polycss.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PolyCSS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">CSS 3D engine that renders polygon meshes as real DOM elements, without WebGL.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-potree" data-pagefind-title="Potree"><a href="https://potree.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Potree<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebGL viewer for very large point clouds.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sketchfab" data-pagefind-title="Sketchfab"><a href="https://sketchfab.com/developers/viewer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sketchfab<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A platform for publishing 3D models with an embeddable viewer API.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-supersplat" data-pagefind-title="SuperSplat"><a href="https://superspl.at" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SuperSplat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser editor for cleaning and publishing Gaussian splats.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-threeui" data-pagefind-title="ThreeUI"><a href="https://github.com/MengTo/threeui" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ThreeUI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open catalog of live 3D interface components.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-triplex" data-pagefind-title="Triplex"><a href="https://triplex.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Triplex<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Open source visual editor for React and React Three Fiber code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tripo" data-pagefind-title="Tripo"><a href="https://developers.tripo3d.ai/en" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Tripo<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An API that generates, textures, and rigs three-dimensional models.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-typegpu-kit" data-pagefind-title="TypeGPU Kit"><a href="https://docs.swmansion.com/typegpu-kit/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TypeGPU Kit<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Ready modules for games and demos built with TypeGPU.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vectary" data-pagefind-title="Vectary"><a href="https://www.vectary.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Vectary<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser design tool for interactive 3D and augmented reality.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-verge3d" data-pagefind-title="Verge3D"><a href="https://www.soft8soft.com/verge3d/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Verge3D<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A toolkit that publishes Blender, 3ds Max, and Maya scenes to the web.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vgpu" data-pagefind-title="vgpu"><a href="https://vgpu.sh" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">vgpu<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Modular WebGPU library for shaders, scenes, and GPU tensors in browsers and Node.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-webgpu-inspector" data-pagefind-title="WebGPU Inspector"><a href="https://github.com/brendan-duncan/webgpu_inspector" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WebGPU Inspector<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser extension that debugs WebGPU pages.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-webgpu-samples" data-pagefind-title="WebGPU Samples"><a href="https://webgpu.github.io/webgpu-samples/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WebGPU Samples<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A set of WebGPU examples from the standards community.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/3d">3D, WebGL &amp; WebGPU<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/build-a-3d-scene.md" download>Download Markdown</a>
+</div>

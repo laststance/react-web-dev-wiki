@@ -1,0 +1,624 @@
+---
+title: "Build a node editor"
+description: "Draw flowcharts, graphs, and node-based editors, or render diagrams from text."
+search: {"boost":3,"keywords":["Diagrams & flow editors.","Build a node editor.","Draw flowcharts, graphs, and node-based editors, or render diagrams from text.","Also: flowchart, node editor, graph, workflow builder, mermaid, react flow, gantt."]}
+mode: wide
+pagination: false
+---
+
+{/* Generated from content/. Edit the catalog, not this page. */}
+
+<p class="task-context">Node editors handle dragging, connecting, and zooming. Text-to-diagram tools only render a result. Large graphs may also need a layout engine.</p>
+
+<div class="library-list not-prose" data-pagefind-ignore="all">
+  <div class="library-list-header" data-pagefind-ignore>
+    <span>Libraries &amp; tools</span>
+    <span class="library-list-metric">Weekly npm downloads <span class="library-icon library-icon-down" aria-hidden="true">↓</span><span class="library-list-period">Dec 20 – 26, 2026</span></span>
+  </div>
+  <span class="sr-only" id="new-tab-hint" data-pagefind-ignore>Opens in a new tab</span>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid" data-pagefind-title="Mermaid"><a href="https://mermaid.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mermaid<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Text syntax and renderer for flowcharts, sequence diagrams, and other charts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29940021" title="29,940,021 weekly npm downloads for mermaid"><data value="29940021" aria-hidden="true">29.9M</data><span class="sr-only">29,940,021 weekly npm downloads for mermaid</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cytoscape-js" data-pagefind-title="Cytoscape.js"><a href="https://js.cytoscape.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cytoscape.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Graph theory library that combines network analysis algorithms with visualization.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="29175501" title="29,175,501 weekly npm downloads for cytoscape"><data value="29175501" aria-hidden="true">29.2M</data><span class="sr-only">29,175,501 weekly npm downloads for cytoscape</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-elk-js" data-pagefind-title="ELK.js"><a href="https://github.com/kieler/elkjs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ELK.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JavaScript build of the Eclipse Layout Kernel algorithms, with strong support for ports.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25620241" title="25,620,241 weekly npm downloads for elkjs"><data value="25620241" aria-hidden="true">25.6M</data><span class="sr-only">25,620,241 weekly npm downloads for elkjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-flow" data-pagefind-title="React Flow"><a href="https://reactflow.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Flow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React library for node-based editors and interactive flow charts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="23940391" title="23,940,391 weekly npm downloads for @xyflow/react"><data value="23940391" aria-hidden="true">23.9M</data><span class="sr-only">23,940,391 weekly npm downloads for @xyflow/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dagre" data-pagefind-title="Dagre"><a href="https://github.com/dagrejs/dagre" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Dagre<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JavaScript library that computes layouts for directed graphs but leaves drawing to other code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9638993" title="9,638,993 weekly npm downloads for @dagrejs/dagre"><data value="9638993" aria-hidden="true">9.64M</data><span class="sr-only">9,638,993 weekly npm downloads for @dagrejs/dagre</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pierre-trees" data-pagefind-title="Pierre Trees"><a href="https://trees.software/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pierre Trees<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A file tree component library with a React package.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2918676" title="2,918,676 weekly npm downloads for @pierre/trees"><data value="2918676" aria-hidden="true">2.92M</data><span class="sr-only">2,918,676 weekly npm downloads for @pierre/trees</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-to-excalidraw" data-pagefind-title="mermaid-to-excalidraw"><a href="https://github.com/excalidraw/mermaid-to-excalidraw" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mermaid-to-excalidraw<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A converter from Mermaid text to Excalidraw elements.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2869253" title="2,869,253 weekly npm downloads for @excalidraw/mermaid-to-excalidraw"><data value="2869253" aria-hidden="true">2.87M</data><span class="sr-only">2,869,253 weekly npm downloads for @excalidraw/mermaid-to-excalidraw</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rc-tree" data-pagefind-title="rc-tree"><a href="https://github.com/react-component/tree" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">rc-tree<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The unstyled tree component behind the Ant Design Tree.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2305650" title="2,305,650 weekly npm downloads for @rc-component/tree"><data value="2305650" aria-hidden="true">2.31M</data><span class="sr-only">2,305,650 weekly npm downloads for @rc-component/tree</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphology" data-pagefind-title="Graphology"><a href="https://graphology.github.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Graphology<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Graph data structure object for JavaScript and TypeScript.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2117714" title="2,117,714 weekly npm downloads for graphology"><data value="2117714" aria-hidden="true">2.12M</data><span class="sr-only">2,117,714 weekly npm downloads for graphology</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-force-graph" data-pagefind-title="force-graph"><a href="https://github.com/vasturiano/force-graph" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">force-graph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A canvas component for force-directed graphs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1438334" title="1,438,334 weekly npm downloads for force-graph"><data value="1438334" aria-hidden="true">1.44M</data><span class="sr-only">1,438,334 weekly npm downloads for force-graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-beautiful-mermaid" data-pagefind-title="beautiful-mermaid"><a href="https://github.com/lukilabs/beautiful-mermaid" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">beautiful-mermaid<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Renderer that turns Mermaid markup into themed SVG or ASCII art without a DOM.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1310752" title="1,310,752 weekly npm downloads for beautiful-mermaid"><data value="1310752" aria-hidden="true">1.31M</data><span class="sr-only">1,310,752 weekly npm downloads for beautiful-mermaid</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-headless-tree" data-pagefind-title="Headless Tree"><a href="https://headless-tree.lukasbach.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Headless Tree<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">UI-free tree logic for React with drag and drop, hotkeys, search, and renaming.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="843526" title="843,526 weekly npm downloads for @headless-tree/react"><data value="843526" aria-hidden="true">844K</data><span class="sr-only">843,526 weekly npm downloads for @headless-tree/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sigma-js" data-pagefind-title="sigma.js"><a href="https://www.sigmajs.org/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">sigma.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebGL graph renderer built on graphology and aimed at very large networks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="832320" title="832,320 weekly npm downloads for sigma"><data value="832320" aria-hidden="true">832K</data><span class="sr-only">832,320 weekly npm downloads for sigma</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vis-network" data-pagefind-title="vis-network"><a href="https://visjs.github.io/vis-network/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">vis-network<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Browser library that shows dynamic, automatically organized network views.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="783243" title="783,243 weekly npm downloads for vis-network"><data value="783243" aria-hidden="true">783K</data><span class="sr-only">783,243 weekly npm downloads for vis-network</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-cli" data-pagefind-title="Mermaid CLI"><a href="https://github.com/mermaid-js/mermaid-cli" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mermaid CLI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The official command that converts Mermaid files to images.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="780702" title="780,702 weekly npm downloads for @mermaid-js/mermaid-cli"><data value="780702" aria-hidden="true">781K</data><span class="sr-only">780,702 weekly npm downloads for @mermaid-js/mermaid-cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ngraph" data-pagefind-title="ngraph"><a href="https://github.com/anvaka/ngraph" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ngraph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A family of graph algorithm and layout modules.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="712784" title="712,784 weekly npm downloads for ngraph.graph"><data value="712784" aria-hidden="true">713K</data><span class="sr-only">712,784 weekly npm downloads for ngraph.graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-zenuml" data-pagefind-title="ZenUML"><a href="https://zenuml.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ZenUML<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A text language and renderer for sequence diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="695525" title="695,525 weekly npm downloads for @zenuml/core"><data value="695525" aria-hidden="true">696K</data><span class="sr-only">695,525 weekly npm downloads for @zenuml/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-arborist" data-pagefind-title="React Arborist"><a href="https://github.com/jameskerr/react-arborist" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Arborist<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Complete React tree view with virtualized rows, inline renaming, and drag and drop.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="681095" title="681,095 weekly npm downloads for react-arborist"><data value="681095" aria-hidden="true">681K</data><span class="sr-only">681,095 weekly npm downloads for react-arborist</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-diagram-js" data-pagefind-title="diagram-js"><a href="https://github.com/bpmn-io/diagram-js" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">diagram-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The diagram toolbox that powers bpmn-js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="591854" title="591,854 weekly npm downloads for diagram-js"><data value="591854" aria-hidden="true">592K</data><span class="sr-only">591,854 weekly npm downloads for diagram-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bpmn-js" data-pagefind-title="bpmn-js"><a href="https://bpmn.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">bpmn-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Toolkit for viewing and editing BPMN process diagrams in the browser.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="504926" title="504,926 weekly npm downloads for bpmn-js"><data value="504926" aria-hidden="true">505K</data><span class="sr-only">504,926 weekly npm downloads for bpmn-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-viz-js" data-pagefind-title="Viz.js"><a href="https://viz-js.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Viz.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A WebAssembly build of Graphviz with a small JavaScript wrapper.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="452694" title="452,694 weekly npm downloads for @viz-js/viz"><data value="452694" aria-hidden="true">453K</data><span class="sr-only">452,694 weekly npm downloads for @viz-js/viz</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antv-g6" data-pagefind-title="AntV G6"><a href="https://g6.antv.antgroup.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AntV G6<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">AntV's graph visualization framework for relationship data, with layouts and interactions.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="372347" title="372,347 weekly npm downloads for @antv/g6"><data value="372347" aria-hidden="true">372K</data><span class="sr-only">372,347 weekly npm downloads for @antv/g6</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-frappe-gantt" data-pagefind-title="Frappe Gantt"><a href="https://github.com/frappe/gantt" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Frappe Gantt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Simple open source library that draws interactive Gantt charts for the web.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="371339" title="371,339 weekly npm downloads for frappe-gantt"><data value="371339" aria-hidden="true">371K</data><span class="sr-only">371,339 weekly npm downloads for frappe-gantt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-likec4" data-pagefind-title="LikeC4"><a href="https://likec4.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LikeC4<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A language and tool for software architecture diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="303880" title="303,880 weekly npm downloads for likec4"><data value="303880" aria-hidden="true">304K</data><span class="sr-only">303,880 weekly npm downloads for likec4</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-d3-tree" data-pagefind-title="react-d3-tree"><a href="https://github.com/bkrem/react-d3-tree" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-d3-tree<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React component that renders hierarchical data as interactive D3 tree diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="276434" title="276,434 weekly npm downloads for react-d3-tree"><data value="276434" aria-hidden="true">276K</data><span class="sr-only">276,434 weekly npm downloads for react-d3-tree</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dbml" data-pagefind-title="DBML"><a href="https://dbml.dbdiagram.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DBML<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A text language and tool set for database diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="239581" title="239,581 weekly npm downloads for @dbml/core"><data value="239581" aria-hidden="true">240K</data><span class="sr-only">239,581 weekly npm downloads for @dbml/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-webcola" data-pagefind-title="WebCola"><a href="https://ialab.it.monash.edu/webcola/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WebCola<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A constraint-based layout library for graphs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="196749" title="196,749 weekly npm downloads for webcola"><data value="196749" aria-hidden="true">197K</data><span class="sr-only">196,749 weekly npm downloads for webcola</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphin" data-pagefind-title="Graphin"><a href="https://github.com/antvis/Graphin" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Graphin<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React toolkit for graph analysis based on G6.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="151817" title="151,817 weekly npm downloads for @antv/graphin"><data value="151817" aria-hidden="true">152K</data><span class="sr-only">151,817 weekly npm downloads for @antv/graphin</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-d3-org-chart" data-pagefind-title="d3-org-chart"><a href="https://github.com/bumbeishvili/org-chart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">d3-org-chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A D3-based organization chart with expandable nodes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="149521" title="149,521 weekly npm downloads for d3-org-chart"><data value="149521" aria-hidden="true">150K</data><span class="sr-only">149,521 weekly npm downloads for d3-org-chart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-svar-react-gantt-chart" data-pagefind-title="SVAR React Gantt Chart"><a href="https://svar.dev/react/gantt/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SVAR React Gantt Chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Native React Gantt component with task dependencies and drag-and-drop editing.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="145218" title="145,218 weekly npm downloads for @svar-ui/react-gantt"><data value="145218" aria-hidden="true">145K</data><span class="sr-only">145,218 weekly npm downloads for @svar-ui/react-gantt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-prisma-erd-generator" data-pagefind-title="prisma-erd-generator"><a href="https://github.com/keonik/prisma-erd-generator" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">prisma-erd-generator<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Prisma generator that draws the schema as a diagram.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="129807" title="129,807 weekly npm downloads for prisma-erd-generator"><data value="129807" aria-hidden="true">130K</data><span class="sr-only">129,807 weekly npm downloads for prisma-erd-generator</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-sigma" data-pagefind-title="React Sigma"><a href="https://sim51.github.io/react-sigma/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Sigma<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React components and hooks for sigma.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="129294" title="129,294 weekly npm downloads for @react-sigma/core"><data value="129294" aria-hidden="true">129K</data><span class="sr-only">129,294 weekly npm downloads for @react-sigma/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cosmos-gl" data-pagefind-title="cosmos.gl"><a href="https://cosmos.gl" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">cosmos.gl<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A GPU engine for force-directed graph layout.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="129256" title="129,256 weekly npm downloads for @cosmos.gl/graph"><data value="129256" aria-hidden="true">129K</data><span class="sr-only">129,256 weekly npm downloads for @cosmos.gl/graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antv-x6" data-pagefind-title="AntV X6"><a href="https://x6.antv.antgroup.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AntV X6<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Diagram editing engine from AntV that renders nodes and edges with SVG and HTML.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="114350" title="114,350 weekly npm downloads for @antv/x6"><data value="114350" aria-hidden="true">114K</data><span class="sr-only">114,350 weekly npm downloads for @antv/x6</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-organizational-chart" data-pagefind-title="react-organizational-chart"><a href="https://daniel-hauser.github.io/react-organizational-chart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-organizational-chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small React component for hierarchy trees.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="104778" title="104,778 weekly npm downloads for react-organizational-chart"><data value="104778" aria-hidden="true">105K</data><span class="sr-only">104,778 weekly npm downloads for react-organizational-chart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-dnd-treeview" data-pagefind-title="React DnD TreeView"><a href="https://github.com/minop1205/react-dnd-treeview" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React DnD TreeView<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A draggable tree component based on React DnD.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="97083" title="97,083 weekly npm downloads for @minoru/react-dnd-treeview"><data value="97083" aria-hidden="true">97.1K</data><span class="sr-only">97,083 weekly npm downloads for @minoru/react-dnd-treeview</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-d3-dag" data-pagefind-title="d3-dag"><a href="https://github.com/erikbrinkman/d3-dag" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">d3-dag<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Layout algorithms for directed acyclic graphs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="92342" title="92,342 weekly npm downloads for d3-dag"><data value="92342" aria-hidden="true">92.3K</data><span class="sr-only">92,342 weekly npm downloads for d3-dag</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reagraph" data-pagefind-title="Reagraph"><a href="https://reagraph.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Reagraph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">WebGL network graph for React with 2D and 3D views and clustering.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="90864" title="90,864 weekly npm downloads for reagraph"><data value="90864" aria-hidden="true">90.9K</data><span class="sr-only">90,864 weekly npm downloads for reagraph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-cytoscapejs" data-pagefind-title="react-cytoscapejs"><a href="https://github.com/plotly/react-cytoscapejs" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-cytoscapejs<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component for Cytoscape.js from Plotly.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="88512" title="88,512 weekly npm downloads for react-cytoscapejs"><data value="88512" aria-hidden="true">88.5K</data><span class="sr-only">88,512 weekly npm downloads for react-cytoscapejs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-syncfusion-react-diagram" data-pagefind-title="Syncfusion React Diagram"><a href="https://www.syncfusion.com/react-components/react-diagram" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Syncfusion React Diagram<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial diagram component for React.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="79165" title="79,165 weekly npm downloads for @syncfusion/ej2-react-diagrams"><data value="79165" aria-hidden="true">79.2K</data><span class="sr-only">79,165 weekly npm downloads for @syncfusion/ej2-react-diagrams</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mind-elixir" data-pagefind-title="Mind-elixir"><a href="https://docs.mind-elixir.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mind-elixir<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Framework-agnostic open source core for interactive mind maps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="76496" title="76,496 weekly npm downloads for mind-elixir"><data value="76496" aria-hidden="true">76.5K</data><span class="sr-only">76,496 weekly npm downloads for mind-elixir</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-rete-js" data-pagefind-title="Rete.js"><a href="https://retejs.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Rete.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">TypeScript-first framework for visual programming with processing-oriented node editors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="75712" title="75,712 weekly npm downloads for rete"><data value="75712" aria-hidden="true">75.7K</data><span class="sr-only">75,712 weekly npm downloads for rete</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jointjs" data-pagefind-title="JointJS"><a href="https://www.jointjs.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JointJS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">SVG-based JavaScript diagramming library with a native React integration.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="73310" title="73,310 weekly npm downloads for @joint/core"><data value="73310" aria-hidden="true">73.3K</data><span class="sr-only">73,310 weekly npm downloads for @joint/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-archer" data-pagefind-title="React Archer"><a href="https://github.com/pierpo/react-archer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Archer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React components that draw arrows between elements.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="71075" title="71,075 weekly npm downloads for react-archer"><data value="71075" aria-hidden="true">71.1K</data><span class="sr-only">71,075 weekly npm downloads for react-archer</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-liam-erd" data-pagefind-title="Liam ERD"><a href="https://liambx.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Liam ERD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that generates entity diagrams from schema files.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="69832" title="69,832 weekly npm downloads for @liam-hq/cli"><data value="69832" aria-hidden="true">69.8K</data><span class="sr-only">69,832 weekly npm downloads for @liam-hq/cli</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-wavedrom" data-pagefind-title="WaveDrom"><a href="https://wavedrom.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WaveDrom<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A renderer for digital timing diagrams from JSON.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="60309" title="60,309 weekly npm downloads for wavedrom"><data value="60309" aria-hidden="true">60.3K</data><span class="sr-only">60,309 weekly npm downloads for wavedrom</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dmn-js" data-pagefind-title="dmn-js"><a href="https://bpmn.io/toolkit/dmn-js/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">dmn-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A viewer and editor for DMN decision tables and diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="55039" title="55,039 weekly npm downloads for dmn-js"><data value="55039" aria-hidden="true">55K</data><span class="sr-only">55,039 weekly npm downloads for dmn-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-complex-tree" data-pagefind-title="React Complex Tree"><a href="https://rct.lukasbach.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Complex Tree<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Unopinionated accessible tree component for React with multi-select and drag and drop.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="48927" title="48,927 weekly npm downloads for react-complex-tree"><data value="48927" aria-hidden="true">48.9K</data><span class="sr-only">48,927 weekly npm downloads for react-complex-tree</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-antv-infographic" data-pagefind-title="AntV Infographic"><a href="https://infographic.antv.vision" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">AntV Infographic<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A framework that turns text descriptions into infographics.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="47525" title="47,525 weekly npm downloads for @antv/infographic"><data value="47525" aria-hidden="true">47.5K</data><span class="sr-only">47,525 weekly npm downloads for @antv/infographic</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphql-voyager" data-pagefind-title="GraphQL Voyager"><a href="https://apis.guru/graphql-voyager/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GraphQL Voyager<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Viewer that draws a GraphQL schema as an interactive graph from introspection data.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="46327" title="46,327 weekly npm downloads for graphql-voyager"><data value="46327" aria-hidden="true">46.3K</data><span class="sr-only">46,327 weekly npm downloads for graphql-voyager</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dhtmlx-gantt" data-pagefind-title="DHTMLX Gantt"><a href="https://dhtmlx.com/docs/products/dhtmlxGantt/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DHTMLX Gantt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">JavaScript Gantt chart for project management, with an open source Community edition.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="43762" title="43,762 weekly npm downloads for dhtmlx-gantt"><data value="43762" aria-hidden="true">43.8K</data><span class="sr-only">43,762 weekly npm downloads for dhtmlx-gantt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flowchart-js" data-pagefind-title="flowchart.js"><a href="https://flowchart.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">flowchart.js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that draws flowcharts from text.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="39740" title="39,740 weekly npm downloads for flowchart.js"><data value="39740" aria-hidden="true">39.7K</data><span class="sr-only">39,740 weekly npm downloads for flowchart.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-d2" data-pagefind-title="D2"><a href="https://d2lang.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">D2<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Diagram scripting language that turns text into diagrams, usable in JavaScript through WASM.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="37190" title="37,190 weekly npm downloads for @d2lang/d2"><data value="37190" aria-hidden="true">37.2K</data><span class="sr-only">37,190 weekly npm downloads for @d2lang/d2</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jsplumb" data-pagefind-title="jsPlumb"><a href="https://jsplumbtoolkit.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">jsPlumb<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A library that connects page elements with lines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="31719" title="31,719 weekly npm downloads for @jsplumb/browser-ui"><data value="31719" aria-hidden="true">31.7K</data><span class="sr-only">31,719 weekly npm downloads for @jsplumb/browser-ui</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-force-graph" data-pagefind-title="React Force Graph"><a href="https://github.com/vasturiano/react-force-graph" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Force Graph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React components that draw force-directed graphs in 2D, 3D, VR, and AR.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="26227" title="26,227 weekly npm downloads for react-force-graph"><data value="26227" aria-hidden="true">26.2K</data><span class="sr-only">26,227 weekly npm downloads for react-force-graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-maxgraph" data-pagefind-title="maxGraph"><a href="https://maxgraph.github.io/maxGraph/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">maxGraph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript diagram library that continues mxGraph.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25788" title="25,788 weekly npm downloads for @maxgraph/core"><data value="25788" aria-hidden="true">25.8K</data><span class="sr-only">25,788 weekly npm downloads for @maxgraph/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-drawio" data-pagefind-title="react-drawio"><a href="https://github.com/marcveens/react-drawio" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-drawio<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component that embeds the draw.io editor.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="25604" title="25,604 weekly npm downloads for react-drawio"><data value="25604" aria-hidden="true">25.6K</data><span class="sr-only">25,604 weekly npm downloads for react-drawio</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-reaflow" data-pagefind-title="Reaflow"><a href="https://github.com/reaviz/reaflow" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Reaflow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React library for workflow editors and flow charts with node-based layouts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24966" title="24,966 weekly npm downloads for reaflow"><data value="24966" aria-hidden="true">25K</data><span class="sr-only">24,966 weekly npm downloads for reaflow</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-diagrams" data-pagefind-title="react-diagrams"><a href="https://github.com/projectstorm/react-diagrams" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">react-diagrams<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React library for flow-style diagrams with custom nodes.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="24470" title="24,470 weekly npm downloads for @projectstorm/react-diagrams"><data value="24470" aria-hidden="true">24.5K</data><span class="sr-only">24,470 weekly npm downloads for @projectstorm/react-diagrams</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-form-js" data-pagefind-title="form-js"><a href="https://bpmn.io/toolkit/form-js/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">form-js<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A form viewer and editor from the bpmn.io team.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="21117" title="21,117 weekly npm downloads for @bpmn-io/form-js"><data value="21117" aria-hidden="true">21.1K</data><span class="sr-only">21,117 weekly npm downloads for @bpmn-io/form-js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-xflow" data-pagefind-title="XFlow"><a href="https://xflow.antv.antgroup.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">XFlow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component set for flow diagrams based on X6.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20680" title="20,680 weekly npm downloads for @antv/xflow"><data value="20680" aria-hidden="true">20.7K</data><span class="sr-only">20,680 weekly npm downloads for @antv/xflow</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-logicflow" data-pagefind-title="LogicFlow"><a href="https://github.com/didi/LogicFlow" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">LogicFlow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A flowchart editor framework from DiDi.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="20229" title="20,229 weekly npm downloads for @logicflow/core"><data value="20229" aria-hidden="true">20.2K</data><span class="sr-only">20,229 weekly npm downloads for @logicflow/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-next-ai-draw-io" data-pagefind-title="Next AI Draw.io"><a href="https://next-ai-drawio.jiang.jp/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Next AI Draw.io<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Chat-driven editor where AI creates and changes draw.io diagrams, also usable as an MCP server.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="18339" title="18,339 weekly npm downloads for @next-ai-drawio/mcp-server"><data value="18339" aria-hidden="true">18.3K</data><span class="sr-only">18,339 weekly npm downloads for @next-ai-drawio/mcp-server</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-nomnoml" data-pagefind-title="Nomnoml"><a href="https://www.nomnoml.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Nomnoml<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A small tool that draws UML diagrams from simple text.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17689" title="17,689 weekly npm downloads for nomnoml"><data value="17689" aria-hidden="true">17.7K</data><span class="sr-only">17,689 weekly npm downloads for nomnoml</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-neo4j-visualization-library" data-pagefind-title="Neo4j Visualization Library"><a href="https://neo4j.com/docs/nvl/current/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Neo4j Visualization Library<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Neo4j library that renders graphs in web apps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="17115" title="17,115 weekly npm downloads for @neo4j-nvl/base"><data value="17115" aria-hidden="true">17.1K</data><span class="sr-only">17,115 weekly npm downloads for @neo4j-nvl/base</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-workflow-builder" data-pagefind-title="Workflow Builder"><a href="https://www.workflowbuilder.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Workflow Builder<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">React workflow editor paired with durable execution on Temporal and human approval steps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="16062" title="16,062 weekly npm downloads for @workflowbuilder/sdk"><data value="16062" aria-hidden="true">16.1K</data><span class="sr-only">16,062 weekly npm downloads for @workflowbuilder/sdk</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-family-chart" data-pagefind-title="family-chart"><a href="https://github.com/donatso/family-chart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">family-chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A D3-based library for interactive family trees.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="12755" title="12,755 weekly npm downloads for family-chart"><data value="12755" aria-hidden="true">12.8K</data><span class="sr-only">12,755 weekly npm downloads for family-chart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-cosmograph" data-pagefind-title="Cosmograph"><a href="https://cosmograph.app/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Cosmograph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool and React component for GPU-rendered network graphs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="11669" title="11,669 weekly npm downloads for @cosmograph/react"><data value="11669" aria-hidden="true">11.7K</data><span class="sr-only">11,669 weekly npm downloads for @cosmograph/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flowgram-ai" data-pagefind-title="FlowGram.ai"><a href="https://flowgram.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">FlowGram.ai<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Framework for workflow builders with a built-in canvas, node forms, and variables.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="9602" title="9,602 weekly npm downloads for @flowgram.ai/free-layout-editor"><data value="9602" aria-hidden="true">9.6K</data><span class="sr-only">9,602 weekly npm downloads for @flowgram.ai/free-layout-editor</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gojs" data-pagefind-title="GoJS"><a href="https://gojs.net" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">GoJS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Interactive diagramming library for JavaScript and TypeScript, with a set of React wrappers.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="8979" title="8,979 weekly npm downloads for gojs-react"><data value="8979" aria-hidden="true">8.98K</data><span class="sr-only">8,979 weekly npm downloads for gojs-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-simple-mind-map" data-pagefind-title="simple-mind-map"><a href="https://github.com/wanglin2/mind-map" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">simple-mind-map<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript mind map library with many layouts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="7105" title="7,105 weekly npm downloads for simple-mind-map"><data value="7105" aria-hidden="true">7.11K</data><span class="sr-only">7,105 weekly npm downloads for simple-mind-map</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-orgchart" data-pagefind-title="React OrgChart"><a href="https://github.com/dabeng/react-orgchart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React OrgChart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component for draggable organization charts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5888" title="5,888 weekly npm downloads for @dabeng/react-orgchart"><data value="5888" aria-hidden="true">5.89K</data><span class="sr-only">5,888 weekly npm downloads for @dabeng/react-orgchart</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-orgchart-js" data-pagefind-title="OrgChart JS"><a href="https://balkan.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">OrgChart JS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial organization chart library from BALKAN.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5333" title="5,333 weekly npm downloads for @balkangraph/orgchart.js"><data value="5333" aria-hidden="true">5.33K</data><span class="sr-only">5,333 weekly npm downloads for @balkangraph/orgchart.js</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-tsuml2" data-pagefind-title="TsUML2"><a href="https://github.com/demike/TsUML2" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">TsUML2<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A generator that creates UML diagrams from TypeScript code.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5248" title="5,248 weekly npm downloads for tsuml2"><data value="5248" aria-hidden="true">5.25K</data><span class="sr-only">5,248 weekly npm downloads for tsuml2</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sequential-workflow-designer" data-pagefind-title="Sequential Workflow Designer"><a href="https://nocode-js.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Sequential Workflow Designer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">Dependency-free designer for step-by-step workflows, with a React wrapper.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="5115" title="5,115 weekly npm downloads for sequential-workflow-designer-react"><data value="5115" aria-hidden="true">5.12K</data><span class="sr-only">5,115 weekly npm downloads for sequential-workflow-designer-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-markmap" data-pagefind-title="markmap"><a href="https://markmap.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">markmap<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that turns Markdown into interactive mind maps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="4407" title="4,407 weekly npm downloads for @markmap/view"><data value="4407" aria-hidden="true">4.41K</data><span class="sr-only">4,407 weekly npm downloads for @markmap/view</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-state-machine-cat" data-pagefind-title="state-machine-cat"><a href="https://state-machine-cat.js.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">state-machine-cat<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A text language and renderer for state charts.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3549" title="3,549 weekly npm downloads for state-machine-cat"><data value="3549" aria-hidden="true">3.55K</data><span class="sr-only">3,549 weekly npm downloads for state-machine-cat</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-plait" data-pagefind-title="Plait"><a href="https://github.com/worktile/plait" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Plait<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A drawing framework for whiteboard and mind map tools.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3160" title="3,160 weekly npm downloads for @plait/core"><data value="3160" aria-hidden="true">3.16K</data><span class="sr-only">3,160 weekly npm downloads for @plait/core</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-jsmind" data-pagefind-title="jsMind"><a href="https://github.com/hizzgdev/jsmind" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">jsMind<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript library for editable mind maps.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="3086" title="3,086 weekly npm downloads for jsmind"><data value="3086" aria-hidden="true">3.09K</data><span class="sr-only">3,086 weekly npm downloads for jsmind</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-relation-graph" data-pagefind-title="relation-graph"><a href="https://www.relation-graph.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">relation-graph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A graph component for React and other frameworks.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="2259" title="2,259 weekly npm downloads for relation-graph"><data value="2259" aria-hidden="true">2.26K</data><span class="sr-only">2,259 weekly npm downloads for relation-graph</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-vivagraphjs" data-pagefind-title="VivaGraphJS"><a href="https://github.com/anvaka/VivaGraphJS" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">VivaGraphJS<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A graph drawing library with several render engines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1305" title="1,305 weekly npm downloads for vivagraphjs"><data value="1305" aria-hidden="true">1.31K</data><span class="sr-only">1,305 weekly npm downloads for vivagraphjs</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eraser-diagrams" data-pagefind-title="Eraser Diagrams"><a href="https://www.eraser.io/blog/open-sourcing-eraser-diagrams" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Eraser Diagrams<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source diagram format with coordinates made for AI agents.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="1147" title="1,147 weekly npm downloads for @eraserlabs/diagrams"><data value="1147" aria-hidden="true">1.15K</data><span class="sr-only">1,147 weekly npm downloads for @eraserlabs/diagrams</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-erd-editor" data-pagefind-title="ERD Editor"><a href="https://erd-editor.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ERD Editor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A database diagram editor for the web and code editors.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="729" title="729 weekly npm downloads for @dineug/erd-editor"><data value="729" aria-hidden="true">729</data><span class="sr-only">729 weekly npm downloads for @dineug/erd-editor</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ts-graphviz" data-pagefind-title="ts-graphviz"><a href="https://github.com/ts-graphviz/ts-graphviz" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ts-graphviz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A TypeScript library for Graphviz with a React renderer.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="367" title="367 weekly npm downloads for @ts-graphviz/react"><data value="367" aria-hidden="true">367</data><span class="sr-only">367 weekly npm downloads for @ts-graphviz/react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-flume" data-pagefind-title="Flume"><a href="https://flume.dev" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Flume<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React node editor that runs logic from its graphs.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="353" title="353 weekly npm downloads for flume"><data value="353" aria-hidden="true">353</data><span class="sr-only">353 weekly npm downloads for flume</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pintora" data-pagefind-title="Pintora"><a href="https://pintorajs.vercel.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pintora<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A text-to-diagram library for browsers and Node.js.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="315" title="315 weekly npm downloads for @pintora/standalone"><data value="315" aria-hidden="true">315</data><span class="sr-only">315 weekly npm downloads for @pintora/standalone</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-bryntum-gantt" data-pagefind-title="Bryntum Gantt"><a href="https://bryntum.com/products/gantt/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Bryntum Gantt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial Gantt chart component with a React wrapper.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="254" title="254 weekly npm downloads for @bryntum/gantt-react"><data value="254" aria-hidden="true">254</data><span class="sr-only">254 weekly npm downloads for @bryntum/gantt-react</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kedro-viz" data-pagefind-title="kedro-viz"><a href="https://github.com/kedro-org/kedro-viz" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">kedro-viz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React-based viewer for Kedro data pipelines.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="230" title="230 weekly npm downloads for @quantumblack/kedro-viz"><data value="230" aria-hidden="true">230</data><span class="sr-only">230 weekly npm downloads for @quantumblack/kedro-viz</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-azimutt" data-pagefind-title="Azimutt"><a href="https://azimutt.app" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Azimutt<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An explorer and analyzer for large database schemas.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="159" title="159 weekly npm downloads for azimutt"><data value="159" aria-hidden="true">159</data><span class="sr-only">159 weekly npm downloads for azimutt</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-isoflow" data-pagefind-title="Isoflow"><a href="https://isoflow.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Isoflow<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A React component for isometric network diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="121" title="121 weekly npm downloads for isoflow"><data value="121" aria-hidden="true">121</data><span class="sr-only">121 weekly npm downloads for isoflow</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-svgbob" data-pagefind-title="Svgbob"><a href="https://github.com/ivanceras/svgbob" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Svgbob<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that converts text drawings into SVG.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="106" title="106 weekly npm downloads for bob-wasm"><data value="106" aria-hidden="true">106</data><span class="sr-only">106 weekly npm downloads for bob-wasm</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-railroad-diagrams" data-pagefind-title="Railroad Diagrams"><a href="https://github.com/tabatkins/railroad-diagrams" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Railroad Diagrams<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A JavaScript and Python library for syntax diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore data-downloads="78" title="78 weekly npm downloads for @prantlf/railroad-diagrams"><data value="78" aria-hidden="true">78</data><span class="sr-only">78 weekly npm downloads for @prantlf/railroad-diagrams</span></span>
+</li>
+</ul>
+<p class="library-list-divider" data-pagefind-ignore>Without npm counts</p>
+<ul class="library-rows" role="list">
+<li class="library-row">
+  <h2 class="library-name" id="library-chartdb" data-pagefind-title="ChartDB"><a href="https://chartdb.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ChartDB<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open-source editor for database diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-dhtmlx-diagram" data-pagefind-title="DHTMLX Diagram"><a href="https://dhtmlx.com/docs/products/dhtmlxDiagram/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">DHTMLX Diagram<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial library for flowcharts and organization charts.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-draw-io" data-pagefind-title="draw.io"><a href="https://www.drawio.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">draw.io<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A free diagram editor for the web and desktop.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-eraser" data-pagefind-title="Eraser"><a href="https://www.eraser.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Eraser<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted editor for documents and diagrams as code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-figjam" data-pagefind-title="FigJam"><a href="https://www.figma.com/figjam/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">FigJam<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">The Figma whiteboard for diagrams and workshops.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-gephi-lite" data-pagefind-title="Gephi Lite"><a href="https://lite.gephi.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Gephi Lite<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web version of the Gephi network analysis tool.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-graphviz" data-pagefind-title="Graphviz"><a href="https://graphviz.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Graphviz<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A graph layout program for the DOT language.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-icepanel" data-pagefind-title="IcePanel"><a href="https://icepanel.io/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">IcePanel<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted tool for C4 model architecture diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-json-canvas" data-pagefind-title="JSON Canvas"><a href="https://jsoncanvas.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">JSON Canvas<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">An open file format for infinite canvas data from Obsidian.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-keylines" data-pagefind-title="KeyLines"><a href="https://cambridge-intelligence.com/keylines/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">KeyLines<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial JavaScript toolkit for graph visualization.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-kroki" data-pagefind-title="Kroki"><a href="https://kroki.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Kroki<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service with one API that turns text into diagrams using Mermaid, PlantUML, and others.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-lucidchart" data-pagefind-title="Lucidchart"><a href="https://lucid.co/lucidchart" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Lucidchart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted diagram tool with data links and templates.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-chart" data-pagefind-title="Mermaid Chart"><a href="https://mermaid.ai" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mermaid Chart<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A hosted editor for Mermaid with teams and AI features.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-live-editor" data-pagefind-title="Mermaid Live Editor"><a href="https://mermaid.live" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mermaid Live Editor<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web editor for writing and sharing Mermaid diagrams.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-rust-renderer" data-pagefind-title="Mermaid Rust Renderer"><a href="https://github.com/1jehuang/mermaid-rs-renderer" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Mermaid Rust Renderer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A native renderer for Mermaid diagrams written in Rust.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-mermaid-ink" data-pagefind-title="mermaid.ink"><a href="https://mermaid.ink" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">mermaid.ink<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A service that returns images for Mermaid text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-ogma" data-pagefind-title="Ogma"><a href="https://doc.linkurious.com/ogma/latest/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Ogma<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial graph visualization library from Linkurious.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-pele" data-pagefind-title="Pele"><a href="https://github.com/obsidianmd/pele" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Pele<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A Mermaid renderer from the makers of Obsidian, focused on speed.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-plantuml" data-pagefind-title="PlantUML"><a href="https://plantuml.com" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">PlantUML<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool that draws UML diagrams from text files.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-quickdbd" data-pagefind-title="QuickDBD"><a href="https://www.quickdatabasediagrams.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">QuickDBD<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web tool that draws database diagrams from text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-react-flow-ui" data-pagefind-title="React Flow UI"><a href="https://reactflow.dev/ui" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">React Flow UI<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A registry of shadcn/ui components for React Flow.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-regraph" data-pagefind-title="ReGraph"><a href="https://cambridge-intelligence.com/regraph/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">ReGraph<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial React toolkit for graph visualization.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-sequencediagram-org" data-pagefind-title="SequenceDiagram.org"><a href="https://sequencediagram.org" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">SequenceDiagram.org<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web editor that draws UML sequence diagrams from text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-structurizr" data-pagefind-title="Structurizr"><a href="https://structurizr.com/" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Structurizr<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A tool set for C4 diagrams defined as code.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-swimlanes" data-pagefind-title="Swimlanes"><a href="https://swimlanes.io" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">Swimlanes<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A web tool that draws sequence diagrams from text.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-www-sql-designer" data-pagefind-title="WWW SQL Designer"><a href="https://github.com/ondras/wwwsqldesigner" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">WWW SQL Designer<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A browser tool for drawing database schemas.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+<li class="library-row">
+  <h2 class="library-name" id="library-yfiles-for-html" data-pagefind-title="yFiles for HTML"><a href="https://www.yfiles.com/the-yfiles-sdk/web/yfiles-for-html" target="_blank" rel="noopener noreferrer" aria-describedby="new-tab-hint">yFiles for HTML<span class="library-external-arrow" aria-hidden="true" data-pagefind-ignore>↗</span></a></h2>
+  <p class="library-bio">A commercial SDK for graph editing and automatic layout.</p>
+  <span class="library-downloads" data-pagefind-ignore title="Weekly npm downloads unavailable"><span aria-hidden="true">—</span><span class="sr-only">Weekly npm downloads unavailable</span></span>
+</li>
+</ul>
+</div>
+
+<div class="directory-links not-prose" data-pagefind-ignore>
+  <a href="/diagrams">Diagrams &amp; flow editors<span class="library-icon library-icon-next" aria-hidden="true"> →</span></a>
+  <a href="/tasks/build-a-node-editor.md" download>Download Markdown</a>
+</div>

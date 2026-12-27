@@ -1,4 +1,54 @@
-import type { Entry, Topic } from '../content/guide.ts'
+import type { Entry, Guide, PackedGuide, Topic } from '../content/guide.ts'
+
+type SharedValues = Pick<
+  Entry,
+  'keywords' | 'packageName' | 'downloads' | 'license' | 'runtime' | 'focus' | 'tags' | 'criteria' | 'pricing' | 'avoidWhen'
+>
+
+/**
+ * Gives the values an entry has until someone reviews it.
+ *
+ * `pack` leaves them out of page data and {@link unpack} puts them back.
+ *
+ * @param topic - The category that supplies the general advice.
+ */
+export function defaults(topic: Topic): SharedValues {
+  return {
+    keywords: [],
+    packageName: null,
+    downloads: null,
+    license: 'Unknown',
+    runtime: 'Unknown',
+    focus: topic.title,
+    tags: [],
+    criteria: {},
+    pricing: 'Unknown',
+    avoidWhen: topic.avoidWhen,
+  }
+}
+
+/**
+ * Restores the full guide from the data a page embeds.
+ *
+ * `loadGuide` calls this once when a cards page starts.
+ *
+ * @param data - The output of `pack`.
+ * @returns The guide with every value filled in.
+ *
+ * @example
+ * ```ts
+ * const { entries } = unpack(JSON.parse(script.textContent!))
+ * ```
+ */
+export function unpack(data: PackedGuide): Guide {
+  const topics = new Map(data.topics.map((topic) => [topic.id, topic]))
+  const entries = data.entries.map((entry) => {
+    const topic = topics.get(entry.category)
+    if (!topic) throw new Error(`Unknown category ${entry.category}`)
+    return { ...defaults(topic), ...entry }
+  })
+  return { ...data, entries }
+}
 
 export function normalize(text: string) {
   return text

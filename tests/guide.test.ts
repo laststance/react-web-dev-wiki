@@ -137,7 +137,7 @@ test('the catalog matches packages and recovers from incompatible filters', asyn
   const search = guide.getByRole('searchbox')
 
   // Act
-  await search.fill('@tanstack/react-query')
+  await search.fill('@xyflow/react')
   await expect(guide.getByRole('status')).toHaveText('1 result')
   await guide.getByLabel('All pricing').selectOption('Free + paid')
   await guide.getByRole('button', { name: 'Clear filters' }).click()
@@ -344,7 +344,7 @@ test('a tool has the same name link and download count on the home page and its 
   const category = await read('/data-fetching')
 
   // Assert
-  expect(home.count).toContain('28M')
+  expect(home.count).toContain('24.5M')
   expect(home).toEqual(category)
 })
 
@@ -597,4 +597,60 @@ test('small screens show the whole site name without touching the search button'
       expect.soft(searchLeft - nameRight, `Space before search on ${url} at ${width}`).toBeGreaterThanOrEqual(8)
     }
   }
+})
+
+test('the homepage offers another try when the list of tools does not load', async ({ page }) => {
+  // Arrange
+  let isOffline = true
+  await page.route('**/guide.json', (route) => (isOffline ? route.abort() : route.continue()))
+  await page.goto('/')
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toBeVisible()
+
+  // Act
+  isOffline = false
+  await page.getByRole('button', { name: 'Try again' }).click()
+
+  // Assert
+  await expect(page.locator('decision-cards .library-row').first()).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toHaveCount(0)
+})
+
+test('picks from a category page stay in the comparison when the homepage list arrives late', async ({ page }) => {
+  // Arrange
+  let releaseList = () => {}
+  const isAddressUpdated = new Promise<void>((resolve) => (releaseList = resolve))
+  await page.route('**/guide.json', async (route) => {
+    await isAddressUpdated
+    await route.continue()
+  })
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+
+  // Act
+  await page.getByRole('banner').getByRole('link', { name: 'Decision Cards' }).click()
+  await expect(page).toHaveURL('/')
+  releaseList()
+
+  // Assert
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove TanStack Query' })).toBeVisible()
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+  await expect(page).toHaveURL('/?compare=tanstack-query%2Cswr')
+})
+
+test('picks from a category page survive a failed homepage download and a second try', async ({ page }) => {
+  // Arrange
+  let isOffline = true
+  await page.route('**/guide.json', (route) => (isOffline ? route.abort() : route.continue()))
+  await page.goto('/data-fetching?compare=tanstack-query,swr')
+  await page.getByRole('banner').getByRole('link', { name: 'Decision Cards' }).click()
+  await expect(page.getByRole('heading', { name: 'The list did not load' })).toBeVisible()
+  await expect(page).toHaveURL('/')
+  isOffline = false
+
+  // Act
+  await page.getByRole('button', { name: 'Try again' }).click()
+
+  // Assert
+  await expect(page.locator('[data-tray]').getByRole('button', { name: 'Remove SWR' })).toBeVisible()
+  await expect(page).toHaveURL('/?compare=tanstack-query%2Cswr')
 })
