@@ -6,7 +6,7 @@ The site build does not read this folder.
 
 ## Approved themes
 
-The owner approved both on October 24, 2026. The record is [`round-02/approved.json`](react-library-directions-20261024/round-02/approved.json). These two images are the unedited originals, because the color tokens were measured from them.
+The owner approved both on October 24, 2026. The record is [`round-02/approved.json`](react-library-directions-20261024/round-02/approved.json). These two images are the unedited originals, because the first color tokens were measured from them. On December 27, 2026 the owner changed the base color from green to dark blue. The images keep the earlier green, and `DESIGN.md` holds the current colors.
 
 | Light: L2, Soft Panels | Dark: D1, Familiar Docs |
 |---|---|

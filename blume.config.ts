@@ -10,8 +10,8 @@ export default defineConfig({
   integrations: [directorySearch],
   redirects: [...overviewRedirects, ...markdownRedirects],
   theme: {
-    accent: { light: "#08795a", dark: "#6ce8bd" },
-    background: { light: "#ffffff", dark: "#0d1110" },
+    accent: { light: "#1d4b8f", dark: "#8db8f8" },
+    background: { light: "#ffffff", dark: "#0b1322" },
     mode: "system",
     radius: "md",
   },

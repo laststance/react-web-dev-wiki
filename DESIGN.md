@@ -12,6 +12,8 @@ Approval record: `design/react-library-directions-20261024/round-02/approved.jso
 
 On December 27, 2026 the user compared four working builds, `decision-cards`, `stack-finder`, `compare-workspace`, and `integrated`, and chose `decision-cards`. Pull request #6 shipped it. Do not add the task finder or the editable comparison table from the other builds unless the user asks.
 
+On December 27, 2026 the user changed the base color from green to dark blue. Only the colors changed. The layout, type, spacing, and the places that use color still follow L2 and D1, so the approved images show the earlier green palette.
+
 ## Layout
 
 - English interface and editorial content.
@@ -29,15 +31,17 @@ On December 27, 2026 the user compared four working builds, `decision-cards`, `s
 
 | Token | Light | Dark |
 |---|---|---|
-| Background | `#ffffff` | `#0d1110` |
-| Reading canvas | `#f5f9f8` | `#0d1110` |
-| Card | `#ffffff` | `#111715` |
-| Text | `#102022` | `#f5f7fa` |
-| Secondary text | `#5d6b70` | `#bec7d2` |
-| Accent | `#08795a` | `#6ce8bd` |
-| Border | `#dfe7e4` | `#2c3535` |
+| Background | `#ffffff` | `#0b1322` |
+| Reading canvas | `#f4f7fb` | `#0b1322` |
+| Card | `#ffffff` | `#111c30` |
+| Muted surface | `#eef2f8` | `#18233a` |
+| Selected surface | `#e6eefa` | `#1a2c4d` |
+| Text | `#101c2e` | `#f3f6fb` |
+| Secondary text | `#586579` | `#b7c3d6` |
+| Accent | `#1d4b8f` | `#8db8f8` |
+| Border | `#dbe2ec` | `#283650` |
 
-Dark colors were calibrated against the approved D1 image after the user's October 24 feedback. Median samples from empty areas give `#0d1110` for the canvas, header, and sidebar; `#111715` for cards; `#141a18` for the purpose note; and `#162720` for the selected category. The reference contains slight texture, so use these flat surface colors rather than a brighter green approximation. Supporting text and borders use neutral gray tones; the mint accent remains distinct.
+The accent is a dark blue in the light theme and a pale blue in the dark theme. Do not move it toward cyan. The dark theme uses navy surfaces: `#0b1322` for the canvas, header, and sidebar, `#111c30` for cards, and `#1a2c4d` for the selected category. Supporting text and borders take a muted tone of the same blue, and the accent stays distinct from them. All text keeps a contrast of at least 4.5:1.
 
 Use Blume's Inter font, 15px linked names, 14px bios, and tabular numerals for counts. Keep desktop page titles at 40px and preserve visible keyboard focus and reduced-motion settings.
 
