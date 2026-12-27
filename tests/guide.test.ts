@@ -494,7 +494,48 @@ test('the not-found page keeps search beside the theme button at the right edge'
 
   // Assert
   expect(theme.x + theme.width).toBeGreaterThan(1380)
+  expect(theme.x + theme.width).toBeLessThanOrEqual(1440)
+  expect(theme.x - (search.x + search.width)).toBeGreaterThanOrEqual(0)
   expect(theme.x - (search.x + search.width)).toBeLessThanOrEqual(16)
+})
+
+test('a chosen filter keeps its full accent edge under the pointer and keyboard focus', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const chosen = page.getByRole('button', { name: 'All uses' })
+  const other = page.getByRole('button', { name: 'Headless', exact: true })
+  await expect(chosen).toHaveCSS('border-top-color', 'rgb(8, 121, 90)')
+
+  // Act
+  await chosen.hover()
+
+  // Assert
+  await expect(chosen).toHaveCSS('border-top-color', 'rgb(8, 121, 90)')
+
+  // Act: arrive by keyboard from the filter before it
+  await other.hover()
+  await page.getByLabel('Sort by').focus()
+  await page.keyboard.press('Tab')
+
+  // Assert
+  await expect(chosen).toBeFocused()
+  await expect(chosen).toHaveCSS('border-top-color', 'rgb(8, 121, 90)')
+  await expect(other).not.toHaveCSS('border-top-color', 'rgb(8, 121, 90)')
+})
+
+test('the main Compare button stays filled when it has keyboard focus', async ({ page }) => {
+  // Arrange
+  await page.goto('/?compare=tanstack-query,swr')
+  const compare = page.getByRole('button', { name: 'Compare (2/3)' })
+  await compare.waitFor()
+
+  // Act
+  await page.getByRole('button', { name: 'Clear', exact: true }).focus()
+  await page.keyboard.press('Tab')
+
+  // Assert
+  await expect(compare).toBeFocused()
+  await expect(compare).toHaveCSS('background-color', 'rgb(8, 121, 90)')
 })
 
 test('a 320px phone shows the whole name of every sort order', async ({ page }) => {

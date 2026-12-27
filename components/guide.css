@@ -49,8 +49,8 @@
 [data-theme="dark"] .guide select { color-scheme: dark; }
 /* The longest category would set this width and squeeze the search field. */
 .guide [data-toolbar] select[aria-label="All categories"] { max-width: 210px; }
-/* Hover previews the pressed look with a softer edge, so only a chosen control has the full accent border. */
-.guide .control:is(:hover:enabled,:focus-visible) { background-color: var(--tint); border-color: var(--library-border-hover); color: var(--accent); }
+/* Hover previews the pressed look with a softer edge. Chosen and filled controls keep their own colors. */
+.guide .control:not(.solid,[aria-pressed="true"]):is(:hover:enabled,:focus-visible) { background-color: var(--tint); border-color: var(--library-border-hover); color: var(--accent); }
 .guide .control[aria-pressed="true"] { background-color: var(--tint); border-color: var(--accent); color: var(--accent); }
 .guide .control.solid { background: var(--accent); border-color: var(--accent); color: var(--blume-background); font-weight: 600; }
 .guide .control.solid:hover:enabled { background: color-mix(in srgb,var(--accent) 85%,var(--ink)); border-color: transparent; color: var(--blume-background); }
