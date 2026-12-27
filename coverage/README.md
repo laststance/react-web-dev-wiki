@@ -33,6 +33,8 @@ Widely used projects that went quiet stay in, with a note in Quick view.
 
 A second review on December 28 used sources that the first one had not opened: newsletters and launch weeks from July to December 2026, MCP and agent skill directories, marketplaces of hosting and data services, the shadcn/ui registry index, about 30 more curated lists, and the dependencies of 287 open-source apps. It found about 520 more tools. It also showed that the first review had left out about 1,100 tools in one step, all with the same reason. Each of them was read again. About 790 are listed now, and the others have their own reason.
 
+A third review, also on December 28, opened 88 more curated lists and searched again through four providers, theme by theme. It found 426 more tools, most of them coding agents and agent skills. In `candidates.tsv` its rows carry the source `Third review` or `Web search`.
+
 npm packages and GitHub search results are not listed one by one in `candidates.tsv`, because most are dependencies of other packages or unrelated apps.
 
 ## How complete it is
@@ -44,10 +46,12 @@ No review can prove that nothing is missing. Curated lists that no review had op
 | After the first review | Five lists about React, React Native, Node.js, and Bun | 573 | 517 (90%) |
 | After the second review | Twelve lists about Cloudflare, analytics, observability, databases, GraphQL, serverless, AI agents, command-line tools, Playwright, and progressive web apps | 225 | 163 (72%) |
 | After adding those | Thirteen lists about headless CMS, Jamstack, LangChain, MCP servers, micro front-ends, i18n, Vitest, WebAssembly, web scraping, and code analysis | 141 | 120 (85%) |
+| Before the third review | 32 lists about coding agents, agent skills, LLM operations, charts, WebRTC, NestJS, Prisma, Firebase, Ionic, Expo, accessibility, and other themes | 583 | 471 (81%) |
+| After adding most of those | 26 lists, most of them about coding agents, agent harnesses, agent skills, and MCP | 528 | 485 (92%) |
 
-Everything that these lists showed to be missing is listed now, so the directory holds every project that fits from all 30 lists. The next unread list will still show gaps. The second measure was lowest for database clients (27 of 44) and highest for command-line frameworks (11 of 11).
+Everything that these lists showed to be missing is listed now, so the directory holds every project that fits from all of them. The next unread list will still show gaps. In the 32 lists before the third review, the directory had 93% of the projects on lists about other themes, but only 63% on lists about coding agents and agent skills. In the last 26 lists that second figure was 92%.
 
-(Web searches had opened awesome-react-components, awesome-react-native, and awesome-graphql before, so those results may run a little high.)
+(Web searches had opened awesome-react-components, awesome-react-native, awesome-graphql, and two of the last 26 lists before, so those results may run a little high. The third review also read 30 lists that earlier searches had opened. They are not in the table.)
 
 New tools appear every week, most of all among coding agents, agent skills, and React Native modules. Expect those categories to fall behind first.
 
@@ -57,7 +61,7 @@ New tools appear every week, most of all among coding agents, agent skills, and 
 - The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com`, `gqty.dev`, and `danfo.jsdata.org`. These entries point to the repository instead.
 - The npm package's repository was compared with the official page. Packages from third parties do not supply a product's download count.
 - The repository's archive flag and last commit were read.
-- Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,970 were also read against the official page: those that shared few words with the texts, those that named a company the texts did not mention, the 480 most used tools, and a random sample. In the random sample of 240, two texts were wrong. The other texts, about 5,400, were not read one by one, so a small share of mistakes remains.
+- Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,970 were also read against the official page: those that shared few words with the texts, those that named a company the texts did not mention, the 480 most used tools, and a random sample. In the random sample of 240, two texts were wrong. The other texts of the first two reviews, about 5,400, were not read one by one, so a small share of mistakes remains. The texts of the third review were written from the README, the repository description, or the official page of each project.
 - The official pages and documentation start pages were searched for closing notices. Services that close are left out, or carry a note when the open-source project continues. `pnpm run pages:check` repeats this search.
 
 ## Repeat the review
