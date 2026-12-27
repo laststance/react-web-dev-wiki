@@ -6428,14 +6428,14 @@ export const libraries: Library[] = [
     "goodFor": "Exploring a searchable catalog implementation and reusable AI workflows.",
     "monogram": "Ra",
     "kind": "Reference app",
-    "official": "https://github.com/raycast/preset-explorer",
+    "official": "https://ray.so/presets",
     "keywords": [],
     "sourceIds": [
       194
     ],
     "references": [],
     "sourceStatus": "available",
-    "caveat": "The repository is archived."
+    "caveat": "The source code is now in the raycast/ray-so repository."
   },
   {
     "id": "rc-notification",
@@ -8385,14 +8385,13 @@ export const libraries: Library[] = [
     "goodFor": "Showing how code evolves during a tutorial or presentation.",
     "monogram": "Sh",
     "kind": "Library / tool",
-    "official": "https://github.com/shikijs/shiki-magic-move#readme",
+    "official": "https://shiki.style/packages/magic-move",
     "keywords": [],
     "sourceIds": [
       489
     ],
     "references": [],
-    "sourceStatus": "available",
-    "caveat": "The repository is archived."
+    "sourceStatus": "available"
   },
   {
     "id": "shortest",
