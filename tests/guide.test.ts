@@ -280,6 +280,24 @@ test('closing a shared comparison keeps the picks and does not reopen the table 
   await expect(page.getByRole('dialog')).toBeHidden()
 })
 
+test('choosing a search result over an open comparison shows the chosen tool, not the table', async ({ page }) => {
+  // Arrange
+  await page.goto('/?compare=tanstack-query,swr')
+  await page.getByRole('button', { name: 'Compare (2/3)' }).click()
+  await expect(page.getByRole('dialog', { name: 'Compare libraries' })).toBeVisible()
+
+  // Act
+  await page.keyboard.press('ControlOrMeta+k')
+  await page.getByRole('combobox', { name: 'Search libraries' }).fill('@tanstack/react-query')
+  await page.locator('[data-blume-search-results] a[href="/data-fetching#library-tanstack-query"]').click()
+
+  // Assert
+  await expect(page.getByRole('heading', { name: 'Data fetching', exact: true })).toBeVisible()
+  await expect(page).toHaveURL('/data-fetching?compare=tanstack-query%2Cswr#library-tanstack-query')
+  await expect(page.getByRole('dialog')).toBeHidden()
+  await expect(page.getByRole('button', { name: 'Compare (2/3)' })).toBeEnabled()
+})
+
 test('advice written for a whole category does not read as a verdict on one tool', async ({ page }) => {
   // Arrange
   const card = (name: string) =>

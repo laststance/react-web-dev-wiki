@@ -91,22 +91,18 @@ export class Shortlist {
     }
     // The address names the open table, so a copied link opens the same one.
     this.modal.addEventListener('close', () => sync({ view: '' }))
-    // Astro swaps the page before it updates the address, which drops the picks carried over from the last page.
-    document.addEventListener(
-      'astro:page-load',
-      () => {
-        if (root.isConnected && this.selected.length) sync({ [key]: this.selected.map((entry) => entry.id).join(',') })
-      },
-      { once: true },
-    )
+    // Astro swaps the page before it updates the address, so wait until the address belongs to this page.
+    document.addEventListener('astro:page-load', () => root.isConnected && this.arrive(), { once: true })
   }
 
   /**
-   * Opens the comparison table for a visitor who arrives through a copied comparison link.
+   * Matches the page to its address once a visit or an in-site navigation has finished.
    *
-   * `setupCards` calls this once, after it renders the first cards and the tray.
+   * The constructor schedules this for Astro's first `astro:page-load`. It writes picks carried
+   * over from the last page back to the address, and opens the table for a copied comparison link.
    */
-  openShared() {
+  private arrive() {
+    if (this.selected.length) sync({ [this.key]: this.selected.map((entry) => entry.id).join(',') })
     const isShared = new URLSearchParams(location.search).get('view') === 'compare'
     if (isShared && this.selected.length > 1) this.compare()
   }
@@ -114,7 +110,7 @@ export class Shortlist {
   /**
    * Opens the comparison table and records that in the address.
    *
-   * The tray's Compare button and `openShared` call this.
+   * The tray's Compare button and `arrive` call this.
    */
   private compare() {
     this.modal.replaceChildren(button('Close', () => this.modal.close(), 'control close'), this.matrix())

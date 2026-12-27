@@ -210,5 +210,4 @@ export function setupCards(root: HTMLElement) {
     window.addEventListener('popstate', reveal)
     reveal()
   }
-  list.openShared()
 }
