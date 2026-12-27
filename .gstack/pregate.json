@@ -10,7 +10,7 @@
     {
       "finding": "env.kv",
       "paths": ["content/npm-packages.json"],
-      "patterns": ["@convex-dev/auth", "@neondatabase/auth", "@supabase/auth-js"],
+      "patterns": ["@convex-dev/auth", "@hono/auth-js", "@hono/clerk-auth", "@neondatabase/auth", "@supabase/auth-js"],
       "reason": "Public npm package names under an organization. Their entry ids contain the word auth."
     },
     {
