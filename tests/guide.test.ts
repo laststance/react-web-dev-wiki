@@ -150,6 +150,21 @@ test('the catalog matches packages and recovers from incompatible filters', asyn
   await expect(guide.getByRole('link', { name: /Auth0/ })).toBeVisible()
 })
 
+test('a search in Japanese says that no tool matches instead of listing every tool', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const guide = page.locator('decision-cards')
+  await guide.locator('[data-pick]').first().waitFor()
+
+  // Act
+  await guide.getByRole('searchbox').fill('フォーム')
+
+  // Assert
+  await expect(guide.getByRole('status')).toHaveText('0 results')
+  await expect(guide.getByRole('heading', { name: 'No matching tools' })).toBeVisible()
+  await expect(guide.locator('[data-pick]')).toHaveCount(0)
+})
+
 test('choosing a tool tells visitors why tools from other categories cannot be compared', async ({ page }) => {
   // Arrange
   await page.setViewportSize({ width: 390, height: 780 })

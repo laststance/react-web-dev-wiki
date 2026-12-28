@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { guide, pack } from '../content/guide.ts'
-import { order, restore, unpack } from '../components/guide-model.ts'
+import { matches, order, restore, unpack } from '../components/guide-model.ts'
 
 test('every task has a related task and every candidate has decision guidance', () => {
   // Arrange
@@ -55,6 +55,30 @@ test('editorial order and download order are independent', () => {
   // Assert
   assert.equal(ranked[0].id, 'tanstack-query')
   assert.deepEqual(popular, entries)
+})
+
+test('a card search reads letters of every script and still ignores punctuation', () => {
+  // Arrange
+  const { entries, topics } = guide()
+  const find = (query: string) =>
+    entries
+      .filter((entry) => matches(entry, topics.find((topic) => topic.id === entry.category)!, query))
+      .map((entry) => entry.id)
+
+  // Act
+  const japanese = find('フォーム')
+  const mixed = find('フォーム zod')
+  const accented = find('Icônes')
+  const punctuated = find('@tanstack/react-query')
+  const symbolOnly = find('@')
+
+  // Assert
+  assert.equal(japanese.length, 0)
+  assert.equal(mixed.length, 0)
+  assert.ok(accented.includes('ic-nes'))
+  assert.ok(punctuated.includes('tanstack-query'))
+  // The first key of "@tanstack" must not empty the list.
+  assert.equal(symbolOnly.length, entries.length)
 })
 
 test('the smaller page data restores every detail that cards and comparisons show', () => {
