@@ -41,6 +41,16 @@ export function link(label: string, url: string, external = false) {
   return node
 }
 
+/**
+ * Links to a tool's official source, or says that the source is gone.
+ *
+ * Quick view and the comparison table call this.
+ */
+function sourceLink(entry: Entry, label: string) {
+  if (entry.sourceStatus === 'unavailable') return el('span', 'muted', 'Source unavailable')
+  return link(label, entry.official, true)
+}
+
 export function choice(values: string[], label: string, current = '') {
   const select = el('select', 'control', new Option(label, ''), ...values.map((v) => new Option(v, v)))
   select.setAttribute('aria-label', label)
@@ -289,7 +299,6 @@ export class Shortlist {
       runtime,
       packageName,
       version,
-      official,
     } = entry
     const title = el('h2', '', name)
     title.id = 'inspect-title'
@@ -323,7 +332,7 @@ export class Shortlist {
       el(
         'div',
         'guide-actions',
-        link('Official source', official, true),
+        sourceLink(entry, 'Official source'),
         ...(entry.pricingUrl ? [link('Pricing and plans', entry.pricingUrl, true)] : []),
         ...(pick ? [pick] : []),
       ),
@@ -369,7 +378,7 @@ export class Shortlist {
     row('Package license', (e) => e.license)
     row('Runtime', (e) => e.runtime)
     row('Weekly npm', usage)
-    row('Source', (e) => link('Official docs', e.official, true))
+    row('Source', (e) => sourceLink(e, 'Official docs'))
     table.append(body)
     const scroll = el('div', 'matrix-scroll', table)
     scroll.tabIndex = 0

@@ -30,7 +30,7 @@ jobs:
             text: |
               These official pages show a closing notice, a title without the tool name, or an error. Text in code marks comes from the pages.
 
-              Fix the entry in `content/libraries.ts`, or run `pnpm run pages:check --accept` when the page is fine.
+              Fix the entry in `content/libraries.ts`, or run `pnpm run pages:check <address> --accept` when the page is fine.
           - subject: repositories
             script: scripts/check-repositories.ts
             title: Repositories that need a look

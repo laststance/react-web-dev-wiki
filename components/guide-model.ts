@@ -2,7 +2,7 @@ import type { Entry, Guide, PackedGuide, Topic } from '../content/guide.ts'
 
 type SharedValues = Pick<
   Entry,
-  'keywords' | 'packageName' | 'downloads' | 'license' | 'runtime' | 'focus' | 'tags' | 'criteria' | 'pricing' | 'avoidWhen'
+  'sourceStatus' | 'keywords' | 'packageName' | 'downloads' | 'license' | 'runtime' | 'focus' | 'tags' | 'criteria' | 'pricing' | 'avoidWhen'
 >
 
 /**
@@ -14,6 +14,7 @@ type SharedValues = Pick<
  */
 export function defaults(topic: Topic): SharedValues {
   return {
+    sourceStatus: 'available',
     keywords: [],
     packageName: null,
     downloads: null,

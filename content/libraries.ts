@@ -5767,7 +5767,7 @@ export const libraries: Library[] = [
     "goodFor": "Starting a design system from coordinated component recipes.",
     "monogram": "Pa",
     "kind": "UI toolkit",
-    "official": "https://park-ui.com/docs/introduction",
+    "official": "https://github.com/chakra-ui/park-ui",
     "keywords": [],
     "sourceIds": [
       520
@@ -6029,13 +6029,14 @@ export const libraries: Library[] = [
     "goodFor": "Publishing repository-based content through a dedicated reading interface.",
     "monogram": "pl",
     "kind": "Publishing tool",
+    "caveat": "The service has ended. Its website and its repository are gone.",
     "official": "https://plok.sh/guide",
     "keywords": [],
     "sourceIds": [
       174
     ],
     "references": [],
-    "sourceStatus": "available"
+    "sourceStatus": "unavailable"
   },
   {
     "id": "plotly-js",
@@ -7744,7 +7745,7 @@ export const libraries: Library[] = [
     "goodFor": "Highlighting features and explaining workflows inside the application.",
     "monogram": "Re",
     "kind": "Library / tool",
-    "official": "https://docs.reactour.dev/tour/quickstart",
+    "official": "https://github.com/elrumordelaluz/reactour/tree/main/packages/tour",
     "keywords": [],
     "sourceIds": [
       508
@@ -13315,7 +13316,7 @@ export const libraries: Library[] = [
   {"id":"syft","name":"Syft","category":"security","description":"A tool that lists the software inside images and folders.","goodFor":"Creating a software bill of materials for a release.","monogram":"Sy","kind":"Library / tool","official":"https://github.com/anchore/syft","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"trivy","name":"Trivy","category":"security","description":"A scanner for containers, dependencies, secrets, and configuration.","goodFor":"Checking a Docker image and lockfile before deployment.","monogram":"Tr","kind":"Library / tool","official":"https://trivy.dev/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"trufflehog","name":"TruffleHog","category":"security","description":"A scanner that finds leaked secrets and checks if they still work.","goodFor":"Searching Git history and storage for live credentials.","monogram":"Tr","kind":"Library / tool","official":"https://trufflesecurity.com/trufflehog","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
-  {"id":"trustcaptcha","name":"TrustCaptcha","category":"security","description":"A European CAPTCHA service that works without puzzles.","goodFor":"Blocking form bots under strict privacy rules.","monogram":"Tr","kind":"Library / tool","official":"https://www.trustcomponent.com/en","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
+  {"id":"trustcaptcha","name":"TrustCaptcha","category":"security","description":"A European CAPTCHA service that works without puzzles.","goodFor":"Blocking form bots under strict privacy rules.","monogram":"Tr","kind":"Library / tool","official":"https://www.trustcomponent.com/en/products/captcha","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"trusted-types","name":"Trusted Types","category":"security","description":"A browser standard that blocks unsafe strings in DOM functions.","goodFor":"Preventing script injection in a large client-side app.","monogram":"Tr","kind":"Library / tool","official":"https://github.com/w3c/trusted-types","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"tweetnacl-js","name":"TweetNaCl.js","category":"security","description":"A small port of the NaCl cryptography library.","goodFor":"Signing and encrypting messages with few settings.","monogram":"Tw","kind":"Library / tool","official":"https://tweetnacl.js.org/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"typage","name":"typage","category":"security","description":"A TypeScript implementation of the age file encryption format.","goodFor":"Encrypting files in a browser for the age command-line tool.","monogram":"ty","kind":"Library / tool","official":"https://github.com/FiloSottile/typage","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
@@ -14922,7 +14923,7 @@ export const libraries: Library[] = [
   {"id":"cloudflare-vectorize","name":"Cloudflare Vectorize","category":"ai-operations","description":"A vector database from Cloudflare, used by applications built on Workers.","goodFor":"Storing embeddings next to a Worker to build semantic search or retrieval features.","monogram":"Cl","kind":"Library / tool","official":"https://developers.cloudflare.com/vectorize/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"confident-ai","name":"Confident AI","category":"ai-operations","description":"A hosted platform for evals and tracing from the makers of DeepEval.","goodFor":"Sharing test datasets and quality reports with non-engineers.","monogram":"Co","kind":"Library / tool","official":"https://www.confident-ai.com/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"context-dev","name":"Context.dev","category":"ai-operations","description":"An API that returns pages, sites, and search results as Markdown or JSON.","goodFor":"Filling onboarding forms or prompts with data from a company site.","monogram":"Co","kind":"Library / tool","official":"https://www.context.dev/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
-  {"id":"contextforge","name":"ContextForge","category":"ai-operations","description":"An open-source gateway from IBM that joins MCP servers, agents, and APIs.","goodFor":"Giving agents one address with access rules and logs for all tools.","monogram":"Co","kind":"Library / tool","official":"https://ibm.github.io/mcp-context-forge/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
+  {"id":"contextforge","name":"ContextForge","category":"ai-operations","description":"An open-source gateway from IBM that joins MCP servers, agents, and APIs.","goodFor":"Giving agents one address with access rules and logs for all tools.","monogram":"Co","kind":"Library / tool","official":"https://ibm.github.io/mcp-context-forge/latest/","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"contextual-ai","name":"Contextual AI","category":"ai-operations","description":"A hosted retrieval platform with a Node.js client.","goodFor":"Answering questions from a company's documents.","monogram":"Co","kind":"Library / tool","official":"https://contextual.ai","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"coval","name":"Coval","category":"ai-operations","description":"A platform for simulating and evaluating voice agents.","goodFor":"Checking a voice agent for errors after each change.","monogram":"Co","kind":"Library / tool","official":"https://www.coval.ai","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},
   {"id":"coze-loop","name":"Coze Loop","category":"ai-operations","description":"An open-source platform for debugging, evaluating, and monitoring agents.","goodFor":"Comparing prompt versions and tracing agent runs on private servers.","monogram":"Co","kind":"Library / tool","official":"https://github.com/coze-dev/coze-loop","keywords":[],"sourceIds":[],"references":[],"sourceStatus":"available"},

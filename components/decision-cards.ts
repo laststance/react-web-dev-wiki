@@ -4,11 +4,14 @@ import type { Entry, Guide } from '../content/guide.ts'
 import { loadGuide } from './guide-data.ts'
 
 /**
- * Builds the linked tool name that category pages render on the server.
+ * Builds the tool name that category pages render on the server. A tool whose source is gone has no link.
  *
  * `card` calls this on the homepage, where no server-rendered row exists.
  */
 function sourceName(entry: Entry) {
+  if (entry.sourceStatus === 'unavailable') {
+    return el('h2', 'library-name', entry.name + ' ', el('span', 'library-source-unavailable', 'Source unavailable'))
+  }
   const arrow = el('span', 'library-external-arrow', '↗')
   arrow.setAttribute('aria-hidden', 'true')
   const source = el('a', '', entry.name, arrow)

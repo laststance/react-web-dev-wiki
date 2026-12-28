@@ -27,10 +27,11 @@ const sharedHosts = /(^|\.)(github\.com|npmjs\.com|youtube\.com|reddit\.com)$/;
 // A bot check answers instead of the site, so its title is not the site's title.
 const botCheckTitle = /security checkpoint|just a moment|attention required|access denied|verify you are|forbidden|too many requests/i;
 
-/** Lists each official page once, and `/docs` for sites whose entry links to the start page. */
+/** Lists each official page once, and `/docs` for sites whose entry links to the start page. A source that is known to be gone is left out. */
 function pagesToCheck() {
   const pages = new Map<string, string>();
-  for (const { name, official } of libraries) {
+  for (const { name, official, sourceStatus } of libraries) {
+    if (sourceStatus === "unavailable") continue;
     const { host, origin, pathname } = new URL(official);
     if (sharedHosts.test(host)) continue;
     pages.set(official, name);
@@ -102,9 +103,12 @@ function withoutReviewed(finding: Finding, reviewed: string[] = []): Finding | n
   return { ...page, ...(newTitle ? { title: newTitle } : {}), ...(newNotices.length ? { notices: newNotices } : {}), ...(problem ? { problem } : {}) };
 }
 
-const { values } = parseArgs({ options: { accept: { type: "boolean" }, report: { type: "string" } } });
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { accept: { type: "boolean" }, report: { type: "string" } } });
 const reviewed: ReviewedPages = JSON.parse(await readFile(reviewedFile, "utf8"));
-const pages = pagesToCheck();
+const allPages = pagesToCheck();
+const unknown = positionals.filter((url) => !allPages.some((page) => page.url === url));
+if (unknown.length) throw new Error(`No entry has the page ${unknown.join(", ")}.`);
+const pages = positionals.length ? allPages.filter(({ url }) => positionals.includes(url)) : allPages;
 const findings: Finding[] = [];
 let nextPage = 0;
 await Promise.all(Array.from({ length: parallelRequests }, async () => {
@@ -117,10 +121,14 @@ await Promise.all(Array.from({ length: parallelRequests }, async () => {
 }));
 
 if (values.accept) {
-  // Pages that no longer show the text drop out, so the file does not grow forever.
+  // Pages that no longer show the text drop out, so the file does not grow forever. Pages that this run did not open stay.
+  const others = Object.entries(reviewed).filter(([url]) => allPages.some((page) => page.url === url) && !pages.some((page) => page.url === url));
   const accepted = findings.filter(({ title, notices }) => title || notices).sort((a, b) => a.url.localeCompare(b.url, "en"));
   const rows = accepted.map(({ url, title, notices = [] }) => [url, [...(title ? [title] : []), ...notices].map(fingerprint)]);
-  await writeFile(reviewedFile, `${JSON.stringify(Object.fromEntries(rows), null, 2)}\n`);
+  const allRows = [...others, ...rows].sort(([a], [b]) => String(a).localeCompare(String(b), "en"));
+  await writeFile(reviewedFile, `${JSON.stringify(Object.fromEntries(allRows), null, 2)}\n`);
+  // A page can change after someone read it, so show what this run accepts.
+  for (const { url, title, notices = [] } of accepted) console.log([url, ...(title ? [`  Title: ${title}`] : []), ...notices.map((notice) => `  ${notice}`)].join("\n"));
   console.log(`Saved ${accepted.length} reviewed pages.`);
 } else {
   const open = findings.flatMap((finding) => withoutReviewed(finding, reviewed[finding.url]) ?? []).sort((a, b) => a.name.localeCompare(b.name, "en"));

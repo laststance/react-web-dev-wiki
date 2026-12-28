@@ -165,6 +165,34 @@ test('a search in Japanese says that no tool matches instead of listing every to
   await expect(guide.locator('[data-pick]')).toHaveCount(0)
 })
 
+test('a tool whose source is gone has no link on its card, in quick view, or in the comparison', async ({ page }) => {
+  // Arrange
+  await page.goto('/')
+  const guide = page.locator('decision-cards')
+  await guide.locator('[data-pick]').first().waitFor()
+  await guide.getByRole('searchbox').fill('plok.sh')
+
+  // Act
+  const card = guide.getByRole('listitem').filter({ has: page.getByRole('heading', { name: /^plok\.sh/ }) })
+  await expect(card.getByText('Source unavailable')).toBeVisible()
+  await expect(card.getByRole('link')).toHaveCount(0)
+  await card.getByRole('button', { name: 'Quick view plok.sh' }).click()
+  const quickView = page.getByRole('dialog', { name: 'plok.sh' })
+
+  // Assert
+  await expect(quickView.getByText('Source unavailable')).toBeVisible()
+  await expect(quickView.getByText('The service has ended.')).toBeVisible()
+  await expect(quickView.getByRole('link')).toHaveCount(0)
+
+  // Act
+  await page.goto('/documentation?compare=plok-sh,docusaurus&view=compare')
+
+  // Assert
+  const sources = page.getByRole('row', { name: /^Source/ })
+  await expect(sources.getByText('Source unavailable')).toBeVisible()
+  await expect(sources.getByRole('link', { name: 'Official docs' })).toHaveCount(1)
+})
+
 test('choosing a tool tells visitors why tools from other categories cannot be compared', async ({ page }) => {
   // Arrange
   await page.setViewportSize({ width: 390, height: 780 })

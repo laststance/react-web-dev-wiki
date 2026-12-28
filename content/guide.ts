@@ -60,6 +60,7 @@ export function guide(category?: CategoryId) {
         decision,
         kind,
         references,
+        sourceStatus,
       } = library
       const packageName = npmPackage ?? (id === 'cypress' ? 'cypress' : null)
       const info = packageName ? packages.get(packageName) : undefined
@@ -71,6 +72,7 @@ export function guide(category?: CategoryId) {
         description,
         goodFor,
         official,
+        sourceStatus,
         keywords: [...keywords, ...aliases],
         caveat,
         pricingUrl:
@@ -124,6 +126,7 @@ export function pack(data: Guide): PackedGuide {
     const packed: PackedGuide['entries'][number] = { ...entry }
     const shared = sharedByCategory.get(entry.category)
     if (!shared) return packed
+    if (entry.sourceStatus === shared.sourceStatus) delete packed.sourceStatus
     if (!entry.keywords.length) delete packed.keywords
     if (!entry.tags.length) delete packed.tags
     if (!Object.keys(entry.criteria).length) delete packed.criteria
