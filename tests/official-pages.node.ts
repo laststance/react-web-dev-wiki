@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { findNotices, mentionsTool } from "../scripts/official-page-signs.ts";
+import { findNotices, isBotCheck, mentionsTool } from "../scripts/official-page-signs.ts";
 import { quote } from "../scripts/report-text.ts";
 
 test("a closing notice on an official page is found", () => {
@@ -51,4 +51,14 @@ test("text from another site cannot add Markdown to the weekly issue or control 
 
   // Assert
   assert.equal(text, "`Use 'next' - [ ] @someone [2Jnow`");
+});
+
+test("a bot check in front of a site is not reported as a new owner", () => {
+  // Act
+  const botChecks = ["One moment, please...", "Just a moment...", "Vercel Security Checkpoint"].map(isBotCheck);
+  const website = isBotCheck("GSAP | Animation library for the modern web");
+
+  // Assert
+  assert.deepEqual(botChecks, [true, true, true]);
+  assert.equal(website, false);
 });
