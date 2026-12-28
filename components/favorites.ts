@@ -54,15 +54,22 @@ export function readFavorites(): string[] {
  *
  * A heart button calls this. It reads the stored list first, because another tab can have changed it.
  *
+ * @returns False when the browser refused the change, for example because its storage is full.
+ *
  * @example
  * ```ts
- * setFavorite('zod', true)
+ * setFavorite('zod', true) // true
  * readFavorites() // ['zod', ...]
  * ```
  */
-export function setFavorite(id: string, isFavorite: boolean) {
+export function setFavorite(id: string, isFavorite: boolean): boolean {
   const others = readFavorites().filter((other) => other !== id)
-  localStorage.setItem(storageKey, JSON.stringify(isFavorite ? [id, ...others] : others))
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(isFavorite ? [id, ...others] : others))
+    return true
+  } catch {
+    return false
+  }
 }
 
 /**

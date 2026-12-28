@@ -34,9 +34,10 @@ test("the newest favorite comes first, and saving a tool again moves it to the f
   setFavorite("swr", true);
   setFavorite("axios", true);
   setFavorite("swr", false);
-  setFavorite("zod", true);
+  const isStored = setFavorite("zod", true);
 
   // Assert
+  assert.equal(isStored, true);
   assert.deepEqual(readFavorites(), ["zod", "axios"]);
 });
 
@@ -50,8 +51,10 @@ test("a browser that blocks storage is noticed without an error", () => {
   // Act
   const canSaveWhenBlocked = canSaveFavorites();
   const favorites = readFavorites();
+  const isStored = setFavorite("zod", true);
 
   // Assert
+  assert.equal(isStored, false);
   assert.equal(canSaveBefore, true);
   assert.equal(canSaveWhenBlocked, false);
   assert.deepEqual(favorites, []);

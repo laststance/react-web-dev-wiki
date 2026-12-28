@@ -296,6 +296,70 @@ test('saving in quick view shows the way to the list inside quick view', async (
   await expect(page.getByRole('status')).toHaveText('1 favorite')
 })
 
+// protects=no wrong success message; fails_when=a notice says saved after the tool was removed; no_claim=none beyond protects
+test('removing a tool in quick view also takes back the notice on the page', async ({ page }) => {
+  // Arrange
+  await page.goto('/data-fetching')
+  await heart(page, 'SWR').click()
+  await expect(page.getByText('Saved to Favorites')).toBeVisible()
+
+  // Act
+  await page.getByRole('button', { name: 'Quick view SWR' }).click()
+  await page.getByRole('dialog', { name: 'SWR' }).getByRole('button', { name: 'Favorite SWR' }).click()
+  // Count at once: a retrying assertion would also pass when the notice only times out.
+  const notices = await page.getByText('Saved to Favorites').count()
+
+  // Assert
+  expect(notices).toBe(0)
+})
+
+// protects=honest feedback when saving fails; fails_when=a page error, a filled heart, or a success notice; no_claim=a throwing setItem stands in for full storage
+test('a tool that the browser cannot store keeps its empty heart and says so', async ({ page }) => {
+  // Arrange
+  const errors: Error[] = []
+  page.on('pageerror', (error) => errors.push(error))
+  await page.goto('/data-fetching')
+  await expect(heart(page, 'SWR')).toBeVisible()
+  await page.evaluate(() => {
+    Storage.prototype.setItem = () => { throw new DOMException('Full', 'QuotaExceededError') }
+  })
+
+  // Act
+  await heart(page, 'SWR').click()
+
+  // Assert
+  await expect(page.getByText('Your browser did not store the change')).toBeInViewport()
+  await expect(heart(page, 'SWR')).toHaveAttribute('aria-pressed', 'false')
+  await expect(page.getByText('Saved to Favorites')).toHaveCount(0)
+  expect(errors).toEqual([])
+})
+
+// protects=filters that match the list; fails_when=a new category is missing, or a removed one is offered or stays selected; no_claim=none beyond protects
+test('the filters on the favorites page follow the favorites', async ({ page }) => {
+  // Arrange
+  await store(page, '["swr"]')
+  await page.goto('/favorites')
+  await expect(page.getByRole('status')).toHaveText('1 favorite')
+  const categories = page.getByLabel('All categories')
+  const setStored = (value: string) => page.evaluate(([key, text]) => localStorage.setItem(key, text), [storageKey, value])
+
+  // Act
+  await setStored('["zod","swr"]')
+  await page.getByLabel('Sort by').selectOption('A–Z')
+  const afterSaving = await categories.locator('option').allTextContents()
+  await categories.selectOption('data-fetching')
+  const filtered = await cardNames(page)
+  await setStored('["zod"]')
+  await page.getByLabel('Sort by').selectOption('Recently added')
+
+  // Assert
+  expect(afterSaving).toEqual(['All categories', 'Data fetching', 'Runtime validation'])
+  expect(filtered).toEqual(['SWR'])
+  expect(await categories.locator('option').allTextContents()).toEqual(['All categories', 'Runtime validation'])
+  await expect(categories).toHaveValue('')
+  expect(await cardNames(page)).toEqual(['Zod'])
+})
+
 // protects=favorites never look lost during a slow or failed download; fails_when=the page stays blank; no_claim=the delay is simulated
 test('the favorites page says that it is loading and offers another try', async ({ page }) => {
   // Arrange

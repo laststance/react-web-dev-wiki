@@ -105,6 +105,13 @@ function showLoadError(root: HTMLElement, retry: () => Promise<void>) {
   )
 }
 
+/** Replaces the options below the first one, "All …". A selected option that is gone falls back to it. */
+function renewOptions(select: HTMLSelectElement, options: HTMLOptionElement[]) {
+  const { value } = select
+  select.replaceChildren(select.options[0], ...options)
+  select.value = options.some((option) => option.value === value) ? value : ''
+}
+
 function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   const list = new Shortlist(root, data, visit)
   const { period } = list.data
@@ -115,17 +122,24 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   const favoriteEntries = () => readFavorites().flatMap((id) => entryById.get(id) ?? [])
   let entries = isFavorites ? favoriteEntries() : list.data.entries
   if (isFavorites && !entries.length) return showNoFavorites(root)
-  const topics = list.data.topics.filter((topic) => !isFavorites || entries.some((entry) => entry.category === topic.id))
   const toolbar = root.querySelector<HTMLElement>('[data-toolbar]')!
   const query = root.querySelector('input')!
   const output = root.querySelector<HTMLElement>('[data-cards]')!
   const status = root.querySelector<HTMLElement>('[role="status"]')!
   root.querySelector('[data-period]')!.textContent = 'Weekly npm downloads · ' + period
   const category = choice([], 'All categories')
-  for (const t of topics.toSorted((a, b) => a.title.localeCompare(b.title)))
-    category.add(new Option(t.title, t.id))
   if (!fixed) toolbar.append(category)
-  const price = choice([...new Set(entries.map((e) => e.pricing))], 'All pricing')
+  const price = choice([], 'All pricing')
+  /** Offers only the categories and prices that the tools have. Favorites change, so {@link redraw} calls this again. */
+  function offerChoices() {
+    const used = new Set(entries.map((entry) => entry.category))
+    const topics = list.data.topics.filter((topic) => used.has(topic.id))
+    topics.sort((a, b) => a.title.localeCompare(b.title))
+    const prices = [...new Set(entries.map((entry) => entry.pricing))]
+    renewOptions(category, topics.map((topic) => new Option(topic.title, topic.id)))
+    renewOptions(price, prices.map((name) => new Option(name, name)))
+  }
+  offerChoices()
   const firstSort = isFavorites ? 'Recently added' : 'Recommended'
   const sort = choice([firstSort, 'Most downloads', 'A–Z'], 'Sort by', fixed ? 'Most downloads' : firstSort)
   sort.remove(0)
@@ -216,11 +230,17 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   }
   /** Draws the list after a new search, filter, or order. Tools that lost their heart leave the favorites here. */
   function redraw() {
-    if (isFavorites) entries = favoriteEntries()
-    if (entries.length) return render()
-    showNoFavorites(root)
-    // The toolbar is gone and took the focus with it, so continue from the way back to the tools.
-    root.querySelector<HTMLElement>('[data-cards] a')!.focus()
+    if (isFavorites) {
+      entries = favoriteEntries()
+      if (!entries.length) {
+        showNoFavorites(root)
+        // The toolbar is gone and took the focus with it, so continue from the way back to the tools.
+        return root.querySelector<HTMLElement>('[data-cards] a')!.focus()
+      }
+      offerChoices()
+      filters()
+    }
+    render()
   }
   function render() {
     const filtered = entries.filter(

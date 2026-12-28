@@ -233,9 +233,15 @@ export class Shortlist {
 
   private toggleFavorite(entry: Entry) {
     const isFavorite = !this.favorites.has(entry.id)
-    setFavorite(entry.id, isFavorite)
+    const isStored = setFavorite(entry.id, isFavorite)
     this.refreshFavorites()
-    this.showNotice(isFavorite)
+    if (!isStored) return this.showNotice('Your browser did not store the change')
+    // A removal needs no notice, and the list itself needs no way to the list.
+    if (!isFavorite || 'favorites' in this.root.dataset) return this.showNotice()
+    // Phones hide the sidebar, so the heart alone would not lead to the list.
+    const view = link('View', '/favorites')
+    view.setAttribute('aria-label', 'View favorites')
+    this.showNotice('Saved to Favorites', view)
   }
 
   /** Reads the stored favorites again and matches every heart on the page, so a card and Quick view agree. */
@@ -251,20 +257,17 @@ export class Shortlist {
   }
 
   /**
-   * Says where a saved tool went. Phones hide the sidebar, so the heart alone would not lead to the list.
+   * Tells the result of pressing a heart for a few seconds.
    *
-   * @param isFavorite - False clears the notice, because the tool is no longer in the list.
+   * @param content - Without content, only the last notice goes away.
    */
-  private showNotice(isFavorite: boolean) {
-    // The list itself needs no way to the list.
-    if ('favorites' in this.root.dataset) return
+  private showNotice(...content: Child[]) {
+    // The last notice can be wrong by now, on the page as well as in the drawer.
+    this.root.querySelectorAll('[data-notice]').forEach((area) => area.replaceChildren())
+    if (!content.length) return
+    const notice = el('p', 'notice', ...content)
     // An open drawer blocks the page behind it, so the notice has to be inside.
-    const area = this.root.querySelector(this.drawer.open ? '.details [data-notice]' : '.dock [data-notice]')!
-    if (!isFavorite) return area.replaceChildren()
-    const view = link('View', '/favorites')
-    view.setAttribute('aria-label', 'View favorites')
-    const notice = el('p', 'notice', 'Saved to Favorites', view)
-    area.replaceChildren(notice)
+    this.root.querySelector(this.drawer.open ? '.details [data-notice]' : '.dock [data-notice]')!.append(notice)
     // On a phone the drawer's buttons can sit at the lower edge, with the notice below it.
     if (this.drawer.open) notice.scrollIntoView({ block: 'nearest' })
     const hide = () => {
