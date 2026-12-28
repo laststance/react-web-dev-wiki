@@ -6,7 +6,7 @@ export interface Repository {
   lastCommit: Date | null;
 }
 
-/** An entry gets a "Last commit" note after this many months without a commit. */
+/** An entry gets a "Last commit" note when its last commit is more than this many calendar months old. */
 const quietMonths = 18;
 // GitHub's own product pages have the same shape as a repository address.
 const productPages = new Set(["apps", "features", "marketplace", "orgs", "security", "sponsors", "topics"]);
@@ -66,11 +66,11 @@ export function repositoryProblems(linked: string | null, repository: Repository
   if (isArchived) return [...problems, "The repository is archived"];
   if (!lastCommit) return problems;
 
-  const quietSince = new Date(today);
-  quietSince.setUTCMonth(quietSince.getUTCMonth() - quietMonths);
+  // Notes name a month, so days do not count.
+  const monthsWithoutCommit = (today.getUTCFullYear() - lastCommit.getUTCFullYear()) * 12 + today.getUTCMonth() - lastCommit.getUTCMonth();
   const month = monthOf(lastCommit);
   if (noted && noted !== month) problems.push(`The note says ${noted}, but the last commit is from ${month}`);
-  if (!noted && lastCommit < quietSince) problems.push(`The last commit is from ${month}, and the entry has no note`);
+  if (!noted && monthsWithoutCommit > quietMonths) problems.push(`The last commit is from ${month}, and the entry has no note`);
   return problems;
 }
 

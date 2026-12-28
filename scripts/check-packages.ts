@@ -51,6 +51,8 @@ if (values.accept) {
   const accepted = [...notices].map(([npmPackage, notice]) => [npmPackage, fingerprint(notice)]);
   const rows = [...others, ...accepted].sort(([a], [b]) => (a < b ? -1 : 1));
   await writeFile(reviewedFile, `${JSON.stringify(Object.fromEntries(rows), null, 2)}\n`);
+  // npm can change a notice after someone read it, so show what this run accepts.
+  for (const [npmPackage, notice] of notices) console.log(`${npmPackage}: ${notice}`);
   console.log(`Saved ${notices.size} reviewed notices.`);
 } else {
   const packageById = new Map(Object.entries(packageByLibrary));

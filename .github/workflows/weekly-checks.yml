@@ -71,7 +71,8 @@ jobs:
             # GitHub accepts 65,536 characters in one issue.
             head -c 60000 report.md
           } > body.md
-          number=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          # Anyone can open an issue with this title, so take only the one that this workflow opened.
+          number=$(gh issue list --state open --limit 500 --json number,title,author --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions"))[0].number // empty')
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file body.md
           else

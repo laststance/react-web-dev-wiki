@@ -1,11 +1,11 @@
 import { appendFile } from "node:fs/promises";
-import { setTimeout as delay } from "node:timers/promises";
 import { parseArgs } from "node:util";
 import { libraries } from "../content/libraries.ts";
 import packageByLibrary from "../content/npm-packages.json" with { type: "json" };
 import mainRepositories from "../coverage/main-repositories.json" with { type: "json" };
+import { readRepositories } from "./github-repositories.ts";
 import { createNpmRequest } from "./npm-request.ts";
-import { isPublishedLater, notedMonth, repositoryOf, repositoryProblems, type Repository } from "./repository-signs.ts";
+import { isPublishedLater, notedMonth, repositoryOf, repositoryProblems } from "./repository-signs.ts";
 
 /** What the check needs from npm for an entry with a "Last commit" note. */
 interface PackageHistory {
@@ -13,81 +13,8 @@ interface PackageHistory {
   published: Date | null;
 }
 
-interface RepositoryNode {
-  nameWithOwner: string;
-  isArchived: boolean;
-  defaultBranchRef: { target: { committedDate?: string } } | null;
-}
-
-interface GraphQlResponse {
-  data?: Record<string, RepositoryNode | null>;
-  errors?: { type?: string; path?: string[] }[];
-}
-
-const requestTimeoutMs = 60_000;
-// GitHub limits the computing time of a client per minute, so more parallel requests only cause waits.
-const parallelRequests = 2;
-const repositoriesPerRequest = 60;
-const maxAttempts = 5;
-const defaultRetryMs = 60_000;
 // Faster reads end in an HTTP 429 that lasts for minutes.
 const requestNpm = createNpmRequest(250);
-
-/**
- * Asks GitHub about up to {@link repositoriesPerRequest} repositories at once.
- *
- * {@link readRepositories} calls this. A limit or a server error starts another attempt after a pause.
- *
- * @returns One value per name. It is null when the repository does not exist, and undefined when GitHub refuses to show it.
- * @throws When GitHub gives no data after every attempt, because missing data must not look like missing repositories.
- */
-async function requestRepositories(names: string[], token: string): Promise<(Repository | null | undefined)[]> {
-  const fields = "{ nameWithOwner isArchived defaultBranchRef { target { ... on Commit { committedDate } } } }";
-  const parts = names.map((fullName, index) => {
-    const [owner, name] = fullName.split("/");
-    return `r${index}: repository(owner: ${JSON.stringify(owner)}, name: ${JSON.stringify(name)}) ${fields}`;
-  });
-  for (let attempt = 1; ; attempt += 1) {
-    const response = await fetch("https://api.github.com/graphql", {
-      method: "POST",
-      signal: AbortSignal.timeout(requestTimeoutMs),
-      headers: { authorization: `Bearer ${token}` },
-      body: JSON.stringify({ query: `{ ${parts.join(" ")} }` }),
-    });
-    const { data, errors = [] }: GraphQlResponse = response.ok ? await response.json() : {};
-    if (data) {
-      return names.map((_, index) => {
-        const node = data[`r${index}`];
-        if (!node) return errors.some(({ type, path }) => type === "NOT_FOUND" && path?.[0] === `r${index}`) ? null : undefined;
-        const committed = node.defaultBranchRef?.target.committedDate;
-        return { nameWithOwner: node.nameWithOwner, isArchived: node.isArchived, lastCommit: committed ? new Date(committed) : null };
-      });
-    }
-    // A wrong token does not get better with time.
-    if (response.status === 401 || attempt === maxAttempts) throw new Error(`GitHub gave no data. The last answer was HTTP ${response.status}.`);
-    const retryMs = Number(response.headers.get("retry-after")) * 1_000 || defaultRetryMs;
-    console.warn(`GitHub returned HTTP ${response.status}. Retrying in ${retryMs / 1_000} seconds.`);
-    await delay(retryMs);
-  }
-}
-
-/** Reads the state of each repository. Names that GitHub refuses to show are left out of the result. */
-async function readRepositories(names: string[], token: string): Promise<Map<string, Repository | null>> {
-  const batches: string[][] = [];
-  for (let index = 0; index < names.length; index += repositoriesPerRequest) batches.push(names.slice(index, index + repositoriesPerRequest));
-  const repositories = new Map<string, Repository | null>();
-  await Promise.all(Array.from({ length: parallelRequests }, async () => {
-    for (let batch = batches.pop(); batch; batch = batches.pop()) {
-      const answers = await requestRepositories(batch, token);
-      for (const [index, name] of batch.entries()) {
-        const answer = answers[index];
-        if (answer === undefined) console.warn(`GitHub did not show ${name}.`);
-        else repositories.set(name, answer);
-      }
-    }
-  }));
-  return repositories;
-}
 
 /**
  * Reads where a package is developed and when its latest version came out.
@@ -110,6 +37,7 @@ if (!token) throw new Error("Set GH_TOKEN to a GitHub token. With the GitHub CLI
 const packages = new Map(Object.entries(packageByLibrary));
 const mainRepositoryById = new Map(Object.entries(mainRepositories));
 const today = new Date();
+let npmProblem: string | null = null;
 const entries = [];
 for (const { id, name, official, caveat } of libraries) {
   const linked = repositoryOf(official);
@@ -117,8 +45,19 @@ for (const { id, name, official, caveat } of libraries) {
   const isNoted = notedMonth(caveat) !== null;
   // Only a note with a date depends on the repository of an entry that links to a website.
   if (!linked && !isNoted) continue;
-  const history = isNoted && npmPackage ? await readPackageHistory(npmPackage) : null;
+  let history: PackageHistory | null = null;
+  if (isNoted && npmPackage && !npmProblem) {
+    try {
+      history = await readPackageHistory(npmPackage);
+    } catch (error) {
+      // The answers from GitHub are still worth a report without npm.
+      npmProblem = error instanceof Error ? error.message : String(error);
+      console.warn(`npm did not answer: ${npmProblem}`);
+    }
+  }
   const repository = mainRepositoryById.get(id) ?? linked ?? history?.repository;
+  // Without npm, nobody can tell which repository this note is about.
+  if (!repository && npmProblem) continue;
   entries.push({ name, official, caveat, linked, repository, published: history?.published });
 }
 
@@ -133,5 +72,6 @@ const lines = entries.sort((a, b) => a.name.localeCompare(b.name, "en")).flatMap
   }
   return problems.length ? [[`- [ ] **${name}** ${official}`, ...problems.map((problem) => `  - ${problem}`)].join("\n")] : [];
 });
+if (npmProblem) lines.push('- [ ] npm did not answer, so this run left out some "Last commit" notes. Run the workflow again');
 console.log(`Checked ${repositories.size} repositories. ${lines.length} entries need a look.\n${lines.join("\n")}`);
 if (values.report && lines.length) await appendFile(values.report, `${lines.join("\n")}\n`);

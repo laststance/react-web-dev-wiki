@@ -2,14 +2,16 @@ import { setTimeout as delay } from "node:timers/promises";
 
 const requestTimeoutMs = 15_000;
 const maxAttempts = 6;
+const lostConnectionRetryMs = 1_000;
 
 /**
- * Creates a function that spaces npm requests and retries after a 429 or server error.
+ * Creates a function that spaces npm requests and retries after a lost connection, a 429, or a server error.
  *
  * The scripts that read every mapped package use it. npm limits clients that ask too fast, then makes them wait for minutes.
  *
  * @param minRequestIntervalMs - The shortest time between the start of two requests.
- * @returns A fetch function. Its response can still be an error after every attempt. Call it again only after the last call settled.
+ * @returns A fetch function. Its response can still be an error after every attempt, and it throws when the connection fails every time.
+ * Call it again only after the last call settled.
  * @example
  * ```ts
  * const request = createNpmRequest(1_000);
@@ -24,7 +26,15 @@ export function createNpmRequest(minRequestIntervalMs: number): (url: string) =>
       if (waitMs > 0) await delay(waitMs);
 
       lastRequest = performance.now();
-      const response = await fetch(url, { signal: AbortSignal.timeout(requestTimeoutMs) });
+      let response: Response;
+      try {
+        response = await fetch(url, { signal: AbortSignal.timeout(requestTimeoutMs) });
+      } catch (error) {
+        if (attempt === maxAttempts) throw error;
+        console.warn(`npm did not answer. Retrying in ${lostConnectionRetryMs / 1_000} seconds.`);
+        await delay(lostConnectionRetryMs);
+        continue;
+      }
       const canRetry = response.status === 429 || response.status >= 500;
       if (!canRetry || attempt === maxAttempts) return response;
 
