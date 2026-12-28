@@ -78,7 +78,7 @@ test('a tool removed on the favorites page stays until the list is drawn again',
   expect(await cardNames(page)).toEqual(['SWR', 'Axios'])
 })
 
-// protects=the first visit and the state after the last heart is gone; fails_when=a toolbar without tools shows, or the 3 MB list is downloaded for nothing; no_claim=none beyond protects
+// protects=the first visit and the state after the last heart is gone; fails_when=a toolbar without tools shows, the focus is lost, or the 3 MB list is downloaded for nothing; no_claim=none beyond protects
 test('a visitor without favorites learns how to add one', async ({ page }) => {
   // Arrange
   const downloads: string[] = []
@@ -97,10 +97,12 @@ test('a visitor without favorites learns how to add one', async ({ page }) => {
   await page.evaluate((key) => localStorage.setItem(key, '["swr"]'), storageKey)
   await page.reload()
   await heart(page, 'SWR').click()
+  await page.getByLabel('Sort by').focus()
   await page.getByLabel('Sort by').selectOption('A–Z')
 
   // Assert
   await expect(page.getByRole('heading', { name: 'No favorites yet' })).toBeVisible()
+  await expect(page.locator('decision-cards').getByRole('link', { name: 'Browse tools' })).toBeFocused()
 })
 
 // protects=keyboard use and the look of chosen cards; fails_when=focus is lost, the ring is missing, or a favorite looks chosen for comparison; no_claim=no screen reader was used
@@ -187,6 +189,62 @@ test('a tool saved in one tab shows its heart in another tab', async ({ context,
   // Assert
   await expect(heart(page, 'Axios')).toHaveAttribute('aria-pressed', 'true')
   expect(await page.evaluate((key) => localStorage.getItem(key), storageKey)).toBe('["axios","swr"]')
+
+  // Act
+  const search = page.locator('decision-cards').getByRole('searchbox')
+  await search.fill('axios')
+  await expect(heart(page, 'SWR')).toHaveCount(0)
+  await heart(other, 'SWR').click()
+  await expect.poll(() => page.evaluate((key) => localStorage.getItem(key), storageKey)).toBe('["axios"]')
+  await search.fill('')
+
+  // Assert
+  await expect(heart(page, 'SWR')).toHaveAttribute('aria-pressed', 'false')
+})
+
+// protects=memory during a long visit; fails_when=a page that was left still listens for favorites; no_claim=counts listeners, not bytes
+test('a page that was left stops listening for favorites', async ({ page }) => {
+  // Arrange
+  await page.addInitScript(() => {
+    const listen = window.addEventListener
+    let watching = 0
+    window.addEventListener = function (this: Window, ...values: Parameters<typeof listen>) {
+      const [type, , options] = values
+      if (type === 'storage' && typeof options === 'object' && options.signal) {
+        watching += 1
+        options.signal.addEventListener('abort', () => { watching -= 1 })
+      }
+      return Reflect.apply(listen, this, values)
+    } as typeof listen
+    Object.defineProperty(window, 'favoriteWatchers', { get: () => watching })
+  })
+  const watchers = () => page.evaluate(() => Reflect.get(window, 'favoriteWatchers'))
+  await page.goto('/data-fetching')
+  await expect.poll(watchers).toBe(1)
+
+  // Act
+  await page.locator('[data-blume-header]').getByRole('link', { name: 'Tasks' }).click()
+  await page.waitForURL('**/tasks')
+
+  // Assert
+  await expect.poll(watchers).toBe(0)
+})
+
+// protects=the buttons of a short list on a phone; fails_when=the notice lies over the heart or Compare; no_claim=none beyond protects
+test('the notice does not cover the buttons of the last card', async ({ page }) => {
+  // Arrange
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/data-fetching')
+  await page.locator('decision-cards').getByRole('searchbox').fill('axios-hooks')
+
+  // Act
+  await heart(page, 'axios-hooks').click()
+
+  // Assert
+  const notice = page.getByText('Saved to Favorites')
+  await expect(notice).toBeInViewport({ ratio: 1 })
+  const [noticeBox, heartBox] = await Promise.all([notice.boundingBox(), heart(page, 'axios-hooks').boundingBox()])
+  expect(noticeBox!.y).toBeGreaterThanOrEqual(heartBox!.y + heartBox!.height)
 })
 
 // protects=the way to the list and orientation there; fails_when=no link after saving, the notice covers the tray, or a wrong header link is marked; no_claim=the five seconds are not measured

@@ -66,21 +66,22 @@ export function setFavorite(id: string, isFavorite: boolean) {
 }
 
 /**
- * Reports favorites that changed outside this page.
+ * Reports favorites that changed outside this page, until Astro swaps in the next page.
  *
- * @param root - The watch ends when this element leaves the page.
+ * The cards call this once per page. Without an end, every visited page would stay in memory with its list of tools.
+ *
  * @param onChange - Runs after another tab changed the list, and when the browser brings back a page it had put aside.
  */
-export function watchFavorites(root: HTMLElement, onChange: () => void) {
+export function watchFavorites(onChange: () => void) {
   const watch = new AbortController()
-  const update = () => (root.isConnected ? onChange() : watch.abort())
+  document.addEventListener('astro:before-swap', () => watch.abort(), { once: true })
   window.addEventListener(
     'storage',
     ({ key }) => {
       // The key is null when another tab cleared the whole storage.
-      if (key === storageKey || key === null) update()
+      if (key === storageKey || key === null) onChange()
     },
     { signal: watch.signal },
   )
-  window.addEventListener('pageshow', ({ persisted }) => persisted && update(), { signal: watch.signal })
+  window.addEventListener('pageshow', ({ persisted }) => persisted && onChange(), { signal: watch.signal })
 }

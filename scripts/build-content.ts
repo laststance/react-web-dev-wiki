@@ -48,7 +48,7 @@ function escapeMdx(value: string): string {
  *
  * @param route - A path without a leading slash. An empty path is the homepage.
  * @param search - Extra terms and a relevance multiplier for site search. Pagefind does not read the page description.
- * @param isListed - False keeps a page out of search engines and the site search, because its content exists only in the visitor's browser.
+ * @param isListed - False keeps a page out of search engines, because its content exists only in the visitor's browser. The site search still finds it.
  *
  * @example
  * ```ts

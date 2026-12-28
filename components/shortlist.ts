@@ -133,7 +133,7 @@ export class Shortlist {
           dialog.close()
       })
     }
-    watchFavorites(root, () => this.refreshFavorites())
+    watchFavorites(() => this.refreshFavorites())
     // The address names the open table, so a copied link opens the same one.
     this.modal.addEventListener('close', () => sync({ view: '' }))
     // Astro swaps the page before it updates the address, so wait until the address belongs to this page.
@@ -290,7 +290,13 @@ export class Shortlist {
     node.replaceChildren(...(active ? [icon('check', '✓'), ' Selected'] : [icon('add', '+'), ' Compare']))
   }
 
+  /**
+   * Matches the hearts, the Compare buttons, and the tray to what the visitor chose.
+   *
+   * A new selection calls this, and so does each drawing of the cards: a card that a search had hidden can be out of date.
+   */
   refresh() {
+    this.refreshFavorites()
     this.root.querySelectorAll<HTMLButtonElement>('[data-pick]').forEach((node) => {
       const entry = this.data.entries.find((e) => e.id === node.dataset.pick)
       if (entry) this.updateButton(node, entry)

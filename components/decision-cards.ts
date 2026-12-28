@@ -126,11 +126,8 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
     category.add(new Option(t.title, t.id))
   if (!fixed) toolbar.append(category)
   const price = choice([...new Set(entries.map((e) => e.pricing))], 'All pricing')
-  const sort = choice(
-    [isFavorites ? 'Recently added' : 'Recommended', 'Most downloads', 'A–Z'],
-    'Sort by',
-    fixed ? 'Most downloads' : isFavorites ? 'Recently added' : 'Recommended',
-  )
+  const firstSort = isFavorites ? 'Recently added' : 'Recommended'
+  const sort = choice([firstSort, 'Most downloads', 'A–Z'], 'Sort by', fixed ? 'Most downloads' : firstSort)
   sort.remove(0)
   sort.setAttribute('aria-label', 'Sort by')
   toolbar.append(price, sort)
@@ -220,10 +217,12 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   /** Draws the list after a new search, filter, or order. Tools that lost their heart leave the favorites here. */
   function redraw() {
     if (isFavorites) entries = favoriteEntries()
-    render()
+    if (entries.length) return render()
+    showNoFavorites(root)
+    // The toolbar is gone and took the focus with it, so continue from the way back to the tools.
+    root.querySelector<HTMLElement>('[data-cards] a')!.focus()
   }
   function render() {
-    if (!entries.length) return showNoFavorites(root)
     const filtered = entries.filter(
       (e) =>
         (!category.value || e.category === category.value) &&

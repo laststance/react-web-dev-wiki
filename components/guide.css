@@ -86,8 +86,10 @@
 .guide .empty { border: 1px dashed var(--library-border-strong); border-radius: var(--library-radius-panel); padding: 48px 20px; text-align: center; background: var(--panel); }
 .guide .empty p { margin: 6px 0 20px; }
 .guide .dock { position: sticky; bottom: 14px; z-index: 6; }
-/* The notice floats above the tray and takes no room, so nothing moves when it comes and goes. */
-.guide .dock [data-notice] { position: absolute; inset: auto 0 calc(100% + 8px); display: flex; justify-content: center; pointer-events: none; }
+/* The notice always has its room above the tray. So nothing moves when it comes and goes, and it never covers the buttons of the last card. */
+.guide .dock { pointer-events: none; }
+.guide .dock > * { pointer-events: auto; }
+.guide .dock [data-notice] { display: flex; justify-content: center; align-items: end; min-height: 64px; padding-top: 8px; pointer-events: none; }
 .guide .notice { display: flex; align-items: center; gap: 14px; font-weight: 500; }
 .guide .dock .notice {
   pointer-events: auto; padding: 4px 16px; background: var(--panel); border: 1px solid var(--library-border-strong);
@@ -97,7 +99,7 @@
 .guide .tray {
   background: var(--panel); padding: 11px 11px 11px 12px;
   /* A neutral edge keeps the tray apart from the accent borders of the chosen cards it slides over. */
-  box-shadow: var(--library-shadow-float); border: 1px solid var(--library-border-strong); border-radius: var(--library-radius-panel); margin-top: 20px; gap: 16px;
+  box-shadow: var(--library-shadow-float); border: 1px solid var(--library-border-strong); border-radius: var(--library-radius-panel); margin-top: 8px; gap: 16px;
 }
 .guide .tray-picks { flex: 1; }
 .guide .tray-picks .fine { margin-inline-start: 4px; }
