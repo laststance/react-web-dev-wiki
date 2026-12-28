@@ -38,7 +38,7 @@ Set `aliases` to former names and other names. An exact search for one opens the
 
 `coverage/README.md` says which tools belong and lists the sources of the last review. `coverage/candidates.tsv` records the decision for each tool a source named. Add a row there when you list a tool or leave one out.
 
-`sourceStatus` records link availability at editorial review, not a maintenance or security endorsement. `unavailable` means the reviewed source returned 404; `unconfirmed` means a timeout, rate limit, or access restriction prevented verification. Recheck these fields when reviewing an entry.
+`sourceStatus` records link availability at editorial review, not a maintenance or security endorsement. `unavailable` means that the source is gone, so the site shows the name without a link; `unconfirmed` means a timeout, rate limit, or access restriction prevented verification. Recheck these fields when reviewing an entry.
 
 `pnpm content` generates category lists and task guides in `docs/`. Each library has a stable anchor in its category, for example `/data-fetching#library-tanstack-query`. A bookmark to a retired overview redirects to the same row. Edit the catalog and regenerate the MDX. The generator tracks its output in `docs/.generated.json`.
 
@@ -76,15 +76,15 @@ Catalog tests reconcile every original source occurrence and validate publishabl
 
 ## Check for tools that ended or moved
 
-Services close, repositories move, and domains change hands. GitHub Actions runs three checks every Monday. Each one keeps its result in one open issue.
+Services close, repositories move, and domains change hands. GitHub Actions runs three checks every Monday. Each one keeps its result in one open issue, and closes it when nothing is left.
 
 | Check | What it reads | What it lists | Time |
 | --- | --- | --- | --- |
-| `pnpm run pages:check` | Each official page and its documentation start page, except on GitHub, npm, YouTube, and Reddit | A closing notice, a title that never names the tool, or an address that is gone | 10 minutes |
+| `pnpm run pages:check` | Each official page and its documentation start page, except on npm, YouTube, and Reddit. A link to a folder, file, or product page on GitHub only has to open | A closing notice, a title that never names the tool, or an address that is gone | 10 minutes |
 | `pnpm run repositories:check` | Each repository that an entry links to, and the repository behind each "Last commit" note | An archived, missing, or moved repository, a "Last commit" note that no longer matches, or 18 months without a commit and no note | 5 minutes |
 | `pnpm run packages:check` | Each package in `content/npm-packages.json` | A deprecated or missing package | 25 minutes |
 
-The repository check needs a GitHub token: `GH_TOKEN=$(gh auth token) pnpm run repositories:check`. The package check is slow on purpose, because npm blocks faster reads for minutes. Name packages to check only those: `pnpm run packages:check plyr arctic`.
+The repository check needs a GitHub token: `GH_TOKEN=$(gh auth token) pnpm run repositories:check`. The package check is slow on purpose, because npm blocks faster reads for minutes. Name packages or page addresses to check only those: `pnpm run packages:check plyr arctic` or `pnpm run pages:check https://testmail.app`.
 
 Decide each finding by hand: remove the entry, add a `caveat`, or correct the link. When a page or an npm notice is fine, or the entry already explains it, run `pages:check` or `packages:check` with `--accept`. That saves a fingerprint of the text in `coverage/reviewed-pages.json` or `coverage/reviewed-packages.json`, and later runs report only new text.
 

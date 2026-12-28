@@ -11,7 +11,8 @@ export const fingerprint = (text: string) => createHash("sha256").update(text).d
 
 /**
  * Writes a text from another site as code, so that Markdown and mentions in it have no effect in the weekly issue.
+ * Control characters drop out, because a terminal would obey them.
  *
  * @example quote("Use `next` instead"); // "`Use 'next' instead`"
  */
-export const quote = (text: string) => `\`${text.replaceAll("`", "'").replace(/\s+/g, " ").slice(0, 200)}\``;
+export const quote = (text: string) => `\`${text.replaceAll("`", "'").replace(/\s+/g, " ").replace(/\p{C}/gu, "").slice(0, 200)}\``;

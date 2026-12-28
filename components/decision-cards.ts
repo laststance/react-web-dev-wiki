@@ -4,11 +4,14 @@ import type { Entry, Guide } from '../content/guide.ts'
 import { loadGuide } from './guide-data.ts'
 
 /**
- * Builds the linked tool name that category pages render on the server.
+ * Builds the tool name that category pages render on the server. A tool whose source is gone has no link.
  *
  * `card` calls this on the homepage, where no server-rendered row exists.
  */
 function sourceName(entry: Entry) {
+  if (entry.sourceStatus === 'unavailable') {
+    return el('h2', 'library-name', entry.name + ' ', el('span', 'library-source-unavailable', 'Source unavailable'))
+  }
   const arrow = el('span', 'library-external-arrow', '↗')
   arrow.setAttribute('aria-hidden', 'true')
   const source = el('a', '', entry.name, arrow)
@@ -228,7 +231,7 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
             limit += 24
             render()
             // The pressed button is gone, so continue from the first tool it revealed.
-            output.querySelectorAll('.library-row')[firstNew]?.querySelector('a')?.focus()
+            output.querySelectorAll('.library-row')[firstNew]?.querySelector<HTMLElement>('a, button')?.focus()
           },
           'control more',
         ),

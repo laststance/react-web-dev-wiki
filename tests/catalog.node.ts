@@ -69,7 +69,7 @@ test("the generated catalog contains category, task, and index pages", async () 
   assert.deepEqual(pagePaths.sort(), expectedRoutes);
 });
 
-test("all 8,382 libraries have one category row with a linked name and a short bio", async () => {
+test("all 8,382 libraries have one category row with a short bio and a link unless the source is gone", async () => {
   // Arrange
   const categoryIds = new Set<string>(categories.map((category) => category.id));
   const entryById = new Map(libraries.map((entry) => [entry.id, entry]));
@@ -102,13 +102,20 @@ test("all 8,382 libraries have one category row with a linked name and a short b
       seen.add(libraryId);
 
       const links = [...row.matchAll(/<a\b[^>]*>/gu)];
+      assert.match(row, /<p class="library-bio">[^<]+<\/p>/u, entry.name);
+      // A link to a gone source would lead to an error, or to whoever buys the domain.
+      if (entry.sourceStatus === "unavailable") {
+        assert.equal(links.length, 0, entry.name);
+        assert.match(name, /Source unavailable/u, entry.name);
+        assert.ok(entry.caveat, `${entry.name} needs a note that says what happened`);
+        continue;
+      }
       assert.equal(links.length, 1, entry.name);
       const nameLink = name.match(/<a\b[^>]*\bhref="([^"]+)"[^>]*>([^<]*)/u);
       assert.ok(nameLink, `Missing name link for ${entry.name}`);
       assert.equal(nameLink[2].replaceAll("&amp;", "&"), entry.name);
       assert.equal(nameLink[1].replaceAll("&amp;", "&"), entry.official, entry.name);
       assert.equal(new URL(nameLink[1]).protocol, "https:", entry.name);
-      assert.match(row, /<p class="library-bio">[^<]+<\/p>/u, entry.name);
     }
   }
   assert.equal(seen.size, 8382);
@@ -152,7 +159,7 @@ test("the selected project documentation replaces old URLs without losing the or
   assert.equal(calendarHeatmap.official, "https://github.com/wa0x6e/cal-heatmap-doc/blob/main/docs/getting-started/quickstart.md");
   assert.equal(timeline.official, "https://github.com/prabhuignoto/react-chrono");
   assert.equal(tanstackQuery.official, "https://tanstack.com/query/latest/docs/framework/react/overview");
-  assert.equal(libraries.find((entry) => entry.id === "reactour")?.official, "https://docs.reactour.dev/tour/quickstart");
+  assert.equal(libraries.find((entry) => entry.id === "reactour")?.official, "https://github.com/elrumordelaluz/reactour/tree/main/packages/tour");
   assert.equal(libraries.find((entry) => entry.id === "react-spectrum")?.official, "https://react-spectrum.adobe.com/v3/getting-started.html");
   assert.equal(report.mapping.find((entry: { sourceId: number }) => entry.sourceId === 88).sourceUrl, "https://cal-heatmap.com/");
   assert.equal(report.mapping.find((entry: { sourceId: number }) => entry.sourceId === 501).sourceUrl, "https://react-chrono.prabhumurthy.com/");

@@ -38,7 +38,6 @@ const unknown = positionals.filter((npmPackage) => !mappedPackages.has(npmPackag
 if (unknown.length) throw new Error(`No entry uses ${unknown.join(", ")}.`);
 
 const packages = positionals.length ? positionals : [...mappedPackages].sort();
-const reviewed: ReviewedPackages = JSON.parse(await readFile(reviewedFile, "utf8"));
 const notices = new Map<string, string>();
 for (const npmPackage of packages) {
   const notice = await findNotice(npmPackage);
@@ -47,14 +46,17 @@ for (const npmPackage of packages) {
 
 if (values.accept) {
   // Packages without a notice drop out, so the file does not grow forever. Packages that this run did not ask about stay.
-  const others = Object.entries(reviewed).filter(([npmPackage]) => mappedPackages.has(npmPackage) && !packages.includes(npmPackage));
+  // Read the file again, because another run can have saved notices since this one started.
+  const saved: ReviewedPackages = JSON.parse(await readFile(reviewedFile, "utf8"));
+  const others = Object.entries(saved).filter(([npmPackage]) => mappedPackages.has(npmPackage) && !packages.includes(npmPackage));
   const accepted = [...notices].map(([npmPackage, notice]) => [npmPackage, fingerprint(notice)]);
   const rows = [...others, ...accepted].sort(([a], [b]) => (a < b ? -1 : 1));
   await writeFile(reviewedFile, `${JSON.stringify(Object.fromEntries(rows), null, 2)}\n`);
   // npm can change a notice after someone read it, so show what this run accepts.
-  for (const [npmPackage, notice] of notices) console.log(`${npmPackage}: ${notice}`);
+  for (const [npmPackage, notice] of notices) console.log(`${npmPackage}: ${quote(notice)}`);
   console.log(`Saved ${notices.size} reviewed notices.`);
 } else {
+  const reviewed: ReviewedPackages = JSON.parse(await readFile(reviewedFile, "utf8"));
   const packageById = new Map(Object.entries(packageByLibrary));
   const lines = [...notices].filter(([npmPackage, notice]) => reviewed[npmPackage] !== fingerprint(notice)).map(([npmPackage, notice]) => {
     const names = libraries.filter(({ id }) => packageById.get(id) === npmPackage).map(({ name }) => name);
