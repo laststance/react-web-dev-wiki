@@ -431,21 +431,25 @@ test('showing more tools with the keyboard moves focus to the first new tool', a
 
 test('showing more tools keeps the keyboard focus when the first new tool has no link', async ({ page }) => {
   // Arrange
+  await page.route('**/guide.json', async (route) => {
+    const response = await route.fetch()
+    const data: { entries: { sourceStatus?: string }[] } = await response.json()
+    // Any tool can come first after the button, so no tool has a link here.
+    for (const entry of data.entries) entry.sourceStatus = 'unavailable'
+    await route.fulfill({ response, json: data })
+  })
   await page.goto('/')
-  const guide = page.locator('decision-cards')
-  await guide.locator('[data-pick]').first().waitFor()
-  await guide.getByLabel('All categories').selectOption('documentation')
-  await guide.getByLabel('All pricing').selectOption('Unknown')
-  await guide.getByLabel('Sort by').selectOption('A–Z')
-  await guide.getByRole('searchbox').fill('as')
-  const quickView = guide.getByRole('button', { name: 'Quick view plok.sh' })
-  await expect(quickView).toHaveCount(0)
+  const cards = page.locator('.cards .library-row')
+  await expect(cards).toHaveCount(12)
+  await page.getByRole('button', { name: 'Show more tools' }).focus()
 
   // Act
-  await guide.getByRole('button', { name: /^Show/ }).press('Enter')
+  await page.keyboard.press('Enter')
 
   // Assert
-  await expect(quickView).toBeFocused()
+  await expect(cards).toHaveCount(36)
+  await expect(cards.nth(12).getByRole('link')).toHaveCount(0)
+  await expect(cards.nth(12).getByRole('button', { name: /^Quick view/ })).toBeFocused()
 })
 
 for (const action of ['Enter', 'click'] as const) {
