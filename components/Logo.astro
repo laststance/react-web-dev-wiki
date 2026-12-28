@@ -3,7 +3,7 @@ interface Props { logo?: { svg?: string } | null }
 const { logo } = Astro.props;
 // The header's links carry no current state, so the brand names the section for theme.css.
 const path = Astro.url.pathname.replace(/\/$/, "");
-const section = path === "" ? "cards" : path.startsWith("/tasks") ? "tasks" : path === "/choosing-a-library" ? undefined : "categories";
+const section = path === "" ? "cards" : path.startsWith("/tasks") ? "tasks" : ["/choosing-a-library", "/favorites"].includes(path) ? undefined : "categories";
 ---
 <a class="library-brand" href="/" aria-label="React Web Dev Wiki home" data-section={section}>
   <Fragment set:html={logo?.svg} />

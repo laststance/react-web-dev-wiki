@@ -70,6 +70,11 @@
 .guide .guide-line { justify-content: space-between; align-items: baseline; margin-block: 24px 12px; }
 .guide .guide-line strong { font-weight: 600; }
 .guide .guide-actions { gap: 8px 20px; }
+.guide .keep { display: flex; gap: 8px; }
+.guide .favorite { width: 36px; padding: 0; flex: none; }
+.guide .favorite .library-icon { font-size: 16px; }
+/* The filled heart is enough. A pressed edge would compete with the tools chosen for comparison. */
+.guide .control.favorite[aria-pressed="true"]:not(:hover) { background-color: var(--panel); border-color: var(--line); }
 .guide .chip { min-height: 34px; padding-block: 6px; border-radius: var(--library-radius-pill); }
 .guide .fact { display: grid; grid-template-columns: minmax(74px, 24%) 1fr; gap: 10px; align-items: baseline; }
 /* The term is one pixel smaller than its value. A shared line height keeps both on one baseline. */
@@ -80,8 +85,17 @@
 .guide .guide-facts { display: grid; gap: 10px; }
 .guide .empty { border: 1px dashed var(--library-border-strong); border-radius: var(--library-radius-panel); padding: 48px 20px; text-align: center; background: var(--panel); }
 .guide .empty p { margin: 6px 0 20px; }
+.guide .dock { position: sticky; bottom: 14px; z-index: 6; }
+/* The notice floats above the tray and takes no room, so nothing moves when it comes and goes. */
+.guide .dock [data-notice] { position: absolute; inset: auto 0 calc(100% + 8px); display: flex; justify-content: center; pointer-events: none; }
+.guide .notice { display: flex; align-items: center; gap: 14px; font-weight: 500; }
+.guide .dock .notice {
+  pointer-events: auto; padding: 4px 16px; background: var(--panel); border: 1px solid var(--library-border-strong);
+  border-radius: var(--library-radius-panel); box-shadow: var(--library-shadow-float);
+}
+.guide .details .notice { justify-content: flex-end; margin-top: 8px; }
 .guide .tray {
-  position: sticky; bottom: 14px; z-index: 6; background: var(--panel); padding: 11px 11px 11px 12px;
+  background: var(--panel); padding: 11px 11px 11px 12px;
   /* A neutral edge keeps the tray apart from the accent borders of the chosen cards it slides over. */
   box-shadow: var(--library-shadow-float); border: 1px solid var(--library-border-strong); border-radius: var(--library-radius-panel); margin-top: 20px; gap: 16px;
 }
@@ -106,7 +120,7 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 .guide .details .guide-facts { margin: 24px 0 16px; border-block: 1px solid var(--line); padding-block: 20px; gap: 14px; }
 .guide .details .fact { grid-template-columns: 7rem minmax(0, 1fr); }
 .guide .details .guide-actions { margin-top: 20px; }
-.guide .details .pick { margin-inline-start: auto; }
+.guide .details .keep { margin-inline-start: auto; }
 .guide .compare-dialog > .close { float: right; margin-left: 8px; }
 .guide .compare-dialog .guide-line { align-items: center; margin-block: 0 16px; }
 .guide .matrix-scroll { container-type: inline-size; overflow: auto; max-height: 70dvh; border-radius: var(--library-radius-panel); border: 1px solid var(--line); margin-bottom: 12px; }
@@ -125,7 +139,8 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 @container (max-width: 640px) {
   .guide .field { flex: 1 0 100%; }
   .guide .field input { font-size: 16px; }
-  .guide .tray { gap: 6px; justify-content: space-between; bottom: 8px; padding: 10px; }
+  .guide .tray { gap: 6px; justify-content: space-between; padding: 10px; }
+  .guide .dock { bottom: 8px; }
   .guide .tray-picks { flex-basis: 100%; gap: 4px; }
   .guide .tray-picks .fine { flex-basis: 100%; margin-inline-start: 0; }
   .guide .token { min-height: 32px; gap: 4px; padding: 5px 5px 5px 7px; }
@@ -157,7 +172,10 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 @media (max-width: 490px) {
   /* The drawer fills the phone, so no side of it is open. */
   .guide .details { border: 0; }
-  .guide .details .pick { width: 100%; min-height: 44px; }
+  .guide .details .keep { width: 100%; }
+  .guide .details .keep .control { min-height: 44px; }
+  .guide .details .keep .favorite { width: 44px; }
+  .guide .details .pick { flex: 1; }
 }
 @media (max-width: 359px) {
   /* Share the row by text length, so the longest sort name stays whole on a 320px screen. */
@@ -166,6 +184,7 @@ html:has(.guide-dialog[open]) { overflow: hidden; }
 /* Fingers need taller targets than a mouse pointer. */
 @media (pointer: coarse) {
   .guide :is(.control,.text-action,.guide-link) { min-height: 44px; }
+  .guide .favorite { width: 44px; }
   .guide .chip { min-height: 40px; }
   .guide .token { min-height: 36px; }
   .guide .guide-table td .guide-link { min-height: 0; }

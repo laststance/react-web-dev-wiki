@@ -1,4 +1,5 @@
-import { button, choice, compact, el, fact, Shortlist, type Visit } from './shortlist.ts'
+import { button, choice, compact, el, fact, link, Shortlist, type Visit } from './shortlist.ts'
+import { canSaveFavorites, readFavorites } from './favorites.ts'
 import { matches, order } from './guide-model.ts'
 import type { Entry, Guide } from '../content/guide.ts'
 import { loadGuide } from './guide-data.ts'
@@ -54,6 +55,11 @@ function weeklyCount(entry: Entry) {
  * ```
  */
 export async function startCards(root: HTMLElement, visit: Visit = { search: location.search, pageLoad: nextPageLoad() }) {
+  // An empty list needs no download, and a visitor with favorites must not take the wait for a lost list.
+  if (isFavoritesPage(root)) {
+    if (!readFavorites().length) return showNoFavorites(root)
+    root.querySelector('[role="status"]')!.textContent = 'Loading your favorites…'
+  }
   try {
     const data = await loadGuide(root)
     if (root.isConnected) setupCards(root, data, visit)
@@ -67,9 +73,24 @@ function nextPageLoad() {
   return new Promise((resolve) => document.addEventListener('astro:page-load', resolve, { once: true }))
 }
 
+/** Tells the page that lists the visitor's favorites from the home page and the category pages. */
+const isFavoritesPage = (root: HTMLElement) => 'favorites' in root.dataset
+
+/** Explains an empty favorites page. {@link startCards} calls this, and so does a new drawing of the list after the last heart is gone. */
+function showNoFavorites(root: HTMLElement) {
+  root.querySelector<HTMLElement>('.filters')!.hidden = true
+  const [title, text] = canSaveFavorites()
+    ? ['No favorites yet', 'Press the heart on a tool to keep it here.']
+    : ['Your browser blocks saving', 'Allow storage for this site to keep favorites here.']
+  root
+    .querySelector('[data-cards]')!
+    .replaceChildren(el('div', 'empty', el('h3', '', title), el('p', 'muted', text), link('Browse tools', '/')))
+}
+
 /** Offers a second try when the list of tools does not arrive. {@link startCards} calls this. */
 function showLoadError(root: HTMLElement, retry: () => Promise<void>) {
   const output = root.querySelector<HTMLElement>('[data-cards]')!
+  root.querySelector('[role="status"]')!.textContent = ''
   output.replaceChildren(
     el(
       'div',
@@ -86,8 +107,15 @@ function showLoadError(root: HTMLElement, retry: () => Promise<void>) {
 
 function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   const list = new Shortlist(root, data, visit)
-  const { entries, period, topics } = list.data
+  const { period } = list.data
   const fixed = root.dataset.category
+  const isFavorites = isFavoritesPage(root)
+  const entryById = new Map(list.data.entries.map((entry) => [entry.id, entry]))
+  // A favorite can belong to a tool that the site no longer lists.
+  const favoriteEntries = () => readFavorites().flatMap((id) => entryById.get(id) ?? [])
+  let entries = isFavorites ? favoriteEntries() : list.data.entries
+  if (isFavorites && !entries.length) return showNoFavorites(root)
+  const topics = list.data.topics.filter((topic) => !isFavorites || entries.some((entry) => entry.category === topic.id))
   const toolbar = root.querySelector<HTMLElement>('[data-toolbar]')!
   const query = root.querySelector('input')!
   const output = root.querySelector<HTMLElement>('[data-cards]')!
@@ -99,13 +127,14 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   if (!fixed) toolbar.append(category)
   const price = choice([...new Set(entries.map((e) => e.pricing))], 'All pricing')
   const sort = choice(
-    ['Recommended', 'Most downloads', 'A–Z'],
+    [isFavorites ? 'Recently added' : 'Recommended', 'Most downloads', 'A–Z'],
     'Sort by',
-    fixed ? 'Most downloads' : 'Recommended',
+    fixed ? 'Most downloads' : isFavorites ? 'Recently added' : 'Recommended',
   )
   sort.remove(0)
   sort.setAttribute('aria-label', 'Sort by')
   toolbar.append(price, sort)
+  toolbar.hidden = false
 
   // Preserve the server-rendered anchors and npm cells for category and Pagefind links.
   const staticList = root.querySelector('.library-list')
@@ -140,14 +169,14 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
           entry.runtime === 'Unknown' ? 'Runtime unknown' : entry.runtime,
         ].join(' · '),
       ),
-      el('div', 'guide-actions', list.quick(entry), list.pick(entry)),
+      el('div', 'guide-actions', list.quick(entry), list.keep(entry)),
     )
     cached.set(entry.id, node)
     return node
   }
 
   let tag = ''
-  let limit = fixed ? Infinity : 12
+  let limit = fixed || isFavorites ? Infinity : 12
   const facets = root.querySelector<HTMLElement>('[data-facets]')!
   function filters() {
     const pool = entries.filter((e) => !category.value || e.category === category.value)
@@ -162,7 +191,7 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
         : ['Server state', 'Headless', 'Ready-made', 'Managed', 'Lightweight', 'TypeScript'].filter((t) =>
             tags.has(t),
           )
-    facets.hidden = !shown.length
+    facets.hidden = isFavorites || !shown.length
     facets.replaceChildren(
       ...['', ...shown].map((value) => {
         const chip = button(
@@ -186,9 +215,15 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
   function reset() {
     query.value = category.value = tag = price.value = ''
     filters()
+    redraw()
+  }
+  /** Draws the list after a new search, filter, or order. Tools that lost their heart leave the favorites here. */
+  function redraw() {
+    if (isFavorites) entries = favoriteEntries()
     render()
   }
   function render() {
+    if (!entries.length) return showNoFavorites(root)
     const filtered = entries.filter(
       (e) =>
         (!category.value || e.category === category.value) &&
@@ -196,11 +231,13 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
         (!tag || e.tags.includes(tag)) &&
         matches(e, list.topic(e), query.value),
     )
-    const ranked = order(
-      filtered,
-      sort.value === 'A–Z' ? 'name' : sort.value === 'Recommended' ? 'recommended' : 'popular',
-    )
-    status.textContent = ranked.length.toLocaleString('en-US') + (ranked.length === 1 ? ' result' : ' results')
+    // Favorites are stored newest first.
+    const ranked =
+      sort.value === 'Recently added'
+        ? filtered
+        : order(filtered, sort.value === 'A–Z' ? 'name' : sort.value === 'Recommended' ? 'recommended' : 'popular')
+    const noun = isFavorites ? 'favorite' : 'result'
+    status.textContent = ranked.length.toLocaleString('en-US') + ' ' + noun + (ranked.length === 1 ? '' : 's')
     if (!ranked.length) {
       output.replaceChildren(
         el(
@@ -237,11 +274,11 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
         ),
       )
   }
-  query.oninput = price.onchange = sort.onchange = render
+  query.oninput = price.onchange = sort.onchange = redraw
   category.onchange = () => {
     tag = ''
     filters()
-    render()
+    redraw()
   }
   filters()
   render()

@@ -48,17 +48,18 @@ function escapeMdx(value: string): string {
  *
  * @param route - A path without a leading slash. An empty path is the homepage.
  * @param search - Extra terms and a relevance multiplier for site search. Pagefind does not read the page description.
+ * @param isListed - False keeps a page out of search engines and the site search, because its content exists only in the visitor's browser.
  *
  * @example
  * ```ts
  * await page("dates", "Dates & time", "Date utilities.", "## Options");
  * ```
  */
-async function page(route: string, title: string, description: string, body: string, search?: { boost?: number; keywords: string[] }) {
+async function page(route: string, title: string, description: string, body: string, search?: { boost?: number; keywords: string[] }, isListed = true) {
   const relative = `${route || "index"}.mdx`;
   const file = new URL(`../docs/${relative}`, import.meta.url);
   await mkdir(new URL(".", file), { recursive: true });
-  await writeFile(file, `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\n${search ? `search: ${JSON.stringify(search)}\n` : ""}mode: wide\npagination: false\n---\n\n{/* Generated from content/. Edit the catalog, not this page. */}\n\n${body}\n`);
+  await writeFile(file, `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\n${search ? `search: ${JSON.stringify(search)}\n` : ""}${isListed ? "" : "seo:\n  noindex: true\n"}mode: wide\npagination: false\n---\n\n{/* Generated from content/. Edit the catalog, not this page. */}\n\n${body}\n`);
   generated.push(relative);
 }
 
@@ -158,6 +159,7 @@ ${libraryList(entries, true)}
 const dataGroup = categories.find((category) => category.id === "data-fetching")?.group;
 const homeGroups = dataGroup ? [dataGroup, ...groups.filter((group) => group !== dataGroup)] : groups;
 await page("", "Decision Cards", "See where each library fits, what to watch for, and when to choose another tool.", `<DecisionCards />`);
+await page("favorites", "Favorites", "Tools you saved. They stay in this browser.", `<DecisionCards favorites />`, undefined, false);
 await page("categories", "Browse libraries", `A curated directory of ${exactDownloads.format(libraries.length)} libraries and tools for building React apps.`, `<div class="directory-index">
   ${homeGroups.map((group) => `<section class="directory-group">
     <h2>${escapeMdx(group)}</h2>
@@ -197,4 +199,4 @@ for (const path of previous) {
   if (!generated.includes(path) && /^[a-z0-9/-]+\.mdx$/.test(path)) await rm(new URL(`../docs/${path}`, import.meta.url), { force: true });
 }
 await writeFile(manifest, JSON.stringify(generated, null, 2) + "\n");
-console.log(`Generated ${categories.length} categories, ${categories.length} task pages, and 4 index pages (${generated.length} total).`);
+console.log(`Generated ${categories.length} categories, ${categories.length} task pages, and 5 index pages (${generated.length} total).`);

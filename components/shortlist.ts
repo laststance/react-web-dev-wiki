@@ -1,4 +1,5 @@
 import type { Entry, Guide, Topic } from '../content/guide.ts'
+import { canSaveFavorites, readFavorites, setFavorite, watchFavorites } from './favorites.ts'
 import { restore } from './guide-model.ts'
 
 type Child = Node | string
@@ -17,7 +18,7 @@ export function el<K extends keyof HTMLElementTagNameMap>(tag: K, style = '', ..
  * @param name - The `library-icon-*` class that picks the outline.
  * @param glyph - Text the mask hides. It shows only when the stylesheet is missing.
  */
-export function icon(name: 'external' | 'add' | 'check' | 'remove', glyph: string) {
+export function icon(name: 'external' | 'add' | 'check' | 'remove' | 'heart' | 'heart-filled', glyph: string) {
   const node = el('span', 'library-icon library-icon-' + name, glyph)
   node.setAttribute('aria-hidden', 'true')
   return node
@@ -82,6 +83,9 @@ export function fact(label: string, value: Child) {
   return el('div', 'fact', el('dt', '', label), el('dd', '', value))
 }
 
+/** How long the notice after saving stays. The pointer or the focus on it holds it longer. */
+const noticeMs = 5_000
+
 /** What the page knew when the visit began. The data can arrive after the address has changed. */
 export interface Visit {
   /** The address query at that moment. During an in-site navigation it still holds the last page's picks. */
@@ -98,6 +102,8 @@ export class Shortlist {
   private drawer: HTMLDialogElement
   private modal: HTMLDialogElement
   private tray: HTMLElement | null
+  private favorites = new Set(readFavorites())
+  private canSave = canSaveFavorites()
   onChange = () => {}
 
   /**
@@ -127,6 +133,7 @@ export class Shortlist {
           dialog.close()
       })
     }
+    watchFavorites(root, () => this.refreshFavorites())
     // The address names the open table, so a copied link opens the same one.
     this.modal.addEventListener('close', () => sync({ view: '' }))
     // Astro swaps the page before it updates the address, so wait until the address belongs to this page.
@@ -197,6 +204,74 @@ export class Shortlist {
     node.setAttribute('aria-label', 'Compare ' + entry.name)
     this.updateButton(node, entry)
     return node
+  }
+
+  /**
+   * Builds the heart that saves a tool in this browser.
+   *
+   * @returns Nothing when the browser does not keep the list.
+   */
+  private favorite(entry: Entry) {
+    if (!this.canSave) return null
+    const node = button('', () => this.toggleFavorite(entry), 'control favorite')
+    node.dataset.favorite = entry.id
+    node.setAttribute('aria-label', 'Favorite ' + entry.name)
+    this.updateFavorite(node)
+    return node
+  }
+
+  /**
+   * Builds the buttons that keep a tool: the heart and Compare.
+   *
+   * Cards and Quick view call this.
+   *
+   * @param pick - The Compare button. Quick view leaves it out when the comparison is open behind it.
+   */
+  keep(entry: Entry, pick: HTMLButtonElement | null = this.pick(entry)) {
+    return el('div', 'keep', ...[this.favorite(entry), pick].filter((node) => node !== null))
+  }
+
+  private toggleFavorite(entry: Entry) {
+    const isFavorite = !this.favorites.has(entry.id)
+    setFavorite(entry.id, isFavorite)
+    this.refreshFavorites()
+    this.showNotice(isFavorite)
+  }
+
+  /** Reads the stored favorites again and matches every heart on the page, so a card and Quick view agree. */
+  private refreshFavorites() {
+    this.favorites = new Set(readFavorites())
+    this.root.querySelectorAll<HTMLButtonElement>('[data-favorite]').forEach((node) => this.updateFavorite(node))
+  }
+
+  private updateFavorite(node: HTMLButtonElement) {
+    const isFavorite = this.favorites.has(node.dataset.favorite!)
+    node.setAttribute('aria-pressed', String(isFavorite))
+    node.replaceChildren(isFavorite ? icon('heart-filled', '♥') : icon('heart', '♡'))
+  }
+
+  /**
+   * Says where a saved tool went. Phones hide the sidebar, so the heart alone would not lead to the list.
+   *
+   * @param isFavorite - False clears the notice, because the tool is no longer in the list.
+   */
+  private showNotice(isFavorite: boolean) {
+    // The list itself needs no way to the list.
+    if ('favorites' in this.root.dataset) return
+    // An open drawer blocks the page behind it, so the notice has to be inside.
+    const area = this.root.querySelector(this.drawer.open ? '.details [data-notice]' : '.dock [data-notice]')!
+    if (!isFavorite) return area.replaceChildren()
+    const view = link('View', '/favorites')
+    view.setAttribute('aria-label', 'View favorites')
+    const notice = el('p', 'notice', 'Saved to Favorites', view)
+    area.replaceChildren(notice)
+    // On a phone the drawer's buttons can sit at the lower edge, with the notice below it.
+    if (this.drawer.open) notice.scrollIntoView({ block: 'nearest' })
+    const hide = () => {
+      if (notice.matches(':hover, :focus-within')) setTimeout(hide, noticeMs)
+      else notice.remove()
+    }
+    setTimeout(hide, noticeMs)
   }
 
   private updateButton(node: HTMLButtonElement, entry: Entry) {
@@ -318,6 +393,9 @@ export class Shortlist {
     )
     if (entry.caveat) facts.append(fact('Note', entry.caveat))
     const pick = this.modal.open ? null : this.pick(entry)
+    const notice = el('div')
+    notice.dataset.notice = ''
+    notice.setAttribute('aria-live', 'polite')
     this.drawer.replaceChildren(
       el(
         'div',
@@ -334,8 +412,9 @@ export class Shortlist {
         'guide-actions',
         sourceLink(entry, 'Official source'),
         ...(entry.pricingUrl ? [link('Pricing and plans', entry.pricingUrl, true)] : []),
-        ...(pick ? [pick] : []),
+        this.keep(entry, pick),
       ),
+      notice,
       // The drawer covers the tray, so repeat the reason here.
       ...(pick?.disabled ? [el('p', 'fine', pick.title)] : []),
     )

@@ -3,18 +3,17 @@ import type { CategoryId } from "../content/catalog-types.ts";
 import GuideData from "./GuideData.astro";
 import GuideSearch from "./GuideSearch.astro";
 import DirectoryLinks from "./DirectoryLinks.astro";
-interface Props { category?: CategoryId }
-const { category } = Astro.props;
+interface Props { category?: CategoryId; favorites?: boolean }
+const { category, favorites = false } = Astro.props;
+const searchLabel = category ? "Search this category" : favorites ? "Search your favorites" : "Search tools, packages or tasks";
+const searchHint = category ? "Search this category…" : favorites ? "Search your favorites…" : "Tool, package or task…";
 ---
-<decision-cards class="guide" data-category={category} data-source={category ? undefined : "/guide.json"}>
-  <GuideData category={category} />
+<decision-cards class="guide" data-category={category} data-source={category ? undefined : "/guide.json"} data-favorites={favorites ? "" : undefined}>
+  <GuideData category={category} preload={!favorites} />
   <div class="filters" data-pagefind-ignore>
-    {!category && <DirectoryLinks />}
-    <div class="chips" data-toolbar>
-      <GuideSearch
-        label={category ? "Search this category" : "Search tools, packages or tasks"}
-        placeholder={category ? "Search this category…" : "Tool, package or task…"}
-      />
+    {!category && !favorites && <DirectoryLinks />}
+    <div class="chips" data-toolbar hidden={favorites}>
+      <GuideSearch label={searchLabel} placeholder={searchHint} />
     </div>
     <div class="chips" data-facets></div>
     <div class="guide-line">
@@ -24,7 +23,10 @@ const { category } = Astro.props;
   </div>
   <slot />
   <div data-cards data-pagefind-ignore></div>
-  <div data-tray class="tray" hidden data-pagefind-ignore></div>
+  <div class="dock" data-pagefind-ignore>
+    <div data-notice aria-live="polite"></div>
+    <div data-tray class="tray" hidden></div>
+  </div>
   <noscript><a href="/categories">Browse all categories</a></noscript>
 </decision-cards>
 
@@ -50,7 +52,7 @@ const { category } = Astro.props;
   .guide .cards .library-row > * { grid-area: auto; }
   .guide .cards .library-row:is(:hover,:focus-within) { border-color: var(--library-border-hover); }
   /* A second pixel of accent tells a chosen card from one under the pointer. */
-  .guide .cards .library-row:is(:has(:target),:has([aria-pressed="true"])) { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .guide .cards .library-row:is(:has(:target),:has(.pick[aria-pressed="true"])) { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
   .guide .cards .guide-line { margin: 0 0 4px; flex-wrap: nowrap; }
   .guide .cards .library-name { font-size: 18px; line-height: 26px; letter-spacing: -.016em; }
   .guide .cards .library-bio { margin-top: 4px; }
