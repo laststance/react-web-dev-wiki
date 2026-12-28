@@ -50,10 +50,24 @@ export function unpack(data: PackedGuide): Guide {
   return { ...data, entries }
 }
 
+/**
+ * Folds case and punctuation so {@link matches} can compare a query with the words of a card.
+ *
+ * It keeps the letters of every script. A Japanese query would otherwise become empty and match every card.
+ *
+ * @param text - A search query or the joined text of a card.
+ * @returns Lowercase words with one space between them, or an empty string when the text has no letter or number.
+ *
+ * @example
+ * ```ts
+ * normalize('@tanstack/react-query') // 'tanstack react query'
+ * normalize('フォーム') // 'フォーム'
+ * ```
+ */
 export function normalize(text: string) {
   return text
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, ' ')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()
 }
 
