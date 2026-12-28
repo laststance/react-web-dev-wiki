@@ -2,7 +2,7 @@ import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import { parseArgs } from "node:util";
 import { libraries } from "../content/libraries.ts";
-import { findNotices, mentionsTool } from "./official-page-signs.ts";
+import { findNotices, isBotCheck, mentionsTool } from "./official-page-signs.ts";
 import { fingerprint, quote } from "./report-text.ts";
 import { repositoryOf } from "./repository-signs.ts";
 
@@ -25,8 +25,6 @@ const lookupRetryMs = 20_000;
 const maxPageCharacters = 600_000;
 // These hosts keep a page for every project, so a title or notice says little about one tool.
 const sharedHosts = /(^|\.)(github\.com|npmjs\.com|youtube\.com|reddit\.com)$/;
-// A bot check answers instead of the site, so its title is not the site's title.
-const botCheckTitle = /security checkpoint|just a moment|attention required|access denied|verify you are|forbidden|too many requests/i;
 
 /** Tells whether a link leads into GitHub, but not to the start of a repository. `check-repositories.ts` covers those. */
 function isInsideGitHub(url: string) {
@@ -98,7 +96,7 @@ async function checkPage({ url, name, isStartPage }: ReturnType<typeof pagesToCh
     }
     const html = (await response.text()).slice(0, maxPageCharacters);
     const title = html.match(/<title[^>]*>([^<]*)/i)?.[1]?.replace(/\s+/g, " ").trim() ?? "";
-    const hasOtherTitle = isStartPage && title !== "" && !botCheckTitle.test(title) && !mentionsTool(title, name);
+    const hasOtherTitle = isStartPage && title !== "" && !isBotCheck(title) && !mentionsTool(title, name);
     const notices = findNotices(html);
     if (!hasOtherTitle && !notices.length) return null;
     return { name, url, ...(hasOtherTitle ? { title } : {}), ...(notices.length ? { notices } : {}) };

@@ -39,6 +39,16 @@ export function findNotices(html: string): string[] {
 }
 
 /**
+ * Tells whether a title belongs to a bot check that answered instead of the site.
+ *
+ * `check-official-pages.ts` calls this, because such a title says nothing about the owner of the site.
+ *
+ * @example isBotCheck("One moment, please..."); // true
+ */
+export const isBotCheck = (title: string) =>
+  /security checkpoint|just a moment|one moment, please|attention required|access denied|verify you are|forbidden|too many requests/i.test(title);
+
+/**
  * Tells whether a page title names the tool.
  *
  * `check-official-pages.ts` calls this to notice a domain that someone else took over.
