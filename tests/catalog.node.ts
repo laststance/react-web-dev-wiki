@@ -56,6 +56,7 @@ test("the generated catalog contains category, task, and index pages", async () 
     "categories.mdx",
     "tasks.mdx",
     "choosing-a-library.mdx",
+    "favorites.mdx",
     ...categories.flatMap((category) => [`${category.id}.mdx`, `tasks/${category.taskId}.mdx`]),
   ].sort();
 
@@ -63,7 +64,7 @@ test("the generated catalog contains category, task, and index pages", async () 
   const files = await readdir(new URL("../docs/", import.meta.url), { recursive: true });
 
   // Assert
-  assert.equal(expectedRoutes.length, 172);
+  assert.equal(expectedRoutes.length, 173);
   assert.deepEqual(routes.sort(), expectedRoutes);
   const pagePaths = files.filter((file) => file.endsWith(".mdx")).map((file) => file.split(sep).join("/"));
   assert.deepEqual(pagePaths.sort(), expectedRoutes);

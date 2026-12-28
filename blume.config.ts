@@ -20,7 +20,7 @@ export default defineConfig({
   navigation: {
     actions: [{ label: "Decision Cards", href: "/" }, { label: "Categories", href: "/categories" }, { label: "Tasks", href: "/tasks" }],
     sidebar: [
-      { label: "Explore", items: [{ label: "Decision Cards", href: "/", icon: "layout-list" }, { label: "All categories", href: "/categories", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "list-checks" }] },
+      { label: "Explore", items: [{ label: "Decision Cards", href: "/", icon: "layout-list" }, { label: "All categories", href: "/categories", icon: "layout-grid" }, { label: "Find by task", href: "/tasks", icon: "list-checks" }, { label: "Favorites", href: "/favorites", icon: "heart" }] },
       ...groups.map((group) => ({ label: group, display: "group" as const, items: categories.filter((category) => category.group === group).map((category) => ({
         label: category.title,
         href: `/${category.id}`,

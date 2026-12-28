@@ -4,6 +4,8 @@ An English field guide for finding libraries and tools by what you want to build
 
 Browse **8,382 libraries, tools, and resources in 84 categories**. Each name opens the project's documentation or original source in a new tab. A short bio explains when to use it. Category and task lists sort packages by weekly npm downloads. Cmd/Ctrl K finds tasks such as “Explore a large dataset” and jumps to matching rows by project name or npm package. For example, searching for `next-auth` opens the Auth.js entry.
 
+The heart on a card or in Quick view saves a tool. [`/favorites`](https://react-web-dev-wiki.vercel.app/favorites) lists the saved tools, newest first. The list stays in the browser, under `react-web-dev-wiki:favorites` in `localStorage`, so it needs no account and does not move to other devices. It holds entry IDs, so an entry that gets a new `id` drops out of everyone's favorites.
+
 ## Decision Cards
 
 See where each library fits, what to watch for, and when to choose another tool. Visit `/` to start. The complete category index is at `/categories`.
