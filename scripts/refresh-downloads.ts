@@ -1,8 +1,8 @@
 import { randomUUID } from "node:crypto";
 import { rename, rm, writeFile } from "node:fs/promises";
-import { setTimeout as delay } from "node:timers/promises";
 import { parseArgs } from "node:util";
 import packageByLibrary from "../content/npm-packages.json" with { type: "json" };
+import { createNpmRequest } from "./npm-request.ts";
 
 interface DownloadPeriod {
   start: string;
@@ -12,9 +12,7 @@ interface DownloadPeriod {
 const downloadsApi = "https://api.npmjs.org/downloads/point";
 const snapshotFile = new URL("../content/npm-downloads.json", import.meta.url);
 const utcDayMs = 86_400_000;
-const minRequestIntervalMs = 1_000;
-const maxAttempts = 6;
-let lastRequest = -Infinity;
+const requestNpm = createNpmRequest(1_000);
 
 function utcDate(date: string): number {
   const time = Date.parse(`${date}T00:00:00Z`);
@@ -25,35 +23,13 @@ function utcDate(date: string): number {
 }
 
 /**
- * Spaces npm requests during refresh and retries after a 429 or server error.
- *
- * The catalog needs about 2,000 single requests, so npm limits a full refresh several times.
+ * Asks the npm downloads API. The catalog needs about 2,000 single requests, so npm limits a full refresh several times.
  *
  * @param path - The part of the URL after the downloads API address.
  * @returns The last response, which can still be an error after every attempt.
  * @example await fetchPoint("last-week");
  */
-async function fetchPoint(path: string): Promise<Response> {
-  const url = `${downloadsApi}/${path}`;
-  for (let attempt = 1; ; attempt += 1) {
-    const waitMs = lastRequest + minRequestIntervalMs - performance.now();
-    if (waitMs > 0) await delay(waitMs);
-
-    lastRequest = performance.now();
-    const response = await fetch(url, { signal: AbortSignal.timeout(15_000) });
-    const canRetry = response.status === 429 || response.status >= 500;
-    if (!canRetry || attempt === maxAttempts) return response;
-
-    // Retry-After can be a delay in seconds or an HTTP date.
-    const retryAfter = response.headers.get("retry-after") ?? "";
-    const requestedMs = /^\d+$/.test(retryAfter) ? Number(retryAfter) * 1_000 : Date.parse(retryAfter) - Date.now();
-    const fallbackMs = response.status === 429 ? 60_000 : 1_000;
-    const retryMs = Number.isFinite(requestedMs) ? Math.max(fallbackMs, requestedMs) : fallbackMs;
-    await response.body?.cancel();
-    console.warn(`npm returned HTTP ${response.status}. Retrying in ${Math.ceil(retryMs / 1_000)} seconds.`);
-    await delay(retryMs);
-  }
-}
+const fetchPoint = (path: string) => requestNpm(`${downloadsApi}/${path}`);
 
 function parsePoint(body: unknown, request: string) {
   if (

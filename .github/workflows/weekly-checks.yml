@@ -1,0 +1,79 @@
+name: Weekly checks
+
+# Looks once a week for tools that ended or moved. Each check keeps its result in one open issue.
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: weekly-checks
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check ${{ matrix.subject }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      # A busy npm registry must not hide what GitHub or the official pages say.
+      fail-fast: false
+      matrix:
+        include:
+          - subject: official pages
+            script: scripts/check-official-pages.ts
+            title: Official pages that need a look
+            text: |
+              These official pages show a closing notice, a title without the tool name, or an error. Text in code marks comes from the pages.
+
+              Fix the entry in `content/libraries.ts`, or run `pnpm run pages:check --accept` when the page is fine.
+          - subject: repositories
+            script: scripts/check-repositories.ts
+            title: Repositories that need a look
+            text: |
+              These GitHub repositories are archived, gone, moved, or quiet for 18 months, or their "Last commit" note is out of date.
+
+              Fix the link or the `caveat` in `content/libraries.ts`. An archived repository can also mean that the tool moved, so read its README first. `README.md` has the rules for these notes.
+          - subject: npm packages
+            script: scripts/check-packages.ts
+            title: npm packages that need a look
+            text: |
+              npm marks these packages as deprecated or has no package with that name. Text in code marks comes from npm.
+
+              Fix the package in `content/npm-packages.json` or add a `caveat` in `content/libraries.ts`. Then run `pnpm run packages:check <package> --accept`.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '26.12.1'
+      - name: Check every entry
+        env:
+          # Only the repository check asks GitHub.
+          GH_TOKEN: ${{ matrix.subject == 'repositories' && github.token || '' }}
+          SCRIPT: ${{ matrix.script }}
+        run: node "$SCRIPT" --report report.md
+      - name: Update the open issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: ${{ matrix.title }}
+          TEXT: ${{ matrix.text }}
+        run: |
+          [ -s report.md ] || exit 0
+          {
+            printf '%s\n' "$TEXT"
+            # GitHub accepts 65,536 characters in one issue.
+            head -c 60000 report.md
+          } > body.md
+          number=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file body.md
+          else
+            gh issue create --title "$TITLE" --body-file body.md
+          fi

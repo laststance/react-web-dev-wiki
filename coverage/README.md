@@ -15,7 +15,7 @@ A tool stays out when one of these is true. The table records which one.
 - The repository is archived, the service is closing, or the domain now shows something else.
 - It has little use so far. New work from the React, TanStack, Redux, Vercel, Cloudflare, Expo, and Vite teams is an exception.
 
-Widely used projects that went quiet stay in, with a note in Quick view.
+Widely used projects that went quiet stay in. A project whose repository had no commit for 18 months gets a note in Quick view.
 
 ## Sources of the December 2026 review
 
@@ -60,7 +60,7 @@ New tools appear every week, most of all among coding agents, agent skills, and 
 - The official page was opened. Pages that blocked the check were opened once in a browser or replaced with the project's repository. An entry whose page still could not be read has `sourceStatus: "unconfirmed"`.
 - The page title was compared with the tool's name. This caught domains that now belong to someone else, such as `skeletonreact.com`, `gqty.dev`, and `danfo.jsdata.org`. These entries point to the repository instead.
 - The npm package's repository was compared with the official page. Packages from third parties do not supply a product's download count.
-- The repository's archive flag and last commit were read.
+- The repository's archive flag and last commit were read. `pnpm run repositories:check` repeats this for entries that link to GitHub.
 - Descriptions come from the npm manifest, the repository, or the official page. Afterwards each one was compared with those texts by script. About 1,970 were also read against the official page: those that shared few words with the texts, those that named a company the texts did not mention, the 480 most used tools, and a random sample. In the random sample of 240, two texts were wrong. The other texts of the first two reviews, about 5,400, were not read one by one, so a small share of mistakes remains. The texts of the third review were written from the README, the repository description, or the official page of each project.
 - The official pages and documentation start pages were searched for closing notices. Services that close are left out, or carry a note when the open-source project continues. `pnpm run pages:check` repeats this search.
 

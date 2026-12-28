@@ -5660,9 +5660,10 @@
     "version": "17.0.2",
     "license": "Apache-2.0"
   },
-  "@pollinations_ai/sdk": {
-    "version": "4.3.1",
-    "license": "MIT"
+  "@pollinations/sdk": {
+    "version": "5.0.1",
+    "license": "MIT",
+    "react": "^18.2.0 || ^19.0.0"
   },
   "@pollyjs/core": {
     "version": "6.0.6",
@@ -10906,10 +10907,6 @@
   },
   "debug": {
     "version": "4.4.3",
-    "license": "MIT"
-  },
-  "debugtron": {
-    "version": "0.0.4",
     "license": "MIT"
   },
   "decap-cms-app": {

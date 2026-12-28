@@ -52,7 +52,7 @@ Map a catalog ID to its published package in `content/npm-packages.json`. Use th
 - `components/`: presentation overrides for Blume.
 - `blume.config.ts`: navigation, search, theme, and deployment metadata.
 - `theme.css`: approved visual tokens and responsive styles.
-- `coverage/`: which tools belong, and the decision for every candidate.
+- `coverage/`: which tools belong, the decision for every candidate, and what the weekly checks need to remember.
 - `MIGRATION.md`: source coverage, editorial decisions, corrections, and limitations.
 - `DESIGN.md`: selected themes and layout rules.
 - `design/`: approved images, earlier directions, and reference links.
@@ -74,11 +74,27 @@ To finish sooner, run `pnpm run build` once. Then start separate Playwright proc
 
 Catalog tests reconcile every original source occurrence and validate publishable entries. Playwright checks category browsing, persistent themes, task and name search, empty-result recovery, keyboard dismissal, and mobile navigation. Videos are recorded in `test-results/`; screenshots are written to `qa/`.
 
-## Check official pages
+## Check for tools that ended or moved
 
-Services close, and domains change hands. `pnpm run pages:check` opens each official page and its documentation start page, except on GitHub, npm, YouTube, and Reddit. It lists pages with a closing notice, a title that never names the tool, or an address that is gone. It takes about ten minutes. GitHub Actions runs it every Monday and keeps the result in one open issue.
+Services close, repositories move, and domains change hands. GitHub Actions runs three checks every Monday. Each one keeps its result in one open issue.
 
-Decide each finding by hand: remove the entry, add a `caveat`, or correct the link. When the page is fine, run `pnpm run pages:check --accept`. That saves a fingerprint of the text in `coverage/reviewed-pages.json`, and later runs report only new text.
+| Check | What it reads | What it lists | Time |
+| --- | --- | --- | --- |
+| `pnpm run pages:check` | Each official page and its documentation start page, except on GitHub, npm, YouTube, and Reddit | A closing notice, a title that never names the tool, or an address that is gone | 10 minutes |
+| `pnpm run repositories:check` | Each repository that an entry links to, and the repository behind each "Last commit" note | An archived, missing, or moved repository, a "Last commit" note that no longer matches, or 18 months without a commit and no note | 5 minutes |
+| `pnpm run packages:check` | Each package in `content/npm-packages.json` | A deprecated or missing package | 25 minutes |
+
+The repository check needs a GitHub token: `GH_TOKEN=$(gh auth token) pnpm run repositories:check`. The package check is slow on purpose, because npm blocks faster reads for minutes. Name packages to check only those: `pnpm run packages:check plyr arctic`.
+
+Decide each finding by hand: remove the entry, add a `caveat`, or correct the link. When a page or an npm notice is fine, or the entry already explains it, run `pages:check` or `packages:check` with `--accept`. That saves a fingerprint of the text in `coverage/reviewed-pages.json` or `coverage/reviewed-packages.json`, and later runs report only new text.
+
+### Rules for repository notes
+
+- Write the note as `Last commit: April 2024.` The repository check compares only this form with GitHub. Any other note counts as an explanation, so the check skips that entry.
+- Use the last commit on the default branch, not GitHub's "pushed at" date. A push to any branch updates that date.
+- An archived repository does not mean that the tool ended. Read the README for a new address first.
+- When npm has a newer version than the last commit, look for the current repository. When the releases come from another branch, write `Last release: May 2025.` instead.
+- Use the tool's main repository. When npm names another one, or none, add the main one to `coverage/main-repositories.json` under the entry's `id`.
 
 ## Source migration
 
