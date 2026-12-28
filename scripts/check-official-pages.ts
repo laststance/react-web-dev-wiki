@@ -4,6 +4,7 @@ import { parseArgs } from "node:util";
 import { libraries } from "../content/libraries.ts";
 import { findNotices, mentionsTool } from "./official-page-signs.ts";
 import { fingerprint, quote } from "./report-text.ts";
+import { repositoryOf } from "./repository-signs.ts";
 
 interface Finding {
   name: string;
@@ -27,12 +28,20 @@ const sharedHosts = /(^|\.)(github\.com|npmjs\.com|youtube\.com|reddit\.com)$/;
 // A bot check answers instead of the site, so its title is not the site's title.
 const botCheckTitle = /security checkpoint|just a moment|attention required|access denied|verify you are|forbidden|too many requests/i;
 
+/** Tells whether a link leads into GitHub, but not to the start of a repository. `check-repositories.ts` covers those. */
+function isInsideGitHub(url: string) {
+  const { host, pathname } = new URL(url);
+  const isRepositoryStart = repositoryOf(url) !== null && pathname.split("/").filter(Boolean).length === 2;
+  return host === "github.com" && !isRepositoryStart;
+}
+
 /** Lists each official page once, and `/docs` for sites whose entry links to the start page. A source that is known to be gone is left out. */
 function pagesToCheck() {
   const pages = new Map<string, string>();
   for (const { name, official, sourceStatus } of libraries) {
     if (sourceStatus === "unavailable") continue;
     const { host, origin, pathname } = new URL(official);
+    if (isInsideGitHub(official)) pages.set(official, name);
     if (sharedHosts.test(host)) continue;
     pages.set(official, name);
     // Services often announce their end in the documentation before the start page.
@@ -82,6 +91,11 @@ async function checkPage({ url, name, isStartPage }: ReturnType<typeof pagesToCh
       const isGone = response.status === 404 || response.status === 410;
       return isGone && isStartPage ? { name, url, problem: `HTTP ${response.status}` } : null;
     }
+    // The title and text of a GitHub page say little about one tool. It only has to open.
+    if (isInsideGitHub(url)) {
+      await response.body?.cancel();
+      return null;
+    }
     const html = (await response.text()).slice(0, maxPageCharacters);
     const title = html.match(/<title[^>]*>([^<]*)/i)?.[1]?.replace(/\s+/g, " ").trim() ?? "";
     const hasOtherTitle = isStartPage && title !== "" && !botCheckTitle.test(title) && !mentionsTool(title, name);
@@ -104,7 +118,6 @@ function withoutReviewed(finding: Finding, reviewed: string[] = []): Finding | n
 }
 
 const { values, positionals } = parseArgs({ allowPositionals: true, options: { accept: { type: "boolean" }, report: { type: "string" } } });
-const reviewed: ReviewedPages = JSON.parse(await readFile(reviewedFile, "utf8"));
 const allPages = pagesToCheck();
 const unknown = positionals.filter((url) => !allPages.some((page) => page.url === url));
 if (unknown.length) throw new Error(`No entry has the page ${unknown.join(", ")}.`);
@@ -122,15 +135,18 @@ await Promise.all(Array.from({ length: parallelRequests }, async () => {
 
 if (values.accept) {
   // Pages that no longer show the text drop out, so the file does not grow forever. Pages that this run did not open stay.
-  const others = Object.entries(reviewed).filter(([url]) => allPages.some((page) => page.url === url) && !pages.some((page) => page.url === url));
+  // Read the file again, because another run can have saved pages since this one started.
+  const saved: ReviewedPages = JSON.parse(await readFile(reviewedFile, "utf8"));
+  const others = Object.entries(saved).filter(([url]) => allPages.some((page) => page.url === url) && !pages.some((page) => page.url === url));
   const accepted = findings.filter(({ title, notices }) => title || notices).sort((a, b) => a.url.localeCompare(b.url, "en"));
   const rows = accepted.map(({ url, title, notices = [] }) => [url, [...(title ? [title] : []), ...notices].map(fingerprint)]);
   const allRows = [...others, ...rows].sort(([a], [b]) => String(a).localeCompare(String(b), "en"));
   await writeFile(reviewedFile, `${JSON.stringify(Object.fromEntries(allRows), null, 2)}\n`);
   // A page can change after someone read it, so show what this run accepts.
-  for (const { url, title, notices = [] } of accepted) console.log([url, ...(title ? [`  Title: ${title}`] : []), ...notices.map((notice) => `  ${notice}`)].join("\n"));
+  for (const { url, title, notices = [] } of accepted) console.log([url, ...(title ? [`  Title: ${quote(title)}`] : []), ...notices.map((notice) => `  ${quote(notice)}`)].join("\n"));
   console.log(`Saved ${accepted.length} reviewed pages.`);
 } else {
+  const reviewed: ReviewedPages = JSON.parse(await readFile(reviewedFile, "utf8"));
   const open = findings.flatMap((finding) => withoutReviewed(finding, reviewed[finding.url]) ?? []).sort((a, b) => a.name.localeCompare(b.name, "en"));
   const lines = open.map(({ name, url, title, notices = [], problem }) =>
     [`- [ ] **${name}** ${url}`, ...(problem ? [`  - ${problem}`] : []), ...(title ? [`  - Title: ${quote(title)}`] : []), ...notices.map((notice) => `  - ${quote(notice)}`)].join("\n"));

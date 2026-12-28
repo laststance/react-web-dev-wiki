@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { findNotices, mentionsTool } from "../scripts/official-page-signs.ts";
+import { quote } from "../scripts/report-text.ts";
 
 test("a closing notice on an official page is found", () => {
   // Arrange
@@ -42,4 +43,12 @@ test("a page title that never names the tool is noticed", () => {
   assert.equal(takenOver, false);
   assert.equal(official, true);
   assert.equal(shortened, true);
+});
+
+test("text from another site cannot add Markdown to the weekly issue or control a terminal", () => {
+  // Act
+  const text = quote("Use `next`\n- [ ] @someone \u001b[2Jnow\u202e");
+
+  // Assert
+  assert.equal(text, "`Use 'next' - [ ] @someone [2Jnow`");
 });

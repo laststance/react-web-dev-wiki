@@ -65,14 +65,18 @@ jobs:
           TITLE: ${{ matrix.title }}
           TEXT: ${{ matrix.text }}
         run: |
-          [ -s report.md ] || exit 0
+          # Anyone can open an issue with this title, so take only the one that this workflow opened.
+          number=$(gh issue list --state open --limit 500 --json number,title,author --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions"))[0].number // empty')
+          if [ ! -s report.md ]; then
+            # An old list with nothing left to do would only mislead.
+            [ -z "$number" ] || gh issue close "$number" --comment "The latest check found nothing. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            exit 0
+          fi
           {
             printf '%s\n' "$TEXT"
             # GitHub accepts 65,536 characters in one issue.
             head -c 60000 report.md
           } > body.md
-          # Anyone can open an issue with this title, so take only the one that this workflow opened.
-          number=$(gh issue list --state open --limit 500 --json number,title,author --jq 'map(select(.title == env.TITLE and .author.login == "app/github-actions"))[0].number // empty')
           if [ -n "$number" ]; then
             gh issue edit "$number" --body-file body.md
           else

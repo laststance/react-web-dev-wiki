@@ -231,7 +231,7 @@ function setupCards(root: HTMLElement, data: Guide, visit: Visit) {
             limit += 24
             render()
             // The pressed button is gone, so continue from the first tool it revealed.
-            output.querySelectorAll('.library-row')[firstNew]?.querySelector('a')?.focus()
+            output.querySelectorAll('.library-row')[firstNew]?.querySelector<HTMLElement>('a, button')?.focus()
           },
           'control more',
         ),
