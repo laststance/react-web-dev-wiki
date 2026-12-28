@@ -1,9 +1,9 @@
-import { createHash } from "node:crypto";
 import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { setTimeout as delay } from "node:timers/promises";
 import { parseArgs } from "node:util";
 import { libraries } from "../content/libraries.ts";
 import { findNotices, mentionsTool } from "./official-page-signs.ts";
+import { fingerprint, quote } from "./report-text.ts";
 
 interface Finding {
   name: string;
@@ -93,9 +93,6 @@ async function checkPage({ url, name, isStartPage }: ReturnType<typeof pagesToCh
   }
 }
 
-/** Shortens a page text for {@link ReviewedPages}. @example fingerprint("Setup").length; // 12 */
-const fingerprint = (text: string) => createHash("sha256").update(text).digest("hex").slice(0, 12);
-
 /** Removes what a person has read before. {@link checkPage} finds the same text on every run. */
 function withoutReviewed(finding: Finding, reviewed: string[] = []): Finding | null {
   const { title, notices = [], problem, ...page } = finding;
@@ -104,9 +101,6 @@ function withoutReviewed(finding: Finding, reviewed: string[] = []): Finding | n
   if (!newTitle && !newNotices.length && !problem) return null;
   return { ...page, ...(newTitle ? { title: newTitle } : {}), ...(newNotices.length ? { notices: newNotices } : {}), ...(problem ? { problem } : {}) };
 }
-
-/** Writes page text as code, so that Markdown and mentions in it have no effect in the report. */
-const quote = (text: string) => `\`${text.replaceAll("`", "'").slice(0, 200)}\``;
 
 const { values } = parseArgs({ options: { accept: { type: "boolean" }, report: { type: "string" } } });
 const reviewed: ReviewedPages = JSON.parse(await readFile(reviewedFile, "utf8"));
