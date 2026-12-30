@@ -18,6 +18,9 @@
     "pages:check": "node scripts/check-official-pages.ts",
     "repositories:check": "node scripts/check-repositories.ts",
     "packages:check": "node scripts/check-packages.ts",
+    "signals:refresh": "node scripts/refresh-entry-signals.ts",
+    "reviews:next": "node scripts/list-entries-to-review.ts",
+    "reviews:facts": "node scripts/read-review-facts.ts",
     "test": "pnpm test:catalog && playwright test",
     "test:catalog": "pnpm content && node --test tests/*.node.ts",
     "validate": "blume validate --strict"

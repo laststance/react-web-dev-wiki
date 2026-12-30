@@ -54,7 +54,8 @@ Map a catalog ID to its published package in `content/npm-packages.json`. Use th
 - `components/`: presentation overrides for Blume.
 - `blume.config.ts`: navigation, search, theme, and deployment metadata.
 - `theme.css`: approved visual tokens and responsive styles.
-- `coverage/`: which tools belong, the decision for every candidate, and what the weekly checks need to remember.
+- `coverage/`: which tools belong and which leave, the decision for every candidate, and what the weekly checks need to remember.
+- `GLOSSARY.md`: the terms for how a tool gets into the directory and leaves it.
 - `MIGRATION.md`: source coverage, editorial decisions, corrections, and limitations.
 - `DESIGN.md`: selected themes and layout rules.
 - `design/`: approved images, earlier directions, and reference links.
@@ -97,6 +98,16 @@ Decide each finding by hand: remove the entry, add a `caveat`, or correct the li
 - An archived repository does not mean that the tool ended. Read the README for a new address first.
 - When npm has a newer version than the last commit, look for the current repository. When the releases come from another branch, write `Last release: May 2025.` instead.
 - Use the tool's main repository. When npm names another one, or none, add the main one to `coverage/main-repositories.json` under the entry's `id`.
+
+## Find entries that should leave
+
+`/find-removal-candidates [category]` in Claude Code reviews one category and lists the entries that may leave, with evidence. `coverage/README.md` has the rules. The skill uses three commands:
+
+| Command | What it does |
+| --- | --- |
+| `GH_TOKEN=$(gh auth token) pnpm run signals:refresh [category ...]` | Reads GitHub and npm for entries without signals from the last 30 days. One category takes seconds. All of them take about 25 minutes, because npm limits the speed. A stopped run continues where it ended |
+| `pnpm run reviews:next [category]` | Lists the next entries to review, at most 10. `--compare` prints every entry of the category side by side |
+| `GH_TOKEN=$(gh auth token) pnpm run reviews:facts <id> ...` | Judges the maintenance of an entry, its use, and its answers to issues and pull requests, and prints facts about its package |
 
 ## Source migration
 

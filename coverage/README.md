@@ -17,6 +17,23 @@ A tool stays out when one of these is true. The table records which one.
 
 Widely used projects that went quiet stay in. A project whose repository had no commit for 18 months gets a note in Quick view.
 
+## What leaves
+
+A listed tool leaves when it is weak in several ways and another entry does the same job. `/find-removal-candidates [category]` in Claude Code finds these tools, one category per run. The owner decides about each one, so nothing leaves by a script.
+
+- It becomes a removal candidate when more used entries for the same job have all its features, and at least two of these are weak too: maintenance, answers to issues and pull requests, use, reputation, community, code. Use is weak below 1,000 weekly downloads, or below 300 stars without an npm package.
+- An archived or deprecated tool is always reviewed. Other widely used tools are not.
+- The 561 entries that came from Notion always stay.
+- An entry without a GitHub repository and an npm package is not reviewed, because these checks have nothing to read.
+
+`GLOSSARY.md` defines the terms, and `.claude/skills/find-removal-candidates/` holds the steps.
+
+| File | What it holds |
+| --- | --- |
+| `entry-signals.json` | What GitHub and npm said about each entry, with the day of the reading. The numbers select entries for a review |
+| `compared-categories.json` | The day when the entries of a category were last compared with each other |
+| `removal-reviews.tsv` | Each review: the result per axis, the evidence with links, the replacement, and what the owner decided. A removed entry keeps its row |
+
 ## Sources of the December 2026 review
 
 | Source | What was taken |
