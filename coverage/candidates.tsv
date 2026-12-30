@@ -10301,7 +10301,7 @@ terminal-browser	Web search	listed	terminal-browser
 terminal-image	Category review	listed	terminal-image
 Terminal-Kit	Web search	listed	terminal-kit
 terminal-link	Category review	listed	terminal-link
-terminui	Second review	listed	terminui
+terminui	Second review	excluded	little use, and Rezi does the same job
 terminusdb/terminusdb	awesome-graphql	excluded	made for another programming language
 Termix	Category review	excluded	end-user app
 Termly	Category review	listed	Termly
