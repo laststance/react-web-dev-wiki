@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 import { categories, libraries } from "../content/catalog.ts";
 import comparedCategories from "../coverage/compared-categories.json" with { type: "json" };
-import { axes, isSettled, needsReview, parseReviews, responseResult, reviewColumns, useResult, verdictOf, weakSignals, type EntrySignals, type RemovalReview } from "../scripts/entry-signals.ts";
+import { axes, isInScope, isSettled, needsReview, parseReviews, responseResult, reviewColumns, useResult, verdictOf, weakSignals, type EntrySignals, type RemovalReview } from "../scripts/entry-signals.ts";
 
 const today = new Date("2026-12-30T00:00:00Z");
 const healthy: EntrySignals = {
@@ -81,18 +81,45 @@ test("a project that ignores most outside issues is weak, and too few issues say
   assert.equal(newIssues.result, "unknown");
 });
 
+test("a review without a real date is reported, so it cannot stay valid forever", () => {
+  // Arrange
+  const table = (reviewed: string, verdict: string) => [reviewColumns.join("\t"), ["ink", "Ink", reviewed, ...Array.from({ length: 7 }, () => "unchecked"), "", verdict, "", ""].join("\t")].join("\n");
+
+  // Assert
+  assert.throws(() => parseReviews(table("", "keep")), /:2: "" is not a date/);
+  assert.throws(() => parseReviews(table("2026-13-40", "keep")), /:2: "2026-13-40" is not a date/);
+  assert.equal(parseReviews(table("", "waiting")).length, 1);
+});
+
+test("an entry with a known main repository can be reviewed, and one from Notion cannot", () => {
+  // Arrange
+  const hypercolor = libraries.find(({ id }) => id === "hypercolor")!;
+  const fromNotion = libraries.find(({ id }) => id === "hello-pangea-dnd")!;
+
+  // Act
+  const withMainRepository = isInScope(hypercolor, undefined, "jordihales/hypercolor");
+  const withoutAnySource = isInScope(hypercolor, undefined, undefined);
+  const notion = isInScope(fromNotion, "@hello-pangea/dnd", undefined);
+
+  // Assert
+  assert.equal(withMainRepository, true);
+  assert.equal(withoutAnySource, false);
+  assert.equal(notion, false);
+});
+
 test("few downloads show little use, and stars count only for a tool without an npm package", () => {
   // Act
   const results = {
-    fewDownloadsManyStars: useResult(21, 533),
-    manyDownloadsFewStars: useResult(41_655_914, 27),
-    noPackageFewStars: useResult(null, 120),
-    noPackageManyStars: useResult(null, 10_112),
-    noNumbers: useResult(null, null),
+    fewDownloadsManyStars: useResult("terminui", 21, 533),
+    manyDownloadsFewStars: useResult("is-reference", 41_655_914, 27),
+    packageWithoutCount: useResult("new-package", null, 10_112),
+    noPackageFewStars: useResult(null, null, 120),
+    noPackageManyStars: useResult(null, null, 10_112),
+    noNumbers: useResult(null, null, null),
   };
 
   // Assert
-  assert.deepEqual(results, { fewDownloadsManyStars: "weak", manyDownloadsFewStars: "fine", noPackageFewStars: "weak", noPackageManyStars: "fine", noNumbers: "unknown" });
+  assert.deepEqual(results, { fewDownloadsManyStars: "weak", manyDownloadsFewStars: "fine", packageWithoutCount: "unknown", noPackageFewStars: "weak", noPackageManyStars: "fine", noNumbers: "unknown" });
 });
 
 test("only a tool without its own strength, with two more weak axes and a replacement, becomes a removal candidate", () => {
@@ -128,16 +155,16 @@ test("every saved verdict follows the rule and shows its evidence", () => {
   const leaving = new Set(reviews.filter(({ verdict, decision }) => verdict === "removal candidate" && decision !== "keep").map(({ id }) => id));
 
   // Act
-  const problems = reviews.flatMap(({ id, reviewed, results, replacement, verdict, decision, evidence }) => {
+  const problems = reviews.flatMap(({ id, results, replacement, verdict, decision, evidence }) => {
     const entry = entryById.get(id);
     const found: string[] = [];
     // A removed entry keeps its row, so that the reason stays known.
     if (!entry && decision !== "remove") found.push("no such entry");
     if (entry?.sourceIds.length) found.push("came from Notion, so it always stays");
-    if (replacement && !entryById.has(replacement)) found.push(`the replacement ${replacement} is not listed`);
-    if (replacement && leaving.has(replacement)) found.push(`the replacement ${replacement} may leave too`);
+    // The row of a removed entry is history. Its replacement may leave later.
+    if (entry && replacement && !entryById.has(replacement)) found.push(`the replacement ${replacement} is not listed`);
+    if (entry && replacement && leaving.has(replacement)) found.push(`the replacement ${replacement} may leave too`);
     if (verdict === "waiting") return found.map((problem) => `${id}: ${problem}`);
-    if (!/^\d{4}-\d{2}-\d{2}$/u.test(reviewed)) found.push("no review date");
     if (verdict !== verdictOf(results, replacement)) found.push(`the rule says ${verdictOf(results, replacement)}`);
     if (decision && verdict !== "removal candidate") found.push("a decision without a removal candidate");
     const parts = evidence.split(" | ");

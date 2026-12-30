@@ -67,7 +67,7 @@ const today = new Date().toISOString().slice(0, 10);
 const oldest = new Date(Date.now() - maxAgeDays * 86_400_000).toISOString().slice(0, 10);
 const saved: Record<string, EntrySignals> = JSON.parse(await readFile(signalsFile, "utf8").catch(() => "{}"));
 // Entries that left the directory or the scope drop out.
-const inScope = libraries.filter((entry) => isInScope(entry, packages.get(entry.id)));
+const inScope = libraries.filter((entry) => isInScope(entry, packages.get(entry.id), mainRepositoryById.get(entry.id)));
 const signals = new Map(inScope.flatMap(({ id }) => (saved[id] ? [[id, saved[id]] as const] : [])));
 
 /** Saves one line per entry, so that Git shows which entries changed. A rename keeps the old file whole until the new one is complete. */
@@ -80,12 +80,16 @@ async function save() {
 
 // npm and GitHub limit clients separately, so GitHub reads one category while npm already reads the next.
 let github = Promise.resolve();
+let hasGitHubFailed = false;
 for (const category of positionals.length ? positionals : categoryIds) {
   const due = inScope.filter((entry) => entry.category === category && (signals.get(entry.id)?.checked ?? "") < oldest);
   if (!due.length) continue;
+  if (hasGitHubFailed) break;
 
   const entries: { id: string; repository: string | null; deprecated: boolean }[] = [];
   for (const { id, official } of due) {
+    // Nothing gets saved after a failure, so more reads from npm would be lost.
+    if (hasGitHubFailed) break;
     const npmPackage = packages.get(id);
     const fromNpm = npmPackage ? await readPackage(npmPackage) : { repository: null, deprecated: false };
     entries.push({ id, repository: mainRepositoryById.get(id) ?? repositoryOf(official) ?? fromNpm.repository, deprecated: fromNpm.deprecated });
@@ -108,8 +112,10 @@ for (const category of positionals.length ? positionals : categoryIds) {
     await save();
     console.log(`${category}: read ${entries.length} entries.`);
   })();
-  // The error surfaces at the next await. Without this, Node.js would stop on it before that.
-  github.catch(() => undefined);
+  // The await after the loop throws the error. This handler stops the loop early and keeps Node.js from ending in the middle of a save.
+  github.catch(() => {
+    hasGitHubFailed = true;
+  });
 }
 await github;
 await save();

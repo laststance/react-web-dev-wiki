@@ -28,13 +28,13 @@ Work on a branch, not on `main`.
 
 The numbers miss an entry that is active but does the same job as a better-known one. Run `pnpm run reviews:next <category> --compare` and read every row.
 
-For each entry that is not widely used, find the standard tool for its job and ask whether the description names something that the standard tool lacks. If not, add a row to `coverage/removal-reviews.tsv`:
+For each entry with `yes` in the `can leave` column, find the standard tool for its job and ask whether the description names something that the standard tool lacks. If not, add a row to `coverage/removal-reviews.tsv`:
 
 - `verdict` is `waiting`, and all seven axes are `unchecked`
 - `replacement` is the `id` of the standard tool
 - `reviewed`, `decision`, and `evidence` are empty
 
-Then set the category to today's date in `coverage/compared-categories.json` and run `pnpm run reviews:next <category>` again. The step is done when you judged every entry that is not widely used.
+Then set the category to today's date in `coverage/compared-categories.json` and run `pnpm run reviews:next <category>` again. The step is done when you judged every entry with `yes`. The others always stay, but they can replace an entry.
 
 ## 3. Read the facts
 

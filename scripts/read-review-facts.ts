@@ -14,7 +14,9 @@ interface ThreadNode {
   closedAt: string | null;
   authorAssociation: string;
   author: { __typename: string } | null;
-  comments: { nodes: { authorAssociation: string }[] };
+  comments: { totalCount: number; nodes: { authorAssociation: string }[] };
+  /** Only pull requests have reviews. */
+  reviews?: { nodes: { authorAssociation: string }[] };
 }
 
 interface RepositoryNode {
@@ -38,15 +40,19 @@ interface PackageDocument {
 const team = new Set(["OWNER", "MEMBER", "COLLABORATOR"]);
 const requestNpm = createNpmRequest(250);
 
-/** Keeps what people outside the project opened. Bots open pull requests that nobody has to answer. */
+/**
+ * Keeps what people outside the project opened, and tells which of it nobody from the project answered.
+ *
+ * Bots open pull requests that nobody has to answer. A thread with more comments than one request returns drops out when no answer is among them, because the rest could hold one.
+ */
 const outsideThreads = (nodes: ThreadNode[]): OutsideThread[] =>
   nodes
     .filter(({ author, authorAssociation }) => author?.__typename !== "Bot" && !team.has(authorAssociation))
-    .map(({ url, createdAt, closedAt, comments }) => ({
-      url,
-      createdAt: new Date(createdAt),
-      isIgnored: !closedAt && !comments.nodes.some(({ authorAssociation }) => team.has(authorAssociation)),
-    }));
+    .flatMap(({ url, createdAt, closedAt, comments, reviews }) => {
+      const isAnswered = [...comments.nodes, ...(reviews?.nodes ?? [])].some(({ authorAssociation }) => team.has(authorAssociation));
+      if (!closedAt && !isAnswered && comments.totalCount > comments.nodes.length) return [];
+      return [{ url, createdAt: new Date(createdAt), isIgnored: !closedAt && !isAnswered }];
+    });
 
 /** Reads the latest version of a package, or null when npm has none. */
 async function readPackage(npmPackage: string) {
@@ -87,9 +93,9 @@ for (const id of positionals) {
   entries.push({ library, npmPackage, npm, repository: mainRepositoryById.get(id) ?? repositoryOf(library.official) ?? npm?.repository ?? null });
 }
 
-const thread = "nodes { url createdAt closedAt authorAssociation author { __typename } comments(first: 20) { nodes { authorAssociation } } }";
+const thread = "url createdAt closedAt authorAssociation author { __typename } comments(first: 100) { totalCount nodes { authorAssociation } }";
 const repositories = await queryRepositories([...new Set(entries.flatMap(({ repository }) => repository ?? []))], token, {
-  fields: `nameWithOwner isArchived stargazerCount hasDiscussionsEnabled discussions(last: 1) { nodes { createdAt } } defaultBranchRef { name target { ... on Commit { committedDate statusCheckRollup { state } } } } issues(last: 20) { ${thread} } pullRequests(last: 20) { ${thread} }`,
+  fields: `nameWithOwner isArchived stargazerCount hasDiscussionsEnabled discussions(last: 1) { nodes { createdAt } } defaultBranchRef { name target { ... on Commit { committedDate statusCheckRollup { state } } } } issues(last: 20) { nodes { ${thread} } } pullRequests(last: 20) { nodes { ${thread} reviews(first: 50) { nodes { authorAssociation } } } }`,
   toValue: (node: RepositoryNode) => node,
   repositoriesPerRequest: 5,
   parallelRequests: 1,
@@ -115,7 +121,7 @@ const facts = entries.map(({ library: { id, name, category, official, caveat }, 
     repository: node ? `https://github.com/${node.nameWithOwner}` : null,
     maintenance: { result: maintenance, lastCommit, archived: node?.isArchived ?? null, livesElsewhere, deprecated: npm?.deprecated ?? null, published: npm?.published ?? null },
     responses: { result, answeredOrClosed: answered, ignored: ignored.length, examples: ignored.slice(-3).map(({ url }) => url) },
-    use: { result: useResult(weeklyDownloads, stars), weeklyDownloads, stars },
+    use: { result: useResult(npmPackage ?? null, weeklyDownloads, stars), weeklyDownloads, stars },
     community: { discussions: node?.hasDiscussionsEnabled ? node.discussions.nodes[0]?.createdAt.slice(0, 10) ?? "none yet" : "off" },
     code: { checksOnDefaultBranch: node?.defaultBranchRef?.target.statusCheckRollup?.state ?? "none", npm: npm ? { page: npm.page, version: npm.version, namesTypes: npm.namesTypes, reactPeerRange: npm.react } : null },
   };

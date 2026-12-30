@@ -47,7 +47,7 @@ export interface RemovalReview {
 export const wideUseDownloads = 100_000;
 /** Below this many weekly downloads an entry has little use. */
 const littleUseDownloads = 1_000;
-/** Below this many stars an entry has little use, when npm has no count for it. */
+/** Below this many stars an entry without an npm package has little use. */
 const littleUseStars = 300;
 /** One run reviews at most this many entries. */
 export const reviewsPerRun = 10;
@@ -67,10 +67,11 @@ export function monthsBefore(date: Date, months: number): Date {
  *
  * Entries that came from Notion always stay, and an entry without a repository and a package has nothing to measure.
  *
- * @example isInScope(entry, "clsx"); // true
+ * @param mainRepository - The repository from `coverage/main-repositories.json`, for an entry that links to a website.
+ * @example isInScope(entry, "clsx", undefined); // true
  */
-export const isInScope = ({ sourceIds, official }: Library, npmPackage: string | undefined) =>
-  sourceIds.length === 0 && (repositoryOf(official) !== null || npmPackage !== undefined);
+export const isInScope = ({ sourceIds, official }: Library, npmPackage: string | undefined, mainRepository: string | undefined) =>
+  sourceIds.length === 0 && (mainRepository !== undefined || repositoryOf(official) !== null || npmPackage !== undefined);
 
 /** Tells whether a repository had no commit for 18 months. An empty repository counts as quiet. */
 export const isQuiet = (lastCommit: string | null, today: Date) => !lastCommit || new Date(lastCommit) < monthsBefore(today, quietMonths);
@@ -156,10 +157,11 @@ export function responseResult(threads: OutsideThread[], today: Date): { result:
  *
  * `read-review-facts.ts` calls this. Stars count only without downloads, because an official package can have few stars and many users.
  *
- * @returns "unknown" when neither npm nor GitHub has a number.
+ * @param npmPackage - The package of the entry, or null when it has none.
+ * @returns "unknown" when npm has no count for the package, or when an entry without a package has no stars to read.
  */
-export function useResult(downloads: number | null, stars: number | null): AxisResult {
-  if (downloads !== null) return downloads < littleUseDownloads ? "weak" : "fine";
+export function useResult(npmPackage: string | null, downloads: number | null, stars: number | null): AxisResult {
+  if (npmPackage !== null) return downloads === null ? "unknown" : downloads < littleUseDownloads ? "weak" : "fine";
   if (stars !== null) return stars < littleUseStars ? "weak" : "fine";
   return "unknown";
 }
@@ -202,6 +204,8 @@ export function parseReviews(table: string): RemovalReview[] {
     const values = line.split("\t");
     if (values.length !== reviewColumns.length) throw new Error(`${place}: ${values.length} values instead of ${reviewColumns.length}.`);
     const [id, name, reviewed, maintenance, responses, use, strength, reputation, community, code, replacement, verdict, decision, evidence] = values;
+    // Without a real date, an old review would never expire.
+    if (verdict !== "waiting" && (!/^\d{4}-\d{2}-\d{2}$/u.test(reviewed) || Number.isNaN(Date.parse(reviewed)))) throw new Error(`${place}: "${reviewed}" is not a date like 2026-12-30.`);
     const result = (value: string) => oneOf(value, ["weak", "fine", "unknown", "unchecked"], place);
     return {
       id,
