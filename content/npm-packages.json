@@ -3045,7 +3045,7 @@
   "opentabs": "@opentabs-dev/cli",
   "opentelemetry-js": "@opentelemetry/api",
   "opentui": "@opentui/react",
-  "opentui-ui": "@opentui-ui/dialog",
+  "opentui-ui": "@tuiparts/react",
   "opentype-js": "opentype.js",
   "openui": "@openuidev/react-lang",
   "openvidu": "openvidu-browser",

@@ -5424,7 +5424,7 @@
 "vis-timeline": {"checked":"2026-12-30","repository":{"name":"visjs/vis-timeline","archived":false,"lastCommit":"2026-12-30","stars":2594,"openIssues":257,"closedIssues":275,"mergedPullRequests":1485,"license":"NOASSERTION"},"deprecated":false},
 "visual-explainer": {"checked":"2026-12-30","repository":{"name":"nicobailon/visual-explainer","archived":false,"lastCommit":"2026-11-25","stars":11990,"openIssues":6,"closedIssues":48,"mergedPullRequests":55,"license":"MIT"},"deprecated":false},
 "visual-json": {"checked":"2026-12-30","repository":null,"deprecated":false},
-"visulima-tui": {"checked":"2026-12-30","repository":{"name":"visulima/visulima","archived":false,"lastCommit":"2026-12-30","stars":62,"openIssues":4,"closedIssues":97,"mergedPullRequests":705,"license":"MIT"},"deprecated":false},
+"visulima-tui": {"checked":"2026-12-30","repository":{"name":"visulima/vis","archived":false,"lastCommit":"2026-12-23","stars":1,"openIssues":23,"closedIssues":22,"mergedPullRequests":359,"license":"MIT"},"deprecated":false},
 "vite": {"checked":"2026-12-30","repository":{"name":"vitejs/vite","archived":false,"lastCommit":"2026-12-25","stars":85139,"openIssues":508,"closedIssues":8498,"mergedPullRequests":7151,"license":"MIT"},"deprecated":false},
 "vite-bundle-analyzer": {"checked":"2026-12-30","repository":{"name":"nonzzz/vite-bundle-analyzer","archived":false,"lastCommit":"2026-07-13","stars":469,"openIssues":4,"closedIssues":48,"mergedPullRequests":43,"license":"MIT"},"deprecated":false},
 "vite-devtools": {"checked":"2026-12-30","repository":{"name":"vitejs/devtools","archived":false,"lastCommit":"2026-12-29","stars":1232,"openIssues":23,"closedIssues":92,"mergedPullRequests":493,"license":"MIT"},"deprecated":false},
