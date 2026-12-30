@@ -5300,11 +5300,6 @@
     "version": "1.10.0",
     "license": "Apache-2.0"
   },
-  "@opentui-ui/dialog": {
-    "version": "0.1.3",
-    "license": "MIT",
-    "react": "^19.2.0"
-  },
   "@opentui/react": {
     "version": "0.9.19",
     "license": "MIT",
@@ -7911,6 +7906,11 @@
   "@tsslint/cli": {
     "version": "3.1.4",
     "license": "MIT"
+  },
+  "@tuiparts/react": {
+    "version": "0.0.6",
+    "license": "MIT",
+    "react": ">=19.2.0 <20"
   },
   "@turbopuffer/turbopuffer": {
     "version": "2.16.0",
