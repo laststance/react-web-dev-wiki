@@ -14,3 +14,7 @@ qa/
 .env*.local
 # Track the working notes even when a personal global gitignore skips .serena
 !.serena/
+# Track the project skills even when a personal global gitignore skips .claude
+!/.claude/
+/.claude/*
+!/.claude/skills/
